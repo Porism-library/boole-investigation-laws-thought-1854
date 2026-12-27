@@ -2,7 +2,687 @@
 <!-- Original: VII. On elimination -->
 <chapter xml:id="ch7" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>On elimination</title>
-    <p>
-        Not yet transcribed (printed pages 99-113).
-    </p>
+
+    <!-- page 99 (PDF 115) -->
+    <!-- Original: article 1 -->
+    <section xml:id="ch7-art-1">
+        <title/>
+        <p>
+            In the examples discussed in the last chapter, all the elements of the original premiss re-appeared in the conclusion, only in a different order, and with a different connexion.
+            But it more usually happens in common reasoning, and especially when we have more than one premiss, that some of the elements are required not to appear in the conclusion.
+            Such elements, or, as they are commonly called, <q>middle terms,</q> may be considered as introduced into the original propositions only for the sake of that connexion which they assist to establish among the other elements, which are alone designed to enter into the expression of the conclusion.
+        </p>
+    </section>
+
+    <!-- Original: article 2 -->
+    <section xml:id="ch7-art-2">
+        <title/>
+        <p>
+            Respecting such intermediate elements, or middle terms, some erroneous notions prevail.
+            It is a general opinion, to which, however, the examples contained in the last chapter furnish a contradiction, that inference consists peculiarly in the elimination of such terms, and that the elementary type of this process is exhibited in the elimination of one middle term from two premises, so as to produce a single resulting conclusion into which that term does not enter.
+            Hence it is commonly held, that <em>syllogism</em> is the basis, or else the common type, of all inference, which may thus, however complex its form and structure, be resolved into a series of syllogisms.
+            The propriety of this view will be considered in a subsequent chapter.
+            At present I wish to direct attention to an important, but hitherto unnoticed, point of difference between the system of Logic, as expressed by symbols, and that of common algebra, with reference to the subject of elimination.
+            In the algebraic system we are able to eliminate one symbol from two equations, two symbols from three equations, and generally <m>n - 1</m> symbols from <m>n</m> equations.
+            There thus exists a definite connexion between the number of independent equations given,
+            <!-- page 100 (PDF 116) -->
+            and the number of symbols of quantity which it is possible to eliminate from them.
+            But it is otherwise with the system of Logic.
+            No fixed connexion there prevails between the number of equations given representing propositions or premises, and the number of typical symbols of which the elimination can be effected.
+            From a single equation an indefinite number of such symbols may be eliminated.
+            On the other hand, from an indefinite number of equations, a single class symbol only may be eliminated.
+            We may affirm, that in this peculiar system, the problem of elimination is resolvable under all circumstances alike.
+            This is a consequence of that remarkable law of duality to which the symbols of Logic are subject.
+            To the equations furnished by the premises given, there is added another equation or system of equations drawn from the fundamental laws of thought itself, and supplying the necessary means for the solution of the problem in question.
+            Of the many consequences which flow from the law of duality, this is perhaps the most deserving of attention.
+        </p>
+    </section>
+
+    <!-- Original: article 3 -->
+    <section xml:id="ch7-art-3">
+        <title/>
+        <p>
+            As in Algebra it often happens, that the elimination of symbols from a given system of equations conducts to a mere identity in the form <m>0 = 0</m>, no independent relations connecting the symbols which remain; so in the system of Logic, a like result, admitting of a similar interpretation, may present itself.
+            Such a circumstance does not detract from the generality of the principle before stated.
+            The object of the method upon which we are about to enter is to eliminate any number of symbols from any number of logical equations, and to exhibit in the result the actual relations which remain.
+            Now it may be, that no such residual relations exist.
+            In such a case the truth of the method is shown by its leading us to a merely identical proposition.
+        </p>
+    </section>
+
+    <!-- Original: article 4 -->
+    <section xml:id="ch7-art-4">
+        <title/>
+        <p>
+            The notation adopted in the following Propositions is similar to that of the last chapter.
+            By <m>f(x)</m> is meant any expression involving the logical symbol <m>x</m>, with or without other logical symbols.
+            By <m>f(1)</m> is meant what <m>f(x)</m> becomes when <m>x</m> is therein changed into 1; by <m>f(0)</m> what the same function becomes when <m>x</m> is changed into 0.
+        </p>
+    </section>
+
+    <!-- page 101 (PDF 117) -->
+    <!-- Original: article 5, beginning with the centred heading "Proposition I." -->
+    <section xml:id="ch7-art-5">
+        <title/>
+        <!-- Original: Proposition I. (the heading stands above the article number 5) -->
+        <proposition xml:id="ch7-prop-1">
+            <statement>
+                <p>
+                    If <m>f(x) = 0</m> be any logical equation involving the class symbol <m>x</m>, with or without other class symbols, then will the equation
+                    <md>
+                        f(1)\, f(0) = 0
+                    </md>
+                    be true, independently of the interpretation of <m>x</m>; and it will be the complete result of the elimination of <m>x</m> from the above equation.
+                </p>
+                <p>
+                    In other words, the elimination of <m>x</m> from any given equation, <m>f(x) = 0</m>, will be effected by successively changing in that equation <m>x</m> into 1, and <m>x</m> into 0, and multiplying the two resulting equations together.
+                </p>
+                <p>
+                    Similarly the complete result of the elimination of any class symbols, <m>x</m>, <m>y</m>, &amp;c., from any equation of the form <m>V = 0</m>, will be obtained by completely expanding the first member of that equation in constituents of the given symbols, and multiplying together all the coefficients of those constituents, and equating the product to 0.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            Developing the first member of the equation <m>f(x) = 0</m>, we have (V. 10)<!-- XREF: ch5, art. 10 -->,
+            <md>
+                <mrow>f(1)\, x + f(0)\, (1 - x) = 0;</mrow>
+                <intertext>or,</intertext>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch7-eq-1" number="yes">\{f(1) - f(0)\}\, x + f(0) = 0.</mrow>
+            </md>
+            <md>
+                <mrow>\therefore x = \frac{f(0)}{f(0) - f(1)};</mrow>
+                <intertext>and</intertext>
+                <mrow>1 - x = - \frac{f(1)}{f(0) - f(1)}.</mrow>
+            </md>
+            Substitute these expressions for <m>x</m> and <m>1 - x</m> in the fundamental equation
+            <md>
+                x\, (1 - x) = 0,
+            </md>
+            and there results
+            <md>
+                <mrow>- \frac{f(0)\, f(1)}{\{f(0) - f(1)\}^2} = 0;</mrow>
+                <intertext>or,</intertext>
+                <!-- Original: (2) -->
+                <mrow xml:id="ch7-eq-2" number="yes">f(1)\, f(0) = 0,</mrow>
+            </md>
+            the form required.
+        </p>
+    </section>
+
+    <!-- Original: article 6 -->
+    <section xml:id="ch7-art-6">
+        <title/>
+        <p>
+            It is seen in this process, that the elimination is really effected between the given equation <m>f(x) = 0</m> and the universally true equation <m>x\, (1 - x) = 0</m>, expressing the fundamental law of logical symbols, <em>qua</em> logical.
+            There exists, therefore, no need of more
+            <!-- page 102 (PDF 118) -->
+            than one premiss or equation, in order to render possible the elimination of a term, the necessary law of thought virtually supplying the other premiss or equation.
+            And though the demonstration of this conclusion may be exhibited in other forms, yet the same element furnished by the mind itself will still be virtually present.
+            Thus we might proceed as follows:
+        </p>
+        <p>
+            Multiply <xref ref="ch7-eq-1"/> by <m>x</m>, and we have
+            <!-- Original: (3) -->
+            <md xml:id="ch7-eq-3" number="yes">
+                f(1)\, x = 0,
+            </md>
+            and let us seek by the forms of ordinary algebra to eliminate <m>x</m> from this equation and <xref ref="ch7-eq-1"/>.
+        </p>
+        <p>
+            Now if we have two algebraic equations of the form
+            <md>
+                <mrow>ax + b = 0,</mrow>
+                <mrow>a'x + b' = 0;</mrow>
+            </md>
+            it is well known that the result of the elimination of <m>x</m> is
+            <!-- Original: (4) -->
+            <md xml:id="ch7-eq-4" number="yes">
+                ab' - a'b = 0.
+            </md>
+            But comparing the above pair of equations with <xref ref="ch7-eq-1"/> and <xref ref="ch7-eq-3"/> respectively, we find
+            <md>
+                <mrow>a = f(1) - f(0), \amp\qquad b = f(0);</mrow>
+                <mrow>a' = f(1) \amp\qquad b' = 0;</mrow>
+            </md>
+            which, substituted in <xref ref="ch7-eq-4"/>, give
+            <md>
+                f(1)\, f(0) = 0,
+            </md>
+            as before.
+            In this form of the demonstration, the fundamental equation <m>x\, (1 - x) = 0</m>, makes its appearance in the derivation of <xref ref="ch7-eq-3"/> from <xref ref="ch7-eq-1"/>.
+        </p>
+    </section>
+
+    <!-- Original: article 7 -->
+    <section xml:id="ch7-art-7">
+        <title/>
+        <p>
+            I shall add yet another form of the demonstration, partaking of a half logical character, and which may set the demonstration of this important theorem in a clearer light.
+        </p>
+        <p>
+            We have as before
+            <md>
+                f(1)\, x + f(0)\, (1 - x) = 0.
+            </md>
+            Multiply this equation first by <m>x</m>, and secondly by <m>1 - x</m>, we get
+            <md>
+                f(1)\, x = 0, \qquad f(0)\, (1 - x) = 0.
+            </md>
+            From these we have by solution and development,
+            <!-- page 103 (PDF 119) -->
+            <md>
+                <mrow>f(1) = \frac{0}{x} = \frac{0}{0}\, (1 - x), \text{ on development,}</mrow>
+                <mrow>f(0) = \frac{0}{1 - x} = \frac{0}{0}\, x.</mrow>
+            </md>
+            The direct interpretation of these equations is<mdash/>
+        </p>
+        <p>
+            1st. Whatever individuals are included in the class represented by <m>f(1)</m>, are not <m>x</m>'s.
+        </p>
+        <p>
+            2nd. Whatever individuals are included in the class represented by <m>f(0)</m>, are <m>x</m>'s.
+        </p>
+        <p>
+            Whence by common logic, there are no individuals at once in the class <m>f(1)</m> and in the class <m>f(0)</m>, i.e. there are no individuals in the class <m>f(1)\, f(0)</m>.
+            Hence,
+            <!-- Original: (5) -->
+            <md xml:id="ch7-eq-5" number="yes">
+                f(1)\, f(0) = 0.
+            </md>
+        </p>
+        <p>
+            Or it would suffice to multiply together the developed equations, whence the result would immediately follow.
+        </p>
+    </section>
+
+    <!-- Original: article 8 -->
+    <section xml:id="ch7-art-8">
+        <title/>
+        <p>
+            The theorem <xref ref="ch7-eq-5"/> furnishes us with the following Rule:
+        </p>
+        <!-- Original: centred heading in small capitals "To eliminate any symbol from a proposed equation.", then the run-in "Rule.—" and the rule in italics -->
+        <principle xml:id="ch7-rule-eliminate">
+            <title>To eliminate any symbol from a proposed equation</title>
+            <statement>
+                <p>
+                    Rule.<mdash/>The terms of the equation having been brought, by transposition if necessary, to the first side, give to the symbol successively the values 1 and 0, and multiply the resulting equations together.
+                </p>
+            </statement>
+        </principle>
+        <p>
+            The first part of the Proposition is now proved.
+        </p>
+    </section>
+
+    <!-- Original: article 9 -->
+    <section xml:id="ch7-art-9">
+        <title/>
+        <p>
+            Consider in the next place the general equation
+            <md>
+                f(x, y) = 0;
+            </md>
+            the first member of which represents any function of <m>x</m>, <m>y</m>, and other symbols.
+        </p>
+        <p>
+            By what has been shown, the result of the elimination of <m>y</m> from this equation will be
+            <md>
+                f(x, 1)\, f(x, 0) = 0;
+            </md>
+            for such is the form to which we are conducted by successively changing in the given equation <m>y</m> into 1, and <m>y</m> into 0, and multiplying the results together.
+        </p>
+        <p>
+            Again, if in the result obtained we change successively <m>x</m> into 1, and <m>x</m> into 0, and multiply the results together, we have
+            <!-- Original: (6) -->
+            <md xml:id="ch7-eq-6" number="yes">
+                f(1, 1)\, f(1, 0)\, f(0, 1)\, f(0, 0) = 0;
+            </md>
+            as the final result of elimination.
+        </p>
+        <!-- page 104 (PDF 120) -->
+        <p>
+            But the four factors of the first member of this equation are the four coefficients of the complete expansion of <m>f(x, y)</m>, the first member of the original equation; whence the second part of the Proposition is manifest.
+        </p>
+    </section>
+
+    <!-- Original: article 10, under the centred heading "Examples." in small capitals, which is kept as this division's title -->
+    <section xml:id="ch7-art-10">
+        <title>Examples</title>
+        <!-- Original: Ex. 1. (run-in) -->
+        <example xml:id="ch7-ex-1">
+            <p>
+                Having given the Proposition, <q>All men are mortal,</q> and its symbolical expression, in the equation,
+                <md>
+                    y = vx,
+                </md>
+                in which <m>y</m> represents <q>men,</q> and <m>x</m> <q>mortals,</q> it is required to eliminate the indefinite class symbol <m>v</m>, and to interpret the result.
+            </p>
+            <p>
+                Here bringing the terms to the first side, we have
+                <md>
+                    y - vx = 0.
+                </md>
+                When <m>v = 1</m> this becomes
+                <md>
+                    y - x = 0;
+                </md>
+                and when <m>v = 0</m> it becomes
+                <md>
+                    y = 0;
+                </md>
+                and these two equations multiplied together, give
+                <md>
+                    <mrow>y - yx = 0,</mrow>
+                    <intertext>or</intertext>
+                    <mrow>y\, (1 - x) = 0,</mrow>
+                </md>
+                it being observed that <m>y^2 = y</m>.
+            </p>
+            <p>
+                The above equation is the required result of elimination, and its interpretation is, <em>Men who are not mortal do not exist</em>,<mdash/>an obvious conclusion.
+            </p>
+            <p>
+                If from the equation last obtained we seek a description of beings who are not mortal, we have
+                <md>
+                    <mrow>x = \frac{y}{y},</mrow>
+                    <mrow>\therefore 1 - x = \frac{0}{y}.</mrow>
+                </md>
+                Whence, by expansion, <m>1 - x = \frac{0}{0}(1 - y)</m>, which interpreted gives, <em>They who are not mortal are not men.</em>
+                This is an example of
+                <!-- page 105 (PDF 121) -->
+                what in the common logic is called conversion by contraposition, or negative conversion.<!-- Original: footnote * --><fn>Whately's <pubtitle>Logic</pubtitle>, Book II. chap. ii. sec. 4.</fn>
+            </p>
+        </example>
+
+        <!-- Original: Ex. 2. (run-in) -->
+        <example xml:id="ch7-ex-2">
+            <p>
+                Taking the Proposition, <q>No men are perfect,</q> as represented by the equation
+                <md>
+                    y = v\, (1 - x),
+                </md>
+                wherein <m>y</m> represents <q>men,</q> and <m>x</m> <q>perfect beings,</q> it is required to eliminate <m>v</m>, and find from the result a description both of <em>perfect beings</em> and of <em>imperfect beings</em>.
+                We have
+                <md>
+                    y - v\, (1 - x) = 0.
+                </md>
+                Whence, by the rule of elimination,
+                <md>
+                    <mrow>\{y - (1 - x)\} \times y = 0,</mrow>
+                    <intertext>or</intertext>
+                    <mrow>y - y\, (1 - x) = 0,</mrow>
+                    <intertext>or</intertext>
+                    <mrow>yx = 0;</mrow>
+                </md>
+                which is interpreted by the Proposition, <em>Perfect men do not exist.</em>
+                From the above equation we have
+                <md>
+                    x = \frac{0}{y} = \frac{0}{0}\, (1 - y) \text{ by development;}
+                </md>
+                whence, by interpretation, <em>No perfect beings are men.</em>
+                Similarly,
+                <md>
+                    1 - x = 1 - \frac{0}{y} = \frac{y}{y} = y + \frac{0}{0}\, (1 - y),
+                </md>
+                which, on interpretation, gives, <em>Imperfect beings are all men with an indefinite remainder of beings, which are not men.</em>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: article 11 -->
+    <section xml:id="ch7-art-11">
+        <title/>
+        <p>
+            It will generally be the most convenient course, in the treatment of propositions, to eliminate first the indefinite class symbol <m>v</m>, wherever it occurs in the corresponding equations.
+            This will only modify their form, without impairing their significance.
+            Let us apply this process to one of the examples of Chap. iv.<!-- XREF: ch4, Chap. iv. -->
+            For the Proposition, <q>No men are placed in exalted stations and free from envious regards,</q> we found the expression
+            <md>
+                y = v\, (1 - xz),
+            </md>
+            and for the equivalent Proposition, <q>Men in exalted stations are not free from envious regards,</q> the expression
+            <md>
+                yx = v\, (1 - z);
+            </md>
+            <!-- page 106 (PDF 122) -->
+            and it was observed that these equations, <m>v</m> being an indefinite class symbol, were themselves equivalent.
+            To prove this, it is only necessary to eliminate from each the symbol <m>v</m>.
+            The first equation is
+            <md>
+                y - v\, (1 - xz) = 0,
+            </md>
+            whence, first making <m>v = 1</m>, and then <m>v = 0</m>, and multiplying the results, we have
+            <md>
+                <mrow>(y - 1 + xz)\, y = 0,</mrow>
+                <intertext>or</intertext>
+                <mrow>yxz = 0.</mrow>
+            </md>
+            Now the second of the given equations becomes on transposition
+            <md>
+                <mrow>yx - v\, (1 - z) = 0;</mrow>
+                <intertext>whence</intertext>
+                <mrow>(yx - 1 + z)\, yx = 0,</mrow>
+                <intertext>or</intertext>
+                <mrow>yxz = 0,</mrow>
+            </md>
+            as before.
+            The reader will easily interpret the result.
+        </p>
+    </section>
+
+    <!-- Original: article 12 -->
+    <section xml:id="ch7-art-12">
+        <title/>
+        <!-- Original: Ex. 3. (run-in at the start of article 12; the example continues through articles 13 to 16, which are divisions of their own and so stand outside this block) -->
+        <example xml:id="ch7-ex-3">
+            <p>
+                As a subject for the general method of this chapter, we will resume Mr. Senior's definition of wealth, viz.: <q>Wealth consists of things transferable, limited in supply, and either productive of pleasure or preventive of pain.</q>
+                We shall consider this definition, agreeably to a former remark, as including all things which possess at once both the qualities expressed in the last part of the definition, upon which assumption we have, as our representative equation,
+                <md>
+                    <mrow>w = st\, \{pr + p\, (1 - r) + r\, (1 - p)\},</mrow>
+                    <intertext>or</intertext>
+                    <mrow>w = st\, \{p + r\, (1 - p)\},</mrow>
+                </md>
+                wherein
+            </p>
+            <!-- The list is set in three columns, the word "stands for" repeated by ditto marks ",," as printed. -->
+            <tabular>
+                <row>
+                    <cell><m>w</m></cell>
+                    <cell>stands for</cell>
+                    <cell>wealth.</cell>
+                </row>
+                <row>
+                    <cell><m>s</m></cell>
+                    <cell>,,</cell>
+                    <cell>things limited in supply.</cell>
+                </row>
+                <row>
+                    <cell><m>t</m></cell>
+                    <cell>,,</cell>
+                    <cell>things transferable.</cell>
+                </row>
+                <row>
+                    <cell><m>p</m></cell>
+                    <cell>,,</cell>
+                    <cell>things productive of pleasure.</cell>
+                </row>
+                <row>
+                    <cell><m>r</m></cell>
+                    <cell>,,</cell>
+                    <cell>things preventive of pain.</cell>
+                </row>
+            </tabular>
+            <p>
+                From the above equation we can eliminate any symbols that we do not desire to take into account, and express the result by solution and development, according to any proposed arrangement of subject and predicate.
+            </p>
+            <p>
+                Let us first consider what the expression for <m>w</m>, wealth, would
+                <!-- page 107 (PDF 123) -->
+                be if the element <m>r</m>, referring to prevention of pain, were eliminated.
+                Now bringing the terms of the equation to the first side, we get
+                <md>
+                    w - st\, (p + r - rp) = 0.
+                </md>
+                Making <m>r = 1</m>, the first member becomes <m>w - st</m>, and making <m>r = 0</m> it becomes <m>w - stp</m>; whence we have by the Rule,
+                <md>
+                    <!-- Original: (7) -->
+                    <mrow xml:id="ch7-eq-7" number="yes">(w - st)\, (w - stp) = 0,</mrow>
+                    <intertext>or</intertext>
+                    <!-- Original: (8) -->
+                    <mrow xml:id="ch7-eq-8" number="yes">w - wstp - wst + stp = 0;</mrow>
+                    <intertext>whence</intertext>
+                    <mrow>w = \frac{stp}{st + stp - 1};</mrow>
+                </md>
+                the development of the second member of which equation gives
+                <!-- Original: (9) -->
+                <md xml:id="ch7-eq-9" number="yes">
+                    w = stp + \frac{0}{0}\, st\, (1 - p).
+                </md>
+                Whence we have the conclusion,<mdash/><em>Wealth consists of all things limited in supply, transferable, and productive of pleasure, and an indefinite remainder of things limited in supply, transferable, and not productive of pleasure.</em>
+                This is sufficiently obvious.
+            </p>
+            <p>
+                Let it be remarked that it is not necessary to perform the multiplication indicated in <xref ref="ch7-eq-7"/>, and reduce that equation to the form <xref ref="ch7-eq-8"/>, in order to determine the expression of <m>w</m> in terms of the other symbols.
+                The process of development may in all cases be made to supersede that of multiplication.
+                Thus if we develop <xref ref="ch7-eq-7"/> in terms of <m>w</m>, we find
+                <md>
+                    <mrow>(1 - st)\, (1 - stp)\, w + stp\, (1 - w) = 0,</mrow>
+                    <intertext>whence</intertext>
+                    <mrow>w = \frac{stp}{stp - (1 - st)\, (1 - stp)};</mrow>
+                </md>
+                and this equation developed will give, as before,
+                <md>
+                    w = stp + \frac{0}{0}\, st\, (1 - p).
+                </md>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: article 13 -->
+    <section xml:id="ch7-art-13">
+        <title/>
+        <p>
+            Suppose next that we seek a description of things limited in supply, as dependent upon their relation to wealth, transferableness, and tendency to produce pleasure, omitting all reference to the prevention of pain.
+        </p>
+        <!-- page 108 (PDF 124) -->
+        <p>
+            From equation <xref ref="ch7-eq-8"/>, which is the result of the elimination of <m>r</m> from the original equation, we have
+            <md>
+                <mrow>w - s\, (wt + wtp - tp) = 0;</mrow>
+                <intertext>whence</intertext>
+                <mrow>s = \frac{w}{wt + wtp - tp}</mrow>
+                <!-- The "=" beginning the next line carries a speck above it on the page; read as a plain = sign. -->
+                <mrow>= wtp + wt\, (1 - p) + \frac{1}{0}\, w\, (1 - t)\, p + \frac{1}{0}\, w\, (1 - t)\, (1 - p)</mrow>
+                <mrow>+ 0\, (1 - w)\, tp + \frac{0}{0}\, (1 - w)\, t\, (1 - p) + \frac{0}{0}\, (1 - w)\, (1 - t)\, p</mrow>
+                <mrow>+ \frac{0}{0}\, (1 - w)\, (1 - t)\, (1 - p).</mrow>
+            </md>
+            We will first give the direct interpretation of the above solution, term by term; afterwards we shall offer some general remarks which it suggests; and, finally, show how the expression of the conclusion may be somewhat abbreviated.
+        </p>
+        <p>
+            First, then, the direct interpretation is, Things limited in supply consist of <em>All wealth transferable and productive of pleasure<mdash/>all wealth transferable, and not productive of pleasure,<mdash/>an indefinite amount of what is not wealth, but is either transferable, and not productive of pleasure, or intransferable and productive of pleasure, or neither transferable nor productive of pleasure.</em>
+        </p>
+        <p>
+            To which the terms whose coefficients are <m>\frac{1}{0}</m> permit us to add the following independent relations, viz.:
+        </p>
+        <p>
+            1st. <em>Wealth that is intransferable, and productive of pleasure, does not exist.</em>
+        </p>
+        <p>
+            2ndly. <em>Wealth that is intransferable, and not productive of pleasure, does not exist.</em>
+        </p>
+    </section>
+
+    <!-- Original: article 14 -->
+    <section xml:id="ch7-art-14">
+        <title/>
+        <p>
+            Respecting this solution I suppose the following remarks are likely to be made.
+        </p>
+        <p>
+            First, it may be said, that in the expression above obtained for <q>things limited in supply,</q> the term <q>All wealth transferable,</q> &amp;c., is in part redundant; since all wealth is (as implied in the original proposition, and directly asserted in the <em>independent relations</em>) necessarily transferable.
+        </p>
+        <p>
+            I answer, that although in ordinary speech we should not
+            <!-- page 109 (PDF 125) -->
+            deem it necessary to add to <q>wealth</q> the epithet <q>transferable,</q> if another part of our reasoning had led us to express the conclusion, that there is no wealth which is not transferable, yet it pertains to the perfection of this method that it in all cases fully defines the objects represented by each term of the conclusion, by stating the relation they bear to each quality or element of distinction that we have chosen to employ.
+            This is necessary in order to keep the different parts of the solution really distinct and independent, and actually prevents redundancy.
+            Suppose that the pair of terms we have been considering had not contained the word <q>transferable,</q> and had unitedly been <q>All wealth,</q> we could then logically resolve the single term <q>All wealth</q> into the two terms <q>All wealth transferable,</q> and <q>All wealth intransferable.</q>
+            But the latter term is shown to disappear by the <q>independent relations.</q>
+            Hence it forms no part of the description required, and is therefore redundant.
+            The remaining term agrees with the conclusion actually obtained.
+        </p>
+        <p>
+            Solutions in which there cannot, by logical divisions, be produced any superfluous or redundant terms, may be termed <em>pure solutions</em>.
+            Such are all the solutions obtained by the method of development and elimination above explained.
+            It is proper to notice, that if the common algebraic method of elimination were adopted in the cases in which that method is possible in the present system, we should not be able to depend upon the purity of the solutions obtained.
+            Its want of generality would not be its only defect.
+        </p>
+    </section>
+
+    <!-- Original: article 15 -->
+    <section xml:id="ch7-art-15">
+        <title/>
+        <p>
+            In the second place, it will be remarked, that the conclusion contains two terms, the aggregate significance of which would be more conveniently expressed by a single term.
+            Instead of <q>All wealth productive of pleasure, and transferable,</q> and <q>All wealth not productive of pleasure, and transferable,</q> we might simply say, <q>All wealth transferable.</q>
+            This remark is quite just.
+            But it must be noticed that whenever any such simplifications are possible, they are immediately suggested by the form of the equation we have to interpret; and if that equation be reduced to its simplest form, then the interpretation to which it conducts will be in its simplest form also.
+            Thus in the original solution the terms <m>wtp</m> and <m>wt\, (1 - p)</m>, which have unity for their
+            <!-- page 110 (PDF 126) -->
+            coefficient, give, on addition, <m>wt</m>; the terms <m>w\, (1 - t)\, p</m> and <m>w\, (1 - t)\, (1 - p)</m>, which have <m>\frac{1}{0}</m> for their coefficient give <m>w\, (1 - t)</m>; and the terms <m>(1 - w)\, (1 - t)\, p</m> and <m>(1 - w)\, (1 - t)\, (1 - p)</m>, which have <m>\frac{0}{0}</m> for their coefficient, give <m>(1 - w)\, (1 - t)</m>.
+            Whence the complete solution is
+            <md>
+                s = wt + \frac{0}{0}\, (1 - w)\, (1 - t) + \frac{0}{0}\, (1 - w)\, t\, (1 - p),
+            </md>
+            with the independent relation,
+            <md>
+                w\, (1 - t) = 0, \text{ or } w = \frac{0}{0}\, t.
+            </md>
+        </p>
+        <p>
+            The interpretation would now stand thus:<mdash/>
+        </p>
+        <p>
+            1st. <em>Things limited in supply consist of all wealth transferable, with an indefinite remainder of what is not wealth and not transferable, and of transferable articles which are not wealth, and are not productive of pleasure.</em>
+        </p>
+        <p>
+            2nd. <em>All wealth is transferable.</em>
+        </p>
+        <p>
+            This is the simplest form under which the general conclusion, with its attendant condition, can be put.
+        </p>
+    </section>
+
+    <!-- Original: article 16 -->
+    <section xml:id="ch7-art-16">
+        <title/>
+        <p>
+            When it is required to eliminate two or more symbols from a proposed equation we can either employ <xref ref="ch7-eq-6"/> <xref ref="ch7-prop-1"/>, or eliminate them in succession, the order of the process being indifferent.
+            From the equation
+            <md>
+                w = st\, (p + r - pr),
+            </md>
+            we have eliminated <m>r</m>, and found the result,
+            <md>
+                w - wst - wstp + stp = 0.
+            </md>
+            Suppose that it had been required to eliminate both <m>r</m> and <m>t</m>, then taking the above as the first step of the process, it remains to eliminate from the last equation <m>t</m>.
+            Now when <m>t = 1</m> the first member of that equation becomes
+            <md>
+                w - ws - wsp + sp,
+            </md>
+            and when <m>t = 0</m> the same member becomes <m>w</m>.
+            Whence we have
+            <md>
+                <mrow>w\, (w - ws - wsp + sp) = 0,</mrow>
+                <intertext>or</intertext>
+                <mrow>w - ws = 0,</mrow>
+            </md>
+            for the required result of elimination.
+        </p>
+        <!-- page 111 (PDF 127) -->
+        <p>
+            If from the last result we determine <m>w</m>, we have
+            <md>
+                w = \frac{0}{1 - s} = \frac{0}{0}\, s,
+            </md>
+            whence <q><em>All wealth is limited in supply.</em></q>
+            As <m>p</m> does not enter into the equation, it is evident that the above is true, irrespectively of any relation which the elements of the conclusion bear to the quality <q>productive of pleasure.</q>
+        </p>
+        <p>
+            Resuming the original equation, let it be required to eliminate <m>s</m> and <m>t</m>.
+            We have
+            <md>
+                w = st\, (p + r - pr).
+            </md>
+            Instead, however, of separately eliminating <m>s</m> and <m>t</m> according to the Rule, it will suffice to treat <m>st</m> as a single symbol, seeing that it satisfies the fundamental law of the symbols by the equation
+            <md>
+                st\, (1 - st) = 0.
+            </md>
+            Placing, therefore, the given equation under the form
+            <md>
+                w - st\, (p + r - pr) = 0;
+            </md>
+            and making <m>st</m> successively equal to 1 and to 0, and taking the product of the results, we have
+            <md>
+                <mrow>(w - p - r + pr)\, w = 0,</mrow>
+                <intertext>or</intertext>
+                <mrow>w - wp - wr + wpr = 0,</mrow>
+            </md>
+            for the result sought.
+        </p>
+        <p>
+            As a particular illustration, let it be required to deduce an expression for <q>things productive of pleasure</q> (<m>p</m>), in terms of <q>wealth</q> (<m>w</m>), and <q>things preventive of pain</q> (<m>r</m>).
+        </p>
+        <p>
+            We have, on solving the equation,
+            <md>
+                <mrow>p = \frac{w\, (1 - r)}{w\, (1 - r)}</mrow>
+                <mrow>= \frac{0}{0}\, wr + w\, (1 - r) + \frac{0}{0}\, (1 - w)\, r + \frac{0}{0}\, (1 - w)\, (1 - r)</mrow>
+                <mrow>= w\, (1 - r) + \frac{0}{0}\, wr + \frac{0}{0}\, (1 - w).</mrow>
+            </md>
+            Whence the following conclusion:<mdash/><em>Things productive of pleasure
+            <!-- page 112 (PDF 128) -->
+            are, all wealth not preventive of pain, an indefinite amount of wealth that is preventive of pain, and an indefinite amount of what is not wealth.</em>
+        </p>
+        <p>
+            From the same equation we get
+            <md>
+                1 - p = 1 - \frac{w\, (1 - r)}{w\, (1 - r)} = \frac{0}{w\, (1 - r)},
+            </md>
+            which developed, gives
+            <!-- The left member is printed w (1 - p), as transcribed. The dots between the factors of the second and third terms are printed as raised points and are written \cdot. -->
+            <md>
+                <mrow>w\, (1 - p) = \frac{0}{0}\, wr + \frac{0}{0}\, (1 - w) \cdot r + \frac{0}{0}\, (1 - w) \cdot (1 - r)</mrow>
+                <mrow>= \frac{0}{0}\, wr + \frac{0}{0}\, (1 - w).</mrow>
+            </md>
+            Whence, <em>Things not productive of pleasure are either wealth, preventive of pain, or what is not wealth.</em>
+        </p>
+        <p>
+            Equally easy would be the discussion of any similar case.
+        </p>
+    </section>
+
+    <!-- Original: article 17 -->
+    <section xml:id="ch7-art-17">
+        <title/>
+        <p>
+            In the last example of elimination, we have eliminated the compound symbol <m>st</m> from the given equation, by treating it as a single symbol.
+            The same method is applicable to any combination of symbols which satisfies the fundamental law of individual symbols.
+            Thus the expression <m>p + r - pr</m> will, on being multiplied by itself, reproduce itself, so that if we represent <m>p + r - pr</m> by a single symbol as <m>y</m>, we shall have the fundamental law obeyed, the equation
+            <md>
+                y = y^2, \text{ or } y\, (1 - y) = 0,
+            </md>
+            being satisfied.
+            For the rule of elimination for symbols is founded upon the supposition that each individual symbol is subject to that law; and hence the elimination of any function or combination of such symbols from an equation, may be effected by a single operation, whenever that law is satisfied by the function.
+        </p>
+        <p>
+            Though the forms of interpretation adopted in this and the previous chapter show, perhaps better than any others, the direct significance of the symbols 1 and <m>\frac{0}{0}</m>, modes of expression more agreeable to those of common discourse may, with equal truth and propriety, be employed.
+            Thus the equation <xref ref="ch7-eq-9"/> may be interpreted in the following manner: <em>Wealth is either limited in supply, transferable, and productive of pleasure, or limited in
+            <!-- page 113 (PDF 129) -->
+            supply, transferable, and not productive of pleasure.</em>
+            And reversely, <em>Whatever is limited in supply, transferable, and productive of pleasure, is wealth.</em>
+            Reverse interpretations, similar to the above, are always furnished when the final development introduces terms having unity as a coefficient.
+        </p>
+    </section>
+
+    <!-- Original: article 18 -->
+    <section xml:id="ch7-art-18">
+        <title/>
+        <!-- Original: run-in "Note.—" in small capitals -->
+        <note xml:id="ch7-note-interpretation">
+            <p>
+                The fundamental equation <m>f(1)\, f(0) = 0</m>, expressing the result of the elimination of the symbol <m>x</m> from any equation <m>f(x) = 0</m>, admits of a remarkable interpretation.
+            </p>
+            <p>
+                It is to be remembered, that by the equation <m>f(x) = 0</m> is implied some proposition in which the individuals represented by the class <m>x</m>, suppose <q>men,</q> are referred to, together, it may be, with other individuals; and it is our object to ascertain whether there is implied in the proposition any relation among the other individuals, independently of those found in the class <em>men</em>.
+                Now the equation <m>f(1) = 0</m> expresses what the original proposition would become if <em>men</em> made up the universe, and the equation <m>f(0) = 0</m> expresses what that original proposition would become if men ceased to exist, wherefore the equation <m>f(1)\, f(0) = 0</m> expresses what in virtue of the original proposition would be equally true on either assumption, i. e. equally true whether <q>men</q> were <q>all things</q> or <q>nothing.</q>
+                Wherefore the theorem expresses that <em>what is equally true, whether a given class of objects embraces the whole universe or disappears from existence, is independent of that class altogether, and</em> vice versâ.
+                Herein we see another example of the interpretation of formal results, immediately deduced from the mathematical laws of thought, into general axioms of philosophy.
+            </p>
+        </note>
+    </section>
 </chapter>
