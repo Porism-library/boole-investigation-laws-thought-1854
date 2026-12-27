@@ -2,7 +2,428 @@
 <!-- Original: V. Of the fundamental principles of symbolical reasoning, and of the expansion or development of expressions involving logical symbols -->
 <chapter xml:id="ch5" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Of the fundamental principles of symbolical reasoning, and of the expansion or development of expressions involving logical symbols</title>
-    <p>
-        Not yet transcribed (printed pages 66-79).
-    </p>
+    <!-- page 66 (PDF 82) -->
+    <!-- The heading is "CHAPTER V." with the title in small capitals and a closing full stop. -->
+
+    <!-- Original: article 1. (opens with a drop capital "T") -->
+    <section xml:id="ch5-art-1">
+        <title/>
+        <p>
+            The previous chapters of this work have been devoted to the investigation of the fundamental laws of the operations of the mind in reasoning; of their development in the laws of the symbols of Logic; and of the principles of expression, by which that species of propositions called primary may be represented in the language of symbols. These inquiries have been in the strictest sense preliminary. They form an indispensable introduction to one of the chief objects of this treatise<mdash/>the construction of a system or method of Logic upon the basis of an exact summary of the fundamental laws of thought. There are certain considerations touching the nature of this end, and the means of its attainment, to which I deem it necessary here to direct attention.
+        </p>
+    </section>
+
+    <!-- Original: article 2. -->
+    <section xml:id="ch5-art-2">
+        <title/>
+        <p>
+            I would remark in the first place that the generality of a method in Logic must very much depend upon the generality of its elementary processes and laws. We have, for instance, in the previous sections of this work investigated, among other things, the laws of that logical process of <em>addition</em> which is symbolized by the sign <m>+</m>. Now those laws have been determined from the study of instances, in all of which it has been a necessary condition, that the classes or things added together in thought should be mutually exclusive. The expression <m>x + y</m> seems indeed uninterpretable, unless it be assumed that the things represented by <m>x</m> and the things represented by <m>y</m> are entirely separate; that they embrace no individuals in common. And conditions analogous to this have been involved in those acts of conception from the study of which the laws of the other symbolical operations have been ascertained. The question then arises, whether
+            <!-- page 67 (PDF 83) -->
+            it is necessary to restrict the application of these symbolical laws and processes by the same conditions of interpretability under which the knowledge of them was obtained. If such restriction is necessary, it is manifest that no such thing as a general method in Logic is possible. On the other hand, if such restriction is unnecessary, in what light are we to contemplate processes which appear to be uninterpretable in that sphere of thought which they are designed to aid? These questions do not belong to the science of Logic alone. They are equally pertinent to every developed form of human reasoning which is based upon the employment of a symbolical language.
+        </p>
+    </section>
+
+    <!-- Original: article 3. -->
+    <section xml:id="ch5-art-3">
+        <title/>
+        <p>
+            I would observe in the second place, that this apparent failure of correspondency between process and interpretation does not manifest itself in the <em>ordinary</em> applications of human reason. For no operations are there performed of which the meaning and the application are not seen; and to most minds it does not suffice that merely formal reasoning should connect their premises and their conclusions; but every step of the connecting train, every mediate result which is established in the course of demonstration, must be intelligible also. And without doubt, this is both an actual condition and an important safeguard, in the reasonings and discourses of common life.
+        </p>
+        <p>
+            There are perhaps many who would be disposed to extend the same principle to the general use of symbolical language as an instrument of reasoning. It might be argued, that as the laws or axioms which govern the use of symbols are established upon an investigation of those cases only in which interpretation is possible, we have no right to extend their application to other cases in which interpretation is impossible or doubtful, even though (as should be admitted) such application is employed in the intermediate steps of demonstration only. Were this objection conclusive, it must be acknowledged that slight advantage would accrue from the use of a symbolical method in Logic. Perhaps that advantage would be confined to the mechanical gain of employing short and convenient symbols in the place of more cumbrous ones. But the objection itself is fallacious. Whatever our <em>à priori</em> anticipations might be, it is an unquestionable fact that the validity of a conclusion arrived at
+            <!-- page 68 (PDF 84) -->
+            by any symbolical process of reasoning, does not depend upon our ability to interpret the formal results which have presented themselves in the different stages of the investigation. There exist, in fact, certain general principles relating to the use of symbolical methods, which, as pertaining to the particular subject of Logic, I shall first state, and I shall then offer some remarks upon the nature and upon the grounds of their claim to acceptance.
+        </p>
+    </section>
+
+    <!-- Original: article 4. -->
+    <section xml:id="ch5-art-4">
+        <title/>
+        <p>
+            The conditions of valid reasoning, by the aid of symbols, are<mdash/>
+        </p>
+        <p>
+            1st, That a fixed interpretation be assigned to the symbols employed in the expression of the data; and that the laws of the combination of those symbols be correctly determined from that interpretation.
+        </p>
+        <p>
+            2nd, That the formal processes of solution or demonstration be conducted throughout in obedience to all the laws determined as above, without regard to the question of the interpretability of the particular results obtained.
+        </p>
+        <p>
+            3rd, That the final result be interpretable in form, and that it be actually interpreted in accordance with that system of interpretation which has been employed in the expression of the data. Concerning these principles, the following observations may be made.
+        </p>
+    </section>
+
+    <!-- Original: article 5. -->
+    <section xml:id="ch5-art-5">
+        <title/>
+        <p>
+            The necessity of a fixed interpretation of the symbols has already been sufficiently dwelt upon <xref ref="ch2-art-3" text="custom">(II. 3)</xref>. The necessity that the fixed result should be in such a form as to admit of that interpretation being applied, is founded on the obvious principle, that the use of symbols is a means towards an end, that end being the knowledge of some intelligible fact or truth. And that this end may be attained, the final result which expresses the symbolical conclusion must be in an interpretable form. It is, however, in connexion with the second of the above general principles or conditions <xref ref="ch5-art-4" text="custom">(V. 4)</xref>, that the greatest difficulty is likely to be felt, and upon this point a few additional words are necessary.
+        </p>
+        <p>
+            I would then remark, that the principle in question may be considered as resting upon a general law of the mind, the knowledge of which is not given to us <em>à priori</em>, i. e. antecedently to
+            <!-- page 69 (PDF 85) -->
+            experience, but is derived, like the knowledge of the other laws of the mind, from the clear manifestation of the general principle in the particular instance. A single example of reasoning, in which symbols are employed in obedience to laws founded upon their interpretation, but without any sustained reference to that interpretation, the chain of demonstration conducting us through intermediate steps which are not interpretable, to a final result which is interpretable, seems not only to establish the validity of the particular application, but to make known to us the general law manifested therein. No accumulation of instances can properly add weight to such evidence. It may furnish us with clearer conceptions of that common element of truth upon which the application of the principle depends, and so prepare the way for its reception. It may, where the immediate force of the evidence is not felt, serve as a verification, <em>à posteriori</em>, of the practical validity of the principle in question. But this does not affect the position affirmed, viz., that the general principle must be seen in the particular instance,<mdash/>seen to be general in application as well as true in the special example. The employment of the uninterpretable symbol <m>\sqrt{-1}</m><!-- The radical is printed short, with no overline; it is read as covering "-1", the only reading that makes sense. -->, in the intermediate processes of trigonometry, furnishes an illustration of what has been said. I apprehend that there is no mode of explaining that application which does not covertly assume the very principle in question. But that principle, though not, as I conceive, warranted by formal reasoning based upon other grounds, seems to deserve a place among those axiomatic truths which constitute, in some sense, the foundation of the possibility of general knowledge, and which may properly be regarded as expressions of the mind's own laws and constitution.
+        </p>
+    </section>
+
+    <!-- Original: article 6. -->
+    <section xml:id="ch5-art-6">
+        <title/>
+        <p>
+            The following is the mode in which the principle above stated will be applied in the present work. It has been seen, that any system of propositions may be expressed by equations involving symbols <m>x</m>, <m>y</m>, <m>z</m>, which, whenever interpretation is possible, are subject to laws identical in form with the laws of a system of quantitative symbols, susceptible only of the values <m>0</m> and <m>1</m> <xref ref="ch2-art-15" text="custom">(II. 15)</xref>. But as the formal processes of reasoning depend only upon the laws of the symbols, and not upon the nature of their interpretation, we are permitted to treat the above symbols,
+            <!-- page 70 (PDF 86) -->
+            <m>x</m>, <m>y</m>, <m>z</m>, as if they were quantitative symbols of the kind above described. <em>We may in fact lay aside the logical interpretation of the symbols in the given equation; convert them into quantitative symbols, susceptible only of the values <m>0</m> and <m>1</m>; perform upon them as such all the requisite processes of solution; and finally restore to them their logical interpretation.</em> And this is the mode of procedure which will actually be adopted, though it will be deemed unnecessary to restate in every instance the nature of the transformation employed. The processes to which the symbols <m>x</m>, <m>y</m>, <m>z</m>, regarded as quantitative and of the species above described, are subject, are not limited by those conditions of thought to which they would, if performed upon purely logical symbols, be subject, and a freedom of operation is given to us in the use of them, without which, the inquiry after a general method in Logic would be a hopeless quest.
+        </p>
+        <p>
+            Now the above system of processes would conduct us to no intelligible result, unless the final equations resulting therefrom were in a form which should render their interpretation, after restoring to the symbols their logical significance, possible. There exists, however, a general method of reducing equations to such a form, and the remainder of this chapter will be devoted to its consideration. I shall say little concerning the way in which the method renders interpretation possible,<mdash/>this point being reserved for the next chapter,<mdash/>but shall chiefly confine myself here to the mere process employed, which may be characterized as a process of <q>development.</q> As introductory to the nature of this process, it may be proper first to make a few observations.
+        </p>
+    </section>
+
+    <!-- Original: article 7. -->
+    <section xml:id="ch5-art-7">
+        <title/>
+        <p>
+            Suppose that we are considering any class of things with reference to this question, viz., the relation in which its members stand as to the possession or the want of a certain property <m>x</m>. As every individual in the proposed class either possesses or does not possess the property in question, we may divide the class into two portions, the former consisting of those individuals which possess, the latter of those which do not possess, the property. This possibility of dividing in thought the whole class into two constituent portions, is antecedent to all knowledge of the constitution of the class derived from any other source; of
+            <!-- page 71 (PDF 87) -->
+            which knowledge the effect can only be to inform us, more or less precisely, to what further conditions the portions of the class which possess and which do not possess the given property are subject. Suppose, then, such knowledge is to the following effect, viz., that the members of that portion which possess the property <m>x</m>, possess also a certain property <m>u</m>, and that these conditions united are a sufficient definition of them. We may then represent that portion of the original class by the expression <m>ux</m> <xref ref="ch2-art-6" text="custom">(II. 6)</xref>. If, further, we obtain information that the members of the original class which do not possess the property <m>x</m>, are subject to a condition <m>v</m>, and are thus defined, it is clear, that those members will be represented by the expression <m>v(1 - x)</m>. Hence the class in its totality will be represented by
+            <md>
+                <mrow>ux + v(1 - x);</mrow>
+            </md>
+            which may be considered as a general developed form for the expression of any class of objects considered with reference to the possession or the want of a given property <m>x</m>.
+        </p>
+        <p>
+            The general form thus established upon purely logical grounds may also be deduced from distinct considerations of formal law, applicable to the symbols <m>x</m>, <m>y</m>, <m>z</m>, equally in their logical and in their quantitative interpretation already referred to <xref ref="ch5-art-6" text="custom">(V. 6)</xref>.
+        </p>
+    </section>
+
+    <!-- Original: article 8. -->
+    <section xml:id="ch5-art-8">
+        <title/>
+        <!-- Original: run-in "Definition.—", in italics, unnumbered -->
+        <definition xml:id="ch5-def-1">
+            <statement>
+                <p>
+                    Any algebraic expression involving a symbol <m>x</m> is termed a function of <m>x</m>, and may be represented under the abbreviated general form <m>f(x)</m>. Any expression involving two symbols, <m>x</m> and <m>y</m>, is similarly termed a function of <m>x</m> and <m>y</m>, and may be represented under the general form <m>f(x, y)</m>, and so on for any other case.
+                </p>
+            </statement>
+        </definition>
+        <p>
+            Thus the form <m>f(x)</m> would indifferently represent any of the following functions, viz., <m>x</m>, <m>1 - x</m>, <m>\frac{1 + x}{1 - x}</m>, &amp;c.; and <m>f(x, y)</m> would equally represent any of the forms <m>x + y</m>, <m>x - 2y</m>, <m>\frac{x + y}{x - 2y}</m>, &amp;c.
+        </p>
+        <p>
+            On the same principles of notation, if in any function <m>f(x)</m>, we change <m>x</m> into <m>1</m>, the result will be expressed by the form <m>f(1)</m>; if in the same function we change <m>x</m> into <m>0</m>, the result will be expressed by the form <m>f(0)</m>. Thus, if <m>f(x)</m> represent the
+            <!-- page 72 (PDF 88) -->
+            function <m>\frac{a + x}{a - 2x}</m>, <m>f(1)</m> will represent <m>\frac{a + 1}{a - 2}</m>, and <m>f(0)</m> will represent <m>\frac{a}{a}</m>.
+        </p>
+    </section>
+
+    <!-- Original: article 9. -->
+    <section xml:id="ch5-art-9">
+        <title/>
+        <!-- Original: run-in "Definition.—", in italics, unnumbered -->
+        <definition xml:id="ch5-def-2">
+            <statement>
+                <p>
+                    Any function <m>f(x)</m>, in which <m>x</m> is a logical symbol, or a symbol of quantity susceptible only of the values <m>0</m> and <m>1</m>, is said to be developed, when it is reduced to the form <m>ax + b(1 - x)</m>, <m>a</m> and <m>b</m> being so determined as to make the result equivalent to the function from which it was derived.
+                </p>
+            </statement>
+        </definition>
+        <p>
+            This definition assumes, that it is possible to represent any function <m>f(x)</m> in the form supposed. The assumption is vindicated in the following Proposition.
+        </p>
+    </section>
+
+    <!-- Original: article 10. (the article number opens the italic enunciation of Proposition I) -->
+    <section xml:id="ch5-art-10">
+        <title/>
+        <!-- Original: Proposition I. (centred heading in small capitals; the enunciation is in italics) -->
+        <proposition xml:id="ch5-prop-1">
+            <statement>
+                <p>
+                    To develop any function <m>f(x)</m> in which <m>x</m> is a logical symbol.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            By the principle which has been asserted in this chapter, it is lawful to treat <m>x</m> as a quantitative symbol, susceptible only of the values <m>0</m> and <m>1</m>.
+        </p>
+        <p>
+            Assume then,
+            <md>
+                <mrow>f(x) = ax + b(1 - x),</mrow>
+            </md>
+            and making <m>x = 1</m>, we have
+            <md>
+                <mrow>f(1) = a.</mrow>
+            </md>
+            Again, in the same equation making <m>x = 0</m>, we have
+            <md>
+                <mrow>f(0) = b.</mrow>
+            </md>
+            Hence the values of <m>a</m> and <m>b</m> are determined, and substituting them in the first equation, we have
+            <!-- Original: equation (1) -->
+            <md xml:id="ch5-eq-1" number="yes">
+                f(x) = f(1)\,x + f(0)\,(1 - x);
+            </md>
+            as the development sought.<fn xml:id="ch5-fn-1">To some it may be interesting to remark, that the development of <m>f(x)</m> obtained in this chapter, strictly holds, in the logical system, the place of the expansion of <m>f(x)</m> in ascending powers of <m>x</m> in the system of ordinary algebra. Thus it may be obtained by introducing into the expression of Taylor's well-known theorem, viz.: <!-- The footnote's displays are set inline, because the schema allows no md inside fn; their printed labels (1), (2) are kept as text, and the footnote's own references to them are plain text. --><m>f(x) = f(0) + f'(0)\,x + f''(0)\,\frac{x^2}{1 \cdot 2} + f'''(0)\,\frac{x^3}{1 \cdot 2 \cdot 3}, \text{ \&amp;c.}</m> (1) the condition <m>x(1 - x) = 0</m>, whence we find <m>x^2 = x</m>, <m>x^3 = x</m>, &amp;c., and <!-- The footnote continues on page 73 (PDF 89). --><m>f(x) = f(0) + \left\{f'(0) + \frac{f''(0)}{1 \cdot 2} + \frac{f'''(0)}{1 \cdot 2 \cdot 3} + \text{\&amp;c.}\right\} x.</m> (2) But making in (1), <m>x = 1</m>, we get <m>f(1) = f(0) + f'(0) + \frac{f''(0)}{1 \cdot 2} + \frac{f'''(0)}{1 \cdot 2 \cdot 3} + \text{\&amp;c.};</m> whence <m>f'(0) + \frac{f''(0)}{1 \cdot 2} + \text{\&amp;c.} = f(1) - f(0),</m> and (2) becomes, on substitution, <!-- a display of two lines in the original --><m>f(x) = f(0) + \{f(1) - f(0)\}\,x,</m> <m>= f(1)x + f(0)\,(1 - x),</m> the form in question. This demonstration in supposing <m>f(x)</m> to be developable in a series of ascending powers of <m>x</m> is less general than the one in the text.</fn> The second member of the equa<!-- page 73 (PDF 89) -->tion adequately represents the function <m>f(x)</m>, whatever the form of that function may be. For <m>x</m> regarded as a quantitative symbol admits only of the values <m>0</m> and <m>1</m>, and for each of these values the development
+            <md>
+                <mrow>f(1)\,x + f(0)\,(1 - x),</mrow>
+            </md>
+            assumes the same value as the function <m>f(x)</m>.
+        </p>
+        <p>
+            As an illustration, let it be required to develop the function <m>\frac{1 + x}{1 + 2x}</m>. Here, when <m>x = 1</m>, we find <m>f(1) = \frac{2}{3}</m>, and when <m>x = 0</m>, we find <m>f(0) = \frac{1}{1}</m>, or <m>1</m>. Hence the expression required is
+            <md>
+                <mrow>\frac{1 + x}{1 + 2x} = \frac{2}{3}\,x + 1 - x;</mrow>
+            </md>
+            and this equation is satisfied for each of the values of which the symbol <m>x</m> is susceptible.
+        </p>
+        <!-- Original: Proposition II. (centred heading in small capitals; the enunciation is in italics; no article number) -->
+        <proposition xml:id="ch5-prop-2">
+            <statement>
+                <p>
+                    To expand or develop a function involving any number of logical symbols.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            Let us begin with the case in which there are two symbols, <m>x</m> and <m>y</m>, and let us represent the function to be developed by <m>f(x, y)</m>.
+        </p>
+        <p>
+            First, considering <m>f(x, y)</m> as a function of <m>x</m> alone, and expanding it by the general theorem <xref ref="ch5-eq-1" text="custom">(1)</xref>, we have
+            <!-- Original: equation (2) -->
+            <md xml:id="ch5-eq-2" number="yes">
+                f(x, y) = f(1, y)\,x + f(0, y)\,(1 - x);
+            </md>
+            <!-- page 74 (PDF 90) -->
+            wherein <m>f(1, y)</m> represents what the proposed function becomes, when in it for <m>x</m> we write <m>1</m>, and <m>f(0, y)</m> what the said function becomes, when in it for <m>x</m> we write <m>0</m>.
+        </p>
+        <p>
+            Now, taking the coefficient <m>f(1, y)</m>, and regarding it as a function of <m>y</m>, and expanding it accordingly, we have
+            <!-- Original: equation (3) -->
+            <md xml:id="ch5-eq-3" number="yes">
+                f(1, y) = f(1, 1)\,y + f(1, 0)\,(1 - y),
+            </md>
+            wherein <m>f(1, 1)</m> represents what <m>f(1, y)</m> becomes when <m>y</m> is made equal to <m>1</m>, and <m>f(1, 0)</m> what <m>f(1, y)</m> becomes when <m>y</m> is made equal to <m>0</m>.
+        </p>
+        <p>
+            In like manner, the coefficient <m>f(0, y)</m> gives by expansion,
+            <!-- Original: equation (4) -->
+            <md xml:id="ch5-eq-4" number="yes">
+                f(0, y) = f(0, 1)\,y + f(0, 0)\,(1 - y).
+            </md>
+            Substitute in <xref ref="ch5-eq-2" text="custom">(2)</xref> for <m>f(1, y)</m>, <m>f(0, y)</m>, their values given in <xref ref="ch5-eq-3" text="custom">(3)</xref> and <xref ref="ch5-eq-4" text="custom">(4)</xref>, and we have
+            <!-- Original: equation (5), printed on two lines with the label on the second -->
+            <md>
+                <mrow>f(x, y) = f(1, 1)\,xy + f(1, 0)\,x(1 - y) + f(0, 1)\,(1 - x)y</mrow>
+                <mrow xml:id="ch5-eq-5" number="yes">\qquad + f(0, 0)\,(1 - x)(1 - y),</mrow>
+            </md>
+            for the expansion required. Here <m>f(1, 1)</m> represents what <m>f(x, y)</m> becomes when we make therein <m>x = 1</m>, <m>y = 1</m>; <m>f(1, 0)</m> represents what <m>f(x, y)</m> becomes when we make therein <m>x = 1</m>, <m>y = 0</m>, and so on for the rest.
+        </p>
+        <p>
+            Thus, if <m>f(x, y)</m> represent the function <m>\frac{1 - x}{1 - y}</m>, we find
+            <md>
+                <mrow>f(1, 1) = \frac{0}{0}, \quad f(1, 0) = \frac{0}{1} = 0, \quad f(0, 1) = \frac{1}{0}, \quad f(0, 0) = 1,</mrow>
+            </md>
+            whence the expansion of the given function is
+            <md>
+                <mrow>\frac{0}{0}\,xy + 0x(1 - y) + \frac{1}{0}\,(1 - x)y + (1 - x)(1 - y).</mrow>
+            </md>
+            It will in the next chapter be seen that the forms <m>\frac{0}{0}</m> and <m>\frac{1}{0}</m>, the former of which is known to mathematicians as the symbol of indeterminate quantity, admit, in such expressions as the above, of a very important logical interpretation.
+        </p>
+        <p>
+            Suppose, in the next place, that we have three symbols in the function to be expanded, which we may represent under the general form <m>f(x, y, z)</m>. Proceeding as before, we get
+            <!-- page 75 (PDF 91) -->
+            <md>
+                <mrow>f(x, y, z) = f(1, 1, 1)\,xyz + f(1, 1, 0)\,xy(1 - z) + f(1, 0, 1)\,x(1 - y)z</mrow>
+                <mrow>\qquad + f(1, 0, 0)\,x(1 - y)(1 - z) + f(0, 1, 1)\,(1 - x)yz</mrow>
+                <mrow>\qquad + f(0, 1, 0)\,(1 - x)y(1 - z) + f(0, 0, 1)\,(1 - x)(1 - y)z</mrow>
+                <mrow>\qquad + f(0, 0, 0)\,(1 - x)(1 - y)(1 - z),</mrow>
+            </md>
+            in which <m>f(1, 1, 1)</m> represents what the function <m>f(x, y, z)</m> becomes when we make therein <m>x = 1</m>, <m>y = 1</m>, <m>z = 1</m>, and so on for the rest.
+        </p>
+    </section>
+
+    <!-- Original: article 11. -->
+    <section xml:id="ch5-art-11">
+        <title/>
+        <p>
+            It is now easy to see the general law which determines the expansion of any proposed function, and to reduce the method of effecting the expansion to a rule. But before proceeding to the expression of such a rule, it will be convenient to premise the following observations:<mdash/>
+        </p>
+        <p>
+            Each form of expansion that we have obtained consists of certain terms, into which the symbols <m>x</m>, <m>y</m>, &amp;c. enter, multiplied by coefficients, into which those symbols do not enter. Thus the expansion of <m>f(x)</m> consists of two terms, <m>x</m> and <m>1 - x</m>, multiplied by the coefficients <m>f(1)</m> and <m>f(0)</m> respectively. And the expansion of <m>f(x, y)</m> consists of the four terms <m>xy</m>, <m>x(1 - y)</m>, <m>(1 - x)y</m>, and <m>(1 - x)</m>, <m>(1 - y)</m><!-- As printed: a comma between the two factors of the fourth term. -->, multiplied by the coefficients <m>f(1, 1)</m>, <m>f(1, 0)</m>, <m>f(0, 1)</m>, <m>f(0, 0)</m>, respectively. The terms <m>x</m>, <m>1 - x</m>, in the former case, and the terms <m>xy</m>, <m>x(1 - y)</m>, &amp;c., in the latter, we shall call the <em>constituents</em> of the expansion. It is evident that they are in form independent of the form of the function to be expanded. Of the constituent <m>xy</m>, <m>x</m> and <m>y</m> are termed the <em>factors</em>.
+        </p>
+        <p>
+            The general rule of development will therefore consist of two parts, the first of which will relate to the formation of the <em>constituents</em> of the expansion, the second to the determination of their respective coefficients. It is as follows:
+        </p>
+        <p>
+            1st. <em>To expand any function of the symbols <m>x</m>, <m>y</m>, <m>z</m>.</em><mdash/>Form a series of constituents in the following manner: Let the first constituent be the product of the symbols; change in this product any symbol <m>z</m> into <m>1 - z</m>, for the second constituent. Then in both these change any other symbol <m>y</m> into <m>1 - y</m>, for two more constituents. Then in the four constituents thus obtained change any other symbol <m>x</m> into <m>1 - x</m>, for four new constituents, and so on until the number of possible changes is exhausted.
+        </p>
+        <p>
+            2ndly. <em>To find the coefficient of any constituent.</em><mdash/>If that con<!-- page 76 (PDF 92) -->stituent involves <m>x</m> as a factor, change in the original function <m>x</m> into <m>1</m>; but if it involves <m>1 - x</m> as a factor, change in the original function <m>x</m> into <m>0</m>. Apply the same rule with reference to the symbols <m>y</m>, <m>z</m>, &amp;c.: the final calculated value of the function thus transformed will be the coefficient sought.
+        </p>
+        <p>
+            The sum of the constituents, multiplied each by its respective coefficient, will be the expansion required.
+        </p>
+    </section>
+
+    <!-- Original: article 12. -->
+    <section xml:id="ch5-art-12">
+        <title/>
+        <p>
+            It is worthy of observation, that a function may be developed with reference to symbols which it does not explicitly contain. Thus if, proceeding according to the rule, we seek to develop the function <m>1 - x</m>, with reference to the symbols <m>x</m> and <m>y</m>, we have,
+            <!-- The ditto marks are printed as raised commas (”). In the fourth line the first is worn and looks like ";,". -->
+            <md>
+                <mrow>\text{When } \amp x = 1 \quad \text{and} \quad y = 1 \quad \text{the given function} = 0.</mrow>
+                <mrow>\amp x = 1 \quad \text{”} \quad\; y = 0 \qquad \text{”} \qquad\quad \text{”} \qquad = 0.</mrow>
+                <mrow>\amp x = 0 \quad \text{”} \quad\; y = 1 \qquad \text{”} \qquad\quad \text{”} \qquad = 1.</mrow>
+                <mrow>\amp x = 0 \quad \text{”} \quad\; y = 0 \qquad \text{”} \qquad\quad \text{”} \qquad = 1.</mrow>
+            </md>
+            Whence the development is
+            <md>
+                <mrow>1 - x = 0\,xy + 0\,x(1 - y) + (1 - x)y + (1 - x)(1 - y);</mrow>
+            </md>
+            and this is a true development. The addition of the terms <m>(1 - x)y</m> and <m>(1 - x)(1 - y)</m> produces the function <m>1 - x</m>.
+        </p>
+        <p>
+            The symbol <m>1</m> thus developed according to the rule, with respect to the symbol <m>x</m>, gives
+            <md>
+                <mrow>x + 1 - x.</mrow>
+            </md>
+            Developed with respect to <m>x</m> and <m>y</m>, it gives
+            <md>
+                <mrow>xy + x(1 - y) + (1 - x)y + (1 - x)(1 - y).</mrow>
+            </md>
+            Similarly developed with respect to any set of symbols, it produces a series consisting of all possible constituents of those symbols.
+        </p>
+    </section>
+
+    <!-- Original: article 13. -->
+    <section xml:id="ch5-art-13">
+        <title/>
+        <p>
+            A few additional remarks concerning the nature of the general expansions may with propriety be added. Let us take, for illustration, the general theorem <xref ref="ch5-eq-5" text="custom">(5)</xref>, which presents the type of development for functions of two logical symbols.
+        </p>
+        <p>
+            In the first place, that theorem is perfectly true and intelligible when <m>x</m> and <m>y</m> are quantitative symbols of the species considered in this chapter, whatever algebraic form may be assigned to the function <m>f(x, y)</m>, and it may therefore be intelligibly em<!-- page 77 (PDF 93) -->ployed in any stage of the process of analysis intermediate between the change of interpretation of the symbols from the logical to the quantitative system above referred to, and the final restoration of the logical interpretation.
+        </p>
+        <p>
+            Secondly. The theorem is perfectly true and intelligible when <m>x</m> and <m>y</m> are logical symbols, provided that the form of the function <m>f(x, y)</m> is such as to represent a <em>class or collection of things</em>, in which case the second member is always logically interpretable. For instance, if <m>f(x, y)</m> represent the function <m>1 - x + xy</m>, we obtain on applying the theorem
+            <md>
+                <mrow>1 - x + xy \amp = xy + 0\,x(1 - y) + (1 - x)y + (1 - x)(1 - y),</mrow>
+                <mrow>\amp = xy + (1 - x)y + (1 - x)(1 - y),</mrow>
+            </md>
+            and this result is intelligible and true.
+        </p>
+        <p>
+            Thus we may regard the theorem as true and intelligible for quantitative symbols of the species above described, <em>always</em>; for logical symbols, <em>always when interpretable</em>. Whensoever therefore it is employed in this work it must be understood that the symbols <m>x</m>, <m>y</m> are quantitative and of the particular species referred to, if the expansion obtained is not interpretable.
+        </p>
+        <p>
+            But though the expansion is not always immediately interpretable, it always conducts us at once to results which are interpretable. Thus the expression <m>x - y</m> gives on development the form
+            <md>
+                <mrow>x(1 - y) - y(1 - x),</mrow>
+            </md>
+            which is not generally interpretable. We cannot take, in thought, from the class of things which are <m>x</m>'s and not <m>y</m>'s, the class of things which are <m>y</m>'s and not <m>x</m>'s, because the latter class is not contained in the former. But if the form <m>x - y</m> presented itself as the first member of an equation, of which the second member was <m>0</m>, we should have on development
+            <md>
+                <mrow>x(1 - y) - y(1 - x) = 0.</mrow>
+            </md>
+            Now it will be shown in the next chapter that the above equation, <m>x</m> and <m>y</m> being regarded as quantitative and of the species described, is resolvable at once into the two equations
+            <md>
+                <mrow>x(1 - y) = 0, \quad y(1 - x) = 0,</mrow>
+            </md>
+            and these equations are directly interpretable in Logic when lo<!-- page 78 (PDF 94) -->gical interpretations are assigned to the symbols <m>x</m> and <m>y</m>. And it may be remarked, that though <em>functions</em> do not necessarily become interpretable upon development, yet <em>equations</em> are always reducible by this process to interpretable forms.
+        </p>
+    </section>
+
+    <!-- Original: article 14. -->
+    <section xml:id="ch5-art-14">
+        <title/>
+        <p>
+            The following Proposition establishes some important properties of constituents. In its enunciation the symbol <m>t</m> is employed to represent indifferently any constituent of an expansion. Thus if the expansion is that of a function of two symbols <m>x</m> and <m>y</m>, <m>t</m> represents any of the four forms <m>xy</m>, <m>x(1 - y)</m>, <m>(1 - x)y</m>, and <m>(1 - x)(1 - y)</m>. Where it is necessary to represent the constituents of an expansion by single symbols, and yet to distinguish them from each other, the distinction will be marked by suffixes. Thus <m>t_1</m> might be employed to represent <m>xy</m>, <m>t_2</m> to represent <m>x(1 - y)</m>, and so on.
+        </p>
+        <!-- Original: Proposition III. (centred heading in small capitals; the enunciation is in italics, with "0" and "1" in roman; no article number) -->
+        <proposition xml:id="ch5-prop-3">
+            <statement>
+                <p>
+                    Any single constituent <m>t</m> of an expansion satisfies the law of duality whose expression is
+                    <md>
+                        <mrow>t(1 - t) = 0.</mrow>
+                    </md>
+                    The product of any two distinct constituents of an expansion is equal to <m>0</m>, and the sum of all the constituents is equal to <m>1</m>.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            1st. Consider the particular constituent <m>xy</m>. We have
+            <md>
+                <mrow>xy \times xy = x^2 y^2.</mrow>
+            </md>
+            But <m>x^2 = x</m>, <m>y^2 = y</m>, by the fundamental law of class symbols; hence
+            <md>
+                <mrow>xy \times xy = xy.</mrow>
+            </md>
+            Or representing <m>xy</m> by <m>t</m>,
+            <md>
+                <mrow>t \times t = t,</mrow>
+            </md>
+            or
+            <md>
+                <mrow>t(1 - t) = 0.</mrow>
+            </md>
+            Similarly the constituent <m>x(1 - y)</m> satisfies the same law. For we have
+            <md>
+                <mrow>x^2 = x, \quad (1 - y)^2 = 1 - y,</mrow>
+                <mrow>\therefore\ \{x(1 - y)\}^2 = x(1 - y), \quad \text{or} \quad t(1 - t) = 0.</mrow>
+            </md>
+            Now every factor of every constituent is either of the form <m>x</m> or of the form <m>1 - x</m>. Hence the square of each factor is equal to that
+            <!-- page 79 (PDF 95) -->
+            factor, and therefore the square of the product of the factors, i. e. of the constituent, is equal to the constituent; wherefore <m>t</m> representing any constituent, we have
+            <md>
+                <mrow>t^2 = t, \quad \text{or} \quad t(1 - t) = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            2ndly. The product of any two constituents is <m>0</m>. This is evident from the general law of the symbols expressed by the equation <m>x(1 - x) = 0</m>; for whatever constituents in the same expansion we take, there will be at least one factor <m>x</m> in the one, to which will correspond a factor <m>1 - x</m> in the other.
+        </p>
+        <p>
+            3rdly. The sum of all the constituents of an expansion is unity. This is evident from addition of the two constituents <m>x</m> and <m>1 - x</m>, or of the four constituents, <m>xy</m>, <m>x(1 - y)</m>, <m>(1 - x)y</m>, <m>(1 - x)(1 - y)</m>. But it is also, and more generally, proved by expanding <m>1</m> in terms of any set of symbols <xref ref="ch5-art-12" text="custom">(V. 12)</xref>. The constituents in this case are formed as usual, and all the coefficients are unity.
+        </p>
+    </section>
+
+    <!-- Original: article 15. -->
+    <section xml:id="ch5-art-15">
+        <title/>
+        <p>
+            With the above Proposition we may connect the following.
+        </p>
+        <!-- Original: Proposition IV. (centred heading in small capitals; the enunciation is in italics, with "V(1 - V) = 0" and "1" in roman; no article number) -->
+        <proposition xml:id="ch5-prop-4">
+            <statement>
+                <p>
+                    If <m>V</m> represent the sum of any series of constituents, the separate coefficients of which are <m>1</m>, then is the condition satisfied,
+                    <md>
+                        <mrow>V(1 - V) = 0.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            Let <m>t_1</m>, <m>t_2</m> <m>\ldots</m> <m>t_n</m> be the constituents in question, then
+            <md>
+                <mrow>V = t_1 + t_2 \ldots + t_n.</mrow>
+            </md>
+            Squaring both sides, and observing that <m>{t_1}^2 = t_1</m>, <m>t_1 t_2 = 0</m>, &amp;c., we have
+            <md>
+                <mrow>V^2 = t_1 + t_2 \ldots + t_n;</mrow>
+            </md>
+            whence
+            <md>
+                <mrow>V = V^2.</mrow>
+            </md>
+            Therefore
+            <md>
+                <mrow>V(1 - V) = 0.</mrow>
+            </md>
+        </p>
+    </section>
 </chapter>
