@@ -1,0 +1,11 @@
+entry: ch1
+decisions:
+  - pdf_page: 22
+    pdf_pages: [22, 26, 36, 37]
+    where: "art. 6 (Chap. ii.), art. 9 (Vide Chap. xv.), art. 17 (Chap. xxi.), art. 18 (Chap. xxii.)"
+    reviewers: []
+    severity: minor
+    verdict: fixed
+    cause: reference
+    note: "new rule: references into other chapters were live xrefs to ch2, ch15, ch21, ch22. They are now the printed words with an XREF comment (e.g. <!-- XREF: ch2, Chap. ii. -->), and the printed text is unchanged. References within ch1 stay as xref to ch1-art-N. Added to conventions.md under Cross-references."
+summary: "The reviewer found nothing and I found no transcription errors. The one change: four references into other chapters (PDF 22, 26, 36, 37) were live xrefs, and I turned them into the printed words with XREF comments. That cross-reference rule is now recorded in conventions.md."
