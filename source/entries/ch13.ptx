@@ -2,7 +2,1285 @@
 <!-- Original: XIII. Analysis of a portion of Dr. Samuel Clarke’s “Demonstration of the Being and Attributes of God,” and of a portion of the “Ethica Ordine Geometrico Demonstrata” of Spinoza -->
 <chapter xml:id="ch13" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Analysis of a portion of Dr. Samuel Clarke's <q>Demonstration of the Being and Attributes of God,</q> and of a portion of the <q>Ethica Ordine Geometrico Demonstrata</q> of Spinoza</title>
-    <p>
-        Not yet transcribed (printed pages 185-218).
-    </p>
+    <!-- page 185 (PDF 201) -->
+
+    <!-- Original: article 1. -->
+    <section xml:id="ch13-art-1">
+        <title/>
+        <p>
+            The general order which, in the investigations of the following chapter, I design to pursue, is the following. I shall examine what are the actual premises involved in the demonstrations of some of the general propositions of the above treatises, whether those premises be expressed or implied. By the actual premises I mean whatever propositions are assumed in the course of the argument, without being proved, and are employed as parts of the foundation upon which the final conclusion is built. The premises thus determined, I shall express in the language of symbols, and I shall then deduce from them by the methods developed in the previous chapters of this work, the most important inferences which they involve, in addition to the particular inferences actually drawn by the authors. I shall in some instances modify the premises by the omission of some fact or principle which is contained in them, or by the addition or substitution of some new proposition, and shall determine how by such change the ultimate conclusions are affected. In the pursuit of these objects it will not devolve upon me to inquire, except incidentally, how far the metaphysical principles laid down in these celebrated productions are worthy of confidence, but only to ascertain what conclusions may justly be drawn from given premises; and in doing this, to exemplify the perfect liberty which we possess as concerns both the choice and the order of the elements of the final or concluding propositions, viz., as to determining what elementary propositions are true or false, and what are true or false under given restrictions, or in given combinations.
+        </p>
+    </section>
+
+    <!-- Original: article 2. -->
+    <section xml:id="ch13-art-2">
+        <title/>
+        <p>
+            The chief practical difficulty of this inquiry will consist,
+            <!-- page 186 (PDF 202) -->
+            not in the application of the method to the premises once determined, but in ascertaining what the premises are. In what are regarded as the most rigorous examples of reasoning applied to metaphysical questions, it will occasionally be found that different trains of thought are blended together; that particular but essential parts of the demonstration are given parenthetically, or out of the main course of the argument; that the meaning of a premiss may be in some degree ambiguous; and, not unfrequently, that arguments, viewed by the strict laws of formal reasoning, are incorrect or inconclusive. The difficulty of determining and distinctly exhibiting the true premises of a demonstration may, in such cases, be very considerable. But it is a difficulty which must be overcome by all who would ascertain whether a particular conclusion is proved or not, whatever form they may be prepared or disposed to give to the ulterior process of reasoning. It is a difficulty, therefore, which is not peculiar to the method of this work, though it manifests itself more distinctly in connexion with this method than with any other. So intimate, indeed, is this connexion, that it is impossible, employing the method of this treatise, to form even a conjecture as to the validity of a conclusion, without a distinct apprehension and exact statement of all the premises upon which it rests. In the more usual course of procedure, nothing is, however, more common than to examine some of the steps of a train of argument, and thence to form a vague general impression of the scope of the whole, without any such preliminary and thorough analysis of the premises which it involves.
+        </p>
+        <p>
+            The necessity of a rigorous determination of the real premises of a demonstration ought not to be regarded as an evil; especially as, when that task is accomplished, every source of doubt or ambiguity is removed. In employing the method of this treatise, the order in which premises are arranged, the mode of connexion which they exhibit, with every similar circumstance, may be esteemed a matter of indifference, and the process of inference is conducted with a precision which might almost be termed mechanical.
+        </p>
+    </section>
+
+    <!-- Original: article 3. -->
+    <section xml:id="ch13-art-3">
+        <title/>
+        <p>
+            The <q>Demonstration of the Being and Attributes of God,</q> consists of a series of propositions or theorems, each
+            <!-- page 187 (PDF 203) -->
+            of them proved by means of premises resolvable, for the most part, into two distinct classes, viz., facts of observation, such as the existence of a material world, the phænomenon of motion, &amp;c., and hypothetical principles, the authority and universality of which are supposed to be recognised <em>à priori</em>. It is, of course, upon the truth of the latter, assuming the correctness of the reasoning, that the validity of the demonstration really depends. But whatever may be thought of its claims in this respect, it is unquestionable that, as an intellectual performance, its merits are very high. Though the trains of argument of which it consists are not in general very clearly arranged, they are almost always specimens of correct Logic, and they exhibit a subtlety of apprehension and a force of reasoning which have seldom been equalled, never perhaps surpassed. We see in them the consummation of those intellectual efforts which were awakened in the realm of metaphysical inquiry, at a period when the dominion of hypothetical principles was less questioned than it now is, and when the rigorous demonstrations of the newly risen school of mathematical physics seemed to have furnished a model for their direction. They appear to me for this reason (not to mention the dignity of the subject of which they treat) to be deserving of high consideration; and I do not deem it a vain or superfluous task to expend upon some of them a careful analysis.
+        </p>
+    </section>
+
+    <!-- Original: article 4. -->
+    <section xml:id="ch13-art-4">
+        <title/>
+        <p>
+            The Ethics of Benedict Spinoza is a treatise, the object of which is to prove the identity of God and the universe, and to establish, upon this doctrine, a system of morals and of philosophy. The analysis of its main argument is extremely difficult, owing not to the complexity of the separate propositions which it involves, but to the use of vague definitions, and of axioms which, through a like defect of clearness, it is perplexing to determine whether we ought to accept or to reject. While the reasoning of Dr. Samuel Clarke is in part verbal, that of Spinoza is so in a much greater degree; and perhaps this is the reason why, to some minds, it has appeared to possess a formal cogency, to which in reality it possesses no just claim. These points will, however, be considered in the proper place.
+        </p>
+    </section>
+
+    <!-- page 188 (PDF 204) -->
+    <!-- Original: article 5, printed under two centred headings, "CLARKE'S DEMONSTRATION." (small capitals) and "Proposition I."; the heading "Clarke's Demonstration" covers articles 5-15 and is given here as a titled paragraphs at the head of article 5. -->
+    <section xml:id="ch13-art-5">
+        <title/>
+        <paragraphs xml:id="ch13-clarke">
+            <title>Clarke's Demonstration</title>
+            <!-- Original: Proposition I. (Clarke's numbering; a centred heading above article 5, whose opening is the quoted, italic enunciation) -->
+            <proposition xml:id="ch13-prop-1">
+                <statement>
+                    <p>
+                        <q>Something has existed from eternity.</q>
+                    </p>
+                </statement>
+            </proposition>
+        </paragraphs>
+        <p>
+            The proof is as follows:<mdash/>
+        </p>
+        <p>
+            <q>For since something now is, 'tis manifest that something always was. Otherwise the things that now are must have risen out of nothing, absolutely and without cause. Which is a plain contradiction in terms. For to say a thing is produced, and yet that there is no cause at all of that production, is to say that something is effected when it is effected by nothing, that is, at the same time when it is not effected at all. Whatever exists has a cause of its existence, either in the necessity of its own nature, and thus it must have been of itself eternal: or in the will of some other being, and then that other being must, at least in the order of nature and causality, have existed before it.</q>
+        </p>
+        <p>
+            Let us now proceed to analyze the above demonstration. Its first sentence is resolvable into the following propositions:
+        </p>
+        <p>
+            1st. Something is.
+        </p>
+        <p>
+            2nd. If something is, either something always was, or the things that now are must have risen out of nothing.
+        </p>
+        <p>
+            The next portion of the demonstration consists of a proof that the second of the above alternatives, viz., <q>The things that now are have risen out of nothing,</q> is impossible, and it may formally be resolved as follows:
+        </p>
+        <p>
+            3rd. If the things that now are have risen out of nothing, something has been effected, and at the same time that something has been effected by nothing.
+        </p>
+        <p>
+            4th. If that something has been effected by nothing, it has not been effected at all.
+        </p>
+        <p>
+            The second portion of this argument appears to be a mere assumption of the point to be proved, or an attempt to make that point clearer by a different verbal statement.
+        </p>
+        <p>
+            The third and last portion of the demonstration contains a distinct proof of the truth of either the original proposition to be proved, viz., <q>Something always was,</q> or the point proved in the second part of the demonstration, viz., the untenable nature
+            <!-- page 189 (PDF 205) -->
+            of the hypothesis, that <q>the things that now are have risen out of nothing.</q> It is resolvable as follows:<mdash/>
+        </p>
+        <p>
+            5th. If something is, either it exists by the necessity of its own nature, or it exists by the will of another being.
+        </p>
+        <p>
+            6th. If it exists by the necessity of its own nature, something always was.
+        </p>
+        <p>
+            7th. If it exists by the will of another being, then the proposition, that the things which exist have arisen out of nothing, is false.
+        </p>
+        <p>
+            The last proposition is not expressed in the same form in the text of Dr. Clarke; but his expressed conclusion of the prior existence of another Being is clearly meant as equivalent to a denial of the proposition that the things which now are have risen out of nothing.
+        </p>
+        <p>
+            It appears, therefore, that the demonstration consists of two distinct trains of argument: one of those trains comprising what I have designated as the <em>first</em> and <em>second</em> parts of the demonstration; the other comprising the <em>first</em> and <em>third</em> parts. Let us consider the latter train.
+        </p>
+        <p>
+            The premises are:<mdash/>
+        </p>
+        <p>
+            1st. Something is.
+        </p>
+        <p>
+            2nd. If something is, either something always was, or the things that now are have risen out of nothing.
+        </p>
+        <p>
+            3rd. If something is, either it exists in the necessity of its own nature, or it exists by the will of another being.
+        </p>
+        <p>
+            4th. If it exists in the necessity of its own nature, something always was.
+        </p>
+        <p>
+            5th. If it exists by the will of another being, then the hypothesis, that the things which now are have risen out of nothing, is false.
+        </p>
+        <p>
+            We must now express symbolically the above proposition.
+        </p>
+        <p>
+            Let
+            <ul marker="">
+                <li><m>x =</m> Something is.</li>
+                <li><m>y =</m> Something always was.</li>
+                <li><m>z =</m> The things which now are have risen from nothing.</li>
+                <li><m>p =</m> It exists in the necessity of its own nature (i.<nbsp/>e. the <em>something</em> spoken of above).</li>
+                <li><m>q =</m> It exists by the will of another Being.</li>
+            </ul>
+        </p>
+        <!-- page 190 (PDF 206) -->
+        <p>
+            It must be understood, that by the expression, Let <m>x =</m> <q>Something is,</q> is meant no more than that <m>x</m> is the representative symbol of that proposition (XI. 7)<!-- XREF: ch11, article 7 -->, the equations <m>x = 1</m>, <m>x = 0</m>, respectively declaring its truth and its falsehood.
+        </p>
+        <p>
+            The equations of the premises are:<mdash/>
+            <md>
+                <mrow>\text{1st.}\quad x \amp = 1;</mrow>
+                <mrow>\text{2nd.}\quad x \amp = v\{y(1-z) + z(1-y)\};</mrow>
+                <mrow>\text{3rd.}\quad x \amp = v\{p(1-q) + q(1-p)\};</mrow>
+                <mrow>\text{4th.}\quad p \amp = vy;</mrow>
+                <mrow>\text{5th.}\quad q \amp = v(1-z);</mrow>
+            </md>
+            and on eliminating the several indefinite symbols <m>v</m>, we have
+            <md>
+                <mrow xml:id="ch13-art5-eq-1">1 - x \amp = 0; \tag{1}</mrow>
+                <mrow xml:id="ch13-art5-eq-2">x\{yz + (1-y)(1-z)\} \amp = 0; \tag{2}</mrow>
+                <mrow xml:id="ch13-art5-eq-3">x\{pq + (1-p)(1-q)\} \amp = 0; \tag{3}</mrow>
+                <mrow xml:id="ch13-art5-eq-4">p(1-y) \amp = 0; \tag{4}</mrow>
+                <mrow xml:id="ch13-art5-eq-5">qz \amp = 0. \tag{5}</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: article 6. -->
+    <section xml:id="ch13-art-6">
+        <title/>
+        <p>
+            First, I shall examine whether any conclusions are deducible from the above, concerning the truth or falsity of the single propositions represented by the symbols <m>y</m>, <m>z</m>, <m>p</m>, <m>q</m>, viz., of the propositions, <q>Something always was;</q> <q>The things which now are have risen from nothing;</q> <q>The something which is exists by the necessity of its own nature;</q> <q>The something which is exists by the will of another being.</q>
+        </p>
+        <p>
+            For this purpose we must separately eliminate all the symbols but <m>y</m>, all these but <m>z</m>, &amp;c. The resulting equation will determine whether any such separate relations exist.
+        </p>
+        <p>
+            To eliminate <m>x</m> from <xref ref="ch13-art5-eq-1" text="custom">(1)</xref>, <xref ref="ch13-art5-eq-2" text="custom">(2)</xref>, and <xref ref="ch13-art5-eq-3" text="custom">(3)</xref>, it is only necessary to substitute in <xref ref="ch13-art5-eq-2" text="custom">(2)</xref> and <xref ref="ch13-art5-eq-3" text="custom">(3)</xref> the value of <m>x</m> derived from <xref ref="ch13-art5-eq-1" text="custom">(1)</xref>. We find as the results,
+            <md>
+                <mrow xml:id="ch13-art5-eq-6">yz + (1-y)(1-z) \amp = 0. \tag{6}</mrow>
+                <mrow xml:id="ch13-art5-eq-7">pq + (1-p)(1-q) \amp = 0. \tag{7}</mrow>
+            </md>
+            To eliminate <m>p</m> we have from <xref ref="ch13-art5-eq-4" text="custom">(4)</xref> and <xref ref="ch13-art5-eq-7" text="custom">(7)</xref>, by addition,
+            <md>
+                <mrow xml:id="ch13-art5-eq-8">p(1-y) + pq + (1-p)(1-q) = 0; \tag{8}</mrow>
+            </md>
+            whence we find,
+            <md>
+                <mrow xml:id="ch13-art5-eq-9">(1-y)(1-q) = 0. \tag{9}</mrow>
+            </md>
+            <!-- page 191 (PDF 207) -->
+            To eliminate <m>q</m> from <xref ref="ch13-art5-eq-5" text="custom">(5)</xref> and <xref ref="ch13-art5-eq-9" text="custom">(9)</xref>, we have
+            <md>
+                <mrow>qz + (1-y)(1-q) = 0;</mrow>
+            </md>
+            whence we find
+            <md>
+                <mrow xml:id="ch13-art5-eq-10">z(1-y) = 0. \tag{10}</mrow>
+            </md>
+        </p>
+        <p>
+            There now remain but the two equations <xref ref="ch13-art5-eq-6" text="custom">(6)</xref> and <xref ref="ch13-art5-eq-10" text="custom">(10)</xref>, which, on addition, give
+            <md>
+                <mrow>yz + 1 - y = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            Eliminating from this equation <m>z</m>, we have
+            <md>
+                <mrow xml:id="ch13-art5-eq-11">1 - y = 0, \quad \text{or,} \quad y = 1. \tag{11}</mrow>
+            </md>
+        </p>
+        <p>
+            Eliminating from the same equation <m>y</m>, we have
+            <md>
+                <mrow xml:id="ch13-art5-eq-12">z = 0. \tag{12}</mrow>
+            </md>
+        </p>
+        <p>
+            The interpretation of <xref ref="ch13-art5-eq-11" text="custom">(11)</xref> is
+        </p>
+        <!-- Printed centred, in italics. -->
+        <p>
+            <em>Something always was.</em>
+        </p>
+        <p>
+            The interpretation of <xref ref="ch13-art5-eq-12" text="custom">(12)</xref> is
+        </p>
+        <!-- Printed centred, in italics. -->
+        <p>
+            <em>The things which are have not risen from nothing.</em>
+        </p>
+        <p>
+            Next resuming the system <xref ref="ch13-art5-eq-6" text="custom">(6)</xref>, <xref ref="ch13-art5-eq-7" text="custom">(7)</xref>, with the two equations <xref ref="ch13-art5-eq-4" text="custom">(4)</xref>, <xref ref="ch13-art5-eq-5" text="custom">(5)</xref>, let us determine the two equations involving <m>p</m> and <m>q</m> respectively.
+        </p>
+        <p>
+            To eliminate <m>y</m> we have from <xref ref="ch13-art5-eq-4" text="custom">(4)</xref> and <xref ref="ch13-art5-eq-6" text="custom">(6)</xref>,
+            <md>
+                <mrow>p(1-y) + yz + (1-y)(1-z) = (0);</mrow>
+            </md>
+            <!-- "(0)" in brackets as printed (PDF 207). -->
+            whence
+            <md>
+                <mrow xml:id="ch13-art5-eq-13">(p + 1 - z)z = 0, \quad \text{or,} \quad pz = 0. \tag{13}</mrow>
+            </md>
+            <!-- "whence" is printed in the left margin of the line of (13). -->
+        </p>
+        <p>
+            To eliminate <m>z</m> from <xref ref="ch13-art5-eq-5" text="custom">(5)</xref> and <xref ref="ch13-art5-eq-13" text="custom">(13)</xref>, we have
+            <md>
+                <mrow>qz + pz = 0;</mrow>
+            </md>
+            whence we get,
+            <md>
+                <mrow>0 = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            There remains then but the equation <xref ref="ch13-art5-eq-7" text="custom">(7)</xref>, from which eliminating <m>q</m>, we have <m>0 = 0</m> for the final equation, in <m>p</m>.
+        </p>
+        <p>
+            <em>Hence there is no conclusion derivable from the premises affirming the simple truth or falsehood of the proposition, <q>The something which is exists in the necessity of its own nature.</q></em> And as, on eliminating <m>p</m>, there is the same result, <m>0 = 0</m>, for the ultimate equation in <m>q</m>, it also follows, that <em>there is no conclusion deducible from the premises as to the simple truth or falsehood of the proposition, <q>The something which is exists by the will of another Being.</q></em>
+        </p>
+        <!-- page 192 (PDF 208) -->
+        <p>
+            Of relations connecting more than one of the propositions represented by the elementary symbols, it is needless to consider any but that which is denoted by the equation <xref ref="ch13-art5-eq-7" text="custom">(7)</xref> connecting <m>p</m> and <m>q</m>, inasmuch as the propositions represented by the remaining symbols are absolutely true or false independently of any connexion of the kind here spoken of. The interpretation of <xref ref="ch13-art5-eq-7" text="custom">(7)</xref>, placed under the form
+            <md>
+                <mrow>p(1-q) + q(1-p) = 1, \quad \text{is,}</mrow>
+            </md>
+        </p>
+        <p>
+            <em>The something which is, either exists in the necessity of its own nature, or by the will of another being.</em>
+        </p>
+        <p>
+            I have exhibited the details of the above analysis with a, perhaps, needless fulness and prolixity, because in the examples which will follow, I propose rather to indicate the steps by which results are obtained, than to incur the danger of a wearisome frequency of repetition. The conclusions which have resulted from the above application of the method are easily verified by ordinary reasoning.
+        </p>
+        <p>
+            The reader will have no difficulty in applying the method to the other train of premises involved in Dr. Clarke's first Proposition, and deducing from them the two first of the conclusions to which the above analysis has led.
+        </p>
+    </section>
+
+    <!-- Original: article 7, under the centred heading "Proposition II."; the italic enunciation opens the article. -->
+    <section xml:id="ch13-art-7">
+        <title/>
+        <!-- Original: Proposition II. (Clarke's numbering) -->
+        <proposition xml:id="ch13-prop-2">
+            <statement>
+                <p>
+                    Some one unchangeable and independent Being has existed from eternity.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            The premises from which the above proposition is proved are the following:
+        </p>
+        <p>
+            1st. Something has always existed.
+        </p>
+        <p>
+            2nd. If something has always existed, either there has existed some one unchangeable and independent being, or the whole of existing things has been comprehended in a succession of changeable and dependent beings.
+        </p>
+        <p>
+            3rd. If the universe has consisted of a succession of changeable and dependent beings, either that series has had a cause from without, or it has had a cause from within.
+        </p>
+        <p>
+            4th. It has not had a cause from without (because it includes, by hypothesis, all things that exist).
+        </p>
+        <!-- page 193 (PDF 209) -->
+        <p>
+            5th. It has not had a cause from within (because no part is necessary, and if no part is necessary, the whole cannot be necessary).
+        </p>
+        <p>
+            Omitting, merely for brevity, the subsidiary proofs contained in the parentheses of the fourth and fifth premiss, we may represent the premises as follows:
+        </p>
+        <p>
+            Let
+            <ul marker="">
+                <li><m>x =</m> Something has always existed.</li>
+                <li><m>y =</m> There has existed some one unchangeable and independent being.</li>
+                <li><m>z =</m> There has existed a succession of changeable and dependent beings.</li>
+                <li><m>p =</m> That series has had a cause from without.</li>
+                <li><m>q =</m> That series has had a cause from within.</li>
+            </ul>
+        </p>
+        <p>
+            Then we have the following system of equations, viz.:
+            <md>
+                <mrow>\text{1st.}\quad x \amp = 1;</mrow>
+                <mrow>\text{2nd.}\quad x \amp = v\{y(1-z) + z(1-y)\};</mrow>
+                <mrow>\text{3rd.}\quad z \amp = v\{p(1-q) + (1-p)q\};</mrow>
+                <mrow>\text{4th.}\quad p \amp = 0;</mrow>
+                <mrow>\text{5th.}\quad q \amp = 0:</mrow>
+            </md>
+            which, on the separate elimination of the indefinite symbols <m>v</m>, gives
+            <md>
+                <mrow xml:id="ch13-art7-eq-1">1 - x \amp = 0; \tag{1}</mrow>
+                <mrow xml:id="ch13-art7-eq-2">x\{yz + (1-y)(1-z)\} \amp = 0; \tag{2}</mrow>
+                <mrow xml:id="ch13-art7-eq-3">z\{pq + (1-p)(1-q)\} \amp = 0; \tag{3}</mrow>
+                <mrow xml:id="ch13-art7-eq-4">p \amp = 0; \tag{4}</mrow>
+                <mrow xml:id="ch13-art7-eq-5">q \amp = 0. \tag{5}</mrow>
+            </md>
+        </p>
+        <p>
+            The elimination from the above system of <m>x</m>, <m>p</m>, <m>q</m>, and <m>y</m>, conducts to the equation
+            <md>
+                <mrow>z = 0.</mrow>
+            </md>
+            And the elimination of <m>x</m>, <m>p</m>, <m>q</m>, and <m>z</m>, conducts in a similar manner to the equation
+            <md>
+                <mrow>y = 1.</mrow>
+            </md>
+        </p>
+        <p>
+            Of which equations the respective interpretations are:
+        </p>
+        <p>
+            1st. <em>The whole of existing things has not been comprehended in a succession of changeable and dependent beings.</em>
+        </p>
+        <p>
+            2nd. <em>There has existed some one unchangeable and independent being.</em>
+        </p>
+        <!-- page 194 (PDF 210) -->
+        <p>
+            The latter of these is the proposition which Dr. Clarke proves. As, by the above analysis, all the propositions represented by the literal symbols <m>x</m>, <m>y</m>, <m>z</m>, <m>p</m>, <m>q</m>, are determined as absolutely true or false, it is needless to inquire into the existence of any further relations connecting those propositions together.
+        </p>
+        <p>
+            Another proof is given of <xref ref="ch13-prop-2" text="custom">Prop. ii.</xref>, which for brevity I pass over. It may be observed, that the <q>impossibility of infinite succession,</q> the proof of which forms a part of Clarke's argument, has commonly been assumed as a fundamental principle of metaphysics, and extended to other questions than that of causation. Aristotle applies it to establish the necessity of first principles of demonstration;<!-- Original: footnote * --><fn xml:id="ch13-fn-1"><pubtitle>Metaphysics</pubtitle>, III. 4; <pubtitle>Anal. Post.</pubtitle> I. 19, <em>et seq.</em><!-- XREF: Aristotle, not in this book --></fn> the necessity of an end (the good), in human actions, &amp;c.<!-- Original: footnote † --><fn xml:id="ch13-fn-2"><pubtitle>Nic. Ethics</pubtitle>, Book I. Cap. ii.<!-- XREF: Aristotle, not in this book --></fn> There is, perhaps, no principle more frequently referred to in his writings. By the schoolmen it was similarly applied to prove the impossibility of an infinite subordination of genera and species, and hence the necessary existence of universals. Apparently the impossibility of our forming a definite and complete conception of an infinite series, i.<nbsp/>e. of comprehending it as a <em>whole</em>, has been confounded with a logical inconsistency, or contradiction in the idea itself.
+        </p>
+    </section>
+
+    <!-- Original: article 8. -->
+    <section xml:id="ch13-art-8">
+        <title/>
+        <p>
+            The analysis of the following argument depends upon the theory of Primary Propositions.
+        </p>
+        <!-- Original: Proposition III. (Clarke's numbering; a centred heading inside article 8, followed by the italic enunciation) -->
+        <proposition xml:id="ch13-prop-3">
+            <statement>
+                <p>
+                    That unchangeable and independent Being must be self-existent.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            The premises are:<mdash/>
+        </p>
+        <p>
+            1. Every being must either have come into existence out of nothing, or it must have been produced by some external cause, or it must be self-existent.
+        </p>
+        <p>
+            2. No being has come into existence out of nothing.
+        </p>
+        <p>
+            3. The unchangeable and independent Being has not been produced by an external cause.
+        </p>
+        <p>
+            For the symbolical expression of the above, let us assume,
+            <!-- page 195 (PDF 211) -->
+            <ul marker="">
+                <li><m>x =</m> Beings which have arisen out of nothing.</li>
+                <li><m>y =</m> Beings which have been produced by an external cause.</li>
+                <li><m>z =</m> Beings which are self-existent.</li>
+                <li><m>w =</m> The unchangeable and independent Being.</li>
+            </ul>
+        </p>
+        <p>
+            Then we have
+            <md>
+                <mrow xml:id="ch13-art8-eq-1">x(1-y)(1-z) + y(1-x)(1-z) + z(1-x)(1-y) \amp = 1, \tag{1}</mrow>
+                <mrow xml:id="ch13-art8-eq-2">x \amp = 0, \tag{2}</mrow>
+                <mrow xml:id="ch13-art8-eq-3">w \amp = v(1-y), \tag{3}</mrow>
+            </md>
+            from the last of which eliminating <m>v</m>,
+            <md>
+                <mrow xml:id="ch13-art8-eq-4">wy = 0. \tag{4}</mrow>
+            </md>
+        </p>
+        <p>
+            Whenever, as above, the value of a symbol is given as 0 or 1, it is best eliminated by simple substitution. Thus the elimination of <m>x</m> gives
+            <md>
+                <mrow xml:id="ch13-art8-eq-5">y(1-z) + z(1-y) = 1; \tag{5}</mrow>
+            </md>
+            or,
+            <md>
+                <mrow xml:id="ch13-art8-eq-6">yz + (1-y)(1-z) = 0. \tag{6}</mrow>
+            </md>
+        </p>
+        <p>
+            Now adding <xref ref="ch13-art8-eq-4" text="custom">(4)</xref> and <xref ref="ch13-art8-eq-6" text="custom">(6)</xref>, and eliminating <m>y</m>, we get
+            <md>
+                <mrow>w(1-z) \amp = 0,</mrow>
+                <mrow>\therefore w \amp = vz;</mrow>
+            </md>
+            the interpretation of which is,<mdash/><em>The unchangeable and independent being is necessarily self-existing.</em>
+        </p>
+        <p>
+            Of <xref ref="ch13-art8-eq-5" text="custom">(5)</xref>, in its actual form, the interpretation is,<mdash/><em>Every being has either been produced by an external cause, or it is self-existent.</em>
+        </p>
+    </section>
+
+    <!-- Original: article 9. -->
+    <section xml:id="ch13-art-9">
+        <title/>
+        <p>
+            In Dr. Samuel Clarke's observations on the above proposition occurs a remarkable argument, designed to prove that the material world is not the self-existent being above spoken of. The passage to which I refer is the following:
+        </p>
+        <p>
+            <q>If matter be supposed to exist necessarily, then in that necessary existence there is either included the power of gravitation, or not. If not, then in a world merely material, and in which no intelligent being presides, there never could have been any motion; because motion, as has been already shown, and is now granted in the question, is not necessary of itself. But if the
+            <!-- page 196 (PDF 212) -->
+            power of gravitation be included in the pretended necessary existence of matter: then, it following necessarily that there must be a vacuum (as the incomparable Sir Isaac Newton has abundantly demonstrated that there must, if gravitation be an universal quality or affection of matter), it follows likewise, that matter is not a necessary being. For if a vacuum actually be, then it is plainly more than possible for matter not to be.</q><mdash/>(pp. 25, 26).<!-- XREF: Clarke's Demonstration, not in this book -->
+        </p>
+        <p>
+            It will, upon attentive examination, be found that the actual premises involved in the above demonstration are the following:
+        </p>
+        <p>
+            1st. If matter is a necessary being, either the property of gravitation is necessarily present, or it is necessarily absent.
+        </p>
+        <p>
+            2nd. If gravitation is necessarily absent, and the world is not subject to any presiding Intelligence, motion does not exist.
+        </p>
+        <p>
+            3rd. If the property of gravitation is necessarily present, the existence of a vacuum is necessary.
+        </p>
+        <p>
+            4th. If the existence of a vacuum is necessary, matter is not a necessary being.
+        </p>
+        <p>
+            5th. If matter is a necessary being, the world is not subject to a presiding Intelligence.
+        </p>
+        <p>
+            6th. Motion exists.
+        </p>
+        <p>
+            Of the above premises the first four are expressed in the demonstration; the fifth is implied in the connexion of its first and second sentences; and the sixth expresses a fact, which the author does not appear to have thought it necessary to state, but which is obviously a part of the ground of his reasoning. Let us represent the elementary propositions in the following manner:
+        </p>
+        <p>
+            Let
+            <ul marker="">
+                <li><m>x =</m> Matter is a necessary being.</li>
+                <li><m>y =</m> Gravitation is necessarily present.</li>
+                <li><m>t =</m> Gravitation is necessarily absent.</li>
+                <li><m>z =</m> The world is merely material, and not subject to any presiding Intelligence.</li>
+                <li><m>w =</m> Motion exists.</li>
+                <li><m>v =</m> A vacuum is necessary.</li>
+            </ul>
+        </p>
+        <p>
+            Then the system of premises will be represented by the following equations, in which <m>q</m> is employed as the symbol of time indefinite:
+            <!-- page 197 (PDF 213) -->
+            <md>
+                <mrow>x \amp = q\{y(1-t) + (1-y)t\}.</mrow>
+                <mrow>tz \amp = q(1-w).</mrow>
+                <mrow>y \amp = qv.</mrow>
+                <mrow>v \amp = q(1-x).</mrow>
+                <mrow>x \amp = qz.</mrow>
+                <mrow>w \amp = 1.</mrow>
+            </md>
+        </p>
+        <p>
+            From which, if we eliminate the symbols <m>q</m>, we have the following system, viz.:
+            <md>
+                <mrow xml:id="ch13-art9-eq-1">x\{yt + (1-y)(1-t)\} \amp = 0. \tag{1}</mrow>
+                <mrow xml:id="ch13-art9-eq-2">tzw \amp = 0. \tag{2}</mrow>
+                <mrow xml:id="ch13-art9-eq-3">y(1-v) \amp = 0. \tag{3}</mrow>
+                <mrow xml:id="ch13-art9-eq-4">vx \amp = 0. \tag{4}</mrow>
+                <mrow xml:id="ch13-art9-eq-5">x(1-z) \amp = 0. \tag{5}</mrow>
+                <mrow xml:id="ch13-art9-eq-6">1 - w \amp = 0. \tag{6}</mrow>
+            </md>
+        </p>
+        <p>
+            Now if from these equations we eliminate <m>w</m>, <m>v</m>, <m>z</m>, <m>y</m>, and <m>t</m>, we obtain the equation
+            <md>
+                <mrow>x = 0,</mrow>
+            </md>
+            which expresses the proposition, <em>Matter is not a necessary being.</em> This is Dr. Clarke's conclusion. If we endeavour to eliminate any other set of five symbols (except the set <m>v</m>, <m>z</m>, <m>y</m>, <m>t</m>, and <m>x</m>, which would give <m>w = 1</m>), we obtain a result of the form <m>0 = 0</m>. It hence appears that <em>there are no other conclusions expressive of the absolute truth or falsehood of any of the elementary propositions designated by single symbols.</em>
+        </p>
+        <p>
+            Of conclusions expressed by equations involving two symbols, there exists but the following, viz.:<mdash/><em>If the world is merely material, and not subject to a presiding Intelligence, gravitation is not necessarily absent.</em> This conclusion is expressed by the equation
+            <md>
+                <mrow>tz = 0, \quad \text{whence} \quad z = q(1-t).</mrow>
+            </md>
+            If in the above analysis we suppress the concluding premiss, expressing the fact of the existence of motion, and leave the hypothetical principles which are embodied in the remaining premises untouched, some remarkable conclusions follow. To these I shall direct attention in the <xref ref="ch14" text="custom">following chapter</xref>.
+        </p>
+    </section>
+
+    <!-- Original: article 10. -->
+    <section xml:id="ch13-art-10">
+        <title/>
+        <p>
+            Of the remainder of Dr. Clarke's argument I shall briefly state the substance and connexion, dwelling only on certain por<!-- page 198 (PDF 214) -->tions of it which are of a more complex character than the others, and afford better illustrations of the method of this work.
+        </p>
+        <p>
+            In Prop. iv. it is shown that the substance or essence of the self-existent being is incomprehensible. The tenor of the reasoning employed is, that we are ignorant of the essential nature of all other things,<mdash/>much more, then, of the essence of the self-existent being.
+        </p>
+        <p>
+            In Prop. v. it is contended that <q>though the substance or essence of the self-existent being is itself absolutely incomprehensible to us, yet many of the essential attributes of his nature are strictly demonstrable, as well as his existence.</q>
+        </p>
+        <p>
+            In Prop. vi. it is argued that <q>the self-existent being must of necessity be infinite and omnipresent;</q> and it is contended that his infinity must be <q>an infinity of fulness as well as of immensity.</q> The ground upon which the demonstration proceeds is, that an absolute necessity of existence must be independent of time, place, and circumstance, free from limitation, and therefore excluding all imperfection. And hence it is inferred that the self-existent being must be <q>a most simple, unchangeable, incorruptible being, without parts, figure, motion, or any other such properties as we find in matter.</q>
+        </p>
+        <p>
+            The premises actually employed may be exhibited as follows:
+        </p>
+        <p>
+            1. If a finite being is self-existent, it is a contradiction to suppose it not to exist.
+        </p>
+        <p>
+            2. A finite being may, without contradiction, be absent from one place.
+        </p>
+        <p>
+            3. That which may without contradiction be absent from one place may without contradiction be absent from all places.
+        </p>
+        <p>
+            4. That which may without contradiction be absent from all places may without contradiction be supposed not to exist.
+        </p>
+        <p>
+            Let us assume
+            <ul marker="">
+                <li><m>x =</m> Finite beings.</li>
+                <li><m>y =</m> Things self-existent.</li>
+                <li><m>z =</m> Things which it is a contradiction to suppose not to exist.</li>
+                <li><m>w =</m> Things which may be absent without contradiction from one place.</li>
+                <li><m>t =</m> Things which without contradiction may be absent from every place.</li>
+            </ul>
+        </p>
+        <!-- page 199 (PDF 215) -->
+        <p>
+            We have on expressing the above, and eliminating the indefinite symbols,
+            <md>
+                <mrow xml:id="ch13-art10-eq-1">xy(1-z) \amp = 0. \tag{1}</mrow>
+                <mrow xml:id="ch13-art10-eq-2">x(1-w) \amp = 0. \tag{2}</mrow>
+                <mrow xml:id="ch13-art10-eq-3">w(1-t) \amp = 0. \tag{3}</mrow>
+                <mrow xml:id="ch13-art10-eq-4">tz \amp = 0. \tag{4}</mrow>
+            </md>
+            Eliminating in succession <m>t</m>, <m>w</m>, and <m>z</m>, we get
+            <md>
+                <mrow>xy \amp = 0,</mrow>
+                <mrow>\therefore y \amp = \frac{0}{0}(1-x);</mrow>
+            </md>
+            the interpretation of which is,<mdash/><em>Whatever is self-existent is infinite.</em>
+        </p>
+        <p>
+            In Prop. vii. it is argued that the self-existent being must of necessity be One. The order of the proof is, that the self-existent being is <q>necessarily existent,</q> that <q>necessity absolute in itself is simple and uniform, and without any possible difference or variety,</q> that all <q>variety or difference of existence</q> implies dependence; and hence that <q>whatever exists necessarily is the one simple essence of the self-existent being.</q>
+        </p>
+        <p>
+            The conclusion is also made to flow from the following premises:<mdash/>
+        </p>
+        <p>
+            1. If there are two or more necessary and independent beings, either of them may be supposed to exist alone.
+        </p>
+        <p>
+            2. If either may be supposed to exist alone, it is not a contradiction to suppose the other not to exist.
+        </p>
+        <p>
+            3. If it is not a contradiction to suppose this, there are not two necessary and independent beings.
+        </p>
+        <p>
+            Let us represent the elementary propositions as follows:<mdash/>
+            <ul marker="">
+                <li><m>x =</m> there exist two necessary independent beings.</li>
+                <li><m>y =</m> either may be supposed to exist alone.</li>
+                <li><m>z =</m> it is not a contradiction to suppose the other not to exist.</li>
+            </ul>
+        </p>
+        <p>
+            We have then, on proceeding as before,
+            <!-- The numbering restarts at (1) for this second argument of article 10. -->
+            <md>
+                <mrow xml:id="ch13-art10b-eq-1">x(1-y) \amp = 0. \tag{1}</mrow>
+                <mrow xml:id="ch13-art10b-eq-2">y(1-z) \amp = 0. \tag{2}</mrow>
+                <mrow xml:id="ch13-art10b-eq-3">zx \amp = 0. \tag{3}</mrow>
+            </md>
+            <!-- page 200 (PDF 216) -->
+            Eliminating <m>y</m> and <m>z</m>, we have
+            <md>
+                <mrow>x = 0.</mrow>
+            </md>
+            Whence, <em>There do not exist two necessary and independent beings.</em>
+        </p>
+    </section>
+
+    <!-- Original: article 11. -->
+    <section xml:id="ch13-art-11">
+        <title/>
+        <p>
+            To the premises upon which the two previous propositions rest, it is well known that Bishop Butler, who at the time of the publication of the <q>Demonstration,</q> was a student in a nonconformist academy, made objection in some celebrated letters, which, together with Dr. Clarke's replies to them, are usually appended to editions of the work. The real question at issue is the validity of the principle, that <q>whatsoever is absolutely necessary at all is absolutely necessary in every part of space, and in every point of duration,</q><mdash/>a principle assumed in Dr. Clarke's reasoning, and explicitly stated in his reply to Butler's first letter. In his second communication Butler says: <q>I do not conceive that the idea of ubiquity is contained in the idea of self-existence, or <em>directly follows from it</em>, any otherwise than as whatever exists must exist <em>somewhere</em>.</q> That is to say, necessary existence implies existence in some part of space, but not in every part. It does not appear that Dr. Clarke was ever able to dispose effectually of this objection. The whole of the correspondence is extremely curious and interesting. The objections of Butler are precisely those which would occur to an acute mind impressed with the conviction, that upon the sifting of first principles, rather than upon any mechanical dexterity of reasoning, the successful investigation of truth mainly depends. And the replies of Dr. Clarke, although they cannot be admitted as satisfactory, evince, in a remarkable degree, that peculiar intellectual power which is manifest in the work from which the discussion arose.
+        </p>
+    </section>
+
+    <!-- Original: article 12. -->
+    <section xml:id="ch13-art-12">
+        <title/>
+        <p>
+            In Prop. viii. it is argued that the self-existent and original cause of all things must be an Intelligent Being.
+        </p>
+        <p>
+            The main argument adduced in support of this proposition is, that as the cause is more excellent than the effect, the self-existent being, as the cause and original of all things, must contain in itself the perfections of all things; and that Intelligence is one of the perfections manifested in a part of the creation. It is further argued that this perfection is not a modification of
+            <!-- page 201 (PDF 217) -->
+            figure, divisibility, or any of the known properties of matter; for these are not perfections, but <em>limitations</em>. To this is added the <em>à posteriori</em> argument from the manifestation of design in the frame of the universe.
+        </p>
+        <p>
+            There is appended, however, a distinct argument for the existence of an intelligent self-existent being, founded upon the phænomenal existence of motion in the universe. I shall briefly exhibit this proof, and shall apply to it the method of the present treatise.
+        </p>
+        <p>
+            The argument, omitting unimportant explanations, is as follows:<mdash/>
+        </p>
+        <p>
+            <q>'Tis evident there is some such a thing as motion in the world; which either began at some time or other, or was eternal. If it began in time, then the question is granted that the first cause is an intelligent being.<nbsp/>.<nbsp/>.<nbsp/>. On the contrary, if motion was eternal, either it was eternally caused by some eternal intelligent being, or it must of itself be necessary and self-existent, or else, without any necessity in its own nature, and without any external necessary cause, it must have existed from eternity by an endless successive communication. If motion was eternally caused by some eternal intelligent being, this also is granting the question as to the present dispute. If it was of itself necessary and self-existent, then it follows that it must be a contradiction in terms to suppose any matter to be at rest. And yet, at the same time, because the determination of this self-existent motion must be every way at once, the effect of it would be nothing else but a perpetual rest.<nbsp/>.<nbsp/>.<nbsp/>. But if it be said that motion, without any necessity in its own nature, and without any external necessary cause, has existed from eternity merely by an endless successive communication, as Spinoza inconsistently enough seems to assert, this I have before shown (in the proof of the second general proposition of this discourse) to be a plain contradiction. It remains, therefore, that motion must of necessity be originally caused by something that is intelligent.</q>
+        </p>
+        <p>
+            The premises of the above argument may be thus disposed:
+        </p>
+        <p>
+            1. If motion began in time, the first cause is an intelligent being.
+        </p>
+        <!-- page 202 (PDF 218) -->
+        <p>
+            2. If motion has existed from eternity, either it has been eternally caused by some eternal intelligent being, or it is self-existent, or it must have existed by endless successive communication.
+        </p>
+        <p>
+            3. If motion has been eternally caused by an eternal intelligent being, the first cause is an intelligent being.
+        </p>
+        <p>
+            4. If it is self-existent, matter is at rest and not at rest.
+        </p>
+        <p>
+            5. That motion has existed by endless successive communication, and that at the same time it is not self-existent, and has not been eternally caused by some eternal intelligent being, is false.
+        </p>
+        <p>
+            To express these propositions, let us assume<mdash/>
+            <ul marker="">
+                <li><m>x =</m> Motion began in time (and therefore)</li>
+                <li><m>1 - x =</m> Motion has existed from eternity.</li>
+                <li><m>y =</m> The first cause is an intelligent being.</li>
+                <li><m>p =</m> Motion has been eternally caused by some eternal intelligent being.</li>
+                <li><m>q =</m> Motion is self-existent.</li>
+                <li><m>r =</m> Motion has existed by endless successive communication.</li>
+                <li><m>s =</m> Matter is at rest.</li>
+            </ul>
+        </p>
+        <p>
+            The equations of the premises then are<mdash/>
+            <md>
+                <mrow>x \amp = vy.</mrow>
+                <mrow>1 - x \amp = v\{p(1-q)(1-r) + q(1-p)(1-r) + r(1-p)(1-q)\}.</mrow>
+                <mrow>p \amp = vy.</mrow>
+                <mrow>q \amp = vs(1-s) = 0.</mrow>
+                <mrow>r(1-q)(1-p) \amp = 0.</mrow>
+            </md>
+            Since, by the fourth equation, <m>q = 0</m>, we obtain, on substituting for <m>q</m> its value in the remaining equations, the system
+            <md>
+                <mrow>x \amp = vy, \amp 1 - x \amp = v\{p(1-r) + r(1-p)\},</mrow>
+                <mrow>p \amp = vy, \amp r(1-p) \amp = 0,</mrow>
+            </md>
+            from which eliminating the indefinite symbols <m>v</m>, we have the final reduced system,
+            <md>
+                <mrow xml:id="ch13-art12-eq-1">x(1-y) \amp = 0, \tag{1}</mrow>
+                <mrow xml:id="ch13-art12-eq-2">(1-x)\{pr + (1-p)(1-r)\} \amp = 0, \tag{2}</mrow>
+                <mrow xml:id="ch13-art12-eq-3">p(1-y) \amp = 0. \tag{3}</mrow>
+                <mrow xml:id="ch13-art12-eq-4">r(1-p) \amp = 0. \tag{4}</mrow>
+            </md>
+        </p>
+        <!-- page 203 (PDF 219) -->
+        <p>
+            We shall first seek the value of <m>y</m>, the symbol involved in Dr. Clarke's conclusion. First, eliminating <m>x</m> from <xref ref="ch13-art12-eq-1" text="custom">(1)</xref> and <xref ref="ch13-art12-eq-2" text="custom">(2)</xref>, we have
+            <md>
+                <mrow xml:id="ch13-art12-eq-5">(1-y)\{pr + (1-p)(1-r)\} = 0. \tag{5}</mrow>
+            </md>
+            Next, to eliminate <m>r</m> from <xref ref="ch13-art12-eq-4" text="custom">(4)</xref> and <xref ref="ch13-art12-eq-5" text="custom">(5)</xref>, we have
+            <md>
+                <mrow>r(1-p) + (1-y)\{pr + (1-p)(1-r)\} \amp = 0,</mrow>
+                <mrow>\therefore \{1 - p + (1-y)p\} \times (1-y)(1-p) \amp = 0;</mrow>
+            </md>
+            whence
+            <md>
+                <mrow xml:id="ch13-art12-eq-6">(1-y)(1-p) = 0. \tag{6}</mrow>
+            </md>
+        </p>
+        <p>
+            Lastly, eliminating <m>p</m> from <xref ref="ch13-art12-eq-3" text="custom">(3)</xref> and <xref ref="ch13-art12-eq-6" text="custom">(6)</xref>, we have
+            <md>
+                <mrow>1 - y \amp = 0,</mrow>
+                <mrow>\therefore y \amp = 1,</mrow>
+            </md>
+            which expresses the required conclusion, <em>The first cause is an intelligent being.</em>
+        </p>
+        <p>
+            Let us now examine what other conclusions are deducible from the premises.
+        </p>
+        <p>
+            If we substitute the value just found for <m>y</m> in the equations <xref ref="ch13-art12-eq-1" text="custom">(1)</xref>, <xref ref="ch13-art12-eq-2" text="custom">(2)</xref>, <xref ref="ch13-art12-eq-3" text="custom">(3)</xref>, <xref ref="ch13-art12-eq-4" text="custom">(4)</xref>, they are reduced to the following pair of equations, viz.,
+            <md>
+                <mrow xml:id="ch13-art12-eq-7">(1-x)\{pr + (1-p)(1-r)\} = 0, \quad r(1-p) = 0. \tag{7}</mrow>
+            </md>
+            Eliminating from these equations <m>x</m>, we have
+            <md>
+                <mrow>r(1-p) = 0, \quad \text{whence} \quad r = vp,</mrow>
+            </md>
+            which expresses the conclusion, <em>If motion has existed by endless successive communication, it has been eternally caused by an eternal intelligent being.</em>
+        </p>
+        <p>
+            Again eliminating, from the given pair, <m>r</m>, we have
+            <md>
+                <mrow>(1-x)(1-p) = 0,</mrow>
+            </md>
+            or,
+            <md>
+                <mrow>1 - x = vp,</mrow>
+            </md>
+            which expresses the conclusion, <em>If motion has existed from eternity, it has been eternally caused by some eternal intelligent being.</em>
+        </p>
+        <p>
+            Lastly, from the same original pair eliminating <m>p</m>, we get
+            <md>
+                <mrow>(1-x)r = 0,</mrow>
+            </md>
+            which, solved in the form
+            <md>
+                <mrow>1 - x = v(1-r),</mrow>
+            </md>
+            <!-- page 204 (PDF 220) -->
+            gives the conclusion, <em>If motion has existed from eternity, it has not existed by an endless successive communication.</em>
+        </p>
+        <p>
+            Solved under the form
+            <md>
+                <mrow>r = vx,</mrow>
+            </md>
+            the above equation leads to the equivalent conclusion, <em>If motion exists by an endless successive communication, it began in time.</em>
+        </p>
+    </section>
+
+    <!-- Original: article 13. -->
+    <section xml:id="ch13-art-13">
+        <title/>
+        <p>
+            Now it will appear to the reader that the first and last of the above four conclusions are inconsistent with each other. The two consequences drawn from the hypothesis that motion exists by an endless successive communication, viz., 1st, that it has been eternally caused by an eternal intelligent being; 2ndly, that it began in time,<mdash/>are plainly at variance. Nevertheless, they are both rigorous deductions from the original premises. The opposition between them is not of a <em>logical</em>, but of what is technically termed a <em>material</em>, character. This opposition might, however, have been formally stated in the premises. We might have added to them a formal proposition, asserting that <q>whatever is <em>eternally</em> caused by an eternal intelligent being, does not begin in time.</q> Had this been done, no such opposition as now appears in our conclusions could have presented itself. Formal logic can only take account of relations which are formally expressed (VI. 16)<!-- XREF: ch6, article 16 -->; and it may thus, in particular instances, become necessary to express, in a formal manner, some connexion among the premises which, without actual statement, is involved in the very meaning of the language employed.
+        </p>
+        <p>
+            To illustrate what has been said, let us add to the equations <xref ref="ch13-art12-eq-2" text="custom">(2)</xref> and <xref ref="ch13-art12-eq-4" text="custom">(4)</xref> the equation
+            <md>
+                <mrow>px = 0,</mrow>
+            </md>
+            which expresses the condition above adverted to. We have
+            <md>
+                <mrow xml:id="ch13-art12-eq-8">(1-x)\{pr + (1-p)(1-r)\} + r(1-p) + px = 0. \tag{8}</mrow>
+            </md>
+            Eliminating <m>p</m> from this, we find simply
+            <md>
+                <mrow>r = 0,</mrow>
+            </md>
+            which expresses the proposition, <em>Motion does not exist by an endless successive communication.</em> If now we substitute for <m>r</m> its value in <xref ref="ch13-art12-eq-8" text="custom">(8)</xref>, we have
+            <md>
+                <mrow>(1-x)(1-p) + px = 0, \quad \text{or,} \quad 1 - x = p;</mrow>
+            </md>
+            <!-- page 205 (PDF 221) -->
+            whence we have the interpretation, <em>If motion has existed from eternity, it has been eternally caused by an eternal intelligent being</em>; together with the converse of that proposition.
+        </p>
+        <p>
+            In Prop. ix. it is argued, that <q>the self-existent and original cause of all things is not a necessary agent, but a being endued with liberty and choice.</q> The proof is based mainly upon his possession of intelligence, and upon the existence of final causes, implying design and choice. To the objection that the supreme cause operates by necessity for the production of what is best, it is replied, that this is a necessity of fitness and wisdom, and not of nature.
+        </p>
+    </section>
+
+    <!-- Original: article 14. -->
+    <section xml:id="ch13-art-14">
+        <title/>
+        <p>
+            In Prop. x. it is argued, that <q>the self-existent being, the supreme cause of all things, must of necessity have infinite power.</q> The ground of the demonstration is, that as <q>all the powers of all things are derived from him, nothing can make any difficulty or resistance to the execution of his will.</q> It is defined that the infinite power of the self-existent being does not extend to the <q>making of a thing which implies a contradiction,</q> or the doing of that <q>which would imply imperfection (whether natural or moral) in the being to whom such power is ascribed,</q> but that it does extend to the creation of matter, and of an immaterial, cogitative substance, endued with a power of beginning motion, and with a liberty of will or choice. Upon this doctrine of liberty it is contended that we are able to give a satisfactory answer to <q>that ancient and great question, <foreign xml:lang="grc">πόθεν τὸ κακὸν</foreign>, what is the cause and original of evil?</q> The argument on this head I shall briefly exhibit.
+        </p>
+        <p>
+            <q>All that we call evil is either an evil of imperfection, as the want of certain faculties or excellencies which other creatures have; or natural evil, as pain, death, and the like; or moral evil, as all kinds of vice. The first of these is not properly an evil; for every power, faculty, or perfection, which any creature enjoys, being the free gift of God,<nbsp/>.<nbsp/>. it is plain the want of any certain faculty or perfection in any kind of creatures, which never belonged to their natures is no more an evil to them, than their never having been created or brought into being at all could properly have been called an evil. The second kind of evil, which we call natural evil, is either a necessary consequence of the
+            <!-- page 206 (PDF 222) -->
+            former, as death to a creature on whose nature immortality was never conferred; and then it is no more properly an evil than the former. Or else it is counterpoised on the whole with as great or greater good, as the afflictions and sufferings of good men, and then also it is not properly an evil; or else, lastly, it is a punishment, and then it is a necessary consequence of the third and last kind of evil, viz., moral evil. And this arises wholly from the abuse of liberty which God gave to His creatures for other purposes, and which it was reasonable and fit to give them for the perfection and order of the whole creation. Only they, contrary to God's intention and command, have abused what was necessary to the perfection of the whole, to the corruption and depravation of themselves. And thus all sorts of evils have entered into the world without any diminution to the infinite goodness of the Creator and Governor thereof.</q><mdash/>p. 112.<!-- XREF: Clarke's Demonstration, not in this book -->
+        </p>
+        <p>
+            The main premises of the above argument may be thus stated:
+        </p>
+        <p>
+            1st. All reputed evil is either evil of imperfection, or natural evil, or moral evil.
+        </p>
+        <p>
+            2nd. Evil of imperfection is not absolute evil.
+        </p>
+        <p>
+            3rd. Natural evil is either a consequence of evil of imperfection, or it is compensated with greater good, or it is a consequence of moral evil.
+        </p>
+        <p>
+            4th. That which is either a consequence of evil of imperfection, or is compensated with greater good, is not absolute evil.
+        </p>
+        <p>
+            5th. All absolute evils are included in reputed evils.
+        </p>
+        <p>
+            To express these premises let us assume<mdash/>
+            <ul marker="">
+                <li><m>w =</m> reputed evil.</li>
+                <li><m>x =</m> evil of imperfection.</li>
+                <li><m>y =</m> natural evil.</li>
+                <li><m>z =</m> moral evil.</li>
+                <li><m>p =</m> consequence of evil of imperfection.</li>
+                <li><m>q =</m> compensated with greater good.</li>
+                <li><m>r =</m> consequence of moral evil.</li>
+                <li><m>t =</m> absolute evil.</li>
+            </ul>
+        </p>
+        <p>
+            Then, regarding the premises as Primary Propositions, of which
+            <!-- page 207 (PDF 223) -->
+            all the predicates are particular, and the conjunctions <em>either</em>, <em>or</em>, as absolutely disjunctive, we have the following equations:
+            <!-- The page sets each of the first and third equations on a line of its own, with the second and fourth equations set flush right on the line below; here one equation to a row. -->
+            <md>
+                <mrow>w \amp = v\{x(1-y)(1-q) + y(1-x)(1-z) + z(1-x)(1-y)\}</mrow>
+                <mrow>x \amp = v(1-t).</mrow>
+                <mrow>y \amp = v\{p(1-q)(1-r) + q(1-p)(1-r) + r(1-p)(1-q)\}</mrow>
+                <mrow>p(1-q) + q(1-p) \amp = v(1-t).</mrow>
+                <mrow>t \amp = vw.</mrow>
+            </md>
+            <!-- "x(1-y)(1-q)" in the first equation as printed (PDF 223, checked at 600 dpi); equation (1) below has (1-z) in that place. -->
+            From which, if we separately eliminate the symbol <m>v</m>, we have
+            <md>
+                <mrow xml:id="ch13-art14-eq-1">w\{1 - x(1-y)(1-z) - y(1-x)(1-z) - z(1-x)(1-y)\} \amp = 0, \tag{1}</mrow>
+                <mrow xml:id="ch13-art14-eq-2">xt \amp = 0, \tag{2}</mrow>
+                <mrow xml:id="ch13-art14-eq-3">y\{1 - p(1-q)(1-r) - q(1-p)(1-r) - r(1-p)(1-q)\} \amp = 0, \tag{3}</mrow>
+                <mrow xml:id="ch13-art14-eq-4">\{p(1-q) + q(1-p)\}t \amp = 0, \tag{4}</mrow>
+                <mrow xml:id="ch13-art14-eq-5">t(1-w) \amp = 0. \tag{5}</mrow>
+            </md>
+        </p>
+        <p>
+            Let it be required, first, to find what conclusion the premises warrant us in forming respecting absolute evils, as concerns their dependence upon moral evils, and the consequences of moral evils.
+        </p>
+        <p>
+            For this purpose we must determine <m>t</m> in terms of <m>z</m> and <m>r</m>. The symbols <m>w</m>, <m>x</m>, <m>y</m>, <m>p</m>, <m>q</m> must therefore be eliminated. The process is easy, as any set of the equations is reducible to a single equation by addition.
+        </p>
+        <p>
+            Eliminating <m>w</m> from <xref ref="ch13-art14-eq-1" text="custom">(1)</xref> and <xref ref="ch13-art14-eq-5" text="custom">(5)</xref>, we have
+            <md>
+                <mrow xml:id="ch13-art14-eq-6">t\{1 - x(1-y)(1-z) - y(1-x)(1-z) - z(1-x)(1-y)\} = 0. \tag{6}</mrow>
+            </md>
+            The elimination of <m>p</m> from <xref ref="ch13-art14-eq-3" text="custom">(3)</xref> and <xref ref="ch13-art14-eq-4" text="custom">(4)</xref> gives
+            <md>
+                <mrow xml:id="ch13-art14-eq-7">yqr + yqt + yt(1-r)(1-q) = 0. \tag{7}</mrow>
+            </md>
+            The elimination of <m>q</m> from this gives
+            <md>
+                <mrow xml:id="ch13-art14-eq-8">yt(1-r) = 0. \tag{8}</mrow>
+            </md>
+            The elimination of <m>x</m> between <xref ref="ch13-art14-eq-2" text="custom">(2)</xref> and <xref ref="ch13-art14-eq-6" text="custom">(6)</xref> gives
+            <md>
+                <mrow xml:id="ch13-art14-eq-9">t\{yz + (1-y)(1-z)\} = 0. \tag{9}</mrow>
+            </md>
+            The elimination of <m>y</m> from <xref ref="ch13-art14-eq-8" text="custom">(8)</xref> and <xref ref="ch13-art14-eq-9" text="custom">(9)</xref> gives
+            <md>
+                <mrow>t(1-z)(1-r) = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            This is the only relation existing between the elements <m>t</m>, <m>z</m>, and <m>r</m>.
+            <!-- page 208 (PDF 224) -->
+            We hence get
+            <md>
+                <mrow>t \amp = \frac{0}{(1-z)(1-r)}</mrow>
+                <mrow>\amp = \frac{0}{0}zr + \frac{0}{0}z(1-r) + \frac{0}{0}(1-z)r + 0(1-z)(1-r)</mrow>
+                <mrow>\amp = \frac{0}{0}z + \frac{0}{0}(1-z)r;</mrow>
+            </md>
+            the interpretation of which is, <em>Absolute evil is either moral evil, or it is, if not moral evil, a consequence of moral evil.</em>
+        </p>
+        <p>
+            Any of the results obtained in the process of the above solution furnish us with interpretations. Thus from <xref ref="ch13-art14-eq-8" text="custom">(8)</xref> we might deduce
+            <md>
+                <mrow>t \amp = \frac{0}{y(1-r)} = \frac{0}{0}yr + \frac{0}{0}(1-y)r + \frac{0}{0}(1-y)(1-r)</mrow>
+                <mrow>\amp = \frac{0}{0}yr + \frac{0}{0}(1-y);</mrow>
+            </md>
+            whence, <em>Absolute evils are either natural evils, which are the consequences of moral evils, or they are not natural evils at all.</em>
+        </p>
+        <p>
+            A variety of other conclusions may be deduced from the given equations in reply to questions which may be arbitrarily proposed. Of such I shall give a few examples, without exhibiting the intermediate processes of solution.
+        </p>
+        <p>
+            Quest. 1.<mdash/>Can any relation be deduced from the premises connecting the following elements, viz.: absolute evils, consequences of evils of imperfection, evils compensated with greater good?
+        </p>
+        <p>
+            Ans.<mdash/><em>No relation exists.</em> If we eliminate all the symbols but <m>z</m>, <m>p</m>, <m>q</m>, the result is <m>0 = 0</m>.<!-- "z" as printed (PDF 224); the question concerns absolute evils, t. -->
+        </p>
+        <p>
+            Quest. 2.<mdash/>Is any relation implied between absolute evils, evils of imperfection, and consequences of evils of imperfection.
+        </p>
+        <p>
+            Ans.<mdash/>The final relation between <m>x</m>, <m>t</m>, and <m>p</m> is
+            <md>
+                <mrow>xt + pt = 0;</mrow>
+            </md>
+            whence
+            <md>
+                <mrow>t = \frac{0}{p+x} = \frac{0}{0}(1-p)(1-x).</mrow>
+            </md>
+            Therefore, <em>Absolute evils are neither evils of imperfection, nor consequences of evils of imperfection.</em>
+        </p>
+        <!-- page 209 (PDF 225) -->
+        <p>
+            Quest. 3.<mdash/>Required the relation of natural evils to evils of imperfection and evils compensated with greater good.
+        </p>
+        <p>
+            We find
+            <md>
+                <mrow>pqy \amp = 0,</mrow>
+                <mrow>\therefore y \amp = \frac{0}{pq} = \frac{0}{0}p(1-q) + \frac{0}{0}(1-p).</mrow>
+            </md>
+            Therefore, <em>Natural evils are either consequences of evils of imperfection which are not compensated with greater good, or they are not consequences of evils of imperfection at all.</em>
+        </p>
+        <p>
+            Quest. 4.<mdash/>In what relation do those natural evils which are not moral evils stand to absolute evils and the consequences of moral evils?
+        </p>
+        <p>
+            If <m>y(1-z) = s</m>, we find, after elimination,
+            <md>
+                <mrow>ts(1-r) \amp = 0;</mrow>
+                <mrow>\therefore s \amp = \frac{0}{t(1-r)} = \frac{0}{0}tr + \frac{0}{0}(1-t).</mrow>
+            </md>
+            <!-- A blot of ink lies over the "t" of "ts(1 - r)" (PDF 225); read as t, as the denominator t(1 - r) on the next line requires. -->
+            Therefore, <em>Natural evils, which are not moral evils, are either absolute evils, which are the consequences of moral evils, or they are not absolute evils at all.</em>
+        </p>
+        <p>
+            The following conclusions have been deduced in a similar manner. The subject of each conclusion will show of what particular things a description was required, and the predicate will show what elements it was designed to involve:<mdash/>
+        </p>
+        <p>
+            <em>Absolute evils, which are not consequences of moral evils, are moral and not natural evils.</em>
+        </p>
+        <p>
+            <em>Absolute evils which are not moral evils are natural evils, which are the consequences of moral evils.</em>
+        </p>
+        <p>
+            <em>Natural evils which are not consequences of moral evils are not absolute evils.</em>
+        </p>
+        <p>
+            Lastly, let us seek a description of evils which are not absolute, expressed in terms of natural and moral evils.
+        </p>
+        <p>
+            We obtain as the final equation,
+            <md>
+                <mrow>1 - t = yz + \frac{0}{0}y(1-z) + \frac{0}{0}(1-y)z + (1-y)(1-z).</mrow>
+            </md>
+            The direct interpretation of this equation is a necessary truth, but the reverse interpretation is remarkable. <em>Evils which are both
+            <!-- page 210 (PDF 226) -->
+            natural and moral, and evils which are neither natural nor moral, are not absolute evils.</em>
+        </p>
+        <p>
+            This conclusion, though it may not express a truth, is certainly involved in the given premises, as <em>formally</em> stated.
+        </p>
+    </section>
+
+    <!-- Original: article 15. -->
+    <section xml:id="ch13-art-15">
+        <title/>
+        <p>
+            Let us take from the same argument a somewhat fuller system of premises, and let us in those premises suppose that the particles, <em>either</em>, <em>or</em>, are not absolutely disjunctive, so that in the meaning of the expression, <q>either evil of imperfection, or natural evil, or moral evil,</q> we include whatever possesses one or more of these qualities.
+        </p>
+        <p>
+            Let the premises be<mdash/>
+        </p>
+        <p>
+            1. All evil (<m>w</m>) is either evil of imperfection (<m>x</m>), or natural evil (<m>y</m>), or moral evil (<m>z</m>).
+        </p>
+        <p>
+            2. Evil of imperfection (<m>x</m>) is not absolute evil (<m>t</m>).
+        </p>
+        <p>
+            3. Natural evil (<m>y</m>) is either a consequence of evil of imperfection (<m>p</m>), or it is compensated with greater good (<m>q</m>), or it is a consequence of moral evil (<m>r</m>).
+        </p>
+        <p>
+            4. Whatever is a consequence of evil of imperfection (<m>p</m>) is not absolute evil (<m>t</m>).
+        </p>
+        <p>
+            5. Whatever is compensated with greater good (<m>q</m>) is not absolute evil (<m>t</m>).
+        </p>
+        <p>
+            6. Moral evil (<m>z</m>) is a consequence of the abuse of liberty (<m>u</m>).
+        </p>
+        <p>
+            7. That which is a consequence of moral evil (<m>r</m>) is a consequence of the abuse of liberty (<m>u</m>).
+        </p>
+        <p>
+            8. Absolute evils are included in reputed evils.
+        </p>
+        <p>
+            The premises expressed in the usual way give, after the elimination of the indefinite symbols <m>v</m>, the following equations:
+            <md>
+                <mrow xml:id="ch13-art15-eq-1">w(1-x)(1-y)(1-z) \amp = 0, \tag{1}</mrow>
+                <mrow xml:id="ch13-art15-eq-2">xt \amp = 0, \tag{2}</mrow>
+                <mrow xml:id="ch13-art15-eq-3">y(1-p)(1-q)(1-r) \amp = 0, \tag{3}</mrow>
+                <mrow xml:id="ch13-art15-eq-4">pt \amp = 0, \tag{4}</mrow>
+                <mrow xml:id="ch13-art15-eq-5">qt \amp = 0, \tag{5}</mrow>
+                <mrow xml:id="ch13-art15-eq-6">z(1-u) \amp = 0, \tag{6}</mrow>
+                <mrow xml:id="ch13-art15-eq-7">r(1-u) \amp = 0, \tag{7}</mrow>
+                <mrow xml:id="ch13-art15-eq-8">t(1-w) \amp = 0. \tag{8}</mrow>
+            </md>
+            Each of these equations satisfies the condition <m>V(1-V) = 0</m>.<!-- The second V is faintly printed (PDF 226). -->
+        </p>
+        <!-- page 211 (PDF 227) -->
+        <p>
+            The following results are easily deduced<mdash/>
+        </p>
+        <p>
+            <em>Natural evil is either absolute evil, which is a consequence of moral evil, or it is not absolute evil at all.</em>
+        </p>
+        <p>
+            <em>All evils are either absolute evils, which are consequences of the abuse of liberty, or they are not absolute evils.</em>
+        </p>
+        <p>
+            <em>Natural evils are either evils of imperfection, which are not absolute evils, or they are not evils of imperfection at all.</em>
+        </p>
+        <p>
+            <em>Absolute evils are either natural evils, which are consequences of the abuse of liberty, or they are not natural evils, and at the same time not evils of imperfection.</em>
+        </p>
+        <p>
+            <em>Consequences of the abuse of liberty include all natural evils which are absolute evils, and are not evils of imperfection, with an indefinite remainder of natural evils which are not absolute, and of evils which are not natural.</em>
+        </p>
+    </section>
+
+    <!-- Original: article 16. -->
+    <section xml:id="ch13-art-16">
+        <title/>
+        <p>
+            These examples will suffice for illustration. The reader can easily supply others if they are needed. We proceed now to examine the most essential portions of the demonstration of Spinoza.
+        </p>
+        <!-- Original: centred heading "DEFINITIONS." (small capitals), followed by Spinoza's definitions numbered 1-8. -->
+        <paragraphs xml:id="ch13-definitions">
+            <title>Definitions</title>
+            <p>
+                <ol>
+                    <li xml:id="ch13-def-1">
+                        <p>
+                            By a <em>cause of itself</em> (<em>causa sui</em>), I understand that of which the essence involves existence, or that of which the nature cannot be conceived except as existing.
+                        </p>
+                    </li>
+                    <li xml:id="ch13-def-2">
+                        <p>
+                            That thing is said to be finite or bounded in its own kind (<em>in suo genere finita</em>) which may be bounded by another thing of the same kind; e.<nbsp/>g. Body is said to be finite, because we can always conceive of another body greater than a given one. So thought is bounded by other thought. But body is not bounded by thought, nor thought by body.<!-- A speck follows the full stop after "other thought" (PDF 227); not transcribed. -->
+                        </p>
+                    </li>
+                    <li xml:id="ch13-def-3">
+                        <p>
+                            By substance, I understand that which is in itself (<em>in se</em>), and is conceived by itself (<em>per se concipitur</em>), i.<nbsp/>e., that whose conception does not require to be formed from the conception of another thing.
+                        </p>
+                    </li>
+                    <li xml:id="ch13-def-4">
+                        <p>
+                            By attribute, I understand that which the intellect perceives in substance, as constituting its very essence.
+                        </p>
+                    </li>
+                    <li xml:id="ch13-def-5">
+                        <p>
+                            By mode, I understand the affections of substance, or that which is in another thing, by which thing also it is conceived.
+                        </p>
+                    </li>
+                    <li xml:id="ch13-def-6">
+                        <p>
+                            By God, I understand the Being absolutely infinite, that
+                            <!-- page 212 (PDF 228) -->
+                            is the substance consisting of infinite attributes, each of which expresses an eternal and infinite essence.
+                        </p>
+                        <p>
+                            <em>Explanation.</em><mdash/>I say absolutely infinite, not infinite in its own kind. For to whatever is only infinite in its own kind we may deny the possession of (some) infinite attributes. But when a thing is absolutely infinite, whatsoever expresses essence and involves no negation belongs to its essence.
+                        </p>
+                    </li>
+                    <li xml:id="ch13-def-7">
+                        <p>
+                            That thing is termed <em>free</em>, which exists by the sole necessity of its own nature, and is determined to action by itself alone; <em>necessary</em>, or rather constrained, which is determined by another thing to existence and action, in a certain and determinate manner.
+                        </p>
+                    </li>
+                    <li xml:id="ch13-def-8">
+                        <p>
+                            By eternity, I understand existence itself, in so far as it is conceived necessarily to follow from the sole definition of the eternal thing.
+                        </p>
+                        <p>
+                            <em>Explanation.</em><mdash/>For such existence, as an eternal truth, is conceived as the essence of the thing, and therefore cannot be explained by mere duration or time, though the latter should be conceived as without beginning and without end.
+                        </p>
+                    </li>
+                </ol>
+            </p>
+        </paragraphs>
+        <!-- Original: centred heading "AXIOMS." (small capitals), followed by Spinoza's axioms numbered 1-7. -->
+        <paragraphs xml:id="ch13-axioms">
+            <title>Axioms</title>
+            <p>
+                <ol>
+                    <li xml:id="ch13-ax-1">
+                        <p>
+                            All things which exist are either in themselves (<em>in se</em>) or in another thing.
+                        </p>
+                    </li>
+                    <li xml:id="ch13-ax-2">
+                        <p>
+                            That which cannot be conceived by another thing ought to be conceived by itself.
+                        </p>
+                    </li>
+                    <li xml:id="ch13-ax-3">
+                        <p>
+                            From a given determinate cause the effect necessarily follows, and, contrariwise, if no determinate cause be granted, it is impossible that an effect should follow.
+                        </p>
+                    </li>
+                    <li xml:id="ch13-ax-4">
+                        <p>
+                            The knowledge of the effect depends upon, and involves, the knowledge of the cause.
+                        </p>
+                    </li>
+                    <li xml:id="ch13-ax-5">
+                        <p>
+                            Things which have nothing in common cannot be understood by means of each other; or the conception of the one does not involve the conception of the other.
+                        </p>
+                    </li>
+                    <li xml:id="ch13-ax-6">
+                        <p>
+                            A true idea ought to agree with its own object. (<em>Idea vera debet cum suo ideato convenire.</em>)
+                        </p>
+                    </li>
+                    <li xml:id="ch13-ax-7">
+                        <p>
+                            Whatever can be conceived as non-existing does not involve existence in its essence.
+                        </p>
+                    </li>
+                </ol>
+            </p>
+        </paragraphs>
+        <!-- page 213 (PDF 229) -->
+        <p>
+            Other definitions are implied, and other axioms are virtually assumed, in some of the demonstrations. Thus, in Prop. i.<!-- XREF: Spinoza's Ethics, Part I, Prop. 1, not in this book -->, <q>Substance is prior in nature to its affections,</q> the proof of which consists in a mere reference to Defs. <xref ref="ch13-def-3" text="custom">3</xref> and <xref ref="ch13-def-5" text="custom">5</xref>, there seems to be an assumption of the following axiom, viz., <q>That by which a thing is conceived is prior in nature to the thing conceived.</q> Again, in the demonstration of Prop. v.<!-- XREF: Spinoza's Ethics, Part I, Prop. 5, not in this book --> the converse of this axiom is assumed to be true. Many other examples of the same kind occur. It is impossible, therefore, by the mere processes of Logic, to deduce the whole of the conclusions of the first book of the Ethics from the axioms and definitions which are prefixed to it, and which are given above. In the brief analysis which will follow, I shall endeavour to present in their proper order what appear to me to be the real premises, whether formally stated or implied, and shall show in what manner they involve the conclusions to which Spinoza was led.
+        </p>
+    </section>
+
+    <!-- Original: article 17. -->
+    <section xml:id="ch13-art-17">
+        <title/>
+        <p>
+            I conceive, then, that in the course of his demonstration, Spinoza effects several parallel divisions of the universe of possible existence, as,
+        </p>
+        <p>
+            1st. Into things which are in themselves, <m>x</m>, and things which are in some other thing, <m>x'</m>; whence, as these classes of thing together make up the universe, we have
+            <md>
+                <mrow>x + x' \amp = 1; \quad \text{(Ax. i.)}</mrow>
+            </md>
+            or,
+            <md>
+                <mrow>x \amp = 1 - x'.</mrow>
+            </md>
+        </p>
+        <p>
+            2nd. Into things which are conceived by themselves, <m>y</m>, and things which are conceived through some other thing, <m>y'</m>; whence
+            <md>
+                <mrow>y = 1 - y'. \quad \text{(Ax. ii.)}</mrow>
+            </md>
+        </p>
+        <p>
+            3rd. Into substance, <m>z</m>, and modes, <m>z'</m>; whence
+            <md>
+                <mrow>z = 1 - z'. \quad \text{(Def. iii. v.)}</mrow>
+            </md>
+        </p>
+        <p>
+            4th. Into things free, <m>f</m>, and things necessary, <m>f'</m>; whence
+            <md>
+                <mrow>f = 1 - f'. \quad \text{(Def. vii.)}</mrow>
+            </md>
+        </p>
+        <p>
+            5th. Into things which are causes and self-existent, <m>e</m>, and things caused by some other thing, <m>e'</m>; whence
+            <md>
+                <mrow>e = 1 - e'. \quad \text{(Def. i. Ax. vii.)}</mrow>
+            </md>
+        </p>
+        <!-- page 214 (PDF 230) -->
+        <p>
+            And his reasoning proceeds upon the expressed or assumed principle, that these divisions are not only parallel, but equivalent. Thus in <xref ref="ch13-def-3" text="custom">Def. iii.</xref>, Substance is made equivalent with that which is conceived by itself; whence
+            <md>
+                <mrow>z = y.</mrow>
+            </md>
+        </p>
+        <p>
+            Again, <xref ref="ch13-ax-4" text="custom">Ax. iv.</xref>, as it is actually applied by Spinoza, establishes the identity of cause with that by which a thing is conceived; whence
+            <md>
+                <mrow>y = e.</mrow>
+            </md>
+        </p>
+        <p>
+            Again, in <xref ref="ch13-def-7" text="custom">Def. vii.</xref>, things free are identified with things self-existent; whence
+            <md>
+                <mrow>f = e.</mrow>
+            </md>
+        </p>
+        <p>
+            Lastly, in <xref ref="ch13-def-5" text="custom">Def. v.</xref>, mode is made identical with that which is in another thing; whence <m>z' = x'</m>, and therefore,
+            <md>
+                <mrow>z = x.</mrow>
+            </md>
+        </p>
+        <p>
+            All these results may be collected together into the following series of equations, viz.:
+            <md>
+                <mrow>x = y = z = f = e = 1 - x' = 1 - y' = 1 - f' = 1 - z' = 1 - e'.</mrow>
+            </md>
+            And any two members of this series connected together by the sign of equality express a conclusion, whether drawn by Spinoza or not, which is a legitimate consequence of his system. Thus the equation
+            <md>
+                <mrow>z = 1 - e',</mrow>
+            </md>
+            expresses the sixth proposition of his system, viz., One substance cannot be produced by another. Similarly the equation
+            <md>
+                <mrow>z = e,</mrow>
+            </md>
+            expresses his seventh proposition, viz., <q>It pertains to the nature of substance to exist.</q> This train of deduction it is unnecessary to pursue. Spinoza applies it chiefly to the deduction according to his views of the properties of the Divine Nature, having first endeavoured to prove that the only substance is God. In the steps of this process, there appear to me to exist some fallacies, dependent chiefly upon the ambiguous use of words, to which it will be necessary here to direct attention.
+        </p>
+    </section>
+
+    <!-- page 215 (PDF 231) -->
+    <!-- Original: article 18. -->
+    <section xml:id="ch13-art-18">
+        <title/>
+        <!-- Spinoza's propositions cited below (Prop. v., vii., viii., xi., ...) are those of the Ethics, Part I, not in this book. -->
+        <p>
+            In Prop. v. it is endeavoured to show, that <q>There cannot exist two or more substances of the same nature or attribute.</q> The proof is virtually as follows: If there are more substances than one, they are distinguished either by attributes or modes; if by attributes, then there is only one substance of the same attribute; if by modes, then, laying aside these as non-essential, there remains no <em>real</em> ground of distinction. Hence there exists but one substance of the same attribute. The assumptions here involved are inconsistent with those which are found in other parts of the treatise. Thus substance, <xref ref="ch13-def-4" text="custom">Def. iv.</xref>, is apprehended by the intellect through the means of attribute. By <xref ref="ch13-def-6" text="custom">Def. vi.</xref> it may have many attributes. One substance may, therefore, <em>conceivably</em> be distinguished from another by a difference in some of its attributes, while others remain the same.
+        </p>
+        <p>
+            In Prop. viii. it is attempted to show that, All substance is necessarily infinite. The proof is as follows. There exists but one substance, of one attribute, Prop. v.; and it pertains to its nature to exist, Prop. vii. It will, therefore, be of its nature to exist either as finite or infinite. But not as finite, for, by <xref ref="ch13-def-2" text="custom">Def. ii.</xref> it would require to be bounded by another substance of the same nature, which also ought to exist <em>necessarily</em>, Prop. vii. Therefore, there would be two substances of the same attribute, which is absurd, Prop. v. Substance, therefore, is infinite.<!-- A speck stands before "The proof" (PDF 231). -->
+        </p>
+        <p>
+            In this demonstration the word <q>finite</q> is confounded with the expression, <q>Finite in its own kind,</q> <xref ref="ch13-def-2" text="custom">Def. ii.</xref> It is thus assumed that nothing can be finite, unless it is bounded by another thing of the same kind. This is not consistent with the ordinary meaning of the term. Spinoza's use of the term finite tends to make space the only form of substance, and all existing things but affections of space, and this, I think, is really one of the ultimate foundations of his system.
+        </p>
+        <p>
+            The first scholium applied to the above Proposition is remarkable. I give it in the original words: <q>Quum finitum esse revera sit ex parte negatio, et infinitum absoluta affirmatio existentiæ alicujus naturæ, sequitur ergo ex sola Prop. vii. omnem substantiam debere esse infinitam.</q> Now this is in reality an assertion of the principle affirmed by Clarke, and controverted by
+            <!-- page 216 (PDF 232) -->
+            Butler (<xref ref="ch13-art-11" text="custom">XIII. 11</xref>), that necessary existence implies existence in every part of space. Probably this principle will be found to lie at the basis of every attempt to demonstrate, <em>à priori</em>, the existence of an Infinite Being.
+        </p>
+        <p>
+            From the general properties of substance above stated, and the definition of God as the substance consisting of infinite attributes, the peculiar doctrines of Spinoza relating to the Divine Nature necessarily follow. As substance is self-existent, free, causal in its very nature, the thing in which other things are, and by which they are conceived; the same properties are also asserted of the Deity. He is self-existent, Prop. xi.; indivisible, Prop. xiii.; the only substance, Prop. xiv.; the Being in which all things are, and by which all things are conceived, Prop. xv.; free, Prop. xvii.; the immanent cause of all things, Prop. xviii. The proof that God is the only substance is drawn from <xref ref="ch13-def-6" text="custom">Def. vi.</xref>, which is interpreted into a declaration that <q>God is the Being absolutely infinite, of whom no attribute which expresses the essence of substance can be denied.</q> Every conceivable attribute being thus assigned by definition to Him, and it being determined in Prop. v. that there cannot exist two substances of the same attribute, it follows that God is the only substance.
+        </p>
+        <p>
+            Though the <q>Ethics</q> of Spinoza, like a large portion of his other writings, is presented in the geometrical form, it does not afford a good praxis for the symbolical method of this work. Of course every train of reasoning admits, when its ultimate premises are truly determined, of being treated by that method; but in the present instance, such treatment scarcely differs, except in the use of letters for words, from the processes employed in the original demonstrations. Reasoning which consists so largely of a play upon terms defined as equivalent, is not often met with; and it is rather on account of the interest attaching to the subject, than of the merits of the demonstrations, highly as by some they are esteemed, that I have devoted a few pages here to their exposition.
+        </p>
+    </section>
+
+    <!-- Original: article 19. -->
+    <section xml:id="ch13-art-19">
+        <title/>
+        <p>
+            It is not possible, I think, to rise from the perusal of the arguments of Clarke and Spinoza without a deep conviction of the futility of all endeavours to establish, entirely <em>à priori</em>, the existence
+            <!-- page 217 (PDF 233) -->
+            of an Infinite Being, His attributes, and His relation to the universe. The fundamental principle of all such speculations, viz., that whatever we can clearly conceive, must exist, fails to accomplish its end, even when its truth is admitted. For how shall the finite comprehend the infinite? Yet must the possibility of such conception be granted, and in something more than the sense of a mere withdrawal of the limits of phænomenal existence, before any solid ground can be established for the knowledge, <em>à priori</em>, of things infinite and eternal. Spinoza's affirmation of the reality of such knowledge is plain and explicit: <q>Mens humana adæquatum habet cognitionem æternæ et infinitæ essentiæ Dei</q> (Prop. xlvii., Part 2nd)<!-- XREF: Spinoza's Ethics, not in this book -->. Let this be compared with Prop. xxxiv., Part 2nd: <q>Omnis idea quae in nobis est absoluta sive adæquata et perfecta, vera est;</q> and with <xref ref="ch13-ax-6" text="custom">Axiom vi.</xref>, Part 1st, <q>Idea vera debet cum suo ideato convenire.</q> Moreover, this species of knowledge is made the essential constituent of all other knowledge: <q>De natura rationis est res sub quadam æternitatis specie percipere</q> (Prop. xliv., Cor. ii., Part 2nd). Were it said, that there is a tendency in the human mind to rise in contemplation from the particular towards the universal, from the finite towards the infinite, from the transient towards the eternal; and that this tendency suggests to us, with high probability, the existence of more than sense perceives or understanding comprehends; the statement might be accepted as true for at least a a large number of minds. There is, however, a class of speculations, the character of which must be explained in part by reference to other causes,<mdash/>impatience of probable or limited knowledge, so often all that we can really attain to; a desire for absolute certainty where intimations sufficient to mark out before us the path of duty, but not to satisfy the demands of the speculative intellect, have alone been granted to us; perhaps, too, dissatisfaction with the present scene of things. With the undue predominance of these motives, the more sober procedure of analogy and probable induction falls into neglect. Yet the latter is, beyond all question, the course most adapted to our present condition. To infer the existence of an intelligent cause from the teeming evidences of surrounding design, to rise to the conception of a moral Governor of the world, from the study of
+            <!-- page 218 (PDF 234) -->
+            the constitution and the moral provisions of our own nature;<mdash/>these, though but the feeble steps of an understanding limited in its faculties and its materials of knowledge, are of more avail than the ambitious attempt to arrive at a certainty unattainable on the ground of natural religion. And as these were the most ancient, so are they still the most solid foundations, Revelation being set apart, of the belief that the course of this world is not abandoned to chance and inexorable fate.
+        </p>
+    </section>
 </chapter>

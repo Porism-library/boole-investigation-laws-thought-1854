@@ -1,0 +1,11 @@
+entry: ch13
+decisions:
+  - pdf_page: 231
+    where: "§ 18, second paragraph (proof of Prop. viii.), line 3: \"of one attribute, Prop. v.;\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: glyph
+    glyphs: ["V", "v"]
+    note: "The page prints a small-capital v at x-height, like every other citation of this kind; the capital V and the comment claiming a full-size capital were wrong. Changed to \"Prop. v.\" and cut the comment down to its true remark about the speck."
+summary: "The one finding was right: on PDF 231 a Spinoza citation had a capital \"V\" where the page prints a small-capital \"v.\". It is now corrected, along with the comment that went with it. Nothing else was reported and nothing was left open."
