@@ -2,7 +2,697 @@
 <!-- Original: VI. Of the general interpretation of logical equations, and the resulting analysis of propositions. Also, of the condition of interpretability of logical functions -->
 <chapter xml:id="ch6" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Of the general interpretation of logical equations, and the resulting analysis of propositions. Also, of the condition of interpretability of logical functions</title>
-    <p>
-        Not yet transcribed (printed pages 80-98).
-    </p>
+    <!-- page 80 (PDF 96) -->
+    <!-- The heading is "CHAPTER VI." with the title in small capitals and a closing full stop. -->
+
+    <!-- Original: article 1. (opens with a drop capital "I") -->
+    <section xml:id="ch6-art-1">
+        <title/>
+        <p>
+            It has been observed that the complete expansion of any function by the general rule demonstrated in the last chapter, involves two distinct sets of elements, viz., the constituents of the expansion, and their coefficients. I propose in the present chapter to inquire, first, into the interpretation of constituents, and afterwards into the mode in which that interpretation is modified by the coefficients with which they are connected.
+        </p>
+        <p>
+            The terms <q>logical equation,</q> <q>logical function,</q> &amp;c., will be employed generally to denote any equation or function involving the symbols <m>x</m>, <m>y</m>, &amp;c., which may present itself either in the expression of a system of premises, or in the train of symbolical results which intervenes between the premises and the conclusion. If that function or equation is in a form not immediately interpretable in Logic, the symbols <m>x</m>, <m>y</m>, &amp;c., must be regarded as quantitative symbols of the species described in previous chapters (II. 15)<!-- XREF: ch2, article 15 -->, (V. 6)<!-- XREF: ch5, article 6 -->, as satisfying the law,
+            <md>
+                <mrow>x(1-x) = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            By the problem, then, of the interpretation of any such logical function or equation, is meant the reduction of it to a form in which, when logical values are assigned to the symbols <m>x</m>, <m>y</m>, &amp;c., it shall become interpretable, together with the resulting interpretation. These conventional definitions are in accordance with the general principles for the conducting of the method of this treatise, laid down in the previous chapter.
+        </p>
+    </section>
+
+    <!-- page 81 (PDF 97) -->
+    <!-- Original: article 2. -->
+    <section xml:id="ch6-art-2">
+        <title/>
+        <!-- Original: Proposition I. (centred heading in small capitals above the article number "2.", which opens the statement; the statement is in italics) -->
+        <proposition xml:id="ch6-prop-1">
+            <statement>
+                <p>
+                    The constituents of the expansion of any function of the logical symbols <m>x</m>, <m>y</m>, &amp;c., are interpretable, and represent the several exclusive divisions of the universe of discourse, formed by the predication and denial in every possible way of the qualities denoted by the symbols <m>x</m>, <m>y</m>, &amp;c.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            For greater distinctness of conception, let it be supposed that the function expanded involves two symbols <m>x</m> and <m>y</m>, with reference to which the expansion has been effected. We have then the following constituents, viz.:
+            <md>
+                <mrow>xy, \quad x(1-y), \quad (1-x)y, \quad (1-x)(1-y).</mrow>
+            </md>
+            Of these it is evident, that the first <m>xy</m> represents that class of objects which at the same time possess both the elementary qualities expressed by <m>x</m> and <m>y</m>, and that the second <m>x(1-y)</m> represents the class possessing the property <m>x</m>, but not the property <m>y</m>. In like manner the third constituent represents the class of objects which possess the property represented by <m>y</m>, but not that represented by <m>x</m>; and the fourth constituent <m>(1-x)(1-y)</m>, represents that class of objects, the members of which possess neither of the qualities in question.
+        </p>
+        <p>
+            Thus the constituents in the case just considered represent all the four classes of objects which can be described by affirmation and denial of the properties expressed by <m>x</m> and <m>y</m>. Those classes are distinct from each other. No member of one is a member of another, for each class possesses some property or quality contrary to a property or quality possessed by any other class. Again, these classes together make up the universe, for there is no object which may not be described by the presence or the absence of a proposed quality, and thus each individual thing in the universe may be referred to some one or other of the four classes made by the possible combination of the two given classes <m>x</m> and <m>y</m>, and their contraries.
+        </p>
+        <p>
+            The remarks which have here been made with reference to the constituents of <m>f(x, y)</m> are perfectly general in character. The constituents of any expansion represent classes<mdash/>those classes
+            <!-- page 82 (PDF 98) -->
+            are mutually distinct, through the possession of contrary qualities, and they together make up the universe of discourse.
+        </p>
+    </section>
+
+    <!-- Original: article 3. -->
+    <section xml:id="ch6-art-3">
+        <title/>
+        <p>
+            These properties of constituents have their expression in the theorems demonstrated in the conclusion of the last chapter, and might thence have been deduced. From the fact that every constituent satisfies the fundamental law of the individual symbols, it might have been conjectured that each constituent would represent a class. From the fact that the product of any two constituents of an expansion vanishes, it might have been concluded that the classes they represent are mutually exclusive. Lastly, from the fact that the sum of the constituents of an expansion is unity, it might have been inferred, that the classes which they represent, together make up the universe.
+        </p>
+    </section>
+
+    <!-- Original: article 4. -->
+    <section xml:id="ch6-art-4">
+        <title/>
+        <p>
+            Upon the laws of constituents and the mode of their interpretation above determined, are founded the analysis and the interpretation of logical equations. That all such equations admit of interpretation by the theorem of development has already been stated. I propose here to investigate the forms of possible solution which thus present themselves in the conclusion of a train of reasoning, and to show how those forms arise. Although, properly speaking, they are but manifestations of a single fundamental type or principle of expression, it will conduce to clearness of apprehension if the minor varieties which they exhibit are presented separately to the mind.
+        </p>
+        <p>
+            The forms, which are three in number, are as follows:
+        </p>
+    </section>
+
+    <!-- Original: centred heading "FORM I." (small capitals), then article 5. -->
+    <section xml:id="ch6-art-5">
+        <title/>
+        <paragraphs xml:id="ch6-form-1">
+            <title>Form I</title>
+            <p>
+                The form we shall first consider arises when any logical equation <m>V = 0</m> is developed, and the result, after resolution into its component equations, is to be interpreted. The function is supposed to involve the logical symbols <m>x</m>, <m>y</m>, &amp;c., in combinations which are not fractional. Fractional combinations indeed only arise in the class of problems which will be considered when we come to speak of the third of the forms of solution above referred to.
+            </p>
+        </paragraphs>
+        <!-- Original: Proposition II. (centred heading in small capitals, no article number; the statement is in italics) -->
+        <proposition xml:id="ch6-prop-2">
+            <statement>
+                <p>
+                    To interpret the logical equation <m>V = 0</m>.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            For simplicity let us suppose that <m>V</m> involves but two sym<!-- page 83 (PDF 99) -->bols, <m>x</m> and <m>y</m>, and let us represent the development of the given equation by
+            <md>
+                <mrow xml:id="ch6-eq-5-1">axy + bx(1-y) + c(1-x)y + d(1-x)(1-y) = 0; \tag{1}</mrow>
+            </md>
+            <m>a</m>, <m>b</m>, <m>c</m>, and <m>d</m> being definite numerical constants.
+        </p>
+        <p>
+            Now, suppose that any coefficient, as <m>a</m>, does not vanish. Then multiplying each side of the equation by the constituent <m>xy</m>, to which that coefficient is attached, we have
+            <md>
+                <mrow>axy = 0,</mrow>
+            </md>
+            whence, as <m>a</m> does not vanish,
+            <md>
+                <mrow>xy = 0,</mrow>
+            </md>
+            and this result is quite independent of the nature of the other coefficients of the expansion. Its interpretation, on assigning to <m>x</m> and <m>y</m> their logical significance, is <q>No individuals belonging at once to the class represented by <m>x</m>, and the class represented by <m>y</m>, exist.</q>
+        </p>
+        <p>
+            But if the coefficient <m>a</m> <em>does</em> vanish, the term <m>axy</m> does not appear in the development <xref ref="ch6-eq-5-1" text="custom">(1)</xref>, and, therefore, the equation <m>xy = 0</m> cannot thence be deduced.
+        </p>
+        <p>
+            In like manner, if the coefficient <m>b</m> does not vanish, we have
+            <md>
+                <mrow>x(1-y) = 0,</mrow>
+            </md>
+            which admits of the interpretation, <q>There are no individuals which at the same time belong to the class <m>x</m>, and do not belong to the class <m>y</m>.</q>
+        </p>
+        <p>
+            Either of the above interpretations may, however, as will subsequently be shown, be exhibited in a different form.
+        </p>
+        <p>
+            The sum of the distinct interpretations thus obtained from the several terms of the expansion whose coefficients do not vanish, will constitute the complete interpretation of the equation <m>V = 0</m>. The analysis is essentially independent of the number of logical symbols involved in the function <m>V</m>, and the object of the proposition will, therefore, in all instances, be attained by the following Rule:<mdash/>
+        </p>
+        <!-- Original: unnumbered "Rule.—" (small capitals), PDF 99, set in italics; a paragraphs titled Rule gives the run-in heading. -->
+        <paragraphs xml:id="ch6-rule">
+            <title>Rule</title>
+            <p>
+                <em>Develop the function <m>V</m>, and equate to 0 every constituent whose coefficient does not vanish. The interpretation of these results collectively will constitute the interpretation of the given equation.</em>
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- page 84 (PDF 100) -->
+    <!-- Original: article 6. -->
+    <section xml:id="ch6-art-6">
+        <title/>
+        <p>
+            Let us take as an example the definition of <q>clean beasts,</q> laid down in the Jewish law, viz., <q>Clean beasts are those which both divide the hoof and chew the cud,</q> and let us assume
+            <md>
+                <mrow>x \amp = \text{clean beasts;}</mrow>
+                <mrow>y \amp = \text{beasts dividing the hoof;}</mrow>
+                <mrow>z \amp = \text{beasts chewing the cud.}</mrow>
+            </md>
+            Then the given proposition will be represented by the equation
+            <md>
+                <mrow>x = yz,</mrow>
+            </md>
+            which we shall reduce to the form
+            <md>
+                <mrow>x - yz = 0,</mrow>
+            </md>
+            and seek that form of interpretation to which the present method leads. Fully developing the first member, we have
+            <md>
+                <mrow>0xyz + xy(1-z) + x(1-y)z + x(1-y)(1-z)</mrow>
+                <mrow>-(1-x)yz + 0(1-x)y(1-z) + 0(1-x)(1-y)z + 0(1-x)(1-y)(1-z).</mrow>
+            </md>
+            Whence the terms, whose coefficients do not vanish, give
+            <md>
+                <mrow>xy(1-z) = 0, \quad xz(1-y) = 0, \quad x(1-y)(1-z) = 0, \quad (1-x)yz = 0.</mrow>
+            </md>
+            These equations express a denial of the existence of certain classes of objects, viz.:
+        </p>
+        <p>
+            1st. Of beasts which are clean, and divide the hoof, but do not chew the cud.
+        </p>
+        <p>
+            2nd. Of beasts which are clean, and chew the cud, but do not divide the hoof.
+        </p>
+        <p>
+            3rd. Of beasts which are clean, and neither divide the hoof nor chew the cud.
+        </p>
+        <p>
+            4th. Of beasts which divide the hoof, and chew the cud, and are not clean.
+        </p>
+        <p>
+            Now all these several denials are really involved in the original proposition. And conversely, if these denials be granted, the original proposition will follow as a necessary consequence. They are, in fact, the separate elements of that proposition. Every primary proposition can thus be resolved into a series of denials of the existence of certain defined classes of things, and may, from that system of denials, be itself reconstructed. It might here be asked, how it is possible to make an assertive pro<!-- page 85 (PDF 101) -->position out of a series of denials or negations? From what source is the positive element derived? I answer, that the mind assumes the existence of a universe not <em>à priori</em> as a fact independent of experience, but either <em>à posteriori</em> as a deduction from experience, or <em>hypothetically</em> as a foundation of the possibility of assertive reasoning. Thus from the Proposition, <q>There are no men who are not fallible,</q> which is a negation or denial of the existence of <q>infallible men,</q> it may be inferred either hypothetically, <q>All men (if men exist) are fallible,</q> or absolutely, (experience having assured us of the existence of the race), <q>All men are fallible.</q>
+        </p>
+        <p>
+            The form in which conclusions are exhibited by the method of this Proposition may be termed the form of <q>Single or Conjoint Denial.</q>
+        </p>
+    </section>
+
+    <!-- Original: centred heading "FORM II." (small capitals), then article 7. -->
+    <section xml:id="ch6-art-7">
+        <title/>
+        <paragraphs xml:id="ch6-form-2">
+            <title>Form II</title>
+            <p>
+                As the previous form was derived from the development and interpretation of an equation whose second member is 0, the present form, which is supplementary to it, will be derived from the development and interpretation of an equation whose second member is 1. It is, however, readily suggested by the analysis of the previous Proposition.
+            </p>
+            <p>
+                Thus in the example last discussed we deduced from the equation
+                <md>
+                    <mrow>x - yz = 0</mrow>
+                </md>
+                the conjoint denial of the existence of the classes represented by the constituents
+                <md>
+                    <mrow>xy(1-z), \quad xz(1-y), \quad x(1-y)(1-z), \quad (1-x)yz,</mrow>
+                </md>
+                whose coefficients were not equal to 0. It follows hence that the remaining constituents represent classes which make up the universe. Hence we shall have
+                <md>
+                    <mrow>xyz + (1-x)y(1-z) + (1-x)(1-y)z + (1-x)(1-y)(1-z) = 1.</mrow>
+                </md>
+                This is equivalent to the affirmation that all existing things belong to some one or other of the following classes, viz.:
+            </p>
+            <p>
+                1st. Clean beasts both dividing the hoof and chewing the cud.
+            </p>
+            <!-- page 86 (PDF 102) -->
+            <p>
+                2nd. Unclean beasts dividing the hoof, but not chewing the cud.
+            </p>
+            <p>
+                3rd. Unclean beasts chewing the cud, but not dividing the hoof.
+            </p>
+            <p>
+                4th. Things which are neither clean beasts, nor chewers of the cud, nor dividers of the hoof.
+            </p>
+            <p>
+                This form of conclusion may be termed the form of <q>Single or Disjunctive Affirmation,</q><mdash/>single when but one constituent appears in the final equation; disjunctive when, as above, more constituents than one are there found.
+            </p>
+            <p>
+                Any equation, <m>V = 0</m>, wherein <m>V</m> satisfies the law of duality, may also be made to yield this form of interpretation by reducing it to the form <m>1 - V = 1</m>, and developing the first member. The case, however, is really included in the next general form. Both the previous forms are of slight importance compared with the following one.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: centred heading "FORM III." (small capitals), then article 8. -->
+    <section xml:id="ch6-art-8">
+        <title/>
+        <paragraphs xml:id="ch6-form-3">
+            <title>Form III</title>
+            <p>
+                In the two preceding cases the functions to be developed were equated to 0 and to 1 respectively. In the present case I shall suppose the corresponding function equated to any logical symbol <m>w</m>. We are then to endeavour to interpret the equation <m>V = w</m>, <m>V</m> being a function of the logical symbols <m>x</m>, <m>y</m>, <m>z</m>, &amp;c. In the first place, however, I deem it necessary to show how the equation <m>V = w</m>, or, as it will usually present itself, <m>w = V</m>, arises.
+            </p>
+            <p>
+                Let us resume the definition of <q>clean beasts,</q> employed in the previous examples, viz., <q>Clean beasts are those which both divide the hoof and chew the cud,</q> and suppose it required to determine the relation in which <q>beasts chewing the cud</q> stand to <q>clean beasts</q> and <q>beasts dividing the hoof.</q> The equation expressing the given proposition is
+                <md>
+                    <mrow>x = yz,</mrow>
+                </md>
+                and our object will be accomplished if we can determine <m>z</m> as an interpretable function of <m>x</m> and <m>y</m>.
+            </p>
+            <p>
+                Now treating <m>x</m>, <m>y</m>, <m>z</m> as symbols of quantity subject to a peculiar law, we may deduce from the above equation, by solution,
+                <md>
+                    <mrow>z = \frac{x}{y}.</mrow>
+                </md>
+                <!-- page 87 (PDF 103) -->
+                But this equation is not at present in an interpretable form. If we can reduce it to such a form it will furnish the relation required.
+            </p>
+            <p>
+                On developing the second member of the above equation, we have
+                <md>
+                    <mrow>z = xy + \frac{1}{0}x(1-y) + 0(1-x)y + \frac{0}{0}(1-x)(1-y),</mrow>
+                </md>
+                and it will be shown hereafter (<xref ref="ch6-prop-3" text="custom">Prop. 3</xref>) that this admits of the following interpretation:
+            </p>
+            <p>
+                <q>Beasts which chew the cud consist of all clean beasts (which also divide the hoof), together with an indefinite remainder (some, none, or all) of unclean beasts which do not divide the hoof.</q>
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: article 9. -->
+    <section xml:id="ch6-art-9">
+        <title/>
+        <p>
+            Now the above is a particular example of a problem of the utmost generality in Logic, and which may thus be stated:<mdash/><q>Given any logical equation connecting the symbols <m>x</m>, <m>y</m>, <m>z</m>, <m>w</m>, required an interpretable expression for the relation of the class<!-- A speck before "class" on the page (PDF 103); not transcribed. --> represented by <m>w</m> to the classes represented by the other symbols <m>x</m>, <m>y</m>, <m>z</m>, &amp;c.</q>
+        </p>
+        <p>
+            The solution of this problem consists in all cases in determining, from the equation <em>given</em>, the expression of the above symbol <m>w</m>, in terms of the other symbols, and rendering that expression interpretable by development. Now the equation given is always of the first degree with respect to each of the symbols involved. The required expression for <m>w</m> can therefore always be found. In fact, if we develop the given equation, whatever its form may be with respect to <m>w</m>, we obtain an equation of the form
+            <md>
+                <mrow xml:id="ch6-eq-9-1">Ew + E'(1-w) = 0, \tag{1}</mrow>
+            </md>
+            <m>E</m> and <m>E'</m> being functions of the remaining symbols. From the above we have
+            <md>
+                <mrow>E' = (E'-E)w.</mrow>
+            </md>
+            Therefore
+            <md>
+                <mrow xml:id="ch6-eq-9-2">w = \frac{E'}{E'-E} \tag{2}</mrow>
+            </md>
+            and expanding the second member by the rule of development, it will only remain to interpret the result in logic by the next proposition.
+        </p>
+        <!-- page 88 (PDF 104) -->
+        <p>
+            If the fraction <m>\dfrac{E'}{E'-E}</m> has common factors in its numerator and denominator, we are not permitted to reject them, unless they are mere numerical constants. For the symbols <m>x</m>, <m>y</m>, &amp;c., regarded as quantitative, may admit of such values 0 and 1 as to cause the common factors to become equal to 0, in which case the algebraic rule of reduction fails. This is the case contemplated in our remarks on the failure of the algebraic axiom of division (II. 14)<!-- XREF: ch2, article 14 -->. To <em>express</em> the solution in the form <xref ref="ch6-eq-9-2" text="custom">(2)</xref>, and without attempting to perform any unauthorized reductions, to interpret the result by the theorem of development, is a course strictly in accordance with the general principles of this treatise.
+        </p>
+        <p>
+            If the relation of the class expressed by <m>1-w</m> to the other classes, <m>x</m>, <m>y</m>, &amp;c. is required, we deduce from <xref ref="ch6-eq-9-1" text="custom">(1)</xref>, in like manner as above,
+            <md>
+                <mrow>1 - w = \frac{E}{E-E'},</mrow>
+            </md>
+            to the interpretation of which also the method of the following Proposition is applicable:
+        </p>
+    </section>
+
+    <!-- Original: article 10. -->
+    <section xml:id="ch6-art-10">
+        <title/>
+        <!-- Original: Proposition III. (centred heading in small capitals above the article number "10.", which opens the statement; the statement is in italics) -->
+        <proposition xml:id="ch6-prop-3">
+            <statement>
+                <p>
+                    To determine the interpretation of any logical equation of the form <m>w = V</m>, in which <m>w</m> is a class symbol, and <m>V</m> a function of other class symbols quite unlimited in its form.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            Let the second member of the above equation be fully expanded. Each coefficient of the result will belong to some one of the four classes, which, with their respective interpretations, we proceed to discuss.
+        </p>
+        <p>
+            1st. Let the coefficient be 1. As this is the symbol of the universe, and as the product of any two class symbols represents those individuals which are found in both classes, any constituent which has unity for its coefficient must be interpreted without limitation, i. e. the whole of the class which it represents is implied.
+        </p>
+        <p>
+            2nd. Let the coefficient be 0. As in Logic, equally with Arithmetic, this is the symbol of Nothing, no part of the class
+            <!-- page 89 (PDF 105) -->
+            represented by the constituent to which it is prefixed must be taken.
+        </p>
+        <p>
+            3rd. Let the coefficient be of the form <m>\frac{0}{0}</m>. Now, as in Arithmetic, the symbol <m>\frac{0}{0}</m> represents an <em>indefinite number</em>, except when otherwise determined by some special circumstance, analogy would suggest that in the system of this work the same symbol should represent an <em>indefinite class</em>. That this is its true meaning will be made clear from the following example:
+        </p>
+        <p>
+            Let us take the Proposition, <q>Men not mortal do not exist;</q> represent this Proposition by symbols; and seek, in obedience to the laws to which those symbols have been proved to be subject, a reverse definition of <q>mortal beings,</q> in terms of <q>men.</q>
+        </p>
+        <p>
+            Now if we represent <q>men</q> by <m>y</m>, and <q>mortal beings</q> by <m>x</m>, the Proposition, <q>Men who are not mortals do not exist,</q> will be expressed by the equation
+            <md>
+                <mrow>y(1-x) = 0,</mrow>
+            </md>
+            from which we are to seek the value of <m>x</m>. Now the above equation gives
+            <md>
+                <mrow>y - yx = 0, \quad \text{or} \quad yx = y.</mrow>
+            </md>
+            Were this an ordinary algebraic equation, we should, in the next place, divide both sides of it by <m>y</m>. But it has been remarked in Chap. ii.<!-- XREF: ch2, Chap. ii. --> that the operation of division cannot be <em>performed</em> with the symbols with which we are now engaged. Our resource, then, is to <em>express</em> the operation, and develop the result by the method of the preceding chapter. We have, then, first,
+            <md>
+                <mrow>x = \frac{y}{y},</mrow>
+            </md>
+            and, expanding the second member as directed,
+            <md>
+                <mrow>x = y + \frac{0}{0}(1-y).</mrow>
+            </md>
+            This implies that mortals (<m>x</m>) consist of all men (<m>y</m>), together with such a remainder of beings which are not men (<m>1-y</m>), as will be indicated by the coefficient <m>\frac{0}{0}</m>. Now let us inquire what
+            <!-- page 90 (PDF 106) -->
+            remainder of <q>not men</q> is implied by the premiss. It might happen that the remainder included all the beings who are not men, or it might include only some of them, and not others, or it might include none, and any one of these assumptions would be in perfect accordance with our premiss. In other words, whether those beings which are not men are <em>all</em>, or <em>some</em>, or <em>none</em>, of them <em>mortal</em>, the truth of the premiss which virtually asserts that all men are mortal, will be equally unaffected, and therefore the expression <m>\frac{0}{0}</m> here indicates that <em>all</em>, <em>some</em>, or <em>none</em> of the class to whose expression it is affixed must be taken.
+        </p>
+        <p>
+            Although the above determination of the significance of the symbol <m>\frac{0}{0}</m> is founded only upon the examination of a particular case, yet the principle involved in the demonstration is general, and there are no circumstances under which the symbol can present itself to which the same mode of analysis is inapplicable. We may properly term <m>\frac{0}{0}</m> an <em>indefinite class symbol</em>, and may, if convenience should require, replace it by an uncompounded symbol <m>v</m>, subject to the fundamental law, <m>v(1-v) = 0</m>.
+        </p>
+        <p>
+            4th. It may happen that the coefficient of a constituent in an expansion does not belong to any of the previous cases. To ascertain its true interpretation when this happens, it will be necessary to premise the following theorem:
+        </p>
+    </section>
+
+    <!-- Original: article 11. -->
+    <section xml:id="ch6-art-11">
+        <title/>
+        <!-- Original: run-in "Theorem.—" (small capitals), unnumbered; the statement is in italics. No "Proof" is printed, so the argument is plain paragraphs. -->
+        <theorem xml:id="ch6-thm-1">
+            <statement>
+                <p>
+                    If a function <m>V</m>, intended to represent any class or collection of objects, <m>w</m>, be expanded, and if the numerical coefficient, <m>a</m>, of any constituent in its development, do not satisfy the law.<!-- As printed: a full stop after "law" (PDF 106). -->
+                    <md>
+                        <mrow>a(1-a) = 0,</mrow>
+                    </md>
+                    then the constituent in question must be made equal to 0.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            To prove the theorem generally, let us represent the expansion given, under the form
+            <md>
+                <mrow xml:id="ch6-eq-11-1">w = a_1 t_1 + a_2 t_2 + a_3 t_3 + \text{\&amp;c.}, \tag{1}</mrow>
+            </md>
+            in which <m>t_1</m>, <m>t_2</m>, <m>t_3</m>, &amp;c. represent the constituents, and <m>a_1</m>, <m>a_2</m>, <m>a_3</m>, &amp;c. the coefficients; let us also suppose that <m>a_1</m> and <m>a_2</m> do not satisfy the law
+            <md>
+                <mrow>a_1(1-a_1) = 0, \quad a_2(1-a_2) = 0;</mrow>
+            </md>
+            <!-- page 91 (PDF 107) -->
+            but that the other coefficients are subject to the law in question, so that we have
+            <md>
+                <mrow>a_3^2 = a_3, \ \text{\&amp;c.}</mrow>
+            </md>
+        </p>
+        <p>
+            Now multiply each side of the equation <xref ref="ch6-eq-11-1" text="custom">(1)</xref> by itself. The result will be
+            <md>
+                <mrow xml:id="ch6-eq-11-2">w = a_1^2 t_1 + a_2^2 t_2 + \text{\&amp;c.} \tag{2}</mrow>
+            </md>
+            This is evident from the fact that it must represent the development of the equation
+            <md>
+                <mrow>w = V^2,</mrow>
+            </md>
+            but it may also be proved by actually squaring <xref ref="ch6-eq-11-1" text="custom">(1)</xref>, and observing that we have
+            <md>
+                <mrow>t_1^2 = t_1, \quad t_2^2 = t_2, \quad t_1 t_2 = 0, \ \text{\&amp;c.}</mrow>
+            </md>
+            by the properties of constituents. Now subtracting <xref ref="ch6-eq-11-2" text="custom">(2)</xref> from <xref ref="ch6-eq-11-1" text="custom">(1)</xref>, we have
+            <md>
+                <mrow>(a_1 - a_1^2)t_1 + (a_2 - a_2^2)t_2 = 0.</mrow>
+            </md>
+            Or,
+            <md>
+                <mrow>a_1(1-a_1)t_1 + a_2(1-a_2)t_2 = 0.</mrow>
+            </md>
+            Multiply the last equation by <m>t_1</m>; then since <m>t_1 t_2 = 0</m>, we have
+            <md>
+                <mrow>a_1(1-a_1)t_1 = 0, \quad \text{whence } t_1 = 0.</mrow>
+            </md>
+            In like manner multiplying the same equation by <m>t_2</m>, we have
+            <md>
+                <mrow>a_2(1-a_2)t_2 = 0, \quad \text{whence } t_2 = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            Thus it may be shown generally that any constituent whose coefficient is not subject to the same fundamental law as the symbols themselves must be separately equated to 0. The usual form under which such coefficients occur is <m>\frac{1}{0}</m>. This is the algebraic symbol of infinity. Now the nearer any number approaches to infinity (allowing such an expression), the more does it depart from the condition of satisfying the fundamental law above referred to.
+        </p>
+        <p>
+            The symbol <m>\frac{0}{0}</m>, whose interpretation was previously discussed, does not necessarily disobey the law we are here considering, for it admits of the numerical values 0 and 1 indifferently. Its actual interpretation, however, as an indefinite class symbol, cannot, I conceive, except upon the ground of analogy, be de<!-- page 92 (PDF 108) -->duced from its arithmetical properties, but must be established experimentally.
+        </p>
+    </section>
+
+    <!-- Original: article 12. -->
+    <section xml:id="ch6-art-12">
+        <title/>
+        <p>
+            We may now collect the results to which we have been led, into the following summary:
+        </p>
+        <p>
+            1st. The symbol 1, as the coefficient of a term in a development, indicates that the whole of the class which that constituent represents, is to be taken.
+        </p>
+        <p>
+            2nd. The coefficient 0 indicates that none of the class are to be taken.
+        </p>
+        <p>
+            3rd. The symbol <m>\frac{0}{0}</m> indicates that a perfectly <em>indefinite</em> portion of the class, i. e. <em>some</em>, <em>none</em>, or <em>all</em> of its members are to be taken.
+        </p>
+        <p>
+            4th. Any other symbol as a coefficient indicates that the constituent to which it is prefixed must be equated to 0.
+        </p>
+        <p>
+            It follows hence that if the solution of a problem, obtained by development, be of the form
+            <md>
+                <mrow>w = A + 0B + \frac{0}{0}C + \frac{1}{0}D,</mrow>
+            </md>
+            that solution may be resolved into the two following equations, viz.,
+            <md>
+                <mrow xml:id="ch6-eq-12-3">w \amp = A + vC, \tag{3}</mrow>
+                <mrow xml:id="ch6-eq-12-4">D \amp = 0, \tag{4}</mrow>
+            </md>
+            <m>v</m> being an indefinite class symbol. The interpretation of <xref ref="ch6-eq-12-3" text="custom">(3)</xref> shows what elements enter, or may enter, into the composition of <m>w</m>, the class of things whose definition is required; and the interpretation of <xref ref="ch6-eq-12-4" text="custom">(4)</xref> shows what relations exist among the elements of the original problem, in perfect independence of <m>w</m>.
+        </p>
+        <p>
+            Such are the canons of interpretation. It may be added, that they are universal in their application, and that their use is always unembarrassed by exception or failure.
+        </p>
+    </section>
+
+    <!-- Original: article 13. -->
+    <section xml:id="ch6-art-13">
+        <title/>
+        <!-- Original: run-in "Corollary.—" (italic), unnumbered; the statement is in roman. -->
+        <corollary xml:id="ch6-cor-1">
+            <statement>
+                <p>
+                    If <m>V</m> be an independently interpretable logical function, it will satisfy the symbolical law, <m>V(1-V) = 0</m>.
+                </p>
+            </statement>
+        </corollary>
+        <p>
+            By an independently interpretable logical function, I mean one which is interpretable, without presupposing any relation among the things represented by the symbols which it involves. Thus <m>x(1-y)</m> is independently interpretable, but <m>x-y</m> is not so.
+            <!-- page 93 (PDF 109) -->
+            The latter function presupposes, as a condition of its interpretation, that the class represented by <m>y</m> is wholly contained in the class represented by <m>x</m>; the former function does not imply any such requirement.
+        </p>
+        <p>
+            Now if <m>V</m> is independently interpretable, and if <m>w</m> represent the collection of individuals which it contains, the equation <m>w = V</m> will hold true without entailing as a consequence the vanishing of any of the constituents in the development of <m>V</m>; since such vanishing of constituents would imply relations among the classes of things denoted by the symbols in <m>V</m>. Hence the development of <m>V</m> will be of the form
+            <md>
+                <mrow>a_1 t_1 + a_2 t_2 + \text{\&amp;c.}</mrow>
+            </md>
+            the coefficients <m>a_1</m>, <m>a_2</m>, &amp;c. all satisfying the condition
+            <md>
+                <mrow>a_1(1-a_1) = 0, \quad a_2(1-a_2) = 0, \ \text{\&amp;c.}</mrow>
+            </md>
+            Hence by the reasoning of Prop. 4,<!-- XREF: ch5, Proposition IV --><!-- A speck after the comma (PDF 109); not transcribed. --> Chap. v. the function <m>V</m> will be subject to the law
+            <md>
+                <mrow>V(1-V) = 0.</mrow>
+            </md>
+            This result, though evident <em>à priori</em> from the fact that <m>V</m> is supposed to represent a class or collection of things, is thus seen to follow also from the properties of the constituents of which it is composed. The condition <m>V(1-V) = 0</m> may be termed <q>the condition of interpretability of logical functions.</q>
+        </p>
+    </section>
+
+    <!-- Original: article 14. -->
+    <section xml:id="ch6-art-14">
+        <title/>
+        <p>
+            The general form of solutions, or logical conclusions developed in the last Proposition, may be designated as a <q>Relation between terms.</q> I use, as before, the word <q>terms</q> to denote the parts of a proposition, whether simple or complex, which are connected by the copula <q>is</q> or <q>are.</q> The classes of things represented by the individual symbols may be called the elements of the proposition.
+        </p>
+    </section>
+
+    <!-- Original: article 15. -->
+    <section xml:id="ch6-art-15">
+        <title/>
+        <!-- Original: Ex. 1. (run-in "Ex. 1.—") -->
+        <example xml:id="ch6-ex-1">
+            <p>
+                Resuming the definition of <q>clean beasts,</q> (<xref ref="ch6-art-6" text="custom">VI. 6</xref>), required a description of <q>unclean beasts.</q>
+            </p>
+            <p>
+                Here, as before, <m>x</m> standing for <q>clean beasts,</q> <m>y</m> for <q>beasts dividing the hoof,</q> <m>z</m> for <q>beasts chewing the cud,</q> we have
+                <md>
+                    <mrow xml:id="ch6-eq-15-5">x = yz; \tag{5}</mrow>
+                </md>
+                whence
+                <md>
+                    <mrow>1 - x = 1 - yz;</mrow>
+                </md>
+                and developing the second member,
+                <!-- page 94 (PDF 110) -->
+                <md>
+                    <mrow>1 - x = y(1-z) + z(1-y) + (1-y)(1-z);</mrow>
+                </md>
+                which is interpretable into the following Proposition: <em>Unclean beasts are all which divide the hoof without chewing the cud, all which chew the cud without dividing the hoof, and all which neither divide the hoof nor chew the cud.</em>
+            </p>
+        </example>
+        <!-- Original: Ex. 2. (run-in "Ex. 2.—") -->
+        <example xml:id="ch6-ex-2">
+            <p>
+                The same definition being given, required a description of beasts which do not divide the hoof.
+            </p>
+            <p>
+                From the equation <m>x = yz</m> we have
+                <md>
+                    <mrow>y = \frac{x}{z};</mrow>
+                </md>
+                therefore,
+                <md>
+                    <mrow>1 - y = \frac{z-x}{z};</mrow>
+                </md>
+                and developing the second member,
+                <md>
+                    <mrow>1 - y = 0xz + \frac{-1}{0}x(1-z) + (1-x)z + \frac{0}{0}(1-x)(1-z).</mrow>
+                </md>
+                Here, according to the Rule, the term whose coefficients<!-- As printed: "coefficients" (PDF 110). --> is <m>\frac{-1}{0}</m>, must be separately equated to 0, whence we have
+                <md>
+                    <mrow>1 - y = (1-x)z + v(1-x)(1-z),</mrow>
+                    <mrow>x(1-z) = 0;</mrow>
+                </md>
+                whereof the first equation gives by interpretation the Proposition: <em>Beasts which do not divide the hoof consist of all unclean beasts which chew the cud, and an indefinite remainder (some, none, or all) of unclean beasts which do not chew the cud.</em>
+            </p>
+            <p>
+                The second equation gives the Proposition: <em>There are no clean beasts which do not chew the cud.</em> This is one of the independent relations above referred to. We sought the direct relation of <q>Beasts not dividing the hoof,</q> to <q>Clean beasts and beasts which chew the cud.</q> It happens, however, that independently of any relation to beasts not dividing the hoof, there exists, in virtue of the premiss, a separate relation between clean beasts and beasts which chew the cud. This relation is also necessarily given by the process.
+            </p>
+        </example>
+        <!-- Original: Ex. 3. (run-in "Ex. 3.—") -->
+        <example xml:id="ch6-ex-3">
+            <p>
+                Let us take the following definition, viz.: <q>Responsible beings are all rational beings who are either free to act, or
+                <!-- page 95 (PDF 111) -->
+                have voluntarily sacrificed their freedom,</q> and apply to it the preceding analysis.
+            </p>
+            <!-- The page sets this as a table: "Let x stand for" once, then ditto marks ",," under "stand for"; the last entry runs onto a second line. -->
+            <p>
+                <md>
+                    <mrow>\text{Let } x \amp \text{ stand for responsible beings.}</mrow>
+                    <mrow>y \amp \quad\text{,,}\quad\ \text{rational beings.}</mrow>
+                    <mrow>z \amp \quad\text{,,}\quad\ \text{those who are free to act,}</mrow>
+                    <mrow>w \amp \quad\text{,,}\quad\ \text{those who have voluntarily sacrificed their}</mrow>
+                    <mrow>\amp \qquad\qquad\ \text{freedom of action.}</mrow>
+                </md>
+            </p>
+            <p>
+                In the expression of this definition I shall assume, that the two alternatives which it presents, viz.: <q>Rational beings free to act,</q> and <q>Rational beings whose freedom of action has been voluntarily sacrificed,</q> are mutually exclusive, so that no individuals are found at once in both these divisions. This will permit us to interpret the proposition literally into the language of symbols, as follows:
+                <md>
+                    <mrow xml:id="ch6-eq-15-6">x = yz + yw. \tag{6}</mrow>
+                </md>
+            </p>
+            <p>
+                Let us first determine hence the relation of <q>rational beings</q> to responsible beings, beings free to act, and beings whose freedom of action has been voluntarily abjured. Perhaps this object will be better stated by saying, that we desire to express the relation among the elements of the premiss in such a form as will enable us to determine how far rationality may be inferred from responsibility, freedom of action, a voluntary sacrifice of freedom, and their contraries.
+            </p>
+            <p>
+                From <xref ref="ch6-eq-15-6" text="custom">(6)</xref> we have
+                <md>
+                    <mrow>y = \frac{x}{z+w},</mrow>
+                </md>
+                and developing the second member, but rejecting terms whose coefficients are 0,
+                <md>
+                    <mrow>y = \frac{1}{2}xzw + xz(1-w) + x(1-z)w + \frac{1}{0}x(1-z)(1-w)</mrow>
+                    <mrow>\qquad + \frac{0}{0}(1-x)(1-z)(1-w),</mrow>
+                </md>
+                <!-- A stray mark over the w of "(1 - w)" in the second term (PDF 111); not transcribed. -->
+                whence, equating to 0 the terms whose coefficients are <m>\frac{1}{2}</m> and <m>\frac{1}{0}</m>, we have
+                <md>
+                    <mrow xml:id="ch6-eq-15-7">y = xz(1-w) + xw(1-z) + v(1-x)(1-z)(1-w); \tag{7}</mrow>
+                    <mrow xml:id="ch6-eq-15-8">xzw = 0; \tag{8}</mrow>
+                </md>
+                <!-- page 96 (PDF 112) -->
+                <md>
+                    <mrow xml:id="ch6-eq-15-9">x(1-z)(1-w) = 0; \tag{9}</mrow>
+                </md>
+                whence by interpretation<mdash/>
+            </p>
+            <!-- The three run-in heads below are in small capitals; the statements after them are in italics. -->
+            <p>
+                Direct Conclusion.<mdash/><em>Rational beings are all responsible beings who are either free to act, not having voluntarily sacrificed their freedom, or not free to act, having voluntarily sacrificed their freedom, together with an indefinite remainder (some, none, or all) of beings not responsible, not free, and not having voluntarily sacrificed their freedom.</em><!-- A speck after the second "voluntarily" (PDF 112); not a comma, not transcribed. -->
+            </p>
+            <p>
+                First Independent Relation.<mdash/><em>No responsible beings are at the same time free to act, and in the condition of having voluntarily sacrificed their freedom.</em>
+            </p>
+            <p>
+                Second.<mdash/><em>No responsible beings are not free to act, and at the same time in the condition of not having sacrificed their freedom.</em>
+            </p>
+            <p>
+                The independent relations above determined may, however, be put in another and more convenient form. Thus <xref ref="ch6-eq-15-8" text="custom">(8)</xref> gives
+                <md>
+                    <mrow>xw = \frac{0}{z} = 0z + \frac{0}{0}(1-z), \ \text{on development;}</mrow>
+                </md>
+                or,
+                <md>
+                    <mrow xml:id="ch6-eq-15-10">xw = v(1-z); \tag{10}</mrow>
+                </md>
+                and in like manner <xref ref="ch6-eq-15-9" text="custom">(9)</xref> gives
+                <md>
+                    <mrow>x(1-w) = \frac{0}{1-z} = \frac{0}{0}z + 0(1-z);</mrow>
+                </md>
+                or,
+                <md>
+                    <mrow xml:id="ch6-eq-15-11">x(1-w) = vz; \tag{11}</mrow>
+                </md>
+                and <xref ref="ch6-eq-15-10" text="custom">(10)</xref> and <xref ref="ch6-eq-15-11" text="custom">(11)</xref> interpreted give the following Propositions:
+            </p>
+            <p>
+                1st. <em>Responsible beings who have voluntarily sacrificed their freedom are not free.</em>
+            </p>
+            <p>
+                2nd. <em>Responsible beings who have not voluntarily sacrificed their freedom are free.</em>
+            </p>
+            <p>
+                These, however, are merely different forms of the relations before determined.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: article 16. -->
+    <section xml:id="ch6-art-16">
+        <title/>
+        <p>
+            In examining these results, the reader must bear in mind, that the sole province of a method of inference or analysis, is to determine those relations which are necessitated by the <em>connexion</em> of the terms in the original proposition. Accordingly, in estimating the completeness with which this object is effected, we have nothing whatever to do with those other relations which
+            <!-- page 97 (PDF 113) -->
+            may be suggested to our minds by the <em>meaning</em> of the terms employed, as distinct from their expressed connexion. Thus it seems obvious to remark, that <q>They who have voluntarily sacrificed their freedom are not free,</q> this being a relation implied in the very meaning of the terms. And hence it might appear, that the first of the two independent relations assigned by the method is on the one hand needlessly limited, and on the other hand superfluous. However, if regard be had merely to the connexion of the terms in the original premiss, it will be seen that the relation in question is not liable to either of these charges. The solution, as expressed in the direct conclusion and the independent relations, conjointly, is perfectly complete, without being in any way superfluous.
+        </p>
+        <p>
+            If we wish to take into account the implicit relation above referred to, viz., <q>They who have voluntarily sacrificed their freedom are not free,</q> we can do so by making this a distinct proposition, the proper expression of which would be
+            <md>
+                <mrow>w = v(1-z).</mrow>
+            </md>
+        </p>
+        <p>
+            This equation we should have to employ together with that expressive of the original premiss. The mode in which such an examination must be conducted will appear when we enter upon the theory of systems of propositions in a future chapter. The sole difference of result to which the analysis leads is, that the first of the independent relations deduced above is superseded.
+        </p>
+    </section>
+
+    <!-- Original: article 17. -->
+    <section xml:id="ch6-art-17">
+        <title/>
+        <!-- Original: Ex. 4. (run-in "Ex. 4.—") -->
+        <example xml:id="ch6-ex-4">
+            <p>
+                Assuming the same definition as in <xref ref="ch6-ex-2" text="custom">Example 2</xref>,<!-- As printed: "Example 2" (PDF 113); the definition of responsible beings is that of Ex. 3. The link follows the printed number. --> let it be required to obtain a description of irrational persons.
+            </p>
+            <p>
+                We have
+                <md>
+                    <mrow>1 - y \amp = 1 - \frac{x}{z+w}</mrow>
+                    <mrow>\amp = \frac{z+w-x}{z+w}</mrow>
+                    <mrow>\amp = \frac{1}{2}xzw + 0xz(1-w) + 0x(1-z)w - \frac{1}{0}x(1-z)(1-w)</mrow>
+                    <mrow>\amp \quad + (1-x)zw + (1-x)z(1-w) + (1-x)(1-z)w + \frac{0}{0}(1-x)(1-z)(1-w)</mrow>
+                    <mrow>\amp = (1-x)zw + (1-x)z(1-w) + (1-x)(1-z)w + v(1-x)(1-z)(1-w)</mrow>
+                    <mrow>\amp = (1-x)z + (1-x)(1-z)w + v(1-x)(1-z)(1-w),</mrow>
+                    <mrow>\text{with} \amp \qquad xzw = 0, \qquad x(1-z)(1-w) = 0.</mrow>
+                </md>
+            </p>
+            <!-- page 98 (PDF 114) -->
+            <p>
+                The independent relations here given are the same as we before arrived at, as they evidently ought to be, since whatever<!-- A speck over the second "e" of "whatever" (PDF 114); not an accent. --> relations prevail independently of the existence of a given class of objects <m>y</m>, prevail independently also of the existence of the contrary class <m>1-y</m>.
+            </p>
+            <p>
+                The direct solution afforded by the first equation is:<mdash/><em>Irrational persons consist of all irresponsible beings who are either free to act, or have voluntarily sacrificed their liberty, and are not free to act; together with an indefinite remainder of irresponsible beings who have not sacrificed their liberty, and are not free to act.</em>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: article 18. -->
+    <section xml:id="ch6-art-18">
+        <title/>
+        <p>
+            The propositions analyzed in this chapter have been of that species called definitions. I have discussed none of which the second or predicate term is particular, and of which the general type is <m>Y = vX</m>, <m>Y</m> and <m>X</m> being functions of the logical symbols <m>x</m>, <m>y</m>, <m>z</m>, &amp;c., and <m>v</m> an indefinite class symbol. The analysis of such propositions is greatly facilitated (though the step is not an essential one) by the elimination of the symbol <m>v</m>, and this process depends upon the method of the next chapter. I postpone also the consideration of another important problem necessary to complete the theory of single propositions, but of which the analysis really depends upon the method of the reduction of systems of propositions to be developed in a future page of this work.
+        </p>
+    </section>
 </chapter>
