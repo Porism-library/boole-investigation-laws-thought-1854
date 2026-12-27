@@ -2,7 +2,660 @@
 <!-- Original: XXI. Particular application of the previous general method to the question of the probability of judgments -->
 <chapter xml:id="ch21" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Particular application of the previous general method to the question of the probability of judgments</title>
-    <p>
-        Not yet transcribed (printed pages 376-398).
-    </p>
+    <!-- page 376 (PDF 392) -->
+
+    <!-- Original: article 1. -->
+    <section xml:id="ch21-art-1">
+        <title/>
+        <p>
+            On the presumption that the general method of this treatise for the solution of questions in the theory of probabilities, has been sufficiently elucidated in the previous chapters, it is proposed here to enter upon one of its practical applications selected out of the wide field of social statistics, viz., the estimation of the probability of judgments. Perhaps this application, if weighed by its immediate results, is not the best that could have been chosen. One of the first conclusions to which it leads is that of the <em>necessary</em> insufficiency of any data that experience alone can furnish, for the accomplishment of the most important object of the inquiry. But in setting clearly before us the <em>necessity</em> of hypotheses as supplementary to the data of experience, and in enabling us to deduce with rigour the consequences of <em>any</em> hypothesis which may be assumed, the method accomplishes all that properly lies within its scope. And it may be remarked, that in questions which relate to the conduct of our own species, hypotheses are more justifiable than in questions such as those referred to in the concluding sections of the previous chapter. Our general experience of human nature comes in aid of the scantiness and imperfection of statistical records.
+        </p>
+    </section>
+
+    <!-- Original: article 2. -->
+    <section xml:id="ch21-art-2">
+        <title/>
+        <p>
+            The elements involved in problems relating to criminal assize are the following:<mdash/>
+        </p>
+        <p>
+            1st. The probability that a particular member of the jury will form a correct opinion upon the case.
+        </p>
+        <p>
+            2nd. The probability that the accused party is guilty.
+        </p>
+        <p>
+            3rd. The probability that he will be condemned, or that he will be acquitted.
+        </p>
+        <p>
+            4th. The probability that his condemnation or acquittal will be just.
+        </p>
+        <p>
+            5th. The constitution of the jury.
+        </p>
+        <!-- page 377 (PDF 393) -->
+        <p>
+            6th. The data furnished by experience, such as the relative numbers of cases in which unanimous decisions have been arrived at, or particular majorities obtained; the number of cases in which decisions have been reversed by superior courts, &amp;c.
+        </p>
+        <p>
+            Again, the class of questions under consideration may be regarded as either direct or inverse. The direct questions of probability are those in which the probability of correct decision for each member of the tribunal, or of guilt for the accused party, are supposed to be known <em>à priori</em>, and in which the probability of a decision of a particular kind, or with a definite majority, is sought. Inverse problems are those in which, from the data furnished by experience, it is required to determine some element which, though it stand to those data in the relation of cause to effect, cannot directly be made the subject of observation; as when from the records of the decisions of courts it is required to determine the probability that a member of a court will judge correctly. To this species of problems, the most difficult and the most important of the whole series, attention will chiefly be directed here.
+        </p>
+    </section>
+
+    <!-- Original: article 3. -->
+    <section xml:id="ch21-art-3">
+        <title/>
+        <p>
+            There is no difficulty in solving the direct problems referred to in the above enumeration. Suppose there is but one juryman. Let <m>k</m> be the probability that the accused person is guilty; <m>x</m> the probability that the juryman will form a correct opinion; <m>X</m> the probability that the accused person will be condemned: then<mdash/>
+            <!-- Original: two hanging-indented lines, each an expression followed by "= probability that ..."; broken where the page breaks them -->
+            <md>
+                <mrow>kx \amp= \text{probability that the accused party is guilty, and that the}</mrow>
+                <mrow>\amp\phantom{=}\ \text{juryman judges him to be guilty.}</mrow>
+                <mrow>(1 - k)(1 - x) \amp= \text{probability that the accused person is innocent,}</mrow>
+                <mrow>\amp\phantom{=}\ \text{and that the juryman pronounces him guilty.}</mrow>
+            </md>
+        </p>
+        <p>
+            Now these being the only cases in which a verdict of condemnation can be given, and being moreover mutually exclusive, we have
+            <md>
+                <mrow xml:id="ch21-eq-3-1">X = kx + (1 - k)(1 - x). \tag{1}</mrow>
+            </md>
+        </p>
+        <p>
+            In like manner, if there be <m>n</m> jurymen whose separate probabilities of correct judgment are <m>x_1</m>, <m>x_2 \ldotp\ldotp x_n</m>, the probability of an unanimous verdict of condemnation will be
+            <md>
+                <mrow>X = kx_1 x_2 \ldotp\ldotp x_n + (1 - k)(1 - x_1)(1 - x_2) \ldotp\ldotp (1 - x_n).</mrow>
+            </md>
+            <!-- page 378 (PDF 394) -->
+            Whence, if the several probabilities <m>x_1</m>, <m>x_2 \ldotp\ldotp x_n</m> are equal, and are each represented by <m>x</m>, we have
+            <md>
+                <mrow xml:id="ch21-eq-3-2">X = kx^n + (1 - k)(1 - x)^n. \tag{2}</mrow>
+            </md>
+            The probability in the latter case, that the accused person is guilty, will be
+            <md>
+                <mrow>\frac{kx^n}{kx^n + (1 - k)(1 - x)^n}.</mrow>
+            </md>
+        </p>
+        <p>
+            All these results assume, that the events whose probabilities are denoted by <m>k</m>, <m>x_1</m>, <m>x_2</m>, &amp;c., are independent, an assumption which, however, so far as we are concerned, is involved in the fact that those events are the only ones of which the probabilities are given.
+        </p>
+        <p>
+            The probability of condemnation by a given number of voices may be found on the same principles. If a jury is composed of three persons, whose several probabilities of correct decision are <m>x</m>, <m>x'</m>, <m>x''</m>, the probability <m>X_2</m> that the accused person will be declared guilty by two of them will be
+            <md>
+                <mrow>X_2 = k\,\{xx'(1 - x'') + xx''(1 - x') + x'x''(1 - x)\}</mrow>
+                <mrow>{} + (1 - k)\,\{(1 - x)(1 - x')x'' + (1 - x)(1 - x'')x' + (1 - x')(1 - x'')x\},</mrow>
+            </md>
+            which if <m>x = x' = x''</m> reduces to
+            <md>
+                <mrow>3kx^2(1 - x) + 3(1 - k)x(1 - x)^2.</mrow>
+            </md>
+        </p>
+        <p>
+            And by the same mode of reasoning, it will appear that if <m>X_i</m> represent the probability that the accused person will be declared guilty by <m>i</m> voices out of a jury consisting of <m>n</m> persons, whose separate probabilities of correct judgment are equal, and represented by <m>x</m>, then
+            <md>
+                <mrow xml:id="ch21-eq-3-3">X_i = \frac{n(n-1) \ldotp\ldotp (n-i+1)}{1 \,.\, 2 \ldotp\ldotp i}\,\{kx^i(1-x)^{n-i} + (1-k)x^{n-i}(1-x)^i\}. \tag{3}</mrow>
+            </md>
+        </p>
+        <p>
+            If the probability of condemnation by a determinate majority <m>a</m> is required, we have simply
+            <md>
+                <mrow>i - a = n - i,</mrow>
+            </md>
+            whence
+            <md>
+                <mrow>i = \frac{n + a}{2},</mrow>
+            </md>
+            <!-- page 379 (PDF 395) -->
+            which must be substituted in the above formula. Of course <m>a</m> admits only of such values as make <m>i</m> an integer. If <m>n</m> is even, those values are 0, 2, 4, &amp;c.; if odd, 1, 3, 5, &amp;c., as is otherwise obvious.
+        </p>
+        <p>
+            The probability of a condemnation by a majority of at least a given number of voices <m>m</m>, will be found by adding together the following several probabilities determined as above, viz.:
+            <ul marker="">
+                <li>1st. The probability of a condemnation by an exact majority <m>m</m>;</li>
+                <li>2nd. The probability of condemnation by the next greater majority <m>m + 2</m>;</li>
+            </ul>
+            and so on; the last element of the series being the probability of unanimous condemnation. Thus the probability of condemnation by a majority of 4 at least out of 12 jurors, would be
+            <md>
+                <mrow>X_8 + X_9 \ldotp\ldotp + X_{12},</mrow>
+            </md>
+            the values of the above terms being given by <xref ref="ch21-eq-3-3" text="custom">(3)</xref> after making therein <m>n = 12</m>.
+        </p>
+    </section>
+
+    <!-- Original: article 4. -->
+    <section xml:id="ch21-art-4">
+        <title/>
+        <p>
+            When, instead of a jury, we are considering the case of a simple deliberative assembly consisting of <m>n</m> persons, whose separate probabilities of correct judgment are denoted by <m>x</m>, the above formulæ are replaced by others, made somewhat more simple by the omission of the quantity <m>k</m>.
+        </p>
+        <p>
+            The probability of unanimous decision is
+            <md>
+                <mrow>X = x^n + (1 - x)^n.</mrow>
+            </md>
+        </p>
+        <p>
+            The probability of an agreement of <m>i</m> voices out of the whole number is
+            <md>
+                <mrow xml:id="ch21-eq-3-4">X_i = \frac{n(n - 1) \ldotp\ldotp (n - i + 1)}{1 \,.\, 2 \ldotp\ldotp i}\,\{x^i(1 - x)^{n-i} + x^{n-i}(1 - x)^i\}. \tag{4}</mrow>
+            </md>
+        </p>
+        <p>
+            Of this class of investigations it is unnecessary to give any further account. They have been pursued to a considerable extent by Condorcet, Laplace, Poisson, and other writers, who have investigated in particular the modes of calculation and reduction which are necessary to be employed when <m>n</m> and <m>i</m> are large numbers. It is apparent that the whole inquiry is of a very speculative character. The values of <m>x</m> and <m>k</m> cannot be deter<!-- page 380 (PDF 396) -->mined by direct observation. We can only presume that they must both in general exceed the value <m>\frac{1}{2}</m>; that the former, <m>x</m>, must increase with the progress of public intelligence; while the latter, <m>k</m>, must depend much upon those preliminary steps in the administration of the law by which persons suspected of crime are brought before the tribunal of their country. It has been remarked by Poisson, that in periods of revolution, as during the Reign of Terror in France, the value of <m>k</m> may fall, if account be taken of political offences, far below the limit <m>\frac{1}{2}</m>. The history of Europe in days nearer to our own would probably confirm this observation, and would show that it is not from the wild license of democracy alone, that the accusation of innocence is to be apprehended.
+        </p>
+        <p>
+            Laplace makes the assumption, that all values of <m>x</m> from
+            <md>
+                <mrow>x = \frac{1}{2}, \text{ to } x = 1,</mrow>
+            </md>
+            are equally probable. He thus excludes the supposition that a juryman is more likely to be deceived than not, but assumes that within the limits to which the probabilities of individual correctness of judgment are confined, we have no reason to give preference to one value of <m>x</m> over another. This hypothesis is entirely arbitrary, and it would be unavailing here to examine into its consequences.
+        </p>
+        <p>
+            Poisson seems first to have endeavoured to deduce the values of <m>x</m> and <m>k</m>, inferentially, from experience. In the six years from 1825 to 1830 inclusively, the number of individuals accused of crimes against the person before the tribunals of France was 11016, and the number of persons condemned was 5286. The juries consisted each of 12 persons, and the decision was pronounced by a simple majority. Assuming the above numbers to be sufficiently large for the estimation of probabilities, there would therefore be a probability measured by the fraction <m>\frac{5286}{11016}</m>, or .4782 that an accused person would be condemned by a simple majority. We should have the equation
+            <md>
+                <mrow xml:id="ch21-eq-3-5">X_7 + X_8 \ldotp\ldotp + X_{12} = .4782, \tag{5}</mrow>
+            </md>
+            <!-- page 381 (PDF 397) -->
+            the general expression for <m>X_i</m> being given by <xref ref="ch21-eq-3-3" text="custom">(3)</xref> after making therein <m>n = 12</m>. In the year 1831 the law, having received alteration, required a majority of at least four persons for condemnation, and the number of persons tried for crimes against the person during that year being 2046, and the number condemned 743, the probability of the condemnation of an individual by the above majority was <m>\frac{743}{2046}</m>, or .3631. Hence we should have
+            <md>
+                <mrow xml:id="ch21-eq-3-6">X_8 + X_9 \ldots + X_{12} = .3631. \tag{6}</mrow>
+            </md>
+        </p>
+        <p>
+            Assuming that the values of <m>k</m> and <m>x</m> were the same for the year 1831 as for the previous six years, the two equations <xref ref="ch21-eq-3-5" text="custom">(5)</xref> and <xref ref="ch21-eq-3-6" text="custom">(6)</xref> enable us to determine approximately their values. Poisson thus found,
+            <md>
+                <mrow>k = .5354, \quad x = .6786.</mrow>
+            </md>
+        </p>
+        <p>
+            For crimes against property during the same periods, he found by a similar analysis,
+            <md>
+                <mrow>k = .6744, \quad x = .7771.</mrow>
+            </md>
+        </p>
+        <p>
+            The solution of the system <xref ref="ch21-eq-3-5" text="custom">(5)</xref> <xref ref="ch21-eq-3-6" text="custom">(6)</xref> conducts in each case to two values of <m>k</m>, and to two values of <m>x</m>, the one value in each pair being greater, and the other less, than <m>\frac{1}{2}</m>. It was assumed, that in each case the larger value should be preferred, it being conceived more probable that a party accused should be guilty than innocent, and more probable that a juryman should form a correct than an erroneous opinion upon the evidence.
+        </p>
+    </section>
+
+    <!-- Original: article 5. -->
+    <section xml:id="ch21-art-5">
+        <title/>
+        <p>
+            The data employed by Poisson, especially those which were furnished by the year 1831, are evidently too imperfect to permit us to attach much confidence to the above determinations of <m>x</m> and <m>k</m>; and it is chiefly for the sake of the method that they are here introduced. It would have been possible to record during the six years, 1825<ndash/>30, or during any similar period, the number of condemnations pronounced with each possible majority of voices. The values of the several elements <m>X_8</m>, <m>X_9</m>, <m>\ldotp\ldotp X_{12}</m>, were there no reasons of policy to forbid, might have been accurately ascertained. Here then the conception of the general problem, of which Poisson's is a particular case, arises. How shall we, from <!-- page 382 (PDF 398) -->this apparently supernumerary system of data, determine the values of <m>x</m> and <m>k</m>? If the hypothesis, adopted by Poisson and all other writers on the subject, of the absolute independence of the events whose probabilities are denoted by <m>x</m> and <m>k</m> be retained, we should be led to form a system of five equations of the type <xref ref="ch21-eq-3-3" text="custom">(3)</xref>, and either select from these that particular pair of equations which might appear to be most advantageous, or combine together the equations of the system by the method of least squares. There might exist a doubt as to whether the latter method would be strictly applicable in such cases, especially if the values of <m>x</m> and <m>k</m> afforded by different selected pairs of the given equations were very different from each other. M. Cournot has considered a somewhat similar problem, in which, from the records of individual votes in a court consisting of four judges, it is proposed to investigate the separate probabilities of a correct verdict from each judge. For the determination of the elements <m>x</m>, <m>x'</m>, <m>x''</m>, <m>x'''</m>, he obtains eight equations, which he divides into two sets of four equations, and he remarks, that should any considerable discrepancy exist between the values of <m>x</m>, <m>x'</m>, <m>x''</m>, <m>x'''</m>, determined from those sets, it might be regarded as an indication that the hypothesis of the independence of the opinions of the judges was, in the particular case, untenable. The principle of this mode of investigation has been adverted to in (XVIII. 4<!-- XREF: ch18, article 4 -->).
+        </p>
+    </section>
+
+    <!-- Original: article 6. -->
+    <section xml:id="ch21-art-6">
+        <title/>
+        <p>
+            I proceed to apply to the class of problems above indicated, the method of this treatise, and shall inquire, first, whether the records of courts and deliberative assemblies, <em>alone</em>, can furnish any information respecting the probabilities of correct judgment for their individual members, and, it appearing that they cannot, secondly, what kind and amount of necessary hypothesis will best comport with the actual data.
+        </p>
+        <!-- Original: Proposition I. (centred heading, small capitals; italic statement) -->
+        <proposition xml:id="ch21-prop-1">
+            <statement>
+                <p>
+                    From the mere records of the decisions of a court or deliberative assembly, it is not possible to deduce any definite conclusion respecting the correctness of the individual judgments of its members.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            Though this Proposition may appear to express but the conviction of unassisted good sense, it will not be without interest to show that it admits of rigorous demonstration.
+        </p>
+        <!-- page 383 (PDF 399) -->
+        <p>
+            Let us suppose the case of a deliberative assembly consisting of <m>n</m> members, no hypothesis whatever being made respecting the dependence or independence of their judgments. Let the logical symbols <m>x_1</m>, <m>x_2</m>, <m>\ldotp\ldotp x_n</m> be employed according to the following definition, viz.: Let the generic symbol <m>x_i</m> denote that event which consists in the uttering of a correct opinion by the <m>i^{th}</m> member, <m>A_i</m> of the court. We shall consider the values of Prob. <m>x_1</m>, Prob. <m>x_2</m>, <m>\ldotp\ldotp</m> Prob. <m>x_n</m>, as the <em>quæsita</em> of a problem, the expression of whose possible data we must in the next place investigate.
+        </p>
+        <p>
+            Now those data are the probabilities of events capable of being expressed by definite logical functions of the symbols <m>x_1</m>, <m>x_2</m>, <m>\ldotp\ldotp x_n</m>. Let <m>X_1</m>, <m>X_2</m>, <m>\ldotp\ldotp X_m</m> represent the functions in question, and let the actual system of data be
+            <md>
+                <mrow>\text{Prob. } X_1 = a_1, \qquad \text{Prob. } X_2 = a_2 \qquad \text{Prob. } X_m = a_m.</mrow>
+            </md>
+            Then from the very nature of the case it may be shown that <m>X_1</m>, <m>X_2</m>, <m>\ldotp\ldotp X_m</m>, are functions which remain unchanged if <m>x_1</m>, <m>x_2</m>, <m>\ldotp\ldotp x_n</m> are therein changed into <m>1 - x_1</m>, <m>1 - x_2</m>, <m>\ldotp\ldotp 1 - x_n</m> respectively. Thus, if it were recorded that in a certain proportion of instances the votes given were unanimous, the event whose probability, supposing the instances sufficiently numerous, is thence determined, is expressed by the logical function
+            <md>
+                <mrow>x_1 x_2 \ldotp\ldotp x_n + (1 - x_1)(1 - x_2) \ldotp\ldotp (1 - x_n),</mrow>
+            </md>
+            a function which satisfies the above condition. Again, let it be recorded, that in a certain proportion of instances, the vote of an individual, suppose <m>A_1</m>, differs from that of all the other members of the court. The event, whose probability is thus given, will be expressed by the function
+            <md>
+                <mrow>x_1(1 - x_2) \ldotp\ldotp (1 - x_n) + (1 - x_1)x_2 \ldotp\ldotp x_n;</mrow>
+            </md>
+            also satisfying the above conditions. Thus, as agreement in opinion may be an agreement in either truth or error; and as, when opinions are divided, either party may be right or wrong; it is manifest that the expression of any particular state, whether of agreement or difference of sentiment in the assembly, will depend upon a logical function of the symbols <m>x_1</m>, <m>x_2</m>, <m>\ldotp\ldotp x_n</m>, <!-- page 384 (PDF 400) -->which similarly involves the privative symbols <m>1 - x_1</m>, <m>1 - x_2</m>, <m>\ldotp\ldotp 1 - x_n</m>. But in the records of assemblies, it is not presumed to declare which set of opinions is right or wrong. Hence the functions <m>X_1</m>, <m>X_2</m>, <m>\ldotp\ldotp X_m</m> must be solely of the kind above described.
+        </p>
+    </section>
+
+    <!-- Original: article 7. -->
+    <section xml:id="ch21-art-7">
+        <title/>
+        <p>
+            Now in proceeding, according to the general method, to determine the value of Prob. <m>x_1</m>, we should first equate the functions <m>X_1</m>, <m>\ldotp\ldotp X_m</m> to a new set of symbols <m>t_1</m>, <m>\ldotp\ldotp t_m</m>. From the equations
+            <md>
+                <mrow>X_1 = t_1, \ X_2 = t_2, \ \ldotp\ldotp X_m = t_m,</mrow>
+            </md>
+            thus formed, we should eliminate the symbols <m>x_2</m>, <m>x_3</m>, <m>\ldotp\ldotp x_n</m>, and then determine <m>x_1</m> as a developed logical function of the symbols <m>t_1</m>, <m>t_2</m>, <m>\ldotp\ldotp t_m</m>, expressive of events whose probabilities are given. Let the result of the above elimination be
+            <md>
+                <mrow xml:id="ch21-eq-7-1">Ex_1 + E'(1 - x_1) = 0; \tag{1}</mrow>
+            </md>
+            <m>E</m> and <m>E'</m> being function of <m>t_1</m>, <m>t_2</m>, <m>\ldotp\ldotp t_m</m>. Then
+            <md>
+                <mrow xml:id="ch21-eq-7-2">x_1 = \frac{E'}{E' - E}. \tag{2}</mrow>
+            </md>
+        </p>
+        <p>
+            Now the functions <m>X_1</m>, <m>X_2</m>, <m>\ldotp\ldotp X_m</m> are symmetrical with reference to the symbols <m>x_1</m>, <m>\ldotp\ldotp x_n</m> and <m>1 - x_1</m>, <m>\ldotp\ldotp 1 - x_n</m>. It is evident, therefore, that in the equation <m>E'</m> must be identical with <m>E</m>. Hence <xref ref="ch21-eq-7-2" text="custom">(2)</xref> gives
+            <!-- As printed: x without the subscript 1 of (1)-(3) (PDF 400, checked at 600 dpi). -->
+            <md>
+                <mrow>x = \frac{E}{0},</mrow>
+            </md>
+            and it is evident, that the only coefficients which can appear in the development of the second member of the above equation are <m>\frac{0}{0}</m> and <m>\frac{1}{0}</m>. The former will present itself whenever the values assigned to <m>t_1</m>, <m>\ldotp\ldotp t_m</m> in determining the coefficient of a constituent, are such as to make <m>E = 0</m>, the latter, or an equivalent result, in every other case. Hence we may represent the development under the form
+            <md>
+                <mrow xml:id="ch21-eq-7-3">x_1 = \frac{0}{0}C + \frac{1}{0}D, \tag{3}</mrow>
+            </md>
+            <m>C</m> and <m>D</m> being constituents, or aggregates of constituents, of the symbols <m>t_1</m>, <m>t_2</m>, <m>\ldotp\ldotp t_m</m>.
+        </p>
+        <!-- page 385 (PDF 401) -->
+        <p>
+            Passing then from Logic to Algebra, we have
+            <md>
+                <mrow>\text{Prob. } x_1 = \frac{cC}{C} = c,</mrow>
+            </md>
+            the function <m>V</m> of the general Rule (XVII. 17<!-- XREF: ch17, article 17 -->) reducing in the present case to <m>C</m>. The value of Prob. <m>x_1</m> is therefore wholly arbitrary, if we except the condition that it must not transcend the limits 0 and 1. The individual values of Prob. <m>x_2</m>, <m>\ldotp\ldotp</m> Prob. <m>x_m</m><!-- As printed: x_m (PDF 401); the errata (PDF 441) correct it: "Page 385, line 6, for x_m read x_n". -->, are in like manner arbitrary. It does not hence follow, that these arbitrary values are not connected with each other by necessary conditions dependent upon the data. The investigation of such conditions would, however, properly fall under the methods of Chap. xix.<!-- XREF: ch19, Chap. xix. -->
+        </p>
+        <p>
+            If, reverting to the final logical equation, we seek the interpretation of <m>c</m>, we obtain but a restatement of the original problem. For since <m>C</m> and <m>D</m> together include all possible constituents of <m>t_1</m>, <m>t_2</m>, <m>\ldotp\ldotp t_m</m>, we have
+            <md>
+                <mrow>C + D = 1;</mrow>
+            </md>
+            and since <m>D</m> is affected by the coefficient <m>\frac{1}{0}</m>, it is evident that on substituting therein for <m>t_1</m>, <m>t_2</m>, <m>\ldotp\ldotp t_m</m>, their expressions in terms of <m>x_1</m>, <m>x_2</m>, <m>\ldotp\ldotp x_n</m>, we should have <m>D = 0</m>. Hence the same substitution would give <m>C = 1</m>. Now by the rule, <m>c</m> is the probability that if the event denoted by <m>C</m> take place, the event <m>x_1</m> will take place. Hence <m>C</m> being equal to 1, and, therefore, embracing all possible contingencies, <m>c</m> must be interpreted as the absolute probability of the occurrence of the event <m>x_1</m>.
+        </p>
+        <p>
+            It may be interesting to determine in a particular case the actual form of the final logical equation. Suppose, then, that the elements from which the data are derived are the records of events distinct and mutually exclusive. For instance, let the numerical data <m>a_1</m>, <m>a_2</m>, <m>\ldotp\ldotp a_m</m>, be the respective probabilities of distinct and definite majorities. Then the logical functions <m>X_1</m>, <m>X_2</m>, <m>\ldotp\ldotp X_m</m> being mutually exclusive, must satisfy the conditions
+            <md>
+                <mrow>X_1 X_2 = 0, \ \ldotp\ldotp X_1 X_m = 0, \quad X_2 X_m = 0, \text{ \&amp;c.}</mrow>
+            </md>
+            Whence we have,
+            <md>
+                <mrow>t_1 t_2 = 0, \quad t_1 t_m = 0, \text{ \&amp;c.}</mrow>
+            </md>
+            <!-- page 386 (PDF 402) -->
+            Under these circumstances it may easily be shown, that the developed logical value of <m>x_1</m> will be
+            <!-- The bar over the last t_{m-1} is printed short and faint (PDF 402); read as \bar{t}_{m-1}. -->
+            <md>
+                <mrow>x_1 = \frac{0}{0}\,(\bar{t}_1\bar{t}_2 \ldotp\ldotp \bar{t}_m + t_1\bar{t}_2 \ldotp\ldotp \bar{t}_m \ldotp\ldotp + t_m\bar{t}_1 \ldotp\ldotp \bar{t}_{m-1})</mrow>
+                <mrow>{} + \text{constitutents whose coefficients are } \frac{1}{0}.</mrow>
+            </md>
+            In the above equation <m>\bar{t}_1</m> stands for <m>1 - t_1</m>, &amp;c.
+        </p>
+        <p>
+            These investigations are equally applicable to the case in which the probabilities of the verdicts of a jury, so far as agreement and disagreement of opinion are concerned, form the data of a problem. Let the logical symbol <m>w</m> denote that event or state of things which consists in the guilt of the accused person.<!-- A speck above the full stop makes it look like a colon (PDF 402); read as a full stop. --> Then the functions <m>X_1</m>, <m>X_2 \ldotp\ldotp X_m</m> of the present problem are such, that no change would therein ensue from simultaneously converting <m>w</m>, <m>x_1</m>, <m>x_2 \ldotp\ldotp x_n</m> into <m>\bar{w}</m><!-- The w is printed imperfect, like v (PDF 402); the errata (PDF 441): "Page 386, line 13, w imperfect, like v." -->, <m>\bar{x}_1</m>, <m>\bar{x}_2</m>, <m>\ldotp\ldotp \bar{x}_n</m> respectively. Hence the final logical value of <m>w</m>, as well as those of <m>x_1</m>, <m>x_2</m>, <m>\ldotp\ldotp x_n</m> will be exhibited under the same form <xref ref="ch21-eq-7-3" text="custom">(3)</xref>, and a like general conclusion thence deduced.
+        </p>
+        <p>
+            It is therefore established, that from mere statistical documents nothing can be inferred respecting either the individual correctness of opinion of a judge or counsellor, the guilt of an individual, or the merits of a disputed question. If the determination of such elements as the above can be reduced within the province of science at all, it must be by virtue either of some assumed criterion of truth furnishing us with new data, or of some hypothesis relative to the connexion or the independence of individual judgments, which may warrant a new form of the investigation. In the examination of the results of different hypotheses, the following general Proposition will be of importance.
+        </p>
+    </section>
+
+    <!-- Original: article 8. -->
+    <section xml:id="ch21-art-8">
+        <title/>
+        <!-- Original: Proposition II. (centred heading above the article number "8.", which opens the italic statement) -->
+        <proposition xml:id="ch21-prop-2">
+            <statement>
+                <p>
+                    Given the probabilities of the <m>n</m> simple events <m>x_1</m>, <m>x_2</m>, <m>\ldotp\ldotp x_n</m>, viz.:<mdash/>
+                    <md>
+                        <mrow xml:id="ch21-eq-p2-1">\text{Prob. } x_1 = c_1, \quad \text{Prob. } x_2 = c_2, \ \ldotp\ldotp\ \text{Prob. } x_n = c_n; \tag{1}</mrow>
+                    </md>
+                    also the probabilities of the <m>m - 1</m> compound events <m>X_1</m>, <m>X_2</m>, <m>\ldotp\ldotp X_{m-1}</m>, viz.:<mdash/>
+                    <md>
+                        <mrow xml:id="ch21-eq-p2-2">\text{Prob. } X_1 = a_1, \quad \text{Prob. } X_2 = a_2, \ \ldotp\ldotp\ \text{Prob. } X_{m-1} = a_{m-1}; \tag{2}</mrow>
+                    </md>
+                    <!-- page 387 (PDF 403) -->
+                    the latter events <m>X_1 \ldotp\ldotp X_{m-1}</m> being distinct and mutually exclusive; required the probability of any other compound event <m>X</m>.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            In this proposition it is supposed, that <m>X_1</m>, <m>X_2</m>, <m>\ldotp\ldotp X_{m-1}</m>, as well as <m>X</m>, are functions of the symbols <m>x_1</m>, <m>x_2</m>, <m>\ldotp\ldotp x_n</m> alone. Moreover, the events <m>X_1</m>, <m>X_2</m>, <m>\ldotp\ldotp X_{m-1}</m>, being mutually exclusive, we have
+            <!-- The subscript 1 of the second "m-1" is printed with a faint top and looks like "i" (PDF 403); upright with a foot serif, so read as 1. -->
+            <md>
+                <mrow xml:id="ch21-eq-p2-3">X_1 X_2 = 0, \ \ldotp\ldotp X_1 X_{m-1} = 0, \quad X_2 X_3 = 0, \text{ \&amp;c.;} \tag{3}</mrow>
+            </md>
+            the product of any two members of the system vanishing. Now assume
+            <md>
+                <mrow xml:id="ch21-eq-p2-4">X_1 = t_1, \quad X_{m-1} = t_{m-1}, \quad X = t. \tag{4}</mrow>
+            </md>
+            Then <m>t</m> must be determined as a logical function of <m>x_1</m>, <m>\ldotp\ldotp x_n</m>, <m>t_1</m>, <m>\ldotp\ldotp t_{m-1}</m>.
+        </p>
+        <p>
+            Now by <xref ref="ch21-eq-p2-3" text="custom">(3)</xref>,
+            <md>
+                <mrow xml:id="ch21-eq-p2-5">t_1 t_2 = 0, \quad t_1 t_{m-1} = 0, \quad t_2 t_3 = 0, \text{ \&amp;c.;} \tag{5}</mrow>
+            </md>
+            all binary products of <m>t_1</m>, <m>\ldotp\ldotp t_{m-1}</m>, vanishing. The developed expression for <m>t</m> can, therefore, only involve in the list of constituents which have 1, 0, or <m>\frac{0}{0}</m> for their coefficients, such as contain some one of the following factors, viz.:<mdash/>
+            <md>
+                <mrow xml:id="ch21-eq-p2-6">\bar{t}_1\bar{t}_2 \ldotp\ldotp \bar{t}_{m-1}, \quad t_1\bar{t}_2 \ldotp\ldotp \bar{t}_{m-1}, \ \ldotp\ldotp\ \bar{t}_1 \ldotp\ldotp \bar{t}_{m-2}t_{m-1}; \tag{6}</mrow>
+            </md>
+            <m>\bar{t}_1</m> standing for <m>1 - t_1</m>, &amp;c. It remains to assign that portion of each constituent which involves the symbols <m>x_1 \ldotp\ldotp x_n</m>; together with the corresponding coefficients.
+        </p>
+        <p>
+            Since <m>X_i = t_i</m> (<m>i</m> being any integer between 1 and <m>m - 1</m> inclusive), it is evident that
+            <md>
+                <mrow>X_i\bar{t}_1 \ldotp\ldotp \bar{t}_{m-1} = 0,</mrow>
+            </md>
+            from the very constitution of the functions. Any constituent included in the first member of the above equation would, therefore, have <m>\frac{1}{0}</m> for its coefficient.
+        </p>
+        <p>
+            Now let
+            <md>
+                <mrow xml:id="ch21-eq-p2-7">X_m = 1 - X_1 \ldotp\ldotp - X_{m-1}; \tag{7}</mrow>
+            </md>
+            and it is evident that such constituents as involve <m>\bar{t}_1 \ldotp\ldotp \bar{t}_{m-1}</m>, as a factor, and yet have coefficients of the form 1, 0, or <m>\frac{0}{0}</m>, must be <!-- page 388 (PDF 404) -->included in the expression
+            <!-- One dot is printed between \bar{t}_1 and \bar{t}_{m-1} (PDF 404); written as the usual two. -->
+            <md>
+                <mrow>X_m\bar{t}_1 \ldotp\ldotp \bar{t}_{m-1}.</mrow>
+            </md>
+            Now <m>X_m</m> may be resolved into two portions, viz., <m>XX_m</m> and <m>(1 - X)X_m</m>, the former being the sum of those constituents of <m>X_m</m> which are found in <m>X</m>, the latter of those which are not found in <m>X</m>. It is evident that in the developed expression of <m>t</m>, which is equivalent to <m>X</m>, the coefficients of the constituents in the former portion <m>XX_m</m> will be 1, while those of the latter portion <m>(1 - X)X_m</m> will be 0. Hence the elements we have now considered will contribute to the development of <m>t</m> the terms
+            <!-- The subscript 1 of the first "m-1" is printed with a faint top and looks like "i" (PDF 404); upright with a foot serif, so read as 1. -->
+            <md>
+                <mrow>XX_m\bar{t}_1 \ldotp\ldotp \bar{t}_{m-1} + 0\,(1 - X)X_m\bar{t}_1 \ldotp\ldotp \bar{t}_{m-1}.</mrow>
+            </md>
+        </p>
+        <p>
+            Again, since <m>X_1 = t_1</m>, while <m>X_2 t_1 = t_2 t_1 = 0</m>, &amp;c., it is evident that the only constituents involving <m>t_1\bar{t}_2 \ldotp\ldotp \bar{t}_{m-1}</m> as a factor which have coefficients of the form 1, 0, or <m>\frac{0}{0}</m>, will be included in the expression
+            <!-- As printed: no bar over the last t_{m-1} (PDF 404); the errata (PDF 441) correct it: "Page 388, line 16, for t_{m-1} read \bar{t}_{m-1}". -->
+            <md>
+                <mrow>X_1 t_1\bar{t}_2 \ldotp\ldotp t_{m-1};</mrow>
+            </md>
+            and reasoning as before, we see that this will contribute to the development of <m>t</m> the terms
+            <md>
+                <mrow>XX_1 t_1\bar{t}_2 \ldotp\ldotp \bar{t}_{m-1} + 0\,(1 - X)X_1 t_1\bar{t}_2 \ldotp\ldotp \bar{t}_{m-1}.</mrow>
+            </md>
+        </p>
+        <p>
+            Proceeding thus with the remaining terms of <xref ref="ch21-eq-p2-6" text="custom">(6)</xref>, we deduce for the final expression of <m>t</m>,
+            <md>
+                <mrow xml:id="ch21-eq-p2-8">\begin{aligned} t = {}\amp XX_m\bar{t}_1 \ldotp\ldotp \bar{t}_{m-1} + XX_1 t_1\bar{t}_2 \ldotp\ldotp \bar{t}_{m-1} \ldotp\ldotp + XX_{m-1}\bar{t}_1 \ldotp\ldotp \bar{t}_{m-2}t_{m-1}\\ \amp + 0\,(1 - X)X_m\bar{t}_1 \ldotp\ldotp \bar{t}_{m-1} + 0\,(1 - X)X_1 t_1\bar{t}_2 \ldotp\ldotp \bar{t}_{m-1} + \text{\&amp;c.}\\ \amp \qquad\qquad + \text{terms whose coefficients are } \frac{1}{0}. \end{aligned} \tag{8}</mrow>
+            </md>
+        </p>
+        <p>
+            In this expression it is to be noted that <m>XX_m</m> denotes the sum of those constituents which are common to <m>X</m> and <m>X_m</m>, that sum being actually given by multiplying <m>X</m> and <m>X_m</m> together, according to the rules of the calculus of Logic.
+        </p>
+        <p>
+            In passing from Logic to Algebra, we shall represent by <m>(XX_m)</m> what the above product becomes, when, after effecting the multiplication, or selecting the common constituents, we give to the symbols <m>x_1</m>, <m>\ldotp\ldotp x_n</m>, a quantitative meaning.
+        </p>
+        <!-- page 389 (PDF 405) -->
+        <p>
+            With this understanding we shall have, by the general Rule (XVII. 17<!-- XREF: ch17, article 17 -->),
+            <md>
+                <mrow xml:id="ch21-eq-p2-9">\begin{gathered} \text{Prob. } t\\ = \frac{(XX_m)\bar{t}_1 \ldotp\ldotp \bar{t}_{m-1} + (XX_1)t_1\bar{t}_2 \ldotp\ldotp \bar{t}_{m-1} \ldotp\ldotp + (XX_{m-1})\bar{t}_1 \ldotp\ldotp \bar{t}_{m-2}t_{m-1}}{V}, \end{gathered} \tag{9}</mrow>
+                <mrow xml:id="ch21-eq-p2-10">V = X_m\bar{t}_1 \ldotp\ldotp \bar{t}_{m-1} + X_1 t_1\bar{t}_2 \ldotp\ldotp \bar{t}_{m-1} \ldotp\ldotp + X_{m-1}\bar{t}_1 \ldotp\ldotp \bar{t}_{m-2}t_{m-1} \tag{10}</mrow>
+            </md>
+            whence the relations determining <m>x_1</m>, <m>\ldotp\ldotp x_n</m>, <m>t_1</m>, <m>\ldotp\ldotp t_{m-1}</m> will be of the following type (<m>i</m> varying from 1 to <m>n</m>),
+            <md>
+                <mrow xml:id="ch21-eq-p2-11">\begin{aligned} \amp \frac{(x_i X_m)\bar{t}_1 \ldotp\ldotp \bar{t}_{m-1} + (x_i X_1)t_1\bar{t}_2 \ldotp\ldotp \bar{t}_{m-1} \ldotp\ldotp + (x_i X_{m-1})\bar{t}_1 \ldotp\ldotp \bar{t}_{m-2}t_{m-1}}{c_i}\\ \amp \qquad = \frac{X_1 t_1\bar{t}_2 \ldotp\ldotp \bar{t}_{m-1}}{a_1} \ldotp\ldotp = \frac{X_{m-1}\bar{t}_1 \ldotp\ldotp \bar{t}_{m-2}t_{m-1}}{a_{m-1}} = V. \end{aligned} \tag{11}</mrow>
+            </md>
+        </p>
+        <p>
+            From the above system we shall next eliminate the symbols <m>t_1</m>, <m>\ldotp\ldotp t_{m-1}</m>.
+        </p>
+        <p>
+            We have
+            <md>
+                <mrow xml:id="ch21-eq-p2-12">t_1\bar{t}_2 \ldotp\ldotp \bar{t}_{m-1} = \frac{a_1 V}{X_1}, \qquad \bar{t}_1 \ldotp\ldotp \bar{t}_{m-2}t_{m-1} = \frac{a_{m-1}V}{X_{m-1}}. \tag{12}</mrow>
+            </md>
+        </p>
+        <p>
+            Substituting these values in <xref ref="ch21-eq-p2-10" text="custom">(10)</xref>, we find
+            <md>
+                <mrow>V = X_m\bar{t}_1 \ldotp\ldotp \bar{t}_{m-1} + a_1 V \ldotp\ldotp + a_{m-1}V.</mrow>
+            </md>
+            Hence,
+            <md>
+                <mrow>\bar{t}_1 \ldotp\ldotp \bar{t}_{m-1} = \frac{(1 - a_1 \ldotp\ldotp - a_{m-1})V}{X_m}.</mrow>
+            </md>
+        </p>
+        <p>
+            Now let
+            <md>
+                <mrow xml:id="ch21-eq-p2-13">a_m = 1 - a_1 \ldotp\ldotp - a_{m-1}, \tag{13}</mrow>
+            </md>
+            then we have
+            <!-- As printed: no bars over t_1 and t_{m-1} (PDF 405); the errata (PDF 441) correct it: "Page 389, line 7 from bottom, for t_1 .. t_m read \bar{t}_1 .. \bar{t}_{m-1}". -->
+            <md>
+                <mrow xml:id="ch21-eq-p2-14">t_1 \ldotp\ldotp t_{m-1} = \frac{a_m V}{X_m}. \tag{14}</mrow>
+            </md>
+        </p>
+        <p>
+            Now reducing, by means of <xref ref="ch21-eq-p2-12" text="custom">(12)</xref> and <xref ref="ch21-eq-p2-14" text="custom">(14)</xref>, the equation <xref ref="ch21-eq-p2-9" text="custom">(9)</xref>, and the equation formed by equating the first line of <xref ref="ch21-eq-p2-11" text="custom">(11)</xref> to the symbol <m>V</m>; writing also Prob. <m>X</m> for Prob. <m>t</m>, we have
+            <md>
+                <mrow xml:id="ch21-eq-p2-15">\text{Prob. } X = \frac{a_1(XX_1)}{X_1} + \frac{a_2(XX_2)}{X_2} \ldotp\ldotp + \frac{a_m(XX_m)}{X_m}, \tag{15}</mrow>
+                <mrow xml:id="ch21-eq-p2-16">\frac{a_1(x_i X_1)}{X_1} + \frac{a_2(x_i X_2)}{X_2} \ldotp\ldotp + \frac{a_m(x_i X_m)}{X_m} = c_i; \tag{16}</mrow>
+            </md>
+            wherein <m>X_m</m> and <m>a_m</m> are given by <xref ref="ch21-eq-p2-7" text="custom">(7)</xref> and <xref ref="ch21-eq-p2-13" text="custom">(13)</xref>.
+        </p>
+        <!-- page 390 (PDF 406) -->
+        <p>
+            These equations involve the direct solution of the problem under consideration. In <xref ref="ch21-eq-p2-16" text="custom">(16)</xref> we have the type of <m>n</m> equations (formed by giving to <m>i</m> the values 1, 2, <m>\ldotp\ldotp n</m> successively), from which the values of <m>x_1</m>, <m>x_2</m>, <m>\ldotp\ldotp x_n</m>, will be found, and those values substituted in <xref ref="ch21-eq-p2-15" text="custom">(15)</xref> give the value of Prob. <m>X</m> as a function of the constants <m>a_1</m>, <m>c_1</m>, &amp;c.
+        </p>
+        <p>
+            One conclusion deserving of notice, which is deducible from the above solution, is, that if the probabilities of the compound events <m>X_1</m>, <m>\ldotp\ldotp X_{m-1}</m>, are the same as they would be were the events <m>x_1</m>, <m>\ldotp\ldotp x_n</m> entirely independent, and with given probabilities <m>c_1</m>, <m>\ldotp\ldotp c_n</m>, then the probability of the event <m>X</m> will be the same as if calculated upon the same hypothesis of the absolute independence of the events <m>x_1</m>, <m>\ldotp\ldotp x_n</m>. For upon the hypothesis supposed, the assumption <m>x_1 = c_1</m>, <m>x_n = c_n</m>, in the quantitative system would give <m>X_1 = a_1</m>, <m>X_m = a_m</m>, whence <xref ref="ch21-eq-p2-15" text="custom">(15)</xref> and <xref ref="ch21-eq-p2-16" text="custom">(16)</xref> would give
+            <md>
+                <mrow xml:id="ch21-eq-p2-17">\text{Prob. } X = (XX_1) + (XX_2) \ldotp\ldotp + (XX_m), \tag{17}</mrow>
+                <mrow xml:id="ch21-eq-p2-18">(x_i X_1) + (x_i X_2) \ldotp\ldotp + (x_i X_m) = c_i. \tag{18}</mrow>
+            </md>
+        </p>
+        <p>
+            But since <m>X_1 + X_2 \ldotp\ldotp + X_m = 1</m>, it is evident that the second member of <xref ref="ch21-eq-p2-17" text="custom">(17)</xref> will be formed by taking all the constituents that are contained in <m>X</m>, and giving them an algebraic significance. And a similar remark applies to <xref ref="ch21-eq-p2-18" text="custom">(18)</xref>. Whence those equations respectively give
+            <md>
+                <mrow>\text{Prob. } X \text{ (logical)} = X \text{ (algebraic)},</mrow>
+                <mrow>x_i = c_i.</mrow>
+            </md>
+            Wherefore, if <m>X = \phi(x_1, x_2, \ldotp\ldotp x_n)</m>, we have
+            <md>
+                <mrow>\text{Prob. } X = \phi(c_1, c_2, \ldotp\ldotp c_n),</mrow>
+            </md>
+            which is the result in question.
+        </p>
+        <p>
+            Hence too it would follow, that if the quantities <m>c_1</m>, <m>\ldotp\ldotp c_n</m> were indeterminate, and no hypothesis were made as to the possession of a mean common value, the system <xref ref="ch21-eq-p2-15" text="custom">(15)</xref> <xref ref="ch21-eq-p2-16" text="custom">(16)</xref> would be satisfied by giving to those quantities any such values, <m>x_1</m>, <m>x_2</m>, <m>\ldotp\ldotp x_n</m>, as would satisfy the equations
+            <md>
+                <mrow>X_1 = a_1 \ldotp\ldotp X_{m-1} = a_{m-1}, \quad X = a,</mrow>
+            </md>
+            supposing the value of the element <m>a</m>, like the values of <m>a_1</m>, <m>\ldotp\ldotp a_{m-1}</m>, to be given by experience.
+        </p>
+    </section>
+
+    <!-- page 391 (PDF 407) -->
+    <!-- Original: article 9. -->
+    <section xml:id="ch21-art-9">
+        <title/>
+        <p>
+            Before applying the general solution <xref ref="ch21-eq-p2-15" text="custom">(15)</xref> <xref ref="ch21-eq-p2-16" text="custom">(16)</xref>, to the question of the probability of judgments, it will be convenient to make the following transformation. Let the data be
+            <md>
+                <mrow>x_1 = c_1 \ldotp\ldotp\ldotp\ldotp x_n = c_n,</mrow>
+            </md>
+            <!-- The errata (PDF 441): "Page 391, line 5, omit namely." Kept as printed. -->
+            namely,
+            <md>
+                <mrow>\text{Prob. } X_1 = a_1 \ldotp\ldotp\ldotp\ldotp \text{Prob. } X_{m-2} = a_{m-2};</mrow>
+            </md>
+            and let it be required to determine Prob. <m>X_{m-1}</m>, the unknown value of which we will represent by <m>a_{m-1}</m>. Then in <xref ref="ch21-eq-p2-15" text="custom">(15)</xref> and <xref ref="ch21-eq-p2-16" text="custom">(16)</xref> we must change
+            <md>
+                <mrow>X \text{ into } X_{m-1}, \amp\qquad \text{Prob. } X \text{ into } a_{m-1},</mrow>
+                <mrow>X_{m-1} \text{ into } X_{m-2}, \amp\qquad a_{m-1} \text{ into } a_{m-2}.</mrow>
+                <mrow>X_m \text{ into } X_{m-1} + X_m, \amp\qquad a_m \text{ into } a_{m-1} + a_m;</mrow>
+            </md>
+            with these transformations, and observing that <m>(X_{m-1}X_r) = 0</m>, except when <m>r = m - 1</m>, and that it is then equal to <m>X_{m-1}</m>, the equations <xref ref="ch21-eq-p2-15" text="custom">(15)</xref> <xref ref="ch21-eq-p2-16" text="custom">(16)</xref> give
+            <md>
+                <mrow xml:id="ch21-eq-p2-19">a_{m-1} = \frac{(a_{m-1} + a_m)X_{m-1}}{X_{m-1} + X_m}, \tag{19}</mrow>
+                <mrow xml:id="ch21-eq-p2-20">\begin{gathered} c_i =\\ \frac{a_1(x_i X_1)}{X_1} \ldotp\ldotp + \frac{a_{m-2}(x_i X_{m-2})}{X_{m-2}} + \frac{(a_{m-1} + a_m)(x_i X_{m-1} + x_i X_m)}{X_{m-1} + X_m}. \end{gathered} \tag{20}</mrow>
+            </md>
+            Now from <xref ref="ch21-eq-p2-19" text="custom">(19)</xref> we find
+            <md>
+                <mrow>\frac{X_{m-1}}{a_{m-1}} = \frac{X_m}{a_m} = \frac{X_{m-1} + X_m}{a_{m-1} + a_m},</mrow>
+            </md>
+            by virtue of which the last term of <xref ref="ch21-eq-p2-20" text="custom">(20)</xref> may be reduced to the form
+            <md>
+                <mrow>\frac{a_{m-1}(x_i X_{m-1})}{X_{m-1}} + \frac{a_m(x_i X_m)}{X_m}.</mrow>
+            </md>
+            With these reductions the system <xref ref="ch21-eq-p2-17" text="custom">(17)</xref> and <xref ref="ch21-eq-p2-18" text="custom">(18)</xref> may be replaced by the following symmetrical one, viz.:
+            <md>
+                <mrow xml:id="ch21-eq-p2-21">\frac{X_{m-1}}{a_{m-1}} = \frac{X_m}{a_m}, \tag{21}</mrow>
+                <mrow xml:id="ch21-eq-p2-22">\frac{a_1(x_i X_1)}{X_1} + \frac{a_2(x_i X_2)}{X_2} \ldotp\ldotp + \frac{a_m(x_i X_m)}{X_m} = c_i. \tag{22}</mrow>
+            </md>
+            These equations, in connexion with <xref ref="ch21-eq-p2-7" text="custom">(7)</xref> and <xref ref="ch21-eq-p2-13" text="custom">(13)</xref>, enable us to <!-- page 392 (PDF 408) -->determine <m>a_{m-1}</m> as a function of <m>c_1 \ldotp\ldotp c_n</m>, <m>a_1 \ldotp\ldotp a_{m-2}</m>, the numerical data supposed to be furnished by experience. We now proceed to their application.
+        </p>
+    </section>
+
+    <!-- Original: article 10. -->
+    <section xml:id="ch21-art-10">
+        <title/>
+        <!-- Original: Proposition III. (centred heading above the article number "10.", which opens the italic statement) -->
+        <proposition xml:id="ch21-prop-3">
+            <statement>
+                <p>
+                    Given any system of probabilities drawn from recorded instances of unanimity, or of assigned numerical majority in the decisions of a deliberative assembly; required, upon a certain determinate hypothesis, the mean probability of correct judgment for a member of the assembly.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            In what way the probabilities of unanimous decision and of specific numerical majorities may be determined from experience, has been intimated in a former part of this chapter. Adopting the notation of <xref ref="ch21-prop-1" text="custom">Prop. i.</xref> we shall represent the events whose probabilities are given by the functions <m>X_1</m>, <m>X_2</m>, <m>\ldotp\ldotp X_{m-1}</m>. It has appeared from the very nature of the case that these events are mutually exclusive, and that the functions by which they are represented are symmetrical with reference to the symbols <m>x_1</m>, <m>x_2</m>, <m>\ldotp\ldotp x_n</m>. Those symbols we continue to use in the same sense as in <xref ref="ch21-prop-1" text="custom">Prop. i.</xref>, viz., by <m>x_i</m> we understand that event which consists in the formation of a correct opinion by the <m>i^{th}</m> member of the assembly.
+        </p>
+        <p>
+            Now the immediate data of experience are<mdash/>
+            <md>
+                <mrow xml:id="ch21-eq-p3-1">\text{Prob. } X_1 = a_1, \quad \text{Prob. } X_2 = a_2, \ \ldotp\ldotp\ \text{Prob. } X_{m-2} = a_{m-2}, \tag{1}</mrow>
+                <mrow xml:id="ch21-eq-p3-2">\text{Prob. } X_{m-1} = a_{m-1}. \tag{2}</mrow>
+            </md>
+            <m>X_1 \ldotp\ldotp X_{m-1}</m> being functions of the logical symbols <m>x_1</m>, <m>\ldotp\ldotp x_n</m> to the probabilities of the events denoted by which, we shall assign the indeterminate value <m>c</m>. Thus we shall have
+            <md>
+                <mrow xml:id="ch21-eq-p3-3">\text{Prob. } x_1 = \text{Prob. } x_2 \ldotp\ldotp = \text{Prob. } x_n = c. \tag{3}</mrow>
+            </md>
+        </p>
+        <p>
+            Now it has been seen, <xref ref="ch21-prop-1" text="custom">Prop. i.</xref>, that the immediate data <xref ref="ch21-eq-p3-1" text="custom">(1)</xref> <xref ref="ch21-eq-p3-2" text="custom">(2)</xref>, unassisted by any hypothesis, merely conduct us to a restatement of the problem. On the other hand, it is manifest that if, adopting the methods of Laplace and Poisson, we employ the system <xref ref="ch21-eq-p3-3" text="custom">(3)</xref> alone as the data for the application of the method of this work, finally comparing the results obtained with the experimental system <xref ref="ch21-eq-p3-1" text="custom">(1)</xref> <xref ref="ch21-eq-p3-2" text="custom">(2)</xref>, we are relying <em>wholly</em> upon a doubtful hypothesis,<mdash/>the independence of individual judgments. But <!-- page 393 (PDF 409) -->though we ought not wholly to rely upon this hypothesis, we cannot wholly dispense with it, or with some equivalent substitute. Let us then examine the consequences of a <em>limited</em> independence of the individual judgments; the conditions of limitation being furnished by the apparently superfluous data. From the system <xref ref="ch21-eq-p3-1" text="custom">(1)</xref> <xref ref="ch21-eq-p3-3" text="custom">(3)</xref> let us, by the method of this work, determine Prob. <m>X_{m-1}</m>, and, comparing the result with <xref ref="ch21-eq-p3-2" text="custom">(2)</xref>, determine <m>c</m>. Even here an arbitrary power of selection is claimed. But it is manifest from <xref ref="ch21-prop-1" text="custom">Prop. i.</xref> that something of this kind is unavoidable, if we would obtain a definite solution at all. As to the principle of selection, I apprehend that the equation <xref ref="ch21-eq-p3-2" text="custom">(2)</xref> reserved for final comparison should be that which, from the magnitude of its numerical element <m>a_{m-1}</m>, is esteemed the most important of the primary series furnished by experience.
+        </p>
+        <p>
+            Now, from the mutually exclusive character of the events denoted by the functions <m>X_1</m>, <m>X_2</m>, <m>\ldotp\ldotp X_{m-1}</m>, the concluding equations of the previous proposition become applicable. On account of the symmetry of the same functions, and the reduction of the system of values denoted by <m>c_i</m> to a single value <m>c</m>, the equations represented by <xref ref="ch21-eq-p2-22" text="custom">(22)</xref> become identical, the values of <m>x_1</m>, <m>x_2</m>, <m>\ldotp\ldotp x_n</m> become equal, and may be replaced by a single value <m>x</m>, and we have simply,
+            <md>
+                <mrow xml:id="ch21-eq-p3-4">\frac{X_{m-1}}{a_{m-1}} = \frac{X_m}{a_m}, \tag{4}</mrow>
+                <mrow xml:id="ch21-eq-p3-5">\frac{a_1(xX_1)}{X_1} + \frac{a_2(xX_2)}{X_2} \ldotp\ldotp + \frac{a_m(xX_m)}{X_m} = c. \tag{5}</mrow>
+            </md>
+        </p>
+        <p>
+            The following is the nature of the solution thus indicated:
+        </p>
+        <p>
+            The functions <m>X_1</m>, <m>\ldotp\ldotp X_{m-1}</m>, and the values <m>a_1 \ldotp\ldotp a_{m-1}</m>, being given in the data, we have first,
+            <md>
+                <mrow>X_m \amp= 1 - X_1 \ldotp\ldotp - X_{m-1},</mrow>
+                <mrow>a_m \amp= 1 - a_1 \ldotp\ldotp - a_{m-1}.</mrow>
+            </md>
+        </p>
+        <p>
+            From each of the functions <m>X_1</m>, <m>X_2</m>, <m>\ldotp\ldotp X_m</m> thus given or determined, we must select those constituents which contain a particular symbol, as <m>x_1</m>, for a factor. This will determine the functions <m>(xX_1)</m>, <m>(xX_2)</m>, &amp;c., and then in all the functions we must change <m>x_1</m>, <m>x_2</m>, <m>\ldotp\ldotp x_n</m> individually to <m>x</m>. Or we may regard any <!-- page 394 (PDF 410) -->algebraic function <m>X_i</m> in the system <xref ref="ch21-eq-p3-4" text="custom">(4)</xref> <xref ref="ch21-eq-p3-5" text="custom">(5)</xref> as expressing the probability of the event denoted by the logical function <m>X_i</m>, on the supposition that the logical symbols <m>x_1</m>, <m>x_2</m>, <m>\ldotp\ldotp x_n</m> denote independent events whose common probability is <m>x</m>. On the same supposition <m>(xX_i)</m> would denote the probability of the concurrence of any particular event of the series <m>x_1</m>, <m>x_2</m>, <m>\ldotp\ldotp x_n</m> with <m>X_i</m>. The forms of <m>X_i</m>, <m>(xX_i)</m>, &amp;c. being determined, the equation <xref ref="ch21-eq-p3-4" text="custom">(4)</xref> gives the value of <m>x</m>, and this, substituted in <xref ref="ch21-eq-p3-5" text="custom">(5)</xref>, determines the value of the element <m>c</m> required. Of the two values which its solution will offer, one being greater, and the other less, than <m>\frac{1}{2}</m>, the greater one must be chosen, whensoever, upon general considerations, it is thought more probable that a member of the assembly will judge correctly, than that he will judge incorrectly.
+        </p>
+        <p>
+            Here then, upon the assumed principle that the largest of the values <m>a_{m-1}</m> shall be reserved for final comparison in the equation <xref ref="ch21-eq-p3-2" text="custom">(2)</xref>, we possess a definite solution of the problem proposed. And the same form of solution remains applicable should any other equation of the system, upon any other ground, as that of superior accuracy, be similarly reserved in the place of <xref ref="ch21-eq-p3-2" text="custom">(2)</xref>.
+        </p>
+    </section>
+
+    <!-- Original: article 11. -->
+    <section xml:id="ch21-art-11">
+        <title/>
+        <p>
+            Let us examine to what extent the above reservation has influenced the final solution. It is evident that the equation <xref ref="ch21-eq-p3-5" text="custom">(5)</xref> is quite independent of the choice in question. So is likewise the second member of <xref ref="ch21-eq-p3-4" text="custom">(4)</xref>. Had we reserved the function <m>X_1</m>, instead of <m>X_{m-1}</m>, the equation for the determination of <m>x</m> would have been
+            <md>
+                <mrow xml:id="ch21-eq-p3-6">\frac{X_1}{a_1} = \frac{X_m}{a_m}; \tag{6}</mrow>
+            </md>
+            but the value of <m>x</m> thence determined would still have to be substituted in the same final equation <xref ref="ch21-eq-p3-5" text="custom">(5)</xref>. We know that were the events <m>x_1</m>, <m>x_2</m>, <m>\ldotp\ldotp x_n</m> really independent, the equations <xref ref="ch21-eq-p3-4" text="custom">(4)</xref>, <xref ref="ch21-eq-p3-6" text="custom">(6)</xref>, and all others of which they are types, would prove equivalent, and that the value of <m>x</m> furnished by any one of them would be the true value of <m>c</m>. This affords a means of verifying <xref ref="ch21-eq-p3-5" text="custom">(5)</xref>. For if that equation be correct, it ought, under the above circumstances, to be satisfied by the assumption <m>c = x</m>. In other words, the equation
+            <md>
+                <mrow xml:id="ch21-eq-p3-7">\frac{a_1(xX_1)}{X_1} + \frac{a_2(xX_2)}{X_2} \ldotp\ldotp + \frac{a_m(xX_m)}{X_m} = x \tag{7}</mrow>
+            </md>
+            <!-- page 395 (PDF 411) -->
+            ought, on solution, to give the same value of <m>x</m> as the equation <xref ref="ch21-eq-p3-4" text="custom">(4)</xref> or <xref ref="ch21-eq-p3-6" text="custom">(6)</xref>. Now this will be the case. For since, by hypothesis,
+            <md>
+                <mrow>\frac{X_1}{a_1} = \frac{X_2}{a_2} \ldotp\ldotp = \frac{X_m}{a_m},</mrow>
+            </md>
+            we have, by a known theorem,
+            <md>
+                <mrow>\frac{X_1}{a_1} = \frac{X_2}{a_2} \ldotp\ldotp = \frac{X_m}{a_m} = \frac{X_1 + X_2 \ldotp\ldotp + X_m}{a_1 + a_2 \ldotp\ldotp + a_m} = 1.</mrow>
+            </md>
+            Hence <xref ref="ch21-eq-p3-7" text="custom">(7)</xref> becomes on substituting <m>a_1</m> for <m>X_1</m>, &amp;c.
+            <md>
+                <mrow>(xX_1) + (xX_2) \ldotp\ldotp + (xX_m) = x</mrow>
+            </md>
+            a mere identity.
+        </p>
+        <p>
+            Whenever, therefore, the events <m>x_1</m>, <m>x_2</m>, <m>\ldotp\ldotp x_n</m> are really independent, the system <xref ref="ch21-eq-p3-4" text="custom">(4)</xref> <xref ref="ch21-eq-p3-5" text="custom">(5)</xref> is a correct one, and is independent of the arbitrariness of the first step of the process by which it was obtained. When the said events are not independent, the final system of equations will possess, leaving in abeyance the principle of selection above stated, an arbitrary element. But from the persistent form of the equation <xref ref="ch21-eq-p3-5" text="custom">(5)</xref> it may be inferred that the solution is arbitrary in a less degree than the solutions to which the hypothesis of the absolute independence of the individual judgments would conduct us. The discussion of the limits of the value of <m>c</m>, as dependent upon the limits of the value of <m>x</m>, would determine such points.
+        </p>
+        <p>
+            These considerations suggest to us the question whether the equation <xref ref="ch21-eq-p3-7" text="custom">(7)</xref>, which is symmetrical with reference to the functions <m>X_1</m>, <m>X_2</m>, <m>\ldotp\ldotp X_m</m>, free from any arbitrary elements, and rigorously exact when the events <m>x_1</m>, <m>x_2</m>, <m>\ldotp\ldotp x_n</m> are really independent, might not be accepted as a mean general solution of the problem. The proper mode of determining this point would, I conceive, be to ascertain whether the value of <m>x</m> which it would afford would, in general, fall within the limits of the value of <m>c</m>, as determined by the systems of equations of which the system <xref ref="ch21-eq-p3-4" text="custom">(4)</xref>, <xref ref="ch21-eq-p3-5" text="custom">(5)</xref>, presents the type. It seems probable that under ordinary circumstances this would be the case. Independently of such considerations, however, we may regard <xref ref="ch21-eq-p3-7" text="custom">(7)</xref> as itself the expression of a certain principle of solution, viz., that regarding <m>X_1</m>, <m>X_2</m>, <m>\ldotp\ldotp X_m</m> as exclusive <em>causes</em> of the event whose probability is <m>x</m>, we accept the <!-- page 396 (PDF 412) -->probabilities of those causes <m>a_1</m>, <m>\ldotp\ldotp a_m</m> from experience, but form the conditional probabilities of the event as dependent upon such causes,
+            <md>
+                <mrow>\frac{(xX_1)}{X_1}, \ \frac{(xX_2)}{X_2}, \text{ \&amp;c. (XVII. Prop. i.)}</mrow>
+            </md>
+            <!-- XREF: ch17, Proposition I -->
+            on the hypothesis of the independence of individual judgments, and so deduce the equation <xref ref="ch21-eq-p3-7" text="custom">(7)</xref>. I conceive this, however, to be a less rigorous, though possibly, in practice a more convenient mode of procedure than that adopted in the general solution.
+        </p>
+    </section>
+
+    <!-- Original: article 12. -->
+    <section xml:id="ch21-art-12">
+        <title/>
+        <p>
+            It now only remains to assign the particular forms which the algebraic functions <m>X_i</m>, <m>(xX_i)</m>, &amp;c. in the above equations assume when the logical function <m>X_i</m> represents that event which consists in <m>r</m> members of the assembly voting one way, and <m>n - r</m> members the other way. It is evident that in this case the algebraic function <m>X_i</m> expresses what the probability of the supposed event would be were the events <m>x_1</m>, <m>x_2</m>, <m>\ldotp\ldotp x_n</m> independent, and their common probability measured by <m>x</m>. Hence we should have, by <xref ref="ch21-art-3" text="custom">Art. 3</xref>,
+            <!-- As printed: "x^r + (1 - x)^{n-r}" inside the braces (PDF 412, the "+" checked at 600 dpi). -->
+            <md>
+                <mrow>X_i = \frac{n(n - 1) \ldotp\ldotp (n - r + 1)}{1 \,.\, 2 \ldotp\ldotp r}\,\{x^r + (1 - x)^{n-r}\}.</mrow>
+            </md>
+            Under the same circumstances <m>(xX_i)</m> would represent the probability of the compound event, which consists in a particular member of the assembly forming a correct judgment, conjointly with the general state of voting recorded above. It would, therefore, be the probability that a particular member votes correctly, while of the remaining <m>n - 1</m> members, <m>r - 1</m> vote correctly; or that the same member votes correctly, while of the remaining <m>n - 1</m> members <m>r</m> vote incorrectly. Hence
+            <md>
+                <mrow>(xX_i) = \frac{(n-1)(n - 2) \ldotp\ldotp (n - r + 1)}{1 \,.\, 2 \ldotp\ldotp r - 1}\,x^r + \frac{(n - 1)(n - 2) \ldotp\ldotp (n - r)}{1 \,.\, 2 \ldotp\ldotp r}\,x^{n-r}.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: article 13. -->
+    <section xml:id="ch21-art-13">
+        <title/>
+        <!-- Original: Proposition IV. (centred heading above the article number "13.", which opens the italic statement) -->
+        <proposition xml:id="ch21-prop-4">
+            <statement>
+                <p>
+                    Given any system of probabilities drawn from recorded instances of unanimity, or of assigned numerical majority in the decisions of a criminal court of justice, required upon hypotheses similar to those of the last proposition, the mean probability <m>c</m> of <!-- page 397 (PDF 413) -->correct judgment for a member of the court, and the general probability <m>k</m> of guilt in an accused person.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            The solution of this problem differs in but a slight degree from that of the last, and may be referred to the same general formulæ, <xref ref="ch21-eq-p3-4" text="custom">(4)</xref> and <xref ref="ch21-eq-p3-5" text="custom">(5)</xref>, or <xref ref="ch21-eq-p3-7" text="custom">(7)</xref>. It is to be observed, that as there are two elements, <m>c</m> and <m>k</m>, to be determined, it is necessary to reserve two of the functions <m>X_1</m>, <m>X_2</m>, <m>\ldotp\ldotp X_{m-1}</m>, let us suppose <m>X_1</m> and <m>X_{m-1}</m>, for final comparison, employing either the remaining <m>m - 3</m> functions in the expression of the data, or the two respective sets <m>X_2</m>, <m>X_3</m>, <m>\ldotp\ldotp X_{m-1}</m>, and <m>X_1</m>, <m>X_2</m>, <m>\ldots X_{m-2}</m>. In either case it is supposed that there must be at least two original independent data. If the equation <xref ref="ch21-eq-p3-7" text="custom">(7)</xref> be alone employed, it would in the present instance furnish two equations, which may thus be written:
+            <md>
+                <mrow xml:id="ch21-eq-p4-1">\frac{a_1(xX_1)}{X_1} + \frac{a_2(xX_2)}{X_2} \ldotp\ldotp + \frac{a_m(xX_m)}{X_m} = x, \tag{1}</mrow>
+                <mrow xml:id="ch21-eq-p4-2">\frac{a_1(kX_1)}{X_1} + \frac{a_2(kX_2)}{X_2} \ldotp\ldotp + \frac{a_m(kX_m)}{X_m} = k. \tag{2}</mrow>
+            </md>
+        </p>
+        <p>
+            These equations are to be employed in the following manner:<mdash/> Let <m>x_1</m>, <m>x_2</m>, <m>\ldotp\ldotp x_n</m> represent those events which consist in the formation of a correct opinion by the members of the court respectively. Let also <m>w</m> represent that event which consists in the guilt of the accused member. By the aid of these symbols we can logically express the functions <m>X_1</m>, <m>X_2</m>, <m>\ldotp\ldotp X_{m-1}</m>, whose probabilities are given, as also the function <m>X_m</m>. Then from the function <m>X_1</m> select those constituents which contain, as a factor, any particular symbol of the set <m>x_1</m>, <m>x_2</m>, <m>\ldotp\ldotp x_n</m>, and also those constituents which contain as a factor <m>w</m>. In both results change <m>x_1</m>, <m>x_2</m>, <m>\ldotp\ldotp x_n</m> severally into <m>x</m>, and <m>w</m> into <m>k</m>. The above results will give <m>(xX_1)</m> and <m>(kX_1)</m>. Effecting the same transformations throughout, the system <xref ref="ch21-eq-p4-1" text="custom">(1)</xref>, <xref ref="ch21-eq-p4-2" text="custom">(2)</xref> will, upon the particular hypothesis involved, determine <m>x</m> and <m>k</m>.
+        </p>
+    </section>
+
+    <!-- Original: article 14. -->
+    <section xml:id="ch21-art-14">
+        <title/>
+        <p>
+            We may collect from the above investigations the following facts and conclusions:
+        </p>
+        <p>
+            1st. That from the mere records of agreement and disagreement in the opinions of any body of men, no definite numerical conclusions can be drawn respecting either the probability of cor<!-- page 398 (PDF 414) -->rect judgment in an individual member of the body, or the merit of the questions submitted to its consideration.
+        </p>
+        <p>
+            2nd. That such conclusions may be drawn upon various distinct hypotheses, as<mdash/>1st, Upon the usual hypothesis of the absolute independence of individual judgments; 2ndly, upon certain definite modifications of that hypothesis warranted by the actual data; 3rdly, upon a distinct principle of solution suggested by the appearance of a common form in the solutions obtained by the modifications above adverted to.
+        </p>
+        <p>
+            Lastly. That whatever of doubt may attach to the final results, rests not upon the imperfection of the method, which adapts itself equally to all hypotheses, but upon the uncertainty of the hypotheses themselves.
+        </p>
+        <p>
+            It seems, however, probable that with even the widest limits of hypothesis, consistent with the taking into account of <em>all</em> the data of experience, the deviation of the results obtained would be but slight, and that their mean values might be determined with great confidence by the methods of <xref ref="ch21-prop-3" text="custom">Prop. iii.</xref> Of those methods I should be disposed to give the preference to the first. Such a principle of mean solution having been agreed upon, other considerations seem to indicate that the values of <m>c</m> and <m>k</m> for tribunals and assemblies possessing a definite constitution, and governed in their deliberations by fixed rules, would remain nearly constant, subject, however, to a small secular variation, dependent upon the progress of knowledge and of justice among mankind. There exist at present few, if any, data proper for their determination.
+        </p>
+    </section>
 </chapter>
