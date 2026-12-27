@@ -2,7 +2,665 @@
 <!-- Original: VIII. On the reduction of systems of propositions -->
 <chapter xml:id="ch8" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>On the reduction of systems of propositions</title>
-    <p>
-        Not yet transcribed (printed pages 114-129).
-    </p>
+    <!-- page 114 (PDF 130) -->
+    <!-- The heading is "CHAPTER VIII." with the title in small capitals and a closing full stop. -->
+
+    <!-- Original: article 1. (opens with a drop capital "I") -->
+    <section xml:id="ch8-art-1">
+        <title/>
+        <p>
+            In the preceding chapters we have determined sufficiently for the most essential purposes the theory of single primary propositions, or, to speak more accurately, of primary propositions expressed by a single equation. And we have established upon that theory an adequate method. We have shown how any element involved in the given system of equations may be eliminated, and the relation which connects the remaining elements deduced in any proposed form, whether of denial, of affirmation, or of the more usual relation of subject and predicate. It remains that we proceed to the consideration of systems of propositions, and institute with respect to them a similar series of investigations. We are to inquire whether it is possible from the equations by which a system of propositions is expressed to eliminate, <em>ad libitum</em>, any number of the symbols involved; to deduce by interpretation of the result the whole of the relations implied among the remaining symbols; and to determine in particular the expression of any single element, or of any interpretable combination of elements, in terms of the other elements, so as to present the conclusion in any admissible form that may be required. These questions will be answered by showing that it is possible to reduce any system of equations, or any of the equations involved in a system, to an equivalent single equation, to which the methods of the previous chapters may be immediately applied. It will be seen also, that in this reduction is involved an important extension of the theory of single propositions, which in the previous discussion of the subject we were compelled to forego. This circumstance is not peculiar in its nature. There are many special departments of science which cannot be completely surveyed from within, but require to be studied also from an external point of view, and to be regarded in connexion with
+            <!-- page 115 (PDF 131) -->
+            other and kindred subjects, in order that their full proportions may be understood.
+        </p>
+        <p>
+            This chapter will exhibit two distinct modes of reducing systems of equations to equivalent single equations. The first of these rests upon the employment of arbitrary constant multipliers. It is a method sufficiently simple in theory, but it has the inconvenience of rendering the subsequent processes of elimination and development, when they occur, somewhat tedious. It was, however, the method of reduction first discovered, and partly on this account, and partly on account of its simplicity, it has been thought proper to retain it. The second method does not require the introduction of arbitrary constants, and is in nearly all respects preferable to the preceding one. It will, therefore, generally be adopted in the subsequent investigations of this work.
+        </p>
+    </section>
+
+    <!-- Original: article 2. -->
+    <section xml:id="ch8-art-2">
+        <title/>
+        <p>
+            We proceed to the consideration of the first method.
+        </p>
+        <!-- Original: Proposition I. (centred heading in small capitals; the enunciation is in italics) -->
+        <proposition xml:id="ch8-prop-1">
+            <statement>
+                <p>
+                    Any system of logical equations may be reduced to a single equivalent equation, by multiplying each equation after the first by a distinct arbitrary constant quantity, and adding all the results, including the first equation, together.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            By Prop. 2, Chap. vi.<!-- XREF: ch6, Proposition II -->, the interpretation of any single equation, <m>f(x, y \twodots) = 0</m> is obtained by equating to 0 those constituents of the development of the first member, whose coefficients do not vanish. And hence, if there be given two equations, <m>f(x, y \twodots) = 0</m>, and <m>F(x, y \twodots) = 0</m>, their united import will be contained in the system of results formed by equating to 0 all those constituents which thus present themselves in both, or in either, of the given equations developed according to the Rule of Chap. vi.<!-- XREF: ch6, Chap. vi., the Rule --> Thus let it be supposed, that we have the two equations
+            <md>
+                <mrow xml:id="ch8-eq-2-1">xy - 2x = 0, \tag{1}</mrow>
+                <mrow xml:id="ch8-eq-2-2">x - y = 0; \tag{2}</mrow>
+            </md>
+            The development of the first gives
+            <md>
+                <mrow>-xy - 2x(1 - y) = 0;</mrow>
+            </md>
+            whence,
+            <md>
+                <mrow xml:id="ch8-eq-2-3">xy = 0, \quad x(1 - y) = 0. \tag{3}</mrow>
+            </md>
+            <!-- page 116 (PDF 132) -->
+            The development of the second equation gives
+            <md>
+                <mrow>x(1 - y) - y(1 - x) = 0;</mrow>
+            </md>
+            whence,
+            <md>
+                <mrow xml:id="ch8-eq-2-4">x(1 - y) = 0, \quad y(1 - x) = 0. \tag{4}</mrow>
+            </md>
+            The constituents whose coefficients do not vanish in both developments are <m>xy</m>, <m>x(1 - y)</m>, and <m>(1 - x)y</m>, and these would together give the system
+            <md>
+                <mrow xml:id="ch8-eq-2-5">xy = 0, \quad x(1 - y) = 0, \quad (1 - x)y = 0; \tag{5}</mrow>
+            </md>
+            which is equivalent to the two systems given by the developments separately, seeing that in those systems the equation <m>x(1 - y) = 0</m> is repeated. Confining ourselves to the case of binary systems of equations, it remains then to determine a single equation, which on development shall yield the same constituents with coefficients which do not vanish, as the given equations produce.
+        </p>
+        <p>
+            Now if we represent by
+            <md>
+                <mrow>V_1 = 0, \quad V_2 = 0,</mrow>
+            </md>
+            the given equations, <m>V_1</m> and <m>V_2</m> being functions of the logical symbols <m>x</m>, <m>y</m>, <m>z</m>, &amp;c.; then the single equation
+            <md>
+                <mrow xml:id="ch8-eq-2-6">V_1 + cV_2 = 0, \tag{6}</mrow>
+            </md>
+            <m>c</m> being an arbitrary constant quantity, will accomplish the required object. For let <m>At</m> represent any term in the full development <m>V_1</m> wherein <m>t</m> is a constituent and <m>A</m> its numerical coefficient, and let <m>Bt</m> represent the corresponding term in the full development of <m>V_2</m>, then will the corresponding term in the development of <xref ref="ch8-eq-2-6" text="custom">(6)</xref> be
+            <md>
+                <mrow>(A + cB)t.</mrow>
+            </md>
+            The coefficient of <m>t</m> vanishes if <m>A</m> and <m>B</m> both vanish, but not otherwise. For if we assume that <m>A</m> and <m>B</m> do not both vanish, and at the same time make
+            <md>
+                <mrow xml:id="ch8-eq-2-7">A + cB = 0, \tag{7}</mrow>
+            </md>
+            the following cases alone can present themselves.
+        </p>
+        <p>
+            1st. That <m>A</m> vanishes and <m>B</m> does not vanish. In this case the above equation becomes
+            <md>
+                <mrow>cB = 0,</mrow>
+            </md>
+            <!-- page 117 (PDF 133) -->
+            and requires that <m>c = 0</m>. But this contradicts the hypothesis that <m>c</m> is an <em>arbitrary</em> constant.
+        </p>
+        <p>
+            2nd. That <m>B</m> vanishes and <m>A</m> does not vanish. This assumption reduces <xref ref="ch8-eq-2-7" text="custom">(7)</xref> to
+            <md>
+                <mrow>A = 0,</mrow>
+            </md>
+            by which the assumption is itself violated.
+        </p>
+        <p>
+            3rd. That neither <m>A</m> nor <m>B</m> vanishes. The equation <xref ref="ch8-eq-2-7" text="custom">(7)</xref> then gives
+            <md>
+                <mrow>c = \frac{-A}{B},</mrow>
+            </md>
+            which is a definite value, and, therefore, conflicts with the hypothesis that <m>c</m> is arbitrary.
+        </p>
+        <p>
+            Hence the coefficient <m>A + cB</m> vanishes when <m>A</m> and <m>B</m> both vanish, but not otherwise. Therefore, the same constituents will appear in the development of <xref ref="ch8-eq-2-6" text="custom">(6)</xref>, with coefficients which do not vanish, as in the equations <m>V_1 = 0</m>, <m>V_2 = 0</m>, singly or together. And the equation <m>V_1 + cV_2 = 0</m>, will be equivalent to the system <m>V_1 = 0</m>, <m>V_2 = 0</m>.
+        </p>
+        <p>
+            By similar reasoning it appears, that the general system of equations
+            <md>
+                <mrow>V_1 = 0, \quad V_2 = 0, \quad V_3 = 0, \text{ \&amp;c.};</mrow>
+            </md>
+            may be replaced by the single equation
+            <md>
+                <mrow>V_1 + cV_2 + c'V_3 + \text{\&amp;c.} = 0,</mrow>
+            </md>
+            <m>c</m>, <m>c'</m>, &amp;c., being arbitrary constants. The equation thus formed may be treated in all respects as the ordinary logical equations of the previous chapters. The arbitrary constants <m>c_1</m>, <m>c_2</m>, &amp;c., are not <em>logical</em> symbols. They do not satisfy the law,
+            <md>
+                <mrow>c_1(1 - c_1) = 0, \quad c_2(1 - c_2) = 0.</mrow>
+            </md>
+            But their introduction is justified by that general principle which has been stated in <xref ref="ch2-art-15" text="custom">(II. 15)</xref> and <xref ref="ch5-art-6" text="custom">(V. 6)</xref>, and exemplified in nearly all our subsequent investigations, viz., that equations involving the symbols of Logic may be treated in all respects as if those symbols were symbols of quantity, subject to the special law <m>x(1 - x) = 0</m>, until in the final stage of solution they assume a form interpretable in that system of thought with which Logic is conversant.
+        </p>
+    </section>
+
+    <!-- page 118 (PDF 134) -->
+    <!-- Original: article 3. -->
+    <section xml:id="ch8-art-3">
+        <title/>
+        <p>
+            The following example will serve to illustrate the above method.
+        </p>
+        <!-- Original: Ex. 1. (run-in "Ex. 1.—"; the solution follows as plain paragraphs) -->
+        <example xml:id="ch8-ex-1">
+            <p>
+                Suppose that an analysis of the properties of a particular class of substances has led to the following general conclusions, viz.:
+            </p>
+            <p>
+                1st. That wherever the properties <m>A</m> and <m>B</m> are combined, either the property <m>C</m>, or the property <m>D</m>, is present also; but they are not jointly present.
+            </p>
+            <p>
+                2nd. That wherever the properties <m>B</m> and <m>C</m> are combined, the properties <m>A</m> and <m>D</m> are either both present with them, or both absent.
+            </p>
+            <p>
+                3rd. That wherever the properties <m>A</m> and <m>B</m> are both absent, the properties <m>C</m> and <m>D</m> are both absent also; and <em>vice versâ</em>, where the properties <m>C</m> and <m>D</m> are both absent, <m>A</m> and <m>B</m> are both absent also.
+            </p>
+            <p>
+                Let it then be required from the above to determine what may be concluded in any particular instance from the presence of the property <m>A</m> with respect to the presence or absence of the properties <m>B</m> and <m>C</m>, paying no regard to the property <m>D</m>.
+            </p>
+        </example>
+        <p>
+            <!-- Original: four lines set apart; the last three begin with ditto marks, printed ",," as here. -->
+            <ul marker="">
+                <li>Represent the property <m>A</m> by <m>x</m>;</li>
+                <li>,, the property <m>B</m> by <m>y</m>;</li>
+                <li>,, the property <m>C</m> by <m>z</m>;</li>
+                <li>,, the property <m>D</m> by <m>w</m>.</li>
+            </ul>
+        </p>
+        <p>
+            Then the symbolical expression of the premises will be
+            <md>
+                <mrow>xy = v\{w(1 - z) + z(1 - w)\};</mrow>
+                <mrow>yz = v\{xw + (1 - x)(1 - w)\};</mrow>
+                <mrow>(1 - x)(1 - y) = (1 - z)(1 - w).</mrow>
+            </md>
+            From the first two of these equations, separately eliminating the indefinite class symbol <m>v</m>, we have
+            <md>
+                <mrow>xy\{1 - w(1 - z) - z(1 - w)\} = 0;</mrow>
+                <mrow>yz\{1 - xw - (1 - x)(1 - w)\} = 0.</mrow>
+            </md>
+            Now if we observe that by development
+            <md>
+                <mrow>1 - w(1 - z) - z(1 - w) = wz + (1 - w)(1 - z),</mrow>
+            </md>
+            and
+            <md>
+                <mrow>1 - xw - (1 - x)(1 - w) = x(1 - w) + w(1 - x),</mrow>
+            </md>
+            <!-- page 119 (PDF 135) -->
+            and in these expressions replace, for simplicity,
+            <md>
+                <mrow>1 - x \text{ by } \bar{x}, \quad 1 - y \text{ by } \bar{y}, \quad \text{\&amp;c.},</mrow>
+            </md>
+            we shall have from the three last equations,
+            <md>
+                <mrow xml:id="ch8-eq-3-1">xy(wz + \bar{w}\bar{z}) = 0; \tag{1}</mrow>
+                <mrow xml:id="ch8-eq-3-2">yz(x\bar{w} + \bar{x}w) = 0; \tag{2}</mrow>
+                <mrow xml:id="ch8-eq-3-3">\bar{x}\bar{y} = \bar{w}\bar{z}; \tag{3}</mrow>
+            </md>
+            <!-- In (3) the w of "w̄z̄" is printed imperfect, like v; the errata (PDF 441) name it: "Page 119, line 6, the letter w imperfect, like v." Written w, as the conventions direct. -->
+            and from this system we must eliminate <m>w</m>.
+        </p>
+        <p>
+            Multiplying the second of the above equations by <m>c</m>, and the third by <m>c'</m>, and adding the results to the first, we have
+            <!-- As printed: the last term "\bar{w}\bar{x}"; the errata (PDF 441) read "Page 119, line 10, for w̄x̄ read w̄z̄." -->
+            <md>
+                <mrow>xy(wz + \bar{w}\bar{z}) + cyz(x\bar{w} + \bar{x}w) + c'(\bar{x}\bar{y} - \bar{w}\bar{x}) = 0.</mrow>
+            </md>
+            When <m>w</m> is made equal to 1, and therefore <m>\bar{w}</m> to 0, the first member of the above equation becomes
+            <md>
+                <mrow>xyz + c\bar{x}yz + c'\bar{x}\bar{y}.</mrow>
+            </md>
+            And when in the same member <m>w</m> is made 0 and <m>\bar{w} = 1</m>, it becomes
+            <md>
+                <mrow>xy\bar{z} + cxyz + c'\bar{x}\bar{y} - c'\bar{z}.</mrow>
+            </md>
+            Hence the result of the elimination of <m>w</m> may be expressed in the form
+            <md>
+                <mrow xml:id="ch8-eq-3-4">(xyz + c\bar{x}yz + c'\bar{x}\bar{y})(xy\bar{z} + cxyz + c'\bar{x}\bar{y} - c'\bar{z}) = 0; \tag{4}</mrow>
+            </md>
+            and from this equation <m>x</m> is to be determined.
+        </p>
+        <p>
+            Were we now to proceed as in former instances, we should multiply together the factors in the first member of the above equation; but it may be well to show that such a course is not at all necessary. Let us develop the first member of <xref ref="ch8-eq-3-4" text="custom">(4)</xref> with reference to <m>x</m>, the symbol whose expression is sought, we find
+            <md>
+                <mrow>yz(y\bar{z} + cyz - c'\bar{z})x + (cyz + c'\bar{y})(c'\bar{y} - c'\bar{z})(1 - x) = 0;</mrow>
+            </md>
+            or,
+            <md>
+                <mrow>cyzx + (cyz + c'\bar{y})(c'\bar{y} - c'\bar{z})(1 - x) = 0;</mrow>
+            </md>
+            whence we find,
+            <md>
+                <mrow>x = \frac{(cyz + c'\bar{y})(c'\bar{y} - c'\bar{z})}{(cyz + c'\bar{y})(c'\bar{y} - c'\bar{z}) - cyz};</mrow>
+            </md>
+            and developing the second member with respect to <m>y</m> and <m>z</m>,
+            <!-- page 120 (PDF 136) -->
+            <!-- As printed: the last term "\frac{0}{0}\bar{y}z"; the errata (PDF 441) read "Page 120, line 1, last term, for z read z̄." -->
+            <md>
+                <mrow>x = 0yz + \frac{0}{0}y\bar{z} + \frac{c'^2}{c'^2}\bar{y}z + \frac{0}{0}\bar{y}z;</mrow>
+            </md>
+            or,
+            <md>
+                <mrow>x = (1 - y)z + \frac{0}{0}y(1 - z) + \frac{0}{0}(1 - y)(1 - z);</mrow>
+            </md>
+            or,
+            <md>
+                <mrow>x = (1 - y)z + \frac{0}{0}(1 - z);</mrow>
+            </md>
+            the interpretation of which is, <em>Wherever the property <m>A</m> is present, there either <m>C</m> is present and <m>B</m> absent, or <m>C</m> is absent.</em> And inversely, <em>Wherever the property <m>C</m> is present, and the property <m>B</m> absent, there the property <m>A</m> is present.</em>
+        </p>
+        <p>
+            These results may be much more readily obtained by the method next to be explained. It is, however, satisfactory to possess different modes, serving for mutual verification, of arriving at the same conclusion.
+        </p>
+    </section>
+
+    <!-- Original: article 4. -->
+    <section xml:id="ch8-art-4">
+        <title/>
+        <p>
+            We proceed to the second method.
+        </p>
+        <!-- Original: Proposition II. (centred heading in small capitals; the enunciation is in italics) -->
+        <proposition xml:id="ch8-prop-2">
+            <statement>
+                <p>
+                    If any equations, <m>V_1 = 0</m>, <m>V_2 = 0</m>, &amp;c., are such that the developments of their first members consist only of constituents with positive coefficients, those equations may be combined together into a single equivalent equation by addition.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            For, as before, let <m>At</m> represent any term in the development of the function <m>V_1</m>, <m>Bt</m> the corresponding term in the development of <m>V_2</m>, and so on. Then will the corresponding term in the development of the equation
+            <md>
+                <mrow xml:id="ch8-eq-4-1">V_1 + V_2 + \text{\&amp;c.} = 0, \tag{1}</mrow>
+            </md>
+            formed by the addition of the several given equations, be
+            <md>
+                <mrow>(A + B + \text{\&amp;c.})t.</mrow>
+            </md>
+            But as by hypothesis the coefficients <m>A</m>, <m>B</m>, &amp;c. are none of them negative, the aggregate coefficient <m>A + B</m>, &amp;c. in the derived equation will only vanish when the separate coefficients <m>A</m>, <m>B</m>, &amp;c. vanish together. Hence the same constituents will appear in the development of the equation <xref ref="ch8-eq-4-1" text="custom">(1)</xref> as in the several equations <m>V_1 = 0</m>, <m>V_2 = 0</m>, &amp;c. of the original system taken collectively, and therefore the interpretation of the equation <xref ref="ch8-eq-4-1" text="custom">(1)</xref> will be equivalent<!-- page 121 (PDF 137) --> to the collective interpretations of the several equations from which it is derived.
+        </p>
+    </section>
+
+    <!-- Original: article 5. (the article number opens the italic enunciation of Proposition III) -->
+    <section xml:id="ch8-art-5">
+        <title/>
+        <!-- Original: Proposition III. (centred heading in small capitals; the enunciation is in italics) -->
+        <proposition xml:id="ch8-prop-3">
+            <statement>
+                <p>
+                    If <m>V_1 = 0</m>, <m>V_2 = 0</m>, &amp;c. represent any system of equations, the terms of which have by transposition been brought to the first side, then the combined interpretation of the system will be involved in the single equation,
+                    <md>
+                        <mrow>V_1^2 + V_2^2 + \text{\&amp;c.} = 0,</mrow>
+                    </md>
+                    formed by adding together the squares of the given equations.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            For let any equation of the system, as <m>V_1 = 0</m>, produce on development an equation
+            <md>
+                <mrow>a_1 t_1 + a_2 t_2 + \text{\&amp;c.} = 0,</mrow>
+            </md>
+            in which <m>t_1</m>, <m>t_2</m>, &amp;c. are constituents, and <m>a_1</m>, <m>a_2</m>, &amp;c. their corresponding coefficients. Then the equation <m>V_1^2 = 0</m> will produce on development an equation
+            <md>
+                <mrow>a_1^2 t_1 + a_2^2 t_2 + \text{\&amp;c.} = 0,</mrow>
+            </md>
+            as may be proved either from the law of the development or by squaring the function <m>a_1 t_1 + a_2 t_2</m>, &amp;c. in subjection to the conditions
+            <md>
+                <mrow>t_1^2 = t_1, \quad t_2^2 = t_2, \quad t_1 t_2 = 0,</mrow>
+            </md>
+            assigned in <xref ref="ch5-prop-3" text="custom">Prop. 3, Chap. v.</xref> Hence the constituents which appear in the expansion of the equation <m>V_1^2 = 0</m>, are the same with those which appear in the expansion of the equation <m>V_1 = 0</m>, and they have positive coefficients. And the same remark applies to the equations <m>V_2 = 0</m>, &amp;c. Whence, by the last Proposition, the equation
+            <md>
+                <mrow>V_1^2 + V_2^2 + \text{\&amp;c.} = 0</mrow>
+            </md>
+            will be equivalent in interpretation to the system of equations
+            <md>
+                <mrow>V_1 = 0, \quad V_2 = 0, \text{ \&amp;c.}</mrow>
+            </md>
+        </p>
+        <!-- Original: run-in "Corollary.—" in italics, unnumbered; the text is in roman -->
+        <corollary xml:id="ch8-cor-1">
+            <statement>
+                <p>
+                    Any equation, <m>V = 0</m>, of which the first member already satisfies the condition
+                    <md>
+                        <mrow>V^2 = V, \text{ or } V(1 - V) = 0,</mrow>
+                    </md>
+                    <!-- page 122 (PDF 138) -->
+                    does not need (as it would remain unaffected by) the process of squaring.
+                </p>
+            </statement>
+        </corollary>
+        <p>
+            Such equations are, indeed, immediately developable into a series of constituents, with coefficients equal to 1, <xref ref="ch5-prop-4" text="custom">Chap. v. Prop. 4</xref>.
+        </p>
+    </section>
+
+    <!-- Original: article 6. (the article number opens the italic enunciation of Proposition IV) -->
+    <section xml:id="ch8-art-6">
+        <title/>
+        <!-- Original: Proposition IV. (centred heading in small capitals; the enunciation is in italics) -->
+        <proposition xml:id="ch8-prop-4">
+            <statement>
+                <p>
+                    Whenever the equations of a system have by the above process of squaring, or by any other process, been reduced to a form such that all the constituents exhibited in their development have positive coefficients, any derived equations obtained by elimination will possess the same character, and may be combined with the other equations by addition.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            Suppose that we have to eliminate a symbol <m>x</m> from any equation <m>V = 0</m>, which is such that none of the constituents, in the full development of its first member, have negative coefficients. That expansion may be written in the form
+            <md>
+                <mrow>V_1 x + V_0(1 - x) = 0,</mrow>
+            </md>
+            <m>V_1</m> and <m>V_0</m> being each of the form
+            <md>
+                <mrow>a_1 t_1 + a_2 t_2 \twodots + a_n t_n,</mrow>
+            </md>
+            in which <m>t_1 t_2 \twodots t_n</m> are constituents of the other symbols, and <m>a_1 a_2 \twodots a_n</m> in each case positive or vanishing quantities. The result of elimination is
+            <!-- As printed: "V_1 V_2" here and below, after "V_1" and "V_0" above. -->
+            <md>
+                <mrow>V_1 V_2 = 0;</mrow>
+            </md>
+            and as the coefficients in <m>V_1</m> and <m>V_2</m> are none of them negative, there can be no negative coefficients in the product <m>V_1 V_2</m>. Hence the equation <m>V_1 V_2 = 0</m> may be added to any other equation, the coefficients of whose constituents are positive, and the resulting equation will combine the full significance of those from which it was obtained.
+        </p>
+    </section>
+
+    <!-- Original: article 7. (the article number opens the italic enunciation of Proposition V) -->
+    <section xml:id="ch8-art-7">
+        <title/>
+        <!-- Original: Proposition V. (centred heading in small capitals; the enunciation is in italics) -->
+        <proposition xml:id="ch8-prop-5">
+            <statement>
+                <p>
+                    To deduce from the previous Propositions a practical rule or method for the reduction of systems of equations expressing propositions in Logic.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            We have by the previous investigations established the following points, viz.:
+        </p>
+        <p>
+            <!-- page 123 (PDF 139) -->
+            1st. That any equations which are of the form <m>V = 0</m>, <m>V</m> satisfying the fundamental law of duality <m>V(1 - V) = 0</m>, may be combined together by simple addition.
+        </p>
+        <p>
+            2ndly. That any other equations of the form <m>V = 0</m> may be reduced, by the process of squaring, to a form in which the same principle of combination by mere addition is applicable.
+        </p>
+        <p>
+            It remains then only to determine what equations in the actual expression of propositions belong to the former, and what to the latter, class.
+        </p>
+        <p>
+            Now the general types of propositions have been set forth in the conclusion of Chap. iv.<!-- XREF: ch4, Chap. iv., its conclusion (general types of propositions) --> The division of propositions which they represent is as follows:
+        </p>
+        <p>
+            1st. Propositions, of which the subject is universal, and the predicate particular.
+        </p>
+        <p>
+            The symbolical type <xref ref="ch4-art-15" text="custom">(IV. 15)</xref> is
+            <md>
+                <mrow>X = vY,</mrow>
+            </md>
+            <m>X</m> and <m>Y</m> satisfying the law of duality. Eliminating <m>v</m>, we have
+            <md>
+                <mrow xml:id="ch8-eq-7-1">X(1 - Y) = 0, \tag{1}</mrow>
+            </md>
+            and this will be found also to satisfy the same law. No further reduction by the process of squaring is needed.
+        </p>
+        <p>
+            2nd. Propositions of which both terms are universal, and of which the symbolical type is
+            <md>
+                <mrow>X = Y,</mrow>
+            </md>
+            <m>X</m> and <m>Y</m> separately satisfying the law of duality. Writing the equation in the form <m>X - Y = 0</m>, and squaring, we have
+            <md>
+                <mrow>X - 2XY + Y = 0,</mrow>
+            </md>
+            or
+            <md>
+                <mrow xml:id="ch8-eq-7-2">X(1 - Y) + Y(1 - X) = 0. \tag{2}</mrow>
+            </md>
+            The first member of this equation satisfies the law of duality, as is evident from its very form.
+        </p>
+        <p>
+            We may arrive at the same equation in a different manner. The equation
+            <md>
+                <mrow>X = Y</mrow>
+            </md>
+            is equivalent to the two equations
+            <md>
+                <mrow>X = vY, \quad Y = vX,</mrow>
+            </md>
+            <!-- page 124 (PDF 140) -->
+            (for to affirm that <m>X</m>'s are identical with <m>Y</m>'s is to affirm both that All <m>X</m>'s are <m>Y</m>'s, and that All <m>Y</m>'s are <m>X</m>'s). Now these equations give, on elimination of <m>v</m>,
+            <md>
+                <mrow>X(1 - Y) = 0, \quad Y(1 - X) = 0,</mrow>
+            </md>
+            which added, produce <xref ref="ch8-eq-7-2" text="custom">(2)</xref>.
+        </p>
+        <p>
+            3rd. Propositions of which both terms are particular. The form of such propositions is
+            <md>
+                <mrow>vX = vY,</mrow>
+            </md>
+            but <m>v</m> is not quite arbitrary, and therefore must not be eliminated. For <m>v</m> is the representative of <em>some</em>, which, though it may include in its meaning <em>all</em>, does not include <em>none</em>. We must therefore transpose the second member to the first side, and square the resulting equation according to the rule.
+        </p>
+        <p>
+            The result will obviously be
+            <md>
+                <mrow>vX(1 - Y) + vY(1 - X) = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            The above conclusions it may be convenient to embody in a Rule, which will serve for constant future direction.
+        </p>
+    </section>
+
+    <!-- Original: article 8, which opens with the run-in heading "Rule.—" (small capitals); the rule is set in italics, its displays in roman with "into" in italics. -->
+    <section xml:id="ch8-art-8">
+        <title/>
+        <paragraphs xml:id="ch8-rule">
+            <title>Rule</title>
+            <p>
+                <em>The equations being so expressed as that the terms <m>X</m> and <m>Y</m> in the following typical forms obey the law of duality, change the equations</em>
+                <md>
+                    <mrow>X \amp = vY \textit{ into } X(1 - Y) = 0,</mrow>
+                    <mrow>X \amp = Y \textit{ into } X(1 - Y) + Y(1 - X) = 0.</mrow>
+                    <mrow>vX \amp = vY \textit{ into } vX(1 - Y) + vY(1 - X) = 0.</mrow>
+                </md>
+                <em>Any equation which is given in the form <m>X = 0</m> will not need transformation, and any equation which presents itself in the form <m>X = 1</m> may be replaced by</em> <m>1 - X = 0</m>, <em>as appears from the second of the above transformations.</em>
+            </p>
+        </paragraphs>
+        <p>
+            When the equations of the system have thus been reduced, any of them, as well as any equations derived from them by the process of elimination, may be combined by addition.
+        </p>
+    </section>
+
+    <!-- Original: article 9, which opens with the run-in heading "Note.—" (small capitals); the note is in roman. -->
+    <section xml:id="ch8-art-9">
+        <title/>
+        <paragraphs xml:id="ch8-note">
+            <title>Note</title>
+            <p>
+                It has been seen in Chapter iv.<!-- XREF: ch4, Chapter iv. --> that in literally translating the terms of a proposition, without attending to its real meaning, into the language of symbols, we may produce equations in which the terms <m>X</m> and <m>Y</m> do not obey the law of duality. The equation <m>w = st(p + r)</m>, given in <xref ref="ch4-eq-3" text="custom">(3)</xref> <xref ref="ch4-prop-3" text="custom">Prop. 3</xref> of
+                <!-- page 125 (PDF 141) -->
+                the chapter referred to, is of this kind. Such equations, however, as it has been seen, have a meaning. Should it, for curiosity, or for any other motive, be determined to employ them, it will be best to reduce them by the Rule (VI. 5)<!-- XREF: ch6, article 5 (the Rule) -->.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: article 10. -->
+    <section xml:id="ch8-art-10">
+        <title/>
+        <!-- Original: Ex. 2. (run-in "Ex. 2.—" after the article number; the solution follows as plain paragraphs and runs into articles 11-13) -->
+        <example xml:id="ch8-ex-2">
+            <p>
+                Let us take the following Propositions of Elementary Geometry:
+            </p>
+            <p>
+                1st. Similar figures consist of all whose corresponding angles are equal, and whose corresponding sides are proportional.
+            </p>
+            <p>
+                2nd. Triangles whose corresponding angles are equal have their corresponding sides proportional, and <em>vice versâ</em>.
+            </p>
+        </example>
+        <p>
+            To represent these premises, let us make
+            <md>
+                <mrow>s \amp = \text{similar.}</mrow>
+                <mrow>t \amp = \text{triangles.}</mrow>
+                <mrow>q \amp = \text{having corresponding angles equal.}</mrow>
+                <mrow>r \amp = \text{having corresponding sides proportional.}</mrow>
+            </md>
+            Then the premises are expressed by the following equations:
+            <md>
+                <mrow xml:id="ch8-eq-10-1">s \amp = qr, \tag{1}</mrow>
+                <mrow xml:id="ch8-eq-10-2">tq \amp = tr. \tag{2}</mrow>
+            </md>
+            Reducing by the Rule, or, which amounts to the same thing, bringing the terms of these equations to the first side, squaring each equation, and then adding, we have
+            <md>
+                <mrow xml:id="ch8-eq-10-3">s + qr - 2qrs + tq + tr - 2tqr = 0. \tag{3}</mrow>
+            </md>
+            Let it be required to deduce a description of dissimilar figures formed out of the elements expressed by the terms, <em>triangles</em>, having corresponding angles equal, having corresponding sides proportional.
+        </p>
+        <p>
+            We have from <xref ref="ch8-eq-10-3" text="custom">(3)</xref>,
+            <md>
+                <mrow>s \amp = \frac{tq + qr + rt - 2tqr}{2qr - 1},</mrow>
+                <mrow xml:id="ch8-eq-10-4">\therefore 1 - s \amp = \frac{qr - tq - rt + 2tqr - 1}{2qr - 1}. \tag{4}</mrow>
+            </md>
+            And fully developing the second member, we find
+            <md>
+                <mrow>1 - s \amp = 0tqr + 2tq(1 - r) + 2tr(1 - q) + t(1 - q)(1 - r)</mrow>
+                <mrow>\amp \quad + 0(1 - t)qr + (1 - t)q(1 - r) + (1 - t)r(1 - q)</mrow>
+                <mrow xml:id="ch8-eq-10-5">\amp \quad + (1 - t)(1 - q)(1 - r). \tag{5}</mrow>
+            </md>
+            <!-- page 126 (PDF 142) -->
+            In the above development two of the terms have the coefficient 2, these must be equated to 0 by the Rule, then those terms whose coefficients are 0 being rejected, we have
+            <md>
+                <mrow>1 - s \amp = t(1 - q)(1 - r) + (1 - t)q(1 - r) + (1 - t)r(1 - q)</mrow>
+                <mrow xml:id="ch8-eq-10-6">\amp \qquad\qquad + (1 - t)(1 - q)(1 - r); \tag{6}</mrow>
+                <mrow xml:id="ch8-eq-10-7">tq(1 - r) \amp = 0; \tag{7}</mrow>
+                <mrow xml:id="ch8-eq-10-8">tr(1 - q) \amp = 0; \tag{8}</mrow>
+            </md>
+            the direct interpretation of which is
+        </p>
+        <p>
+            1st. <em>Dissimilar figures consist of all triangles which have not their corresponding angles equal and sides proportional, and of all figures not being triangles which have either their angles equal, and sides not proportional, or their corresponding sides proportional, and angles not equal, or neither their corresponding angles equal nor corresponding sides proportional.</em>
+        </p>
+        <p>
+            2nd. <em>There are no triangles whose corresponding angles are equal, and sides not proportional.</em>
+        </p>
+        <p>
+            3rd. <em>There are no triangles whose corresponding sides are proportional and angles not equal.</em>
+        </p>
+    </section>
+
+    <!-- Original: article 11. -->
+    <section xml:id="ch8-art-11">
+        <title/>
+        <p>
+            Such are the immediate interpretations of the final equation. It is seen, in accordance with the general theory, that in deducing a description of a particular class of objects, viz., dissimilar figures, in terms of certain other elements of the original premises, we obtain also the independent relations which exist among those elements in virtue of the same premises. And that this is not superfluous information, even as respects the immediate object of inquiry, may easily be shown. For example, the independent relations may always be made use of to reduce, if it be thought desirable, to a briefer form, the expression of that relation which is directly sought. Thus if we write <xref ref="ch8-eq-10-7" text="custom">(7)</xref> in the form
+            <md>
+                <mrow>0 = tq(1 - r),</mrow>
+            </md>
+            and add it to <xref ref="ch8-eq-10-6" text="custom">(6)</xref>, we get, since
+            <md>
+                <mrow>t(1 - q)(1 - r) + tq(1 - r) = t(1 - r),</mrow>
+                <mrow>1 - s = t(1 - r) + (1 - t)q(1 - r) + (1 - t)r(1 - q)</mrow>
+                <mrow>\qquad\qquad + (1 - t)(1 - q)(1 - r),</mrow>
+            </md>
+            <!-- page 127 (PDF 143) -->
+            which, on interpretation, would give for the first term of the description of dissimilar figures, <q>Triangles whose corresponding sides are not proportional,</q> instead of the fuller description originally obtained. A regard to convenience must always determine the propriety of such reduction.
+        </p>
+    </section>
+
+    <!-- Original: article 12. -->
+    <section xml:id="ch8-art-12">
+        <title/>
+        <p>
+            A reduction which is always advantageous (VII. 15)<!-- XREF: ch7, article 15 --> consists in collecting the terms of the immediate description sought, as of the second member of <xref ref="ch8-eq-10-5" text="custom">(5)</xref> or <xref ref="ch8-eq-10-6" text="custom">(6)</xref>, into as few groups as possible. Thus the third and fourth terms of the second member of <xref ref="ch8-eq-10-6" text="custom">(6)</xref> produce by addition the single term <m>(1 - t)(1 - q)</m>. If this reduction be combined with the last, we have
+            <md>
+                <mrow>1 - s = t(1 - r) + (1 - t)q(1 - r) + (1 - t)(1 - q),</mrow>
+            </md>
+            the interpretation of which is
+        </p>
+        <p>
+            <em>Dissimilar figures consist of all triangles whose corresponding sides are not proportional, and all figures not being triangles which have either their corresponding angles unequal, or their corresponding angles equal, but sides not proportional.</em>
+        </p>
+        <p>
+            The fulness of the general solution is therefore not a superfluity. While it gives us all the information that we seek, it provides us also with the means of expressing that information in the mode that is most advantageous.
+        </p>
+    </section>
+
+    <!-- Original: article 13. -->
+    <section xml:id="ch8-art-13">
+        <title/>
+        <p>
+            Another observation, illustrative of a principle which has already been stated, remains to be made. Two of the terms in the full development of <m>1 - s</m> in <xref ref="ch8-eq-10-5" text="custom">(5)</xref> have 2 for their coefficients, instead of <m>\frac{1}{0}</m>. It will hereafter be shown that this circumstance indicates that the two premises were not independent. To verify this, let us resume the equations of the premises in their reduced forms, viz.,
+            <md>
+                <mrow>s(1 - qr) + qr(1 - s) = 0,</mrow>
+                <mrow>tq(1 - r) + tr(1 - q) = 0.</mrow>
+            </md>
+            Now if the first members of these equations have any common constituents, they will appear on multiplying the equations together. If we do this we obtain
+            <md>
+                <mrow>stq(1 - r) + str(1 - q) = 0.</mrow>
+            </md>
+            <!-- page 128 (PDF 144) -->
+            Whence there will result
+            <md>
+                <mrow>stq(1 - r) = 0, \quad str(1 - q) = 0,</mrow>
+            </md>
+            these being equations which are deducible from either of the primitive ones. Their interpretations are<mdash/>
+        </p>
+        <p>
+            <em>Similar triangles which have their corresponding angles equal have their corresponding sides proportional.</em>
+        </p>
+        <p>
+            <em>Similar triangles which have their corresponding sides proportional have their corresponding angles equal.</em>
+        </p>
+        <p>
+            And these conclusions are equally deducible from either premiss <em>singly</em>. In this respect, according to the definitions laid down, the premises are not independent.
+        </p>
+    </section>
+
+    <!-- Original: article 14. -->
+    <section xml:id="ch8-art-14">
+        <title/>
+        <p>
+            Let us, in conclusion, resume the problem discussed in illustration of the first method of this chapter, and endeavour to ascertain, by the present method, what may be concluded from the presence of the property <m>C</m>, with reference to the properties <m>A</m> and <m>B</m>.
+        </p>
+        <p>
+            We found on eliminating the symbols <m>v</m> the following equations, viz.:
+            <md>
+                <mrow xml:id="ch8-eq-14-1">xy(wz + \bar{w}\bar{z}) = 0, \tag{1}</mrow>
+                <mrow xml:id="ch8-eq-14-2">yz(x\bar{w} + \bar{x}w) = 0, \tag{2}</mrow>
+                <mrow xml:id="ch8-eq-14-3">\bar{x}\bar{y} = \bar{w}\bar{z}. \tag{3}</mrow>
+            </md>
+            From these we are to eliminate <m>w</m> and determine <m>z</m>. Now <xref ref="ch8-eq-14-1" text="custom">(1)</xref> and <xref ref="ch8-eq-14-2" text="custom">(2)</xref> already satisfy the condition <m>V(1 - V) = 0</m>. The third equation gives, on bringing the terms to the first side, and squaring
+            <!-- In (4) the w of the first "w̄z̄" is printed imperfect, like v; the errata (PDF 441) name it: "Page 128, line 8 from bottom, the letter w imperfect, like v." Written w, as the conventions direct. -->
+            <md>
+                <mrow xml:id="ch8-eq-14-4">\bar{x}\bar{y}(1 - \bar{w}\bar{z}) + \bar{w}\bar{z}(1 - \bar{x}\bar{y}) = 0. \tag{4}</mrow>
+            </md>
+            Adding <xref ref="ch8-eq-14-1" text="custom">(1)</xref> <xref ref="ch8-eq-14-2" text="custom">(2)</xref> and <xref ref="ch8-eq-14-4" text="custom">(4)</xref> together, we have
+            <!-- As printed: "yz(x\bar{w} + x)"; the errata (PDF 441) read "Page 128, line 6 from bottom, for xw̄ + x read xw̄ + x̄w." -->
+            <md>
+                <mrow>xy(wz + \bar{w}\bar{z}) + yz(x\bar{w} + x) + \bar{x}\bar{y}(1 - \bar{w}\bar{z}) + \bar{w}\bar{z}(1 - \bar{x}\bar{y}) = 0.</mrow>
+            </md>
+            Eliminating <m>w</m>, we get
+            <!-- As printed: "\bar{w}\bar{y}" in the first factor; the errata (PDF 441) read "Page 128, line 4 from bottom, for w̄ read x̄." -->
+            <md>
+                <mrow>(xyz + yz\bar{x} + \bar{w}\bar{y})\{xy\bar{z} + yzx + \bar{x}\bar{y}z + \bar{z}(1 - \bar{x}\bar{y})\} = 0.</mrow>
+            </md>
+            Now, on multiplying the terms in the second factor by those in the first successively, observing that
+            <md>
+                <mrow>x\bar{x} = 0, \quad y\bar{y} = 0, \quad z\bar{z} = 0,</mrow>
+            </md>
+            <!-- page 129 (PDF 145) -->
+            nearly all disappear, and we have only left
+            <!-- As printed: "xyz + x\bar{y}z"; the errata (PDF 441) read "Page 129, line 2, for xȳz read x̄ȳz." -->
+            <md>
+                <mrow xml:id="ch8-eq-14-5">xyz + x\bar{y}z = 0; \tag{5}</mrow>
+            </md>
+            whence
+            <md>
+                <mrow>z \amp = \frac{0}{xy + \bar{x}\bar{y}}</mrow>
+                <mrow>\amp = 0xy + \frac{0}{0}x\bar{y} + \frac{0}{0}\bar{x}y + 0\bar{x}\bar{y}</mrow>
+                <mrow>\amp = \frac{0}{0}x\bar{y} + \frac{0}{0}\bar{x}y,</mrow>
+            </md>
+            furnishing the interpretation. <em>Wherever the property <m>C</m> is found, either the property <m>A</m> or the property <m>B</m> will be found with it, but not both of them together.</em>
+        </p>
+        <p>
+            From the equation <xref ref="ch8-eq-14-5" text="custom">(5)</xref> we may readily deduce the result arrived at in the previous investigation by the method of arbitrary constant multipliers, as well as any other proposed forms of the relation between <m>x</m>, <m>y</m>, and <m>z</m>; e. g. <em>If the property <m>B</m> is absent, either <m>A</m> and <m>C</m> will be jointly present, or <m>C</m> will be absent.</em> And conversely, <em>If <m>A</m> and <m>C</m> are jointly present, <m>B</m> will be absent.</em> The converse part of this conclusion is founded on the presence of a term <m>xz</m> with unity for its coefficient in the developed value of <m>\bar{y}</m>.
+        </p>
+    </section>
 </chapter>
