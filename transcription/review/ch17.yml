@@ -1,0 +1,3 @@
+entry: ch17
+decisions: []
+summary: "The single reviewer (claude) reported no findings for pages 269-291, so there was nothing to settle and the transcription is unchanged. No independent check against the scan was made in this pass, because shell commands (./scan) were not available."
