@@ -2,7 +2,829 @@
 <!-- Original: XVIII. Elementary illustrations of the general method in probabilities -->
 <chapter xml:id="ch18" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Elementary illustrations of the general method in probabilities</title>
-    <p>
-        Not yet transcribed (printed pages 276-294).
-    </p>
+    <!-- The short title is the chapter's running head, "Elementary Illustrations." -->
+    <shorttitle>Elementary illustrations</shorttitle>
+    <!-- page 276 (PDF 292) -->
+
+    <!-- Original: article 1. -->
+    <section xml:id="ch18-art-1">
+        <title/>
+        <p>
+            It is designed here to illustrate, by elementary examples, the general method demonstrated in the last chapter. The examples chosen will be chiefly such as, from their simplicity, permit a ready verification of the solutions obtained. But some intimations will appear of a higher class of problems, hereafter to be more fully considered, the analysis of which would be incomplete without the aid of a distinct method determining the necessary conditions among their data, in order that they may represent a possible experience, and assigning the corresponding limits of the final solutions. The fuller consideration of that method, and of its applications, is reserved for the next chapter.
+        </p>
+    </section>
+
+    <!-- Original: article 2. -->
+    <section xml:id="ch18-art-2">
+        <title/>
+        <!-- Original: Ex. 1. (run-in "Ex. 1.—") -->
+        <example xml:id="ch18-ex-1">
+            <p>
+                The probability that it thunders upon a given day is <m>p</m>, the probability that it both thunders and hails is <m>q</m>, but of the connexion of the two phenomena of thunder and hail, nothing further is supposed to be known. Required the probability that it hails on the proposed day.
+            </p>
+        </example>
+        <p>
+            <ul marker="">
+                <li>Let <m>x</m> represent the event<mdash/>It thunders.</li>
+                <li>Let <m>y</m> represent the event<mdash/>It hails.</li>
+            </ul>
+        </p>
+        <p>
+            Then <m>xy</m> will represent the event<mdash/>It thunders and hails; and the data of the problem are
+            <md>
+                <mrow>\text{Prob.}\, x = p, \qquad \text{Prob.}\, xy = q.</mrow>
+            </md>
+            There being here but one compound event <m>xy</m> involved, assume, according to the rule,
+            <md>
+                <mrow xml:id="ch18-ex1-eq-1">xy = u. \tag{1}</mrow>
+            </md>
+            Our data then become
+            <md>
+                <mrow xml:id="ch18-ex1-eq-2">\text{Prob.}\, x = p, \qquad \text{Prob.}\, u = q; \tag{2}</mrow>
+            </md>
+            and it is required to find <m>\text{Prob.}\, y</m>. Now <xref ref="ch18-ex1-eq-1" text="custom">(1)</xref> gives
+            <!-- page 277 (PDF 293) -->
+            <md>
+                <mrow>y = \frac{u}{x} = ux + \frac{1}{0}\, u(1 - x) + 0\, (1 - u)\, x + \frac{0}{0}\, (1 - u)(1 - x).</mrow>
+            </md>
+            Hence (XVII. 17<!-- XREF: ch17, article 17 -->) we find
+            <md>
+                <mrow>V \amp = ux + (1 - u)\, x + (1 - u)(1 - x),</mrow>
+                <mrow>V_x \amp = ux + (1 - u)\, x = x, \qquad V_u = ux;</mrow>
+            </md>
+            and the equations of the General Rule, viz.,
+            <md>
+                <mrow>\frac{V_x}{p} = \frac{V_u}{q} = V.</mrow>
+                <!-- The page shows a faint stroke at the upper right of the C in A + cC, like a prime (PDF 293); read as C, which the next sentence defines. -->
+                <mrow>\text{Prob.}\, y = \frac{A + cC}{V}</mrow>
+            </md>
+            become, on substitution, and observing that <m>A = ux</m>, <m>C = (1 - u)(1 - x)</m>, and that <m>V</m> reduces to <m>x + (1 - u)(1 - x)</m>,
+            <md>
+                <mrow xml:id="ch18-ex1-eq-3">\frac{x}{p} = \frac{ux}{q} = x + (1 - u)(1 - x), \tag{3}</mrow>
+            </md>
+            <md>
+                <mrow xml:id="ch18-ex1-eq-4">\text{Prob.}\, y = \frac{ux + c\, (1 - u)(1 - x)}{x + (1 - u)(1 - x)}, \tag{4}</mrow>
+            </md>
+            from which we readily deduce, by elimination of <m>x</m> and <m>u</m>,
+            <md>
+                <mrow xml:id="ch18-ex1-eq-5">\text{Prob.}\, y = q + c\, (1 - p). \tag{5}</mrow>
+            </md>
+            In this result <m>c</m> represents the unknown probability that if the event <m>(1 - u)(1 - x)</m> happen, the event <m>y</m> will happen. Now <m>(1 - u)(1 - x) = (1 - xy)(1 - x) = 1 - x</m>, on actual multiplication. Hence <m>c</m> is the unknown probability that if it do not thunder, it will hail.
+        </p>
+        <p>
+            The general solution <xref ref="ch18-ex1-eq-5" text="custom">(5)</xref> may therefore be interpreted as follows:<mdash/>The probability that it hails is equal to the probability that it thunders and hails, <m>q</m>, together with the probability that it does not thunder, <m>1 - p</m>, multiplied by the probability <m>c</m>, that if it does not thunder it will hail. And common reasoning verifies this result.
+        </p>
+        <p>
+            If <m>c</m> cannot be numerically determined, we find, on assigning to it the limiting values 0 and 1, the following limits of <m>\text{Prob.}\, y</m>, viz.:
+            <md>
+                <mrow>\text{Inferior limit} \amp = q.</mrow>
+                <mrow>\text{Superior limit} \amp = q + 1 - p.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- page 278 (PDF 294) -->
+    <!-- Original: article 3. -->
+    <section xml:id="ch18-art-3">
+        <title/>
+        <!-- Original: Ex. 2. (run-in "Ex. 2.—") -->
+        <example xml:id="ch18-ex-2">
+            <p>
+                The probability that one or both of two events happen is <m>p</m>, that one or both of them fail is <m>q</m>. What is the probability that only one of these happens?
+            </p>
+        </example>
+        <p>
+            Let <m>x</m> and <m>y</m> represent the respective events, then the data are<mdash/>
+            <md>
+                <mrow>\text{Prob.}\, xy + x\, (1 - y) + (1 - x)\, y = p,</mrow>
+                <mrow>\text{Prob.}\, x(1 - y) + (1 - x)\, y + (1 - x)(1 - y) = q;</mrow>
+            </md>
+            and we are to find
+            <md>
+                <mrow>\text{Prob.}\, x(1 - y) + y\, (1 - x).</mrow>
+            </md>
+            Here all the events concerned being compound, assume
+            <md>
+                <mrow>xy + x(1 - y) + (1 - x)\, y = s,</mrow>
+                <mrow>x(1 - y) + (1 - x)\, y + (1 - x)(1 - y) = t,</mrow>
+                <mrow>x(1 - y) + (1 - x)\, y = w.</mrow>
+            </md>
+            Then eliminating <m>x</m> and <m>y</m>, and determining <m>w</m> as a developed function of <m>s</m> and <m>t</m>, we find
+            <md>
+                <mrow>w = st + 0\, s(1 - t) + 0\, (1 - s)\, t + \frac{1}{0}\, (1 - s)(1 - t).</mrow>
+            </md>
+            Hence <m>A = st</m>, <m>C = 0</m>, <m>V = st + s(1 - t) + (1 - s)\, t = s + (1 - s)\, t</m>, <m>V_s = s</m>, <m>V_t = t</m>; and the equations of the General Rule (XVII. 17<!-- XREF: ch17, article 17 -->) become
+            <md>
+                <mrow xml:id="ch18-ex2-eq-1">\frac{s}{p} = \frac{t}{q} = s + (1 - s)\, t, \tag{1}</mrow>
+                <mrow>\text{Prob.}\, w = \frac{st}{s + (1 - s)\, t};</mrow>
+            </md>
+            whence we find, on eliminating <m>s</m> and <m>t</m>,
+            <md>
+                <mrow>\text{Prob.}\, w = p + q - 1.</mrow>
+            </md>
+            Hence <m>p + q - 1</m> is the measure of the probability sought. This result may be verified as follows:<mdash/>Since <m>p</m> is the probability that one or both of the given events occur, <m>1 - p</m> will be the probability that they both fail; and since <m>q</m> is the probability that one or both fail, <m>1 - q</m> is the probability that they both happen. Hence <m>1 - p + 1 - q</m>, or <m>2 - p - q</m>, is the probability that they either both happen or both fail. But the only remaining alternative which is possible is that one alone of the events happens. Hence the probability of this occurrence is <m>1 - (2 - p - q)</m>, or <m>p + q - 1</m>, as above.
+        </p>
+    </section>
+
+    <!-- page 279 (PDF 295) -->
+    <!-- Original: article 4. -->
+    <section xml:id="ch18-art-4">
+        <title/>
+        <!-- Original: Ex. 3. (run-in "Ex. 3.—") -->
+        <example xml:id="ch18-ex-3">
+            <p>
+                The probability that a witness <m>A</m> speaks the truth is <m>p</m>, the probability that another witness <m>B</m> speaks the truth is <m>q</m>, and the probability that they disagree in a statement is <m>r</m>. What is the probability that if they agree, their statement is true?
+            </p>
+        </example>
+        <p>
+            Let <m>x</m> represent the hypothesis that <m>A</m> speaks truth; <m>y</m> that <m>B</m> speaks truth; then the hypothesis that <m>A</m> and <m>B</m> disagree in their statement will be represented by <m>x\, (1 - y) + y\, (1 - x)</m>; the hypothesis that they agree in statement by <m>xy + (1 - x)(1 - y)</m>, and the hypothesis that they agree in the truth by <m>xy</m>. Hence we have the following data:
+            <md>
+                <mrow>\text{Prob.}\, x = p, \quad \text{Prob.}\, y = q, \quad \text{Prob.}\, x\, (1 - y) + y\, (1 - x) = r,</mrow>
+            </md>
+            from which we are to determine
+            <md>
+                <mrow>\frac{\text{Prob.}\, xy}{\text{Prob.}\, xy + (1 - x)(1 - y)}.</mrow>
+            </md>
+            But as <m>\text{Prob.}\, x\, (1 - y) + y\, (1 - x) = r</m>, it is evident that <m>\text{Prob.}\, xy + (1 - x)(1 - y)</m> will be <m>1 - r</m>; we have therefore to seek
+            <md>
+                <mrow>\frac{\text{Prob.}\, xy}{1 - r}.</mrow>
+            </md>
+        </p>
+        <p>
+            Now the compound events concerned being in expression, <m>x\, (1 - y) + y\, (1 - x)</m> and <m>xy</m>, let us assume
+            <md>
+                <mrow xml:id="ch18-ex3-eq-1">\left.\begin{aligned} x(1 - y) + y\, (1 - x) \amp = s \\ xy \amp = w \end{aligned}\right\} \tag{1}</mrow>
+            </md>
+            Our data then are <m>\text{Prob.}\, x = p</m>, <m>\text{Prob.}\, y = q</m>, <m>\text{Prob.}\, s = r</m>, and we are to find <m>\text{Prob.}\, w</m>.
+        </p>
+        <p>
+            The system <xref ref="ch18-ex3-eq-1" text="custom">(1)</xref> gives, on reduction,
+            <md>
+                <mrow>\{x\, (1 - y) + y\, (1 - x)\}\, (1 - s) + s\, \{xy + (1 - x)(1 - y)\}</mrow>
+                <mrow>+ xy\, (1 - w) + w\, (1 - xy) = 0;</mrow>
+            </md>
+            whence
+            <md>
+                <mrow>w \amp = \frac{x\, (1 - y)(1 - s) + y\, (1 - x)(1 - s) + sxy + s(1 - x)(1 - y) + xy}{2xy - 1}</mrow>
+                <mrow>\amp = \frac{1}{0}\, xys + xy\, (1 - s) + 0x\, (1 - y)\, s + \frac{1}{0}\, x\, (1 - y)(1 - s)</mrow>
+                <mrow xml:id="ch18-ex3-eq-2">\amp \quad + 0\, (1 - x)\, ys + \frac{1}{0}\, (1 - x)(1 - y)\, s + \frac{1}{0}\, (1 - x)\, y\, (1 - s) \tag{2}</mrow>
+                <mrow>\amp \qquad + 0(1 - x)(1 - y)(1 - s).</mrow>
+            </md>
+            <!-- page 280 (PDF 296) -->
+            In the expression of this development, the coefficient <m>\frac{1}{0}</m> has been made to replace every equivalent form (X. 6<!-- XREF: ch10, article 6 -->). Here we have
+            <!-- The page shows a speck like an accent over the s of (1 - x)ys (PDF 296). -->
+            <md>
+                <mrow>V = xy\, (1 - s) + x\, (1 - y)\, s + (1 - x)\, ys + (1 - x)(1 - y)(1 - s);</mrow>
+            </md>
+            whence, passing from Logic to Algebra,
+            <md>
+                <mrow>\frac{xy\, (1 - s) + x\, (1 - y)\, s}{p} = \frac{xy\, (1 - s) + (1 - x)\, ys}{q}</mrow>
+                <mrow>= \frac{x\, (1 - y)\, s + (1 - x)\, ys}{r}</mrow>
+                <mrow>= xy\, (1 - s) + x\, (1 - y)\, s + (1 - x)\, ys + (1 - x)(1 - y)(1 - s).</mrow>
+            </md>
+            <md>
+                <mrow>\text{Prob.}\, w = \frac{xy\, (1 - s)}{xy(1 - s) + x\, (1 - y)\, s + (1 - x)\, ys + (1 - x)(1 - y)(1 - s)},</mrow>
+            </md>
+            from which we readily deduce
+            <md>
+                <mrow>\text{Prob.}\, w = \frac{p + q - r}{2};</mrow>
+            </md>
+            whence we have
+            <md>
+                <mrow xml:id="ch18-ex3-eq-3">\frac{\text{Prob.}\, xy}{1 - r} = \frac{p + q - r}{2\, (1 - r)} \tag{3}</mrow>
+            </md>
+            for the value sought.
+        </p>
+        <p>
+            If in the same way we seek the probability that if <m>A</m> and <m>B</m> agree in their statement, that statement will be false, we must replace the second equation of the system <xref ref="ch18-ex3-eq-1" text="custom">(1)</xref> by the following, viz.:
+            <md>
+                <mrow>(1 - x)(1 - y) = w;</mrow>
+            </md>
+            the final logical equation will then be
+            <md>
+                <mrow>w \amp = \frac{1}{0}\, xys + 0xy\, (1 - s) + 0x\, (1 - y)\, s + \frac{1}{0}\, x\, (1 - y)(1 - s)</mrow>
+                <mrow>\amp \quad + 0\, (1 - x)\, ys + \frac{1}{0}\, (1 - x)\, y\, (1 - s) + \frac{1}{0}\, (1 - x)(1 - y)\, s</mrow>
+                <mrow xml:id="ch18-ex3-eq-4">\amp \qquad + (1 - x)(1 - y)(1 - s); \tag{4}</mrow>
+            </md>
+            whence, proceeding as before, we finally deduce
+            <md>
+                <mrow xml:id="ch18-ex3-eq-5">\text{Prob.}\, w = \frac{2 - p - q - r}{2}. \tag{5}</mrow>
+            </md>
+            Wherefore we have
+            <!-- page 281 (PDF 297) -->
+            <md>
+                <mrow xml:id="ch18-ex3-eq-6">\frac{\text{Prob.}\, (1 - x)(1 - y)}{1 - r} = \frac{2 - p - q - r}{2\, (1 - r)} \tag{6}</mrow>
+            </md>
+            for the value here sought.
+        </p>
+        <p>
+            These results are mutually consistent. For since it is certain that the joint statement of <m>A</m> and <m>B</m> must be either true or false, the second members of <xref ref="ch18-ex3-eq-3" text="custom">(3)</xref> and <xref ref="ch18-ex3-eq-5" text="custom">(5)</xref> ought by addition to make 1. Now we have identically,
+            <md>
+                <mrow>\frac{p + q - r}{2\, (1 - r)} + \frac{2 - p - q - r}{2\, (1 - r)} = 1.</mrow>
+            </md>
+        </p>
+        <p>
+            It is probable, from the simplicity of the results <xref ref="ch18-ex3-eq-5" text="custom">(5)</xref> and <xref ref="ch18-ex3-eq-6" text="custom">(6)</xref>, that they might easily be deduced by the application of known principles; but it is to be remarked that they do not fall directly within the scope of known <em>methods</em>. The number of the data exceeds that of the simple events which they involve. M. Cournot, in his very able work, <q><pubtitle>Exposition de la Theorie des Chances</pubtitle>,</q> has proposed, in such cases as the above, to select from the original premises different sets of data, each set equal in number to the simple events which they involve, to assume that those simple events are independent, determine separately from the respective sets of the data their probabilities, and comparing the different values thus found for the same elements, judge how far the assumption of independence is justified. This method can only approach to correctness when the said simple events prove, according to the above criterion, to be nearly or quite independent; and in the questions of testimony and of judgment, in which such an hypothesis is adopted, it seems doubtful whether it is justified by actual experience of the ways of men.
+        </p>
+    </section>
+
+    <!-- Original: article 5. -->
+    <section xml:id="ch18-art-5">
+        <title/>
+        <!-- Original: Ex. 4. (run-in "Ex. 4.—"; the working continues into article 6) -->
+        <example xml:id="ch18-ex-4">
+            <p>
+                From observations made during a period of general sickness, there was a probability <m>p</m> that any house taken at random in a particular district was visited by fever, a probability <m>q</m> that it was visited by cholera, and a probability <m>r</m> that it escaped both diseases, and was not in a defective sanitary condition as regarded cleanliness and ventilation. What is the probability that any house taken at random was in a defective sanitary condition?
+            </p>
+        </example>
+        <p>
+            With reference to any house, let us appropriate the symbols <m>x</m>, <m>y</m>, <m>z</m>, as follows, viz.:
+            <!-- page 282 (PDF 298) -->
+            <!-- The second line prints ditto marks (",,") under "to the visitation of", as here. -->
+            <ul marker="">
+                <li>The symbol <m>x</m> to the visitation of fever.</li>
+                <li><m>y</m> ,, cholera.</li>
+                <li><m>z</m> defective sanitary condition.</li>
+            </ul>
+        </p>
+        <p>
+            The events whose probabilities are given are then denoted by <m>x</m>, <m>y</m>, and <m>(1 - x)(1 - y)(1 - z)</m>, the event whose probability is sought is <m>z</m>. Assume then,
+            <md>
+                <mrow>(1 - x)(1 - y)(1 - z) = w;</mrow>
+            </md>
+            then our data are,
+            <md>
+                <mrow>\text{Prob.}\, x = p, \qquad \text{Prob.}\, y = q, \qquad \text{Prob.}\, w = r,</mrow>
+            </md>
+            and we are to find <m>\text{Prob.}\, z</m>. Now <xref ref="ch18-ex4-eq-1" text="custom">(1)</xref> gives
+            <md>
+                <mrow>z \amp = \frac{(1 - x)(1 - y) - w}{(1 - x)(1 - y)}</mrow>
+                <mrow>\amp = \frac{1}{0}\, xyw + \frac{0}{0}\, xy\, (1 - w) + \frac{1}{0}\, x\, (1 - y)\, w + \frac{0}{0}\, x\, (1 - y)(1 - w)</mrow>
+                <mrow>\amp \quad + \frac{1}{0}\, (1 - x)\, yw + \frac{0}{0}\, (1 - x)\, y\, (1 - w) + 0\, (1 - x)(1 - y)\, w</mrow>
+                <mrow xml:id="ch18-ex4-eq-1">\amp \qquad + (1 - x)(1 - y)(1 - w). \tag{1}</mrow>
+            </md>
+        </p>
+        <p>
+            The value of <m>V</m> deduced from the above is
+            <md>
+                <mrow>V = xy\, (1 - w) + x\, (1 - y)(1 - w) + (1 - x)\, y\, (1 - w)</mrow>
+                <mrow>+ (1 - x)(1 - y)\, w + (1 - x)(1 - y)(1 - w) = 1 - w + w\, (1 - x)(1 - y);</mrow>
+            </md>
+            and similarly reducing <m>V_x</m>, <m>V_y</m>, <m>V_w</m>, we get
+            <md>
+                <mrow>V_x = x\, (1 - w), \qquad V_y = y\, (1 - w), \qquad V_w = w\, (1 - x)(1 - y);</mrow>
+            </md>
+            furnishing the algebraic equations
+            <md>
+                <mrow xml:id="ch18-ex4-eq-2">\frac{x\, (1 - w)}{p} = \frac{y\, (1 - w)}{q} = \frac{w\, (1 - x)(1 - y)}{r} = 1 - w + w\, (1 - x)(1 - y). \tag{2}</mrow>
+            </md>
+        </p>
+        <p>
+            As respects those terms of the development characterized by the coefficients <m>\frac{0}{0}</m>, I shall, instead of collecting them into a single term, present them, for the sake of variety (XVII. 18<!-- XREF: ch17, article 18 -->), in the form
+            <md>
+                <mrow xml:id="ch18-ex4-eq-3">\frac{0}{0}\, x\, (1 - w) + \frac{0}{0}\, (1 - x)\, y\, (1 - w); \tag{3}</mrow>
+            </md>
+            the value of <m>\text{Prob.}\, z</m> will then be
+            <!-- page 283 (PDF 299) -->
+            <md>
+                <mrow xml:id="ch18-ex4-eq-4">\text{Prob.}\, z = \frac{(1 - x)(1 - y)(1 - w) + cx\, (1 - w) + c'(1 - x)\, y\, (1 - w)}{1 - w + w\, (1 - x)(1 - y)}. \tag{4}</mrow>
+            </md>
+        </p>
+        <p>
+            From <xref ref="ch18-ex4-eq-2" text="custom">(2)</xref> and <xref ref="ch18-ex4-eq-4" text="custom">(4)</xref> we deduce
+            <md>
+                <mrow>\text{Prob.}\, z = \frac{(1 - p - r)(1 - q - r)}{1 - r} + cp + c'\, \frac{q\, (1 - p - r)}{1 - r},</mrow>
+            </md>
+            as the expression of the probability required. If in this result we make <m>c = 0</m>, and <m>c' = 0</m>, we find for an inferior limit of its value <m>\dfrac{(1 - p - r)(1 - q - r)}{1 - r}</m>; and if we make <m>c = 1</m>, <m>c' = 1</m>, we obtain for its superior limit <m>1 - r</m>.
+        </p>
+    </section>
+
+    <!-- Original: article 6. -->
+    <section xml:id="ch18-art-6">
+        <title/>
+        <p>
+            It appears from inspection of this solution, that the premises chosen were exceedingly defective. The constants <m>c</m> and <m>c'</m> indicate this, and the corresponding terms <xref ref="ch18-ex4-eq-3" text="custom">(3)</xref> of the final logical equation show how the deficiency is to be supplied. Thus, since
+            <md>
+                <mrow>x\, (1 - w) = x\, \{1 - (1 - x)(1 - y)(1 - z)\} = x,</mrow>
+                <mrow>(1 - x)\, y\, (1 - w) = (1 - x)\, y\, \{1 - (1 - x)(1 - y)(1 - z)\} = (1 - x)\, y,</mrow>
+            </md>
+            we learn that <m>c</m> is the probability that if any house was visited by fever its sanitary condition is defective, and that <m>c'</m> is the probability that if any house was visited by cholera without fever, its sanitary condition was defective.
+        </p>
+        <p>
+            If the terms of the logical development affected by the coefficient <m>\frac{0}{0}</m> had been collected together as in the direct statement of the general rule, the final solution would have assumed the following form:
+            <md>
+                <mrow>\text{Prob.}\, z = \frac{(1 - p - r)(1 - q - r)}{1 - r} + c\left(p + q - \frac{pq}{1 - r}\right)</mrow>
+            </md>
+            <m>c</m> here representing the probability that if a house was visited by either or both of the diseases mentioned, its sanitary condition was defective. This result is perfectly consistent with the former one, and indeed the <em>necessary</em> equivalence of the different forms of solution presented in such cases may be formally established.
+        </p>
+        <p>
+            The above solution may be verified in particular cases. Thus, taking the second form, if <m>c = 1</m> we find <m>\text{Prob.}\, z = 1 - r</m>, a correct result. For if the presence of either fever or cholera <em>certainly</em>
+            <!-- page 284 (PDF 300) -->
+            indicated a defective sanitary condition, the probability that any house would be in a defective sanitary state would be simply equal to the probability that it was <em>not</em> found in that category denoted by <m>z</m>, the probability of which would, by the data, be <m>1 - r</m>. Perhaps the general verification of the above solution would be difficult.
+        </p>
+        <p>
+            The constants <m>p</m>, <m>q</m>, and <m>r</m> in the above solution are subject to the conditions
+            <md>
+                <mrow>p + r \overset{=}{\lt} 1, \qquad q + r \overset{=}{\lt} 1.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: article 7. -->
+    <section xml:id="ch18-art-7">
+        <title/>
+        <!-- Original: Ex. 5. (run-in "Ex. 5.—") -->
+        <example xml:id="ch18-ex-5">
+            <p>
+                Given the probabilities of the premises of a hypothetical syllogism to find the probability of the conclusion.
+            </p>
+        </example>
+        <p>
+            Let the syllogism in its naked form be as follows:
+            <ul marker="">
+                <li>Major premiss: If the proposition <m>Y</m> is true <m>X</m> is true.</li>
+                <li>Minor premiss: If the proposition <m>Z</m> is true <m>Y</m> is true.</li>
+                <li>Conclusion: If the proposition <m>Z</m> is true <m>X</m> is true.</li>
+            </ul>
+        </p>
+        <p>
+            Suppose the probability of the major premiss to be <m>p</m>, that of the minor premiss <m>q</m>.
+        </p>
+        <p>
+            The data then are as follows, representing the proposition <m>X</m> by <m>x</m>, &amp;c., and assuming <m>c</m> and <m>c'</m> as arbitrary constants:
+            <md>
+                <mrow>\text{Prob.}\, y = c, \qquad \text{Prob.}\, xy = cp;</mrow>
+                <mrow>\text{Prob.}\, z = c', \qquad \text{Prob.}\, yz = c'q;</mrow>
+            </md>
+            from which we are to determine,
+            <md>
+                <mrow>\frac{\text{Prob.}\, xz}{\text{Prob.}\, z} \quad \text{or} \quad \frac{\text{Prob.}\, xz}{c'}.</mrow>
+            </md>
+        </p>
+        <p>
+            Let us assume,
+            <md>
+                <mrow>xy = u, \qquad yz = v, \qquad xz = w;</mrow>
+            </md>
+            then, proceeding according to the usual method to determine <m>w</m> as a developed function of <m>y</m>, <m>z</m>, <m>u</m>, and <m>v</m>, the symbols corresponding to propositions whose probabilities are given, we find
+            <md>
+                <mrow>w \amp = uzvy + 0u\, (1 - z)(1 - v)\, y + 0\, (1 - u)\, zvy</mrow>
+                <mrow>\amp \quad + \frac{0}{0}\, (1 - u)\, z\, (1 - v)(1 - y) + 0\, (1 - u)(1 - z)(1 - v)\, y</mrow>
+                <mrow>\amp \quad + 0\, (1 - u)(1 - z)(1 - v)(1 - y) + \text{terms whose}</mrow>
+                <mrow>\amp \quad \text{coefficients are } \frac{1}{0};</mrow>
+            </md>
+            <!-- page 285 (PDF 301) -->
+            and passing from Logic to Algebra,
+            <md>
+                <mrow>\frac{uzvy + u\, (1 - z)(1 - v)\, y}{cp} = \frac{uzvy + (1 - u)\, zvy + (1 - u)\, z\, (1 - v)(1 - y)}{c'}</mrow>
+                <mrow>= \frac{uzvy + (1 - u)\, zvy}{c'q}</mrow>
+                <mrow>= \frac{uzvy + u\, (1 - z)(1 - v)\, y + (1 - u)\, zvy + (1 - u)(1 - z)(1 - v)\, y}{c} = V.</mrow>
+            </md>
+            <md>
+                <mrow>\text{Prob.}\, w = \frac{uzvy + a\, (1 - u)\, z\, (1 - v)(1 - y)}{V},</mrow>
+            </md>
+            wherein
+            <md>
+                <mrow>V = uzvy + u\, (1 - z)(1 - v)\, y + (1 - u)\, zvy + (1 - u)\, z\, (1 - v)(1 - y)</mrow>
+                <mrow>+ (1 - u)(1 - z)(1 - v)\, y + (1 - u)(1 - z)(1 - v)(1 - y),</mrow>
+            </md>
+            the solution of this system of equations gives
+            <!-- The first c' of this line is smudged on the page (PDF 301); read as c', like the second. -->
+            <md>
+                <mrow>\text{Prob.}\, w = c'pq + ac'\, (1 - q),</mrow>
+            </md>
+            whence
+            <!-- As printed: "Prob. xy" over c' (PDF 301), where the problem seeks Prob. xz / c'. -->
+            <md>
+                <mrow>\frac{\text{Prob.}\, xy}{c'} = pq + a\, (1 - q),</mrow>
+            </md>
+            the value required. In this expression the arbitrary constant <m>a</m> is the probability that if the proposition <m>Z</m> is true and <m>Y</m> false, <m>X</m> is true. In other words, it is the probability, that if the minor premiss is false, the conclusion is true.
+        </p>
+        <p>
+            This investigation might have been greatly simplified by assuming the proposition <m>Z</m> to be true, and then seeking the probability of <m>X</m>. The data would have been simply
+            <md>
+                <mrow>\text{Prob.}\, y = q, \qquad \text{Prob.}\, xy = pq;</mrow>
+            </md>
+            whence we should have found <m>\text{Prob.}\, x = pq + a\, (1 - q)</m>. It is evident that under the circumstances this mode of procedure would have been allowable, but I have preferred to deduce the solution by the direct and unconditioned application of the method. The result is one which ordinary reasoning verifies, and which it does not indeed require a calculus to obtain. General methods are apt to appear most cumbrous when applied to cases in which their aid is the least required.
+        </p>
+        <p>
+            Let it be observed, that the above method is equally applicable to the categorical syllogism, and not to the syllogism only,
+            <!-- page 286 (PDF 302) -->
+            but to every form of deductive ratiocination. Given the probabilities separately attaching to the premises of <em>any</em> train of argument; it is always possible by the above method to determine the consequent probability of the truth of a conclusion legitimately drawn from such premises. It is not needful to remind the reader, that the truth and the correctness of a conclusion are different things.
+        </p>
+    </section>
+
+    <!-- Original: article 8. -->
+    <section xml:id="ch18-art-8">
+        <title/>
+        <p>
+            One remarkable circumstance which presents itself in such applications deserves to be specially noticed. It is, that propositions which, when true, are equivalent, are not necessarily equivalent when regarded only as probable. This principle will be illustrated in the following example.
+        </p>
+        <!-- Original: Ex. 6. (run-in "Ex. 6.—") -->
+        <example xml:id="ch18-ex-6">
+            <p>
+                Given the probability <m>p</m> of the disjunctive proposition <q>Either the proposition <m>Y</m> is true, or both the propositions <m>X</m> and <m>Y</m> are false,</q> required the probability of the conditional proposition, <q>If the proposition <m>X</m> is true, <m>Y</m> is true.</q>
+            </p>
+        </example>
+        <p>
+            Let <m>x</m> and <m>y</m> be appropriated to the propositions <m>X</m> and <m>Y</m> respectively. Then we have
+            <md>
+                <mrow>\text{Prob.}\, y + (1 - x)(1 - y) = p,</mrow>
+            </md>
+            from which it is required to find the value of <m>\dfrac{\text{Prob.}\, xy}{\text{Prob.}\, x}</m>.
+        </p>
+        <p>
+            Assume
+            <md>
+                <mrow xml:id="ch18-ex6-eq-1">y + (1 - x)(1 - y) = t. \tag{1}</mrow>
+            </md>
+            Eliminating <m>y</m> we get
+            <md>
+                <mrow>(1 - x)(1 - t) = 0.</mrow>
+            </md>
+            whence
+            <md>
+                <mrow>x = \frac{0}{0}\, t + 1 - t;</mrow>
+            </md>
+            and proceeding in the usual way,
+            <md>
+                <mrow xml:id="ch18-ex6-eq-2">\text{Prob.}\, x = 1 - p + cp. \tag{2}</mrow>
+            </md>
+            Where <m>c</m> is the probability that if either <m>Y</m> is true, or <m>X</m> and <m>Y</m> false, <m>X</m> is true.
+        </p>
+        <p>
+            Next to find <m>\text{Prob.}\, xy</m>. Assume
+            <md>
+                <mrow xml:id="ch18-ex6-eq-3">xy = w. \tag{3}</mrow>
+            </md>
+            Eliminating <m>y</m> from <xref ref="ch18-ex6-eq-1" text="custom">(1)</xref> and <xref ref="ch18-ex6-eq-3" text="custom">(3)</xref> we get
+            <!-- As printed: z (PDF 302), where w is the symbol eliminated with (3); likewise "Prob. z = cp" on PDF 303. -->
+            <md>
+                <mrow>z\, (1 - t) = 0;</mrow>
+            </md>
+            <!-- page 287 (PDF 303) -->
+            whence, proceeding as above,
+            <md>
+                <mrow>\text{Prob.}\, z = cp,</mrow>
+            </md>
+            <m>c</m> having the same interpretation as before. Hence
+            <md>
+                <mrow>\frac{\text{Prob.}\, xy}{\text{Prob.}\, x} = \frac{cp}{1 - p + cp},</mrow>
+            </md>
+            for the probability of the truth of the conditional proposition given.
+        </p>
+        <p>
+            Now in the science of pure Logic, which, as such, is conversant only with truth and with falsehood, the above disjunctive and conditional propositions are equivalent. They are true and they are false together. It is seen, however, from the above investigation, that when the disjunctive proposition has a probability <m>p</m>, the conditional proposition has a different and partly indefinite probability <m>\dfrac{cp}{1 - p + cp}</m>. Nevertheless these expressions are such, that when <em>either of them becomes 1 or 0, the other assumes the same value.</em> The results are, therefore, perfectly consistent, and the logical transformation serves to verify the formula deduced from the theory of probabilities.
+        </p>
+        <p>
+            The reader will easily prove by a similar analysis, that if the probability of the conditional proposition were given as <m>p</m>, that of the disjunctive proposition would be <m>1 - c + cp</m>, where <m>c</m> is the arbitrary probability of the truth of the proposition <m>X</m>.
+        </p>
+    </section>
+
+    <!-- Original: article 9. -->
+    <section xml:id="ch18-art-9">
+        <title/>
+        <!-- Original: Ex. 7. (run-in "Ex. 7.—"; the solution continues into article 10) -->
+        <example xml:id="ch18-ex-7">
+            <p>
+                Required to determine the probability of an event <m>x</m>, having given either the first, or the first and second, or the first, second, and third of the following data, viz.:
+            </p>
+            <p>
+                1st. The probability that the event <m>x</m> occurs, or that it alone of the three events <m>x</m>, <m>y</m>, <m>z</m>, fails, is <m>p</m>.
+            </p>
+            <p>
+                2nd. The probability that the event <m>y</m> occurs, or that it alone of the three events <m>x</m>, <m>y</m>, <m>z</m>, fails, is <m>q</m>.
+            </p>
+            <p>
+                3rd. The probability that the event <m>z</m> occurs, or that it alone of the three events <m>x</m>, <m>y</m>, <m>z</m>, fails, is <m>r</m>.
+            </p>
+        </example>
+
+        <!-- Original: centred heading "SOLUTION OF THE FIRST CASE." -->
+        <paragraphs xml:id="ch18-ex7-case-1">
+            <title>Solution of the first case</title>
+            <p>
+                Here we suppose that only the first of the above data is given.
+            </p>
+            <!-- page 288 (PDF 304) -->
+            <p>
+                We have then,
+                <md>
+                    <mrow>\text{Prob.}\, \{x + (1 - x)\, yz\} = p,</mrow>
+                </md>
+                to find <m>\text{Prob.}\, x</m>.
+            </p>
+            <p>
+                Let
+                <md>
+                    <mrow>x + (1 - x)\, yz = s,</mrow>
+                </md>
+                then eliminating <m>yz</m> as a single symbol, we get,
+                <md>
+                    <mrow>x\, (1 - s) = 0.</mrow>
+                </md>
+                Hence
+                <md>
+                    <mrow>x = \frac{0}{1 - s} = \frac{0}{0}\, s + 0\, (1 - s),</mrow>
+                </md>
+                whence, proceeding according to the rule, we have
+                <md>
+                    <mrow xml:id="ch18-ex7-eq-1">\text{Prob.}\, x = cp, \tag{1}</mrow>
+                </md>
+                where <m>c</m> is the probability that if <m>x</m> occurs, or alone fails, the former of the two alternatives is the one that will happen. The limits of the solution are evidently 0 and <m>p</m>.
+            </p>
+            <p>
+                This solution appears to give us no information beyond what unassisted good sense would have conveyed. It is, however, all that the single datum here assumed really warrants us in inferring. We shall in the next solution see how an addition to our data restricts within narrower limits the final solution.
+            </p>
+        </paragraphs>
+
+        <!-- Original: centred heading "SOLUTION OF THE SECOND CASE." -->
+        <paragraphs xml:id="ch18-ex7-case-2">
+            <title>Solution of the second case</title>
+            <p>
+                Here we assume as our data the equations
+                <md>
+                    <mrow>\text{Prob.}\, \{x + (1 - x)\, yz\} = p,</mrow>
+                    <mrow>\text{Prob.}\, \{y + (1 - y)\, xz\} = q.</mrow>
+                </md>
+                Let us write
+                <md>
+                    <mrow>x + (1 - x)\, yz = s,</mrow>
+                    <mrow>y + (1 - y)\, xz = t;</mrow>
+                </md>
+                from the first of which we have, by (VIII. 7<!-- XREF: ch8, article 7 -->),
+                <md>
+                    <mrow>\{x + (1 - x)\, yz\}\, (1 - s) + s\, \{1 - x - (1 - x)\, yz\} = 0,</mrow>
+                </md>
+                or
+                <md>
+                    <mrow>(x + \bar{x}yz)\, \bar{s} + s\bar{x}\, (1 - yz) = 0;</mrow>
+                </md>
+                provided that for simplicity we write <m>\bar{x}</m> for <m>1 - x</m>, <m>\bar{y}</m> for <m>1 - y</m>, and so on. Now, writing for <m>1 - yz</m> its value in constituents, we have
+                <md>
+                    <mrow>(x + \bar{x}yz)\, \bar{s} + s\bar{x}\, (y\bar{z} + \bar{y}z + \bar{y}\bar{z}) = 0,</mrow>
+                </md>
+                an equation consisting solely of positive terms.
+            </p>
+            <!-- page 289 (PDF 305) -->
+            <p>
+                In like manner we have from the second equation,
+                <md>
+                    <mrow>(y + \bar{y}xz)\, \bar{t} + t\bar{y}\, (x\bar{z} + \bar{x}z + \bar{x}\bar{z}) = 0;</mrow>
+                </md>
+                and from the sum of these two equations we are to eliminate <m>y</m> and <m>z</m>.
+            </p>
+            <p>
+                If in that sum we make <m>y = 1</m>, <m>z = 1</m>, we get the result <m>\bar{s} + \bar{t}</m>.
+            </p>
+            <p>
+                If in the same sum we make <m>y = 1</m>, <m>z = 0</m>, we get the result
+                <md>
+                    <mrow>x\bar{s} + s\bar{x} + \bar{t}.</mrow>
+                </md>
+            </p>
+            <p>
+                If in the same sum we make <m>y = 0</m>, <m>z = 1</m>, we get
+                <md>
+                    <mrow>x\bar{s} + s\bar{x} + x\bar{t} + t\bar{x}.</mrow>
+                </md>
+            </p>
+            <p>
+                And if, lastly, in the same sum we make <m>y = 0</m>, <m>z = 0</m>, we find
+                <md>
+                    <mrow>x\bar{s} + s\bar{x} + tx + t\bar{x}, \quad \text{or} \quad x\bar{s} + s\bar{x} + t.</mrow>
+                </md>
+            </p>
+            <p>
+                These four expressions are to be multiplied together. Now the first and third may be multiplied in the following manner:
+                <md>
+                    <mrow>\amp (\bar{s} + \bar{t})\, (x\bar{s} + s\bar{x} + x\bar{t} + t\bar{x})</mrow>
+                    <mrow>\amp = x\bar{s} + x\bar{t} + (\bar{s} + \bar{t})\, (s\bar{x} + t\bar{x}) \text{ by (IX. Prop. ii.)}</mrow>
+                    <!-- XREF: ch9, Proposition II -->
+                    <mrow xml:id="ch18-ex7-eq-2">\amp = x\bar{s} + x\bar{t} + \bar{s}\bar{x}t + s\bar{x}\bar{t}. \tag{2}</mrow>
+                </md>
+            </p>
+            <p>
+                Again, the second and fourth give by (IX. Prop. i.<!-- XREF: ch9, Proposition I -->)
+                <md>
+                    <mrow>\amp (x\bar{s} + s\bar{x} + \bar{t})\, (x\bar{s} + s\bar{x} + t)</mrow>
+                    <mrow xml:id="ch18-ex7-eq-3">\amp = x\bar{s} + s\bar{x}. \tag{3}</mrow>
+                </md>
+            </p>
+            <p>
+                Lastly, <xref ref="ch18-ex7-eq-2" text="custom">(2)</xref> and <xref ref="ch18-ex7-eq-3" text="custom">(3)</xref> multiplied together give
+                <md>
+                    <mrow>\amp (x\bar{s} + s\bar{x})\, (x\bar{s} + s\bar{x}\bar{t} + x\bar{t} + t\bar{x}\bar{s})</mrow>
+                    <mrow>\amp = x\bar{s} + s\bar{x}\, (s\bar{x}\bar{t} + x\bar{t} + t\bar{x}\bar{s})</mrow>
+                    <mrow>\amp = x\bar{s} + s\bar{x}\bar{t}.</mrow>
+                </md>
+            </p>
+            <p>
+                Whence the final equation is
+                <md>
+                    <mrow>(1 - s)\, x + s\, (1 - t)(1 - x) = 0,</mrow>
+                </md>
+                which, solved with reference to <m>x</m>, gives
+                <md>
+                    <mrow>x \amp = \frac{s\, (1 - t)}{s\, (1 - t) - (1 - s)}</mrow>
+                    <mrow>\amp = \frac{0}{0}\, st + s\, (1 - t) + 0\, (1 - s)\, t + 0\, (1 - s)(1 - t),</mrow>
+                </md>
+                <!-- page 290 (PDF 306) -->
+                and, proceeding with this according to the rule, we have, finally,
+                <md>
+                    <mrow xml:id="ch18-ex7-eq-4">\text{Prob.}\, x = p\, (1 - q) + cpq. \tag{4}</mrow>
+                </md>
+                where <m>c</m> is the probability that if the event <m>st</m> happen, <m>x</m> will happen. Now if we form the developed expression of <m>st</m> by multiplying the expressions for <m>s</m> and <m>t</m> together, we find<mdash/>
+            </p>
+            <p>
+                <m>c =</m> Prob. that if <m>x</m> and <m>y</m> happen together, or <m>x</m> and <m>z</m> happen together, and <m>y</m> fail, or <m>y</m> and <m>z</m> happen together, and <m>x</m> fail, the event <m>x</m> will happen.
+            </p>
+            <p>
+                The limits of <m>\text{Prob.}\, x</m> are evidently <m>p\, (1 - q)</m> and <m>p</m>.
+            </p>
+            <p>
+                This solution is more definite than the former one, inasmuch as it contains a term unaffected by an arbitrary constant.
+            </p>
+        </paragraphs>
+
+        <!-- Original: centred heading "SOLUTION OF THE THIRD CASE." -->
+        <paragraphs xml:id="ch18-ex7-case-3">
+            <title>Solution of the third case</title>
+            <p>
+                Here the data are<mdash/>
+                <md>
+                    <mrow>\text{Prob.}\, \{x + (1 - x)\, yz\} = p,</mrow>
+                    <mrow>\text{Prob.}\, \{y + (1 - y)\, xz\} = q,</mrow>
+                    <mrow>\text{Prob.}\, \{z + (1 - z)\, xy\} = r.</mrow>
+                </md>
+                Let us, as before, write <m>\bar{x}</m> for <m>1 - x</m>, &amp;c., and assume
+                <md>
+                    <mrow>x + \bar{x}yz \amp = s,</mrow>
+                    <mrow>y + \bar{y}xz \amp = t,</mrow>
+                    <mrow>z + \bar{z}xy \amp = u.</mrow>
+                </md>
+                On reduction by (VIII. 8<!-- XREF: ch8, article 8 -->) we obtain the equation
+                <md>
+                    <mrow>\amp (x + \bar{x}yz)\, \bar{s} + s\bar{x}\, (y\bar{z} + \bar{y}z + \bar{y}\bar{z})</mrow>
+                    <mrow>\amp + (y + \bar{y}xz)\, \bar{t} + t\bar{y}\, (z\bar{x} + x\bar{z} + \bar{x}\bar{z})</mrow>
+                    <mrow xml:id="ch18-ex7-eq-5">\amp + (z + \bar{z}xy)\, \bar{u} + u\bar{z}\, (x\bar{y} + \bar{x}y + \bar{x}\bar{y}) = 0. \tag{5}</mrow>
+                </md>
+                Now instead of directly eliminating <m>y</m> and <m>z</m> from the above equation, let us, in accordance with (IX. Prop. iii.<!-- XREF: ch9, Proposition III -->), assume the result of that elimination to be
+                <md>
+                    <mrow>Ex + E'\, (1 - x) = 0,</mrow>
+                </md>
+                then <m>E</m> will be found by making in the given equation <m>x = 1</m>, and eliminating <m>y</m> and <m>z</m> from the resulting equation, and <m>E'</m> will be found by making in the given equation <m>x = 0</m>, and eliminating <m>y</m> and <m>z</m> from the result. First, then, making <m>x = 1</m>, we have
+                <!-- page 291 (PDF 307) -->
+                <!-- As printed (PDF 307): "(y + ȳz̄)", with a bar over the z as well as the y. -->
+                <md>
+                    <mrow>\bar{s} + (y + \bar{y}\bar{z})\, \bar{t} + t\bar{y}\bar{z} + (z + y\bar{z})\, \bar{u} + u\bar{y}\bar{z} = 0,</mrow>
+                </md>
+                and making in the first member of this equation successively <m>y = 1</m>, <m>z = 1</m>, <m>y = 1</m>, <m>z = 0</m>, &amp;c., and multiplying together the results, we have the expression
+                <md>
+                    <mrow>(\bar{s} + \bar{t} + \bar{u})\, (\bar{s} + \bar{t} + \bar{u})(\bar{s} + \bar{t} + \bar{u})\, (\bar{s} + t + u),</mrow>
+                </md>
+                which is equivalent to
+                <md>
+                    <mrow>(\bar{s} + \bar{t} + \bar{u})\, (\bar{s} + t + u).</mrow>
+                </md>
+                This is the expression for <m>E</m>. We shall retain it in its present form. It has already been shown by example (VIII. 3<!-- XREF: ch8, article 3 -->), that the actual reduction of such expressions by multiplication, though convenient, is not necessary.
+            </p>
+            <p>
+                Again in <xref ref="ch18-ex7-eq-5" text="custom">(5)</xref>, making <m>x = 0</m>, we have
+                <md>
+                    <mrow>yz\bar{s} + s\, (y\bar{z} + \bar{y}z + \bar{y}\bar{z}) + y\bar{t} + t\bar{y} + z\bar{u} + u\bar{z} = 0;</mrow>
+                </md>
+                from which, by the same process of elimination, we find for <m>E'</m> the expression
+                <md>
+                    <mrow>(\bar{s} + \bar{t} + \bar{u})\, (s + \bar{t} + u)\, (s + t + \bar{u})\, (s + t + u)</mrow>
+                </md>
+                The final result of the elimination of <m>y</m> and <m>z</m> from <xref ref="ch18-ex7-eq-5" text="custom">(5)</xref> is therefore
+                <md>
+                    <mrow>(\bar{s} + \bar{t} + \bar{u})(\bar{s} + t + u)\, x + (\bar{s} + \bar{t} + \bar{u})(s + \bar{t} + u)(s + t + \bar{u})(s + t + u)(1 - x) = 0.</mrow>
+                </md>
+                Whence we have
+                <md>
+                    <mrow>x = \frac{(\bar{s} + \bar{t} + \bar{u})\, (s + \bar{t} + u)(s + t + \bar{u})(s + t + u)}{(\bar{s} + \bar{t} + \bar{u})(s + \bar{t} + u)(s + t + \bar{u})(s + t + u) - (\bar{s} + \bar{t} + \bar{u})(\bar{s} + t + u)};</mrow>
+                </md>
+                or, developing the second member,
+                <md>
+                    <mrow xml:id="ch18-ex7-eq-6">x \amp = \frac{0}{0}\, stu + \frac{1}{0}\, s\bar{t}u + \frac{1}{0}\, st\bar{u} + s\bar{t}\bar{u} \tag{6}</mrow>
+                    <mrow>\amp \quad + \frac{1}{0}\, \bar{s}tu + 0\bar{s}\bar{t}u + 0\bar{s}t\bar{u} + 0\, \bar{s}\bar{t}\bar{u}.</mrow>
+                </md>
+            </p>
+            <p>
+                Hence, passing from Logic to Algebra,
+                <md>
+                    <mrow xml:id="ch18-ex7-eq-7">\amp \frac{stu + s\bar{t}\bar{u}}{p} = \frac{stu + \bar{s}t\bar{u}}{q} = \frac{stu + \bar{s}\bar{t}u}{r} \tag{7}</mrow>
+                    <mrow>\amp = stu + s\bar{t}\bar{u} + \bar{s}\bar{t}u + \bar{s}t\bar{u} + \bar{s}\bar{t}\bar{u}.</mrow>
+                </md>
+                <!-- page 292 (PDF 308) -->
+                <md>
+                    <mrow xml:id="ch18-ex7-eq-8">\text{Prob.}\, x = \frac{s\bar{t}\bar{u} + cstu}{stu + s\bar{t}\bar{u} + \bar{s}\bar{t}u + \bar{s}t\bar{u} + \bar{s}\bar{t}\bar{u}}. \tag{8}</mrow>
+                </md>
+            </p>
+            <p>
+                <!-- As printed (PDF 308): "λ stand for stu + s + t + 1", without the u that (10) has. -->
+                To simplify this system of equations, change <m>\frac{s}{\bar{s}}</m> into <m>s</m>, <m>\frac{t}{\bar{t}}</m> into <m>t</m>, &amp;c., and after the change let <m>\lambda</m> stand for <m>stu + s + t + 1</m>. We then have
+                <md>
+                    <mrow xml:id="ch18-ex7-eq-9">\text{Prob.}\, x = \frac{s + cstu}{\lambda}, \tag{9}</mrow>
+                </md>
+                with the relations
+                <md>
+                    <mrow xml:id="ch18-ex7-eq-10">\frac{stu + s}{p} = \frac{stu + t}{q} = \frac{stu + u}{r} = stu + s + t + u + 1 = \lambda. \tag{10}</mrow>
+                </md>
+            </p>
+            <p>
+                From these equations we get
+                <md>
+                    <mrow xml:id="ch18-ex7-eq-11">stu + s \amp = \lambda p, \tag{11}</mrow>
+                    <mrow>stu + s \amp = \lambda - t - u - 1,</mrow>
+                    <mrow>\therefore\ \lambda p \amp = \lambda - u - t - 1,</mrow>
+                    <mrow>u + t \amp = \lambda\, (1 - p) - 1.</mrow>
+                    <mrow>\text{Similarly,} \qquad u + s \amp = \lambda\, (1 - q) - 1,</mrow>
+                    <mrow>\text{and} \qquad s + t \amp = \lambda\, (1 - r) - 1.</mrow>
+                </md>
+            </p>
+            <p>
+                From which equations we find
+                <md>
+                    <mrow>s = \frac{\lambda\, (1 + p - q - r) - 1}{2}, \qquad t = \frac{\lambda\, (1 + q - r - p) - 1}{2},</mrow>
+                    <mrow xml:id="ch18-ex7-eq-12">u = \frac{\lambda\, (1 + r - p - q) - 1}{2}. \tag{12}</mrow>
+                </md>
+                Now, by <xref ref="ch18-ex7-eq-10" text="custom">(10)</xref>,
+                <md>
+                    <mrow>stu = \lambda p - s.</mrow>
+                </md>
+            </p>
+            <p>
+                Substitute in this equation the values of <m>s</m>, <m>t</m>, and <m>u</m> above determined, and we have
+                <md>
+                    <mrow>\{(1 + p - q - r)\, \lambda - 1\}\{(1 + q - p - r)\, \lambda - 1\}\{(1 + r - p - q)\, \lambda - 1\}</mrow>
+                    <mrow xml:id="ch18-ex7-eq-13">= 4\, \{(p + q + r - 1)\, \lambda + 1\}, \tag{13}</mrow>
+                </md>
+                an equation which determines <m>\lambda</m>. The values of <m>s</m>, <m>t</m>, and <m>u</m>, are then given by <xref ref="ch18-ex7-eq-12" text="custom">(12)</xref>, and their substitution in <xref ref="ch18-ex7-eq-9" text="custom">(9)</xref> completes the solution of the problem.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- page 293 (PDF 309) -->
+    <!-- Original: article 10. -->
+    <section xml:id="ch18-art-10">
+        <title/>
+        <p>
+            <!-- As printed (PDF 309): "ought to taken", without "be". -->
+            Now a difficulty, the bringing of which prominently before the reader has been one object of this investigation, here arises. How shall it be determined, which root of the above equation ought to taken for the value of <m>\lambda</m>. To this difficulty some reference was made in the opening of the present chapter, and it was intimated that its fuller consideration was reserved for the next one; from which the following results are taken.
+        </p>
+        <p>
+            In order that the data of the problem may be derived from a possible experience, the quantities <m>p</m>, <m>q</m>, and <m>r</m> must be subject to the following conditions:
+            <md>
+                <mrow>1 + p - q - r \amp \overset{=}{\gt} 0,</mrow>
+                <mrow xml:id="ch18-ex7-eq-14">1 + q - p - r \amp \overset{=}{\gt} 0, \tag{14}</mrow>
+                <mrow>1 + r - p - q \amp \overset{=}{\gt} 0.</mrow>
+            </md>
+            Moreover, the value of <m>\lambda</m> to be employed in the general solution must satisfy the following conditions:
+            <md>
+                <mrow xml:id="ch18-ex7-eq-15">\lambda \overset{=}{\gt} \frac{1}{1 + p - q - r}, \quad \lambda \overset{=}{\gt} \frac{1}{1 + q - p - r}, \quad \lambda \overset{=}{\gt} \frac{1}{1 + r - p - q}. \tag{15}</mrow>
+            </md>
+        </p>
+        <p>
+            Now these two sets of conditions suffice for the limitation of the general solution. It may be shown, that the central equation <xref ref="ch18-ex7-eq-13" text="custom">(13)</xref> furnishes but one value of <m>\lambda</m>, which does satisfy these conditions, and that value of <m>\lambda</m> is the one required.
+        </p>
+        <p>
+            Let <m>1 + p - q - r</m> be the least of the three coefficients of <m>\lambda</m> given above, then <m>\dfrac{1}{1 + p - q - r}</m> will be the greatest of those values, above which we are to show that there exists but one value of <m>\lambda</m>. Let us write <xref ref="ch18-ex7-eq-13" text="custom">(13)</xref> in the form
+            <md>
+                <mrow>\{(1 + p - q - r)\, \lambda - 1\}\{(1 + q - p - r)\, \lambda - 1\}\{(1 + r - p - q)\, \lambda - 1\}</mrow>
+                <mrow xml:id="ch18-ex7-eq-16">- 4\, \{(p + q + r - 1)\, \lambda + 1\} = 0; \tag{16}</mrow>
+            </md>
+            and represent the first member by <m>V</m>.
+        </p>
+        <p>
+            Assume <m>\lambda = \dfrac{1}{1 + p - q - r}</m>, then <m>V</m> becomes
+            <md>
+                <mrow>- 4\left(\frac{p + q + r - 1}{1 + p - q - r} + 1\right) = - 4\left(\frac{2p}{1 + p - q - r}\right),</mrow>
+            </md>
+            which is <em>negative</em>.
+        </p>
+        <!-- page 294 (PDF 310) -->
+        <p>
+            Let <m>\lambda = \infty</m>, then <m>V</m> is <em>positive</em> and infinite.
+        </p>
+        <p>
+            Again,
+            <md>
+                <mrow>\frac{d^2 V}{d\lambda^2} = (1 + p - q - r)(1 + q - p - r)\, \{(1 + r - p - q)\, \lambda - 1\}</mrow>
+                <mrow>+ \text{similar positive terms},</mrow>
+            </md>
+            which expression is positive between the limits <m>\lambda = \dfrac{1}{1 + p - q - r}</m> and <m>\lambda = \infty</m>.
+        </p>
+        <p>
+            If then we construct a curve whose abscissa shall be measured by <m>\lambda</m>, and whose ordinates by <m>V</m>, that curve will, between the limits specified, pass from below to above the abscissa <m>\lambda</m>, its convexity always being downwards. Hence it will but once intersect the abscissa <m>\lambda</m> within those limits; and the equation <xref ref="ch18-ex7-eq-16" text="custom">(16)</xref> will, therefore, have but one root thereto corresponding.
+        </p>
+        <p>
+            The solution is, therefore, expressed by <xref ref="ch18-ex7-eq-9" text="custom">(9)</xref>, <m>\lambda</m> being that root of <xref ref="ch18-ex7-eq-13" text="custom">(13)</xref> which satisfies the conditions <xref ref="ch18-ex7-eq-15" text="custom">(15)</xref>, and <m>s</m>, <m>t</m>, and <m>u</m> being given by <xref ref="ch18-ex7-eq-12" text="custom">(12)</xref>. The interpretation of <m>c</m> may be deduced in the usual way.
+        </p>
+        <p>
+            It appears from the above, that the problem is, in all cases, more or less indeterminate.
+        </p>
+    </section>
 </chapter>
