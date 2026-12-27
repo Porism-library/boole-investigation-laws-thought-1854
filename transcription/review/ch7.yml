@@ -1,0 +1,18 @@
+entry: ch7
+decisions:
+  - pdf_page: 126
+    where: "§ 16, first sentence: \"employ (6) Prop. I.\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: reference
+    note: "The page prints \"employ (6) Prop. I.\"; both bare xrefs (which would render PreTeXt's own labels) now carry the printed words as custom text, as conventions.md asks for references within the chapter."
+  - pdf_page: 118
+    pdf_pages: [118, 119, 123, 124, 128]
+    where: "§§ 6, 8, 12, 13, 17: references to equations (1), (3), (4), (5), (7), (8), (9)"
+    reviewers: []
+    severity: minor
+    verdict: fixed
+    cause: reference
+    note: "Every other reference in the chapter to a numbered equation was also a bare xref, which with equation numbering at level 1 renders a chapter-qualified number instead of the printed \"(1)\", \"(3)\" etc. Each now has the printed label as custom text, as conventions.md and the other chapters do (e.g. ch10)."
+summary: "The only reported finding (the bare xref to \"Prop. I.\" on PDF 126) was right and is fixed. I also gave the chapter's other bare equation xrefs (PDF 118, 119, 123, 124, 128) their printed labels as custom text, following conventions.md. Nothing is left open."
