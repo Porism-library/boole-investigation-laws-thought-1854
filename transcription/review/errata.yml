@@ -1,0 +1,3 @@
+entry: errata
+decisions: []
+summary: "The one reviewer (claude) reported no findings for the errata page (PDF 441). A check of the full page image against all 37 rows found no further errors, so the transcription is unchanged. ./scan zoom could not be run because shell access was denied in this session."
