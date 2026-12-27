@@ -589,7 +589,7 @@
             <md>
                 <mrow xml:id="ch20-p4-eq-3">\text{Prob. } xy = ab. \tag{3}</mrow>
             </md>
-            Now the assumption <m>q = c</m> involves, by Definition (Chap. XVI.)<!-- XREF: ch16, Chap. XVI. -->, the independence of the events <m>B</m> and <m>E</m>. If then <m>B</m> and <m>E</m> are independent, no relation which may exist between <m>A</m> and <m>E</m> can establish a relation between <m>A</m> and <m>B</m>; wherefore <m>A</m> and <m>B</m> are also independent, as the above equation (<xref ref="ch20-p4-eq-3" text="custom">3</xref>) implies.
+            Now the assumption <m>q = c</m> involves, by Definition (Chap. XVI.)<!-- XREF: ch16, Chap. XVI. --> the independence of the events <m>B</m> and <m>E</m>. If then <m>B</m> and <m>E</m> are independent, no relation which may exist between <m>A</m> and <m>E</m> can establish a relation between <m>A</m> and <m>B</m>; wherefore <m>A</m> and <m>B</m> are also independent, as the above equation (<xref ref="ch20-p4-eq-3" text="custom">3</xref>) implies.
         </p>
         <p>
             It may readily be shown from (<xref ref="ch20-p4-eq-2" text="custom">2</xref>) that the value of Prob. <m>z</m>, which renders Prob. <m>xy</m> a minimum, is
