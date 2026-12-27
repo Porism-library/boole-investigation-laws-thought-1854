@@ -1,0 +1,4 @@
+# Which catalog record this repository belongs to.  Written by the catalog; do not edit by hand.
+catalog: porism-library/porism-catalog
+book_id: boole-investigation-laws-thought-1854
+scan: {provider: internet-archive, provider_id: "investigationofl00boolrich", sha256: bc4aad2b501e83360a13cb882cb937bbe0a2578da339a1ce35d067f1ff8f5e04}
