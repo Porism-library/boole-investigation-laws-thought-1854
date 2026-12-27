@@ -1,0 +1,10 @@
+entry: ch15
+decisions:
+  - pdf_page: 256
+    where: "footnote to 'fundamental place in Logic' (ch15-fn-4), 'Pt. I. sec. 44.'"
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints 'sec. 44', short for section, as in 'Theodicée Pt. I. sec. 44'. It is not OCR damage for 'see'; the transcription already matches."
+summary: "The only finding was an automated check flagging 'sec' on PDF 256. The page prints 'sec. 44' (section), so I rejected it. The claude reviewer reported nothing, and the transcription is unchanged."
