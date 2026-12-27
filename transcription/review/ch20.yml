@@ -1,0 +1,24 @@
+entry: ch20
+decisions:
+  - pdf_page: 337
+    where: "opening paragraphs, \"the question of ease or convenience\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "\"ease or convenience\" is the right word here and the page prints it. It is not OCR damage for \"case\"."
+  - pdf_page: 351
+    where: "§ after Problem IV, \"by Definition (Chap. XVI.) the independence\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: added
+    note: "the page prints no comma after \"(Chap. XVI.)\"; the added comma is removed and the XREF comment kept"
+  - pdf_page: 382
+    where: "§ 21, theorem ch20-thm-hypothesis, \"à posteriori\" / \"à priori\""
+    reviewers: [claude]
+    severity: minor
+    verdict: rejected
+    cause: misread
+    note: "zoomed at 300 dpi: both phrases are set in italics like the rest of the theorem, not upright, so leaving them as plain text inside the statement is right"
+summary: "One real error fixed: a comma added after \"(Chap. XVI.)\" on PDF 351. The other two findings were rejected: \"ease\" on PDF 337 is correct, and the Latin phrases in the theorem on PDF 382 are printed in italics, not upright."
