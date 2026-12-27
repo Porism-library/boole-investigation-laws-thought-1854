@@ -456,7 +456,7 @@
     <section xml:id="ch9-art-7">
         <title/>
         <p>
-            I have already remarked (VIII. 1)<!-- XREF: ch8, article 1 --> that the theory of
+            I have already remarked (VIII. <xref ref="ch8-art-1" text="custom">1</xref>) that the theory of
             single equations or propositions comprehends questions which cannot be fully
             answered, except in connexion with the theory of systems of equations.  This remark
             is exemplified when it is proposed to determine from a given single equation the
@@ -470,7 +470,7 @@
         <example xml:id="ch9-ex-2">
             <p>
                 Let us resume the symbolical expression of the definition of wealth employed in
-                Chap. vii.<!-- XREF: ch7, Chap. vii. -->, viz.,
+                <xref ref="ch7" text="custom">Chap. vii</xref>., viz.,
                 <md>
                     w = st\{p + r(1 - p)\},
                 </md>

@@ -8,7 +8,7 @@
     <section xml:id="ch17-art-1">
         <title/>
         <p>
-            It has been defined (XVI. 2<!-- XREF: ch16, article 2 -->), that <q>the measure of the probability of an event is the ratio of the number of cases favourable to that event, to the total number of cases favourable or unfavourable, and all equally possible.</q> In the following investigations the term probability will be used in the above sense of <q>measure of probability.</q>
+            It has been defined (XVI. <xref ref="ch16-art-2" text="custom">2</xref>), that <q>the measure of the probability of an event is the ratio of the number of cases favourable to that event, to the total number of cases favourable or unfavourable, and all equally possible.</q> In the following investigations the term probability will be used in the above sense of <q>measure of probability.</q>
         </p>
         <p>
             From the above definition we may deduce the following conclusions.
@@ -176,7 +176,7 @@
             <md>
                 <mrow>x(1-y) + y(1-x) = 1.</mrow>
             </md>
-            If for brevity we represent the function <m>\phi(x, y, z, \ldotp\ldotp)</m>, used in the above acceptation by <m>V</m>, it is evident (VI. 13<!-- XREF: ch6, article 13 -->) that the law of duality
+            If for brevity we represent the function <m>\phi(x, y, z, \ldotp\ldotp)</m>, used in the above acceptation by <m>V</m>, it is evident (VI. <xref ref="ch6-art-13" text="custom">13</xref>) that the law of duality
             <md>
                 <mrow>V(1 - V) = 0,</mrow>
             </md>
@@ -208,7 +208,7 @@
             </statement>
         </proposition>
         <p>
-            Let us confine our attention in the first place to the pos<!-- page 259 (PDF 275) -->sible combinations of the two simple events, <m>x</m> and <m>y</m>, of which the respective probabilities are <m>p</m> and <m>q</m>. The primary combinations of those events (V. 11<!-- XREF: ch5, article 11 -->), and their corresponding probabilities, are as follows:
+            Let us confine our attention in the first place to the pos<!-- page 259 (PDF 275) -->sible combinations of the two simple events, <m>x</m> and <m>y</m>, of which the respective probabilities are <m>p</m> and <m>q</m>. The primary combinations of those events (V. <xref ref="ch5-art-11" text="custom">11</xref>), and their corresponding probabilities, are as follows:
         </p>
         <!-- Original: unnumbered, uncaptioned table, column heads "EVENTS." and "PROBABILITIES." in small capitals; the middle column has no head -->
         <tabular halign="left">
@@ -391,15 +391,15 @@
     <section xml:id="ch17-art-12">
         <title/>
         <p>
-            By (VIII. 8<!-- XREF: ch8, article 8 -->), the primitive equations are reducible to the forms
+            By (VIII. <xref ref="ch8-art-8" text="custom">8</xref>), the primitive equations are reducible to the forms
             <md>
                 <!-- Original: (1), one label for the system of four lines; the third line is a row of dots -->
                 <mrow xml:id="ch17-eq-a12-1">\begin{aligned} \amp s(1-S) + S(1-s) = 0;\\ \amp t(1-T) + T(1-t) = 0;\\ \amp \cdot\quad\cdot\quad\cdot\quad\cdot\quad\cdot\quad\cdot\quad\cdot\quad\cdot\quad\cdot\quad\cdot\\ \amp w(1-W) + W(1-w) = 0; \end{aligned} \tag{1}</mrow>
             </md>
-            under which they can be added together without impairing their significance. We can then eliminate the symbols <m>x</m>, <m>y</m>, <m>z</m>, either separately or together. If the latter course is chosen, it is necessary, after adding together the equations of the system, to develop the result with reference to all the symbols to be eliminated, and equate to 0 the product of all the coefficients of the constituents (VII. 9<!-- XREF: ch7, article 9 -->).
+            under which they can be added together without impairing their significance. We can then eliminate the symbols <m>x</m>, <m>y</m>, <m>z</m>, either separately or together. If the latter course is chosen, it is necessary, after adding together the equations of the system, to develop the result with reference to all the symbols to be eliminated, and equate to 0 the product of all the coefficients of the constituents (VII. <xref ref="ch7-art-9" text="custom">9</xref>).
         </p>
         <p>
-            As <m>w</m> is the symbol whose expression is sought, we may also, by Prop. iii. Chap. ix.<!-- XREF: ch9, Proposition III -->, express the result of elimination in the form
+            As <m>w</m> is the symbol whose expression is sought, we may also, by Prop. iii. <xref ref="ch9" text="custom">Chap. ix</xref>., express the result of elimination in the form
             <md>
                 <mrow>Ew + E'(1-w) = 0.</mrow>
             </md>
@@ -414,7 +414,7 @@
         </p>
         <p>
             <!-- page 265 (PDF 281) -->
-            In the process of elimination we may, if needful, avail ourselves of the simplifications of Props. i. and ii. Chap. ix.<!-- XREF: ch9, Propositions I, II -->
+            In the process of elimination we may, if needful, avail ourselves of the simplifications of Props. i. and ii. <xref ref="ch9" text="custom">Chap. ix</xref>.
         </p>
     </section>
 
@@ -460,7 +460,7 @@
                 <!-- Original: (4), the two lines joined by a right brace -->
                 <mrow xml:id="ch17-eq-p4-4">\left.\begin{aligned} w \amp= A + qC\\ D \amp= 0, \end{aligned}\right\} \tag{4}</mrow>
             </md>
-            <m>q</m> being an indefinite class symbol (VI. 12<!-- XREF: ch6, article 12 -->). But since by the properties of constituents (V. Prop. iii.<!-- XREF: ch5, Proposition III -->), we have
+            <m>q</m> being an indefinite class symbol (VI. <xref ref="ch6-art-12" text="custom">12</xref>). But since by the properties of constituents (V. Prop. iii.<!-- XREF: ch5, Proposition III -->), we have
             <md>
                 <mrow>A + B + C + D = 1,</mrow>
             </md>
@@ -663,7 +663,7 @@
     <section xml:id="ch17-art-18">
         <title/>
         <p>
-            It has been stated (I. 12<!-- XREF: ch1, article 12 -->) that there exist two distinct definitions, or modes of conception, upon which the theory of probabilities may be made to depend, one of them being connected more immediately with Number, the other more directly with Logic. We have now considered the consequences which flow from the numerical definition, and have shown how it conducts us to a point in which the necessity of a connexion with Logic obviously suggests itself. We have seen to some extent what is the nature of that connexion; and further, in what manner the peculiar processes of Logic, and the more familiar ones of quantitative Algebra, are involved in the same general method of solution, each of these so accomplishing its own object that the two processes may be regarded as supplementary to each other. It remains to institute the reverse order of investigation, and, setting out from a definition of probability in which the logical relation is more immediately involved, to show how the numerical definition would thence arise, and how the same general method, equally dependent upon both elements, would finally, but by a different order of procedure, be established.
+            It has been stated (I. <xref ref="ch1-art-12" text="custom">12</xref>) that there exist two distinct definitions, or modes of conception, upon which the theory of probabilities may be made to depend, one of them being connected more immediately with Number, the other more directly with Logic. We have now considered the consequences which flow from the numerical definition, and have shown how it conducts us to a point in which the necessity of a connexion with Logic obviously suggests itself. We have seen to some extent what is the nature of that connexion; and further, in what manner the peculiar processes of Logic, and the more familiar ones of quantitative Algebra, are involved in the same general method of solution, each of these so accomplishing its own object that the two processes may be regarded as supplementary to each other. It remains to institute the reverse order of investigation, and, setting out from a definition of probability in which the logical relation is more immediately involved, to show how the numerical definition would thence arise, and how the same general method, equally dependent upon both elements, would finally, but by a different order of procedure, be established.
         </p>
         <p>
             That between the symbolical expressions of the logical calculus and those of Algebra there exists a close analogy, is a fact to which attention has frequently been directed in the course of the present treatise. It might even be said that they possess a community of forms, and, to a very considerable degree, a community of laws. With a single exception in the latter respect, their difference is only one of interpretation. Thus the same expression admits of a logical or of a quantitative interpretation, according to the particular meaning which we attach to the sym<!-- page 272 (PDF 288) -->bols it involves. The expression <m>xy</m> represents, under the former condition, a concurrence of the events denoted by <m>x</m> and <m>y</m>; under the latter, the product of the numbers or quantities denoted by <m>x</m> and <m>y</m>. And thus every expression denoting an event, simple or compound, admits, under another system of interpretation, of a meaning purely quantitative. Here then arises the question, whether there exists any principle of transition, in accordance with which the logical and the numerical interpretations of the same symbolical expression shall have an intelligible connexion. And to this question the following considerations afford an answer.

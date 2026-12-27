@@ -16,7 +16,7 @@
     <section xml:id="ch19-art-2">
         <title/>
         <p>
-            There are innumerable instances, and one of the kind presented itself in the last chapter, Ex. 7<!-- XREF: ch18, Ex. 7 -->, in which the solution of a question in the theory of probabilities is finally dependent upon the solution of an algebraic equation of an elevated degree. In such cases the selection of the proper root must be determined by certain conditions, partly relating to the numerical values assigned in the data, partly to the due limitation of the element required. The discovery of such conditions may sometimes be effected by unaided reasoning. For instance, if there is a probability <m>p</m> of the occurrence of an event <m>A</m>, and a probability <m>q</m> of the concurrence of the said event <m>A</m>, and another event <m>B</m>, it is evident that we must have
+            There are innumerable instances, and one of the kind presented itself in the last chapter, <xref ref="ch18-ex-7" text="custom">Ex. 7</xref>, in which the solution of a question in the theory of probabilities is finally dependent upon the solution of an algebraic equation of an elevated degree. In such cases the selection of the proper root must be determined by certain conditions, partly relating to the numerical values assigned in the data, partly to the due limitation of the element required. The discovery of such conditions may sometimes be effected by unaided reasoning. For instance, if there is a probability <m>p</m> of the occurrence of an event <m>A</m>, and a probability <m>q</m> of the concurrence of the said event <m>A</m>, and another event <m>B</m>, it is evident that we must have
             <md>
                 <mrow>p \overset{=}{\gt} q.</mrow>
             </md>
@@ -375,7 +375,7 @@
             <md>
                 <mrow>1 - w = 0A + B + \frac{0}{0}C + \frac{1}{0}D.</mrow>
             </md>
-            This may be directly proved by the method of Prop. 2, Chap. x.<!-- XREF: ch10, Proposition II --> Hence
+            This may be directly proved by the method of Prop. 2, <xref ref="ch10" text="custom">Chap. x</xref>. Hence
             <md>
                 <mrow>\text{Minor limit of } n(w) \amp = n(1) - \text{major limit } (B + C)</mrow>
                 <mrow>\amp = \text{minor limit of } (A + D),</mrow>
@@ -473,7 +473,7 @@
             Let it be observed, that if in the last case we had taken Prob. <m>z</m> from the first term, and Prob. <m>(1-z)</m> from the second,<mdash/>a connexion not forbidden,<mdash/>we should have had as their sum 1, which as a result would be useless because <em>à priori</em> necessary. It is obvious that we may reject any limits which do not fall between 0 and 1.
         </p>
         <p>
-            Let us apply this method to Ex. 7, Case iii.<!-- XREF: ch18, Ex. 7, Case III --> of the <xref ref="ch18" text="custom">last chapter</xref>.
+            Let us apply this method to <xref ref="ch18-ex-7" text="custom">Ex. 7</xref>, Case iii. of the <xref ref="ch18" text="custom">last chapter</xref>.
         </p>
         <p>
             The final logical solution is
@@ -684,7 +684,7 @@
             <md>
                 <mrow>1 + \text{positive terms derived from } \Sigma.</mrow>
             </md>
-            Hence, every such coefficient may be replaced by unity, Prop. i. Chap. ix.<!-- XREF: ch9, Proposition I -->
+            Hence, every such coefficient may be replaced by unity, Prop. i. <xref ref="ch9" text="custom">Chap. ix</xref>.
         </p>
         <p>
             Secondly; the coefficient of <m>\bar{x}_1 \twodots \bar{x}_n</m>, if found in <m>\phi</m>, in the development of the first member of <xref ref="ch19-eq-14-4" text="custom">(4)</xref> will be
@@ -926,7 +926,7 @@
             </md>
         </p>
         <p>
-            This solution serves well to illustrate the remarks made in the introductory chapter (I. 16)<!-- XREF: ch1, article 16 --> The essential difficulties of the problem are founded in the nature of its data and not in that of its quæsita. The central equation by which <m>\lambda</m> is determined, and the peculiar discussions connected therewith, are equally pertinent to every form which that problem can be made to assume, by varying the interpretation of the arbitrary elements in its original statement.
+            This solution serves well to illustrate the remarks made in the introductory chapter (I. <xref ref="ch1-art-16" text="custom">16</xref>) The essential difficulties of the problem are founded in the nature of its data and not in that of its quæsita. The central equation by which <m>\lambda</m> is determined, and the peculiar discussions connected therewith, are equally pertinent to every form which that problem can be made to assume, by varying the interpretation of the arbitrary elements in its original statement.
         </p>
     </section>
 </chapter>

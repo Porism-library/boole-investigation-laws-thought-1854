@@ -12,7 +12,7 @@
             It has been observed that the complete expansion of any function by the general rule demonstrated in the last chapter, involves two distinct sets of elements, viz., the constituents of the expansion, and their coefficients. I propose in the present chapter to inquire, first, into the interpretation of constituents, and afterwards into the mode in which that interpretation is modified by the coefficients with which they are connected.
         </p>
         <p>
-            The terms <q>logical equation,</q> <q>logical function,</q> &amp;c., will be employed generally to denote any equation or function involving the symbols <m>x</m>, <m>y</m>, &amp;c., which may present itself either in the expression of a system of premises, or in the train of symbolical results which intervenes between the premises and the conclusion. If that function or equation is in a form not immediately interpretable in Logic, the symbols <m>x</m>, <m>y</m>, &amp;c., must be regarded as quantitative symbols of the species described in previous chapters (II. 15)<!-- XREF: ch2, article 15 -->, (V. 6)<!-- XREF: ch5, article 6 -->, as satisfying the law,
+            The terms <q>logical equation,</q> <q>logical function,</q> &amp;c., will be employed generally to denote any equation or function involving the symbols <m>x</m>, <m>y</m>, &amp;c., which may present itself either in the expression of a system of premises, or in the train of symbolical results which intervenes between the premises and the conclusion. If that function or equation is in a form not immediately interpretable in Logic, the symbols <m>x</m>, <m>y</m>, &amp;c., must be regarded as quantitative symbols of the species described in previous chapters (II. <xref ref="ch2-art-15" text="custom">15</xref>), (V. <xref ref="ch5-art-6" text="custom">6</xref>), as satisfying the law,
             <md>
                 <mrow>x(1-x) = 0.</mrow>
             </md>
@@ -284,7 +284,7 @@
         </p>
         <!-- page 88 (PDF 104) -->
         <p>
-            If the fraction <m>\dfrac{E'}{E'-E}</m> has common factors in its numerator and denominator, we are not permitted to reject them, unless they are mere numerical constants. For the symbols <m>x</m>, <m>y</m>, &amp;c., regarded as quantitative, may admit of such values 0 and 1 as to cause the common factors to become equal to 0, in which case the algebraic rule of reduction fails. This is the case contemplated in our remarks on the failure of the algebraic axiom of division (II. 14)<!-- XREF: ch2, article 14 -->. To <em>express</em> the solution in the form <xref ref="ch6-eq-9-2" text="custom">(2)</xref>, and without attempting to perform any unauthorized reductions, to interpret the result by the theorem of development, is a course strictly in accordance with the general principles of this treatise.
+            If the fraction <m>\dfrac{E'}{E'-E}</m> has common factors in its numerator and denominator, we are not permitted to reject them, unless they are mere numerical constants. For the symbols <m>x</m>, <m>y</m>, &amp;c., regarded as quantitative, may admit of such values 0 and 1 as to cause the common factors to become equal to 0, in which case the algebraic rule of reduction fails. This is the case contemplated in our remarks on the failure of the algebraic axiom of division (II. <xref ref="ch2-art-14" text="custom">14</xref>). To <em>express</em> the solution in the form <xref ref="ch6-eq-9-2" text="custom">(2)</xref>, and without attempting to perform any unauthorized reductions, to interpret the result by the theorem of development, is a course strictly in accordance with the general principles of this treatise.
         </p>
         <p>
             If the relation of the class expressed by <m>1-w</m> to the other classes, <m>x</m>, <m>y</m>, &amp;c. is required, we deduce from <xref ref="ch6-eq-9-1" text="custom">(1)</xref>, in like manner as above,
@@ -332,7 +332,7 @@
             <md>
                 <mrow>y - yx = 0, \quad \text{or} \quad yx = y.</mrow>
             </md>
-            Were this an ordinary algebraic equation, we should, in the next place, divide both sides of it by <m>y</m>. But it has been remarked in Chap. ii.<!-- XREF: ch2, Chap. ii. --> that the operation of division cannot be <em>performed</em> with the symbols with which we are now engaged. Our resource, then, is to <em>express</em> the operation, and develop the result by the method of the preceding chapter. We have, then, first,
+            Were this an ordinary algebraic equation, we should, in the next place, divide both sides of it by <m>y</m>. But it has been remarked in <xref ref="ch2" text="custom">Chap. ii</xref>. that the operation of division cannot be <em>performed</em> with the symbols with which we are now engaged. Our resource, then, is to <em>express</em> the operation, and develop the result by the method of the preceding chapter. We have, then, first,
             <md>
                 <mrow>x = \frac{y}{y},</mrow>
             </md>

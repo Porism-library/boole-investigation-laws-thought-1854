@@ -16,7 +16,7 @@
     <section xml:id="ch10-art-2">
         <title/>
         <p>
-            As respects mere power, there is no doubt that the first of the methods developed in Chapter viii.<!-- XREF: ch8, Chapter VIII --> is, within its proper sphere, a perfect one. The introduction of arbitrary constants makes us independent of the forms of the premises, as well as of any conditions among the equations by which they are represented. But it seems to introduce a foreign element, and while it is a more laborious, it is also a less elegant form of solution than the second method of reduction demonstrated in the same
+            As respects mere power, there is no doubt that the first of the methods developed in <xref ref="ch8" text="custom">Chapter viii</xref>. is, within its proper sphere, a perfect one. The introduction of arbitrary constants makes us independent of the forms of the premises, as well as of any conditions among the equations by which they are represented. But it seems to introduce a foreign element, and while it is a more laborious, it is also a less elegant form of solution than the second method of reduction demonstrated in the same
             <!-- page 151 (PDF 167) -->
             chapter. There are, however, conditions under which the latter method assumes a more perfect form than it otherwise bears. To make the one fundamental condition expressed by the equation
             <md>
@@ -41,7 +41,7 @@
             </statement>
         </proposition>
         <p>
-            It is shown in Chap. v. Prop. 4<!-- XREF: ch5, Proposition IV -->, that the above condition is satisfied whenever <m>V</m> is the sum of a series of constituents. And it is evident from Prop. 2, Chap. vi.<!-- XREF: ch6, Proposition II --> that all equations are equivalent which, when reduced by transposition to the form <m>V = 0</m>, produce, by development of the first member, the same series of constituents with coefficients which do not vanish; the particular numerical values of those coefficients being immaterial.
+            It is shown in <xref ref="ch5" text="custom">Chap. v</xref>. Prop. 4, that the above condition is satisfied whenever <m>V</m> is the sum of a series of constituents. And it is evident from Prop. 2, <xref ref="ch6" text="custom">Chap. vi</xref>. that all equations are equivalent which, when reduced by transposition to the form <m>V = 0</m>, produce, by development of the first member, the same series of constituents with coefficients which do not vanish; the particular numerical values of those coefficients being immaterial.
         </p>
         <!-- The following rule is printed in italics with no heading; it is kept as an italic paragraph, not a block, since a corollary block would take a number from the propositions' counter. -->
         <p>
@@ -53,7 +53,7 @@
             length, it is desirable to show how, in the only cases which do practically offer themselves to our notice, this source of complexity may be avoided.
         </p>
         <p>
-            The great primary forms of equations have already been discussed in Chapter viii.<!-- XREF: ch8, Chapter VIII --> They are<mdash/>
+            The great primary forms of equations have already been discussed in <xref ref="ch8" text="custom">Chapter viii</xref>. They are<mdash/>
             <md>
                 <mrow>X \amp = vY,</mrow>
                 <mrow>X \amp = Y,</mrow>
@@ -72,14 +72,14 @@
             <md>
                 <mrow>V(1-V) = 0.</mrow>
             </md>
-            Now as the above are the forms and conditions under which the equations of a logical system properly expressed do actually present themselves, it is always possible to reduce them by the above method into subjection to the law required. Though, however, the separate equations may thus satisfy the law, their equivalent sum (VIII. 4)<!-- XREF: ch8, article 4 --> may not do so, and it remains to show how upon it also the requisite condition may be imposed.
+            Now as the above are the forms and conditions under which the equations of a logical system properly expressed do actually present themselves, it is always possible to reduce them by the above method into subjection to the law required. Though, however, the separate equations may thus satisfy the law, their equivalent sum (VIII. <xref ref="ch8-art-4" text="custom">4</xref>) may not do so, and it remains to show how upon it also the requisite condition may be imposed.
         </p>
         <p>
             Let us then represent the equation formed by adding the several reduced equations of the system together, in the form
             <md>
                 <mrow xml:id="ch10-eq-3-4">v + v' + v'', \text{\&amp;c.} = 0, \tag{4}</mrow>
             </md>
-            this equation being singly equivalent to the system from which it was obtained. We suppose <m>v</m>, <m>v'</m>, <m>v''</m>, &amp;c. to be class terms (IX. 1)<!-- XREF: ch9, article 1 --> satisfying the conditions
+            this equation being singly equivalent to the system from which it was obtained. We suppose <m>v</m>, <m>v'</m>, <m>v''</m>, &amp;c. to be class terms (IX. <xref ref="ch9-art-1" text="custom">1</xref>) satisfying the conditions
             <md>
                 <mrow>v(1-v) = 0, \quad v'(1-v') = 0, \quad \text{\&amp;c.}</mrow>
             </md>
@@ -203,7 +203,7 @@
             <m>A</m> and <m>B</m> being free from the symbol <m>t</m>.
         </p>
         <p>
-            By Chap. ix. Prop. 3<!-- XREF: ch9, Proposition III -->, the result of the elimination of <m>x</m> and <m>y</m> from the given equation will be of the form
+            By <xref ref="ch9" text="custom">Chap. ix</xref>. Prop. 3, the result of the elimination of <m>x</m> and <m>y</m> from the given equation will be of the form
             <md>
                 <mrow xml:id="ch10-eq-p3-2">Et + E'(1-t) = 0, \tag{2}</mrow>
             </md>

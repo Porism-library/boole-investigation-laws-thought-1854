@@ -47,7 +47,7 @@
             <md>
                 <mrow>y = \frac{u}{x} = ux + \frac{1}{0}\, u(1 - x) + 0\, (1 - u)\, x + \frac{0}{0}\, (1 - u)(1 - x).</mrow>
             </md>
-            Hence (XVII. 17<!-- XREF: ch17, article 17 -->) we find
+            Hence (XVII. <xref ref="ch17-art-17" text="custom">17</xref>) we find
             <md>
                 <mrow>V \amp = ux + (1 - u)\, x + (1 - u)(1 - x),</mrow>
                 <mrow>V_x \amp = ux + (1 - u)\, x = x, \qquad V_u = ux;</mrow>
@@ -113,7 +113,7 @@
             <md>
                 <mrow>w = st + 0\, s(1 - t) + 0\, (1 - s)\, t + \frac{1}{0}\, (1 - s)(1 - t).</mrow>
             </md>
-            Hence <m>A = st</m>, <m>C = 0</m>, <m>V = st + s(1 - t) + (1 - s)\, t = s + (1 - s)\, t</m>, <m>V_s = s</m>, <m>V_t = t</m>; and the equations of the General Rule (XVII. 17<!-- XREF: ch17, article 17 -->) become
+            Hence <m>A = st</m>, <m>C = 0</m>, <m>V = st + s(1 - t) + (1 - s)\, t = s + (1 - s)\, t</m>, <m>V_s = s</m>, <m>V_t = t</m>; and the equations of the General Rule (XVII. <xref ref="ch17-art-17" text="custom">17</xref>) become
             <md>
                 <mrow xml:id="ch18-ex2-eq-1">\frac{s}{p} = \frac{t}{q} = s + (1 - s)\, t, \tag{1}</mrow>
                 <mrow>\text{Prob.}\, w = \frac{st}{s + (1 - s)\, t};</mrow>
@@ -171,7 +171,7 @@
                 <mrow>\amp \qquad + 0(1 - x)(1 - y)(1 - s).</mrow>
             </md>
             <!-- page 280 (PDF 296) -->
-            In the expression of this development, the coefficient <m>\frac{1}{0}</m> has been made to replace every equivalent form (X. 6<!-- XREF: ch10, article 6 -->). Here we have
+            In the expression of this development, the coefficient <m>\frac{1}{0}</m> has been made to replace every equivalent form (X. <xref ref="ch10-art-6" text="custom">6</xref>). Here we have
             <!-- The page shows a speck like an accent over the s of (1 - x)ys (PDF 296). -->
             <md>
                 <mrow>V = xy\, (1 - s) + x\, (1 - y)\, s + (1 - x)\, ys + (1 - x)(1 - y)(1 - s);</mrow>
@@ -280,7 +280,7 @@
             </md>
         </p>
         <p>
-            As respects those terms of the development characterized by the coefficients <m>\frac{0}{0}</m>, I shall, instead of collecting them into a single term, present them, for the sake of variety (XVII. 18<!-- XREF: ch17, article 18 -->), in the form
+            As respects those terms of the development characterized by the coefficients <m>\frac{0}{0}</m>, I shall, instead of collecting them into a single term, present them, for the sake of variety (XVII. <xref ref="ch17-art-18" text="custom">18</xref>), in the form
             <md>
                 <mrow xml:id="ch18-ex4-eq-3">\frac{0}{0}\, x\, (1 - w) + \frac{0}{0}\, (1 - x)\, y\, (1 - w); \tag{3}</mrow>
             </md>
@@ -552,7 +552,7 @@
                     <mrow>x + (1 - x)\, yz = s,</mrow>
                     <mrow>y + (1 - y)\, xz = t;</mrow>
                 </md>
-                from the first of which we have, by (VIII. 7<!-- XREF: ch8, article 7 -->),
+                from the first of which we have, by (VIII. <xref ref="ch8-art-7" text="custom">7</xref>),
                 <md>
                     <mrow>\{x + (1 - x)\, yz\}\, (1 - s) + s\, \{1 - x - (1 - x)\, yz\} = 0,</mrow>
                 </md>
@@ -663,7 +663,7 @@
                     <mrow>y + \bar{y}xz \amp = t,</mrow>
                     <mrow>z + \bar{z}xy \amp = u.</mrow>
                 </md>
-                On reduction by (VIII. 8<!-- XREF: ch8, article 8 -->) we obtain the equation
+                On reduction by (VIII. <xref ref="ch8-art-8" text="custom">8</xref>) we obtain the equation
                 <md>
                     <mrow>\amp (x + \bar{x}yz)\, \bar{s} + s\bar{x}\, (y\bar{z} + \bar{y}z + \bar{y}\bar{z})</mrow>
                     <mrow>\amp + (y + \bar{y}xz)\, \bar{t} + t\bar{y}\, (z\bar{x} + x\bar{z} + \bar{x}\bar{z})</mrow>
@@ -687,7 +687,7 @@
                 <md>
                     <mrow>(\bar{s} + \bar{t} + \bar{u})\, (\bar{s} + t + u).</mrow>
                 </md>
-                This is the expression for <m>E</m>. We shall retain it in its present form. It has already been shown by example (VIII. 3<!-- XREF: ch8, article 3 -->), that the actual reduction of such expressions by multiplication, though convenient, is not necessary.
+                This is the expression for <m>E</m>. We shall retain it in its present form. It has already been shown by example (VIII. <xref ref="ch8-art-3" text="custom">3</xref>), that the actual reduction of such expressions by multiplication, though convenient, is not necessary.
             </p>
             <p>
                 Again in <xref ref="ch18-ex7-eq-5" text="custom">(5)</xref>, making <m>x = 0</m>, we have
