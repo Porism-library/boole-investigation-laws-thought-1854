@@ -1,0 +1,10 @@
+entry: ch10
+decisions:
+  - pdf_page: 171
+    where: "§ 5, Proposition II proof, display after \"Now (1) gives\" (t = E'/(E' - E))"
+    reviewers: [claude]
+    severity: meaning
+    verdict: rejected
+    cause: misread
+    note: "The raised mark after the denominator's second E is the sentence's comma. The sentence needs a comma there ('t = ..., the second member of which ...'), and none is printed on the baseline. On the same page the comma after the fraction 0/0 in the statement of Proposition II sits at the same height, beside the top of the denominator, so this is how the book sets a comma after a fraction. All four cases below print E' - E. The transcription (E'/(E'-E) followed by a comma) already matches. I checked this on the full 150 dpi page image; ./scan zoom could not be run in this session."
+summary: "One finding, rejected: the raised mark in t = E'/(E'-E) on PDF 171 is the comma after a fraction, set at the same height as the comma after 0/0 earlier on that page. It is not a misprinted prime. No changes to ch10.ptx."
