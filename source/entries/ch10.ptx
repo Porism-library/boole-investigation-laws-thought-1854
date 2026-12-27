@@ -2,7 +2,265 @@
 <!-- Original: X. Of the conditions of a perfect method -->
 <chapter xml:id="ch10" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Of the conditions of a perfect method</title>
-    <p>
-        Not yet transcribed (printed pages 150-158).
-    </p>
+    <!-- page 150 (PDF 166) -->
+
+    <!-- Original: article 1. -->
+    <section xml:id="ch10-art-1">
+        <title/>
+        <p>
+            The subject of Primary Propositions has been discussed at length, and we are about to enter upon the consideration of Secondary Propositions. The interval of transition between these two great divisions of the science of Logic may afford a fit occasion for us to pause, and while reviewing some of the past steps of our progress, to inquire what it is that in a subject like that with which we have been occupied constitutes perfection of method. I do not here speak of that perfection only which consists in power, but of that also which is founded in the conception of what is fit and beautiful. It is probable that a careful analysis of this question would conduct us to some such conclusion as the following, viz., that a perfect method should not only be an efficient one, as respects the accomplishment of the objects for which it is designed, but should in all its parts and processes manifest a certain unity and harmony. This conception would be most fully realized if even the very forms of the method were suggestive of the fundamental principles, and if possible of the <em>one</em> fundamental principle, upon which they are founded. In applying these considerations to the science of Reasoning, it may be well to extend our view beyond the mere analytical processes, and to inquire what is best as respects not only the mode or form of deduction, but also the system of data or premises from which the deduction is to be made.
+        </p>
+    </section>
+
+    <!-- Original: article 2. -->
+    <section xml:id="ch10-art-2">
+        <title/>
+        <p>
+            As respects mere power, there is no doubt that the first of the methods developed in Chapter viii.<!-- XREF: ch8, Chapter VIII --> is, within its proper sphere, a perfect one. The introduction of arbitrary constants makes us independent of the forms of the premises, as well as of any conditions among the equations by which they are represented. But it seems to introduce a foreign element, and while it is a more laborious, it is also a less elegant form of solution than the second method of reduction demonstrated in the same
+            <!-- page 151 (PDF 167) -->
+            chapter. There are, however, conditions under which the latter method assumes a more perfect form than it otherwise bears. To make the one fundamental condition expressed by the equation
+            <md>
+                <mrow>x(1-x) = 0,</mrow>
+            </md>
+            the universal type of form, would give a unity of character to both processes and results, which would not else be attainable. Were brevity or convenience the only valuable quality of a method, no advantage would flow from the adoption of such a principle. For to impose upon every step of a solution the character above described, would involve in some instances no slight labour of preliminary reduction. But it is still interesting to know that this can be done, and it is even of some importance to be acquainted with the conditions under which such a form of solution would spontaneously present itself. Some of these points will be considered in the present chapter.<!-- The page shows a mark between "in" and "the" (PDF 167); a speck, not a hyphen. -->
+        </p>
+    </section>
+
+    <!-- Original: article 3. -->
+    <section xml:id="ch10-art-3">
+        <title/>
+        <!-- Original: Proposition I. (the heading stands above the article number "3.", which opens the statement) -->
+        <proposition xml:id="ch10-prop-1">
+            <statement>
+                <p>
+                    To reduce any equation among logical symbols to the form <m>V = 0</m>, in which <m>V</m> satisfies the law of duality,
+                    <md>
+                        <mrow>V(1-V) = 0.</mrow>
+                    </md>
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            It is shown in Chap. v. Prop. 4<!-- XREF: ch5, Proposition IV -->, that the above condition is satisfied whenever <m>V</m> is the sum of a series of constituents. And it is evident from Prop. 2, Chap. vi.<!-- XREF: ch6, Proposition II --> that all equations are equivalent which, when reduced by transposition to the form <m>V = 0</m>, produce, by development of the first member, the same series of constituents with coefficients which do not vanish; the particular numerical values of those coefficients being immaterial.
+        </p>
+        <!-- The following rule is printed in italics with no heading; it is kept as an italic paragraph, not a block, since a corollary block would take a number from the propositions' counter. -->
+        <p>
+            <em>Hence the object of this Proposition may always be accomplished by bringing all the terms of an equation to the first side, fully expanding that member, and changing in the result all the coefficients which do not vanish into unity, except such as have already that value.</em>
+        </p>
+        <p>
+            But as the development of functions containing many symbols conducts us to expressions inconvenient from their great
+            <!-- page 152 (PDF 168) -->
+            length, it is desirable to show how, in the only cases which do practically offer themselves to our notice, this source of complexity may be avoided.
+        </p>
+        <p>
+            The great primary forms of equations have already been discussed in Chapter viii.<!-- XREF: ch8, Chapter VIII --> They are<mdash/>
+            <md>
+                <mrow>X \amp = vY,</mrow>
+                <mrow>X \amp = Y,</mrow>
+                <mrow>vX \amp = vY.</mrow>
+            </md>
+            Whenever the conditions <m>X(1-X) = 0</m>, <m>Y(1-Y) = 0</m>, are satisfied, we have seen that the two first of the above equations conduct us to the forms
+            <md>
+                <mrow xml:id="ch10-eq-3-1">X(1-Y) = 0, \tag{1}</mrow>
+                <mrow xml:id="ch10-eq-3-2">X(1-Y) + Y(1-X) = 0; \tag{2}</mrow>
+            </md>
+            and under the same circumstances it may be shown that the last of them gives
+            <md>
+                <mrow xml:id="ch10-eq-3-3">v\{X(1-Y) + Y(1-X)\} = 0; \tag{3}</mrow>
+            </md>
+            all which results obviously satisfy, in their first members, the condition
+            <md>
+                <mrow>V(1-V) = 0.</mrow>
+            </md>
+            Now as the above are the forms and conditions under which the equations of a logical system properly expressed do actually present themselves, it is always possible to reduce them by the above method into subjection to the law required. Though, however, the separate equations may thus satisfy the law, their equivalent sum (VIII. 4)<!-- XREF: ch8, article 4 --> may not do so, and it remains to show how upon it also the requisite condition may be imposed.
+        </p>
+        <p>
+            Let us then represent the equation formed by adding the several reduced equations of the system together, in the form
+            <md>
+                <mrow xml:id="ch10-eq-3-4">v + v' + v'', \text{\&amp;c.} = 0, \tag{4}</mrow>
+            </md>
+            this equation being singly equivalent to the system from which it was obtained. We suppose <m>v</m>, <m>v'</m>, <m>v''</m>, &amp;c. to be class terms (IX. 1)<!-- XREF: ch9, article 1 --> satisfying the conditions
+            <md>
+                <mrow>v(1-v) = 0, \quad v'(1-v') = 0, \quad \text{\&amp;c.}</mrow>
+            </md>
+        </p>
+        <p>
+            Now the full interpretation of <xref ref="ch10-eq-3-4" text="custom">(4)</xref> would be found by
+            <!-- page 153 (PDF 169) -->
+            developing the first member with respect to all the elementary symbols <m>x</m>, <m>y</m>, &amp;c. which it contains, and equating to 0 all the constituents whose coefficients do not vanish; in other words, all the constituents which are found in either <m>v</m>, <m>v'</m>, <m>v''</m>, &amp;c.<!-- A speck after "v," (PDF 169); not transcribed. --> But those constituents consist of<mdash/>1st, such as are found in <m>v</m>; 2nd, such as are not found in <m>v</m>, but are found in <m>v'</m>; 3rd, such as are neither found in <m>v</m> nor <m>v'</m>, but are found in <m>v''</m>, and so on. Hence they will be such as are found in the expression
+            <md>
+                <mrow xml:id="ch10-eq-3-5">v + (1-v)v' + (1-v)(1-v')v'' + \text{\&amp;c.}, \tag{5}</mrow>
+            </md>
+            an expression in which no constituents are repeated, and which obviously satisfies the law <m>V(1-V) = 0</m>.
+        </p>
+        <p>
+            Thus if we had the expression
+            <md>
+                <mrow>(1-t) + v + (1-z) + tzw,</mrow>
+            </md>
+            in which the terms <m>1-t</m>, <m>1-z</m><!-- The second minus sign is worn and slightly wavy on the page (PDF 169); read as a minus. --> are bracketed to indicate that they are to be taken as single class terms, we should, in accordance with <xref ref="ch10-eq-3-5" text="custom">(5)</xref>, reduce it to an expression satisfying the condition <m>V(1-V) = 0</m>, by multiplying all the terms after the first by <m>t</m>, then all after the second by <m>1-v</m>; lastly, the term which remains after the third by <m>z</m>; the result being
+            <md>
+                <mrow xml:id="ch10-eq-3-6">1 - t + tv + t(1-v)(1-z) + t(1-v)zw. \tag{6}</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: article 4. -->
+    <section xml:id="ch10-art-4">
+        <title/>
+        <p>
+            All logical equations then are reducible to the form <m>V = 0</m>, <m>V</m> satisfying the law of duality. But it would obviously be a higher degree of perfection if equations always presented themselves in such a form, without preparation of any kind, and not only exhibited this form in their original statement, but retained it unimpaired after those additions which are necessary in order to reduce systems of equations to single equivalent forms. That they do not spontaneously present this feature is not properly attributable to defect of method, but is a consequence of the fact that our premises are not always complete, and accurate, and independent. They are not complete when they involve material (as distinguished from formal) relations, which are not expressed. They are not accurate when they imply relations which are not intended. But setting aside these points, with which, in the present instance, we are less concerned, let it be considered in what sense they may fail of being independent.
+        </p>
+    </section>
+
+    <!-- page 154 (PDF 170) -->
+    <!-- Original: article 5. -->
+    <section xml:id="ch10-art-5">
+        <title/>
+        <p>
+            A system of propositions may be termed independent, when it is not possible to deduce from any portion of the system a conclusion deducible from any other portion of it. Supposing the equations representing those propositions all reduced to the form
+            <md>
+                <mrow>V = 0,</mrow>
+            </md>
+            then the above condition implies that no constituent which can be made to appear in the development of a particular function <m>V</m> of the system, can be made to appear in the development of any other function <m>V'</m> of the same system. When this condition is not satisfied, the equations of the system are not independent. This may happen in various cases. Let all the equations satisfy in their first members the law of duality, then if there appears a positive term <m>x</m> in the expansion of one equation, and a term <m>xy</m> in that of another, the equations are not independent, for the term <m>x</m> is further developable into <m>xy + x(1-y)</m>, and the equation
+            <md>
+                <mrow>xy = 0</mrow>
+            </md>
+            is thus involved in both the equations of the system. Again, let a term <m>xy</m> appear in one equation, and a term <m>xz</m> in another. Both these may be developed so as to give the common constituent <m>xyz</m>. And other cases may easily be imagined in which premises which appear at first sight to be quite independent are not really so. Whenever equations of the form <m>V = 0</m> are thus not truly independent, though individually they may satisfy the law of duality,
+            <md>
+                <mrow>V(1-V) = 0,</mrow>
+            </md>
+            the equivalent equation obtained by adding them together will not satisfy that condition, unless sufficient reductions by the method of the present chapter have been performed. When, on the other hand, the equations of a system both satisfy the above law, and are independent of each other, their sum will also satisfy the same law. I have dwelt upon these points at greater length than would otherwise have been necessary, because it appears to me to be important to endeavour to form to ourselves, and to keep before us in all our investigations, the pattern of an ideal perfection,<mdash/>the object and the guide of future efforts. In
+            <!-- page 155 (PDF 171) -->
+            the present class of inquiries the chief aim of improvement of method should be to facilitate, as far as is consistent with brevity, the transformation of equations, so as to make the fundamental condition above adverted to universal.
+        </p>
+        <p>
+            In connexion with this subject the following Propositions are deserving of attention.
+        </p>
+
+        <!-- Original: Proposition II. (no article number) -->
+        <proposition xml:id="ch10-prop-2">
+            <statement>
+                <p>
+                    If the first member of any equation <m>V = 0</m> satisfy the condition <m>V(1-V) = 0</m>, and if the expression of any symbol <m>t</m> of that equation be determined as a developed function of the other symbols, the coefficients of the expansion can only assume the forms <m>1</m>, <m>0</m>, <m>\frac{0}{0}</m>, <m>\frac{1}{0}</m>.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            For if the equation be expanded with reference to <m>t</m>, we obtain as the result,
+            <md>
+                <mrow xml:id="ch10-eq-p2-1">Et + E'(1-t), \tag{1}</mrow>
+            </md>
+            <m>E</m> and <m>E'</m> being what <m>V</m> becomes when <m>t</m> is successively changed therein into 1 and 0. Hence <m>E</m> and <m>E'</m> will themselves satisfy the conditions
+            <md>
+                <mrow xml:id="ch10-eq-p2-2">E(1-E) = 0, \quad E'(1-E') = 0. \tag{2}</mrow>
+            </md>
+            Now <xref ref="ch10-eq-p2-1" text="custom">(1)</xref> gives
+            <md>
+                <!-- The denominator's second E carries a raised mark at the height of a prime (PDF 171). Its shape is that of a comma (round head, curved tail), not the straight wedge of the primes beside it, and the four cases below all read E' - E; it is read as the sentence's comma set high, not as a prime. -->
+                <mrow>t = \frac{E'}{E'-E},</mrow>
+            </md>
+            the second member of which is to be expanded as a function of the remaining symbols. It is evident that the only numerical values which <m>E</m> and <m>E'</m> can receive in the calculation of the coefficients will be 1 and 0. The following cases alone can therefore arise:
+            <md>
+                <mrow>\text{1st.} \qquad \amp E' = 1, \quad E = 1, \quad \text{then } \frac{E'}{E'-E} = \frac{1}{0}.</mrow>
+                <mrow>\text{2nd.} \qquad \amp E' = 1, \quad E = 0, \quad \text{then } \frac{E'}{E'-E} = 1.</mrow>
+                <mrow>\text{3rd.} \qquad \amp E' = 0, \quad E = 1, \quad \text{then } \frac{E'}{E'-E} = 0.</mrow>
+                <mrow>\text{4th.} \qquad \amp E' = 0, \quad E = 0, \quad \text{then } \frac{E'}{E'-E} = \frac{0}{0}.</mrow>
+            </md>
+            Whence the truth of the Proposition is manifest.
+        </p>
+    </section>
+
+    <!-- page 156 (PDF 172) -->
+    <!-- Original: article 6. -->
+    <section xml:id="ch10-art-6">
+        <title/>
+        <p>
+            It may be remarked that the forms 1, 0, and <m>\frac{0}{0}</m> appear in the solution of equations independently of any reference to the condition <m>V(1-V) = 0</m>. But it is not so with the coefficient <m>\frac{1}{0}</m>. The terms to which this coefficient is attached when the above condition is satisfied may receive any other value except the three values 1, 0, and <m>\frac{0}{0}</m>, when that condition is not satisfied. It is permitted, and it would conduce to uniformity, to change any coefficient of a development not presenting itself in any of the four forms referred to in this Proposition into <m>\frac{1}{0}</m>, regarding this as the symbol proper to indicate that the coefficient to which it is attached should be equated to 0. This course I shall frequently adopt.
+        </p>
+    </section>
+
+    <!-- Original: article 7. -->
+    <section xml:id="ch10-art-7">
+        <title/>
+        <!-- Original: Proposition III. (the heading stands above the article number "7.", which opens the statement) -->
+        <proposition xml:id="ch10-prop-3">
+            <statement>
+                <p>
+                    The result of the elimination of any symbols <m>x</m>, <m>y</m>, &amp;c. from an equation <m>V = 0</m>, of which the first member identically satisfies the law of duality,
+                    <md>
+                        <mrow>V(1-V) = 0,</mrow>
+                    </md>
+                    may be obtained by developing the given equation with reference to the other symbols, and equating to 0 the sum of those constituents whose coefficients in the expansion are equal to unity.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            Suppose that the given equation <m>V = 0</m> involves but three symbols, <m>x</m>, <m>y</m>, and <m>t</m>, of which <m>x</m> and <m>y</m> are to be eliminated. Let the development of the equation, with respect to <m>t</m>, be
+            <md>
+                <mrow xml:id="ch10-eq-p3-1">At + B(1-t) = 0, \tag{1}</mrow>
+            </md>
+            <m>A</m> and <m>B</m> being free from the symbol <m>t</m>.
+        </p>
+        <p>
+            By Chap. ix. Prop. 3<!-- XREF: ch9, Proposition III -->, the result of the elimination of <m>x</m> and <m>y</m> from the given equation will be of the form
+            <md>
+                <mrow xml:id="ch10-eq-p3-2">Et + E'(1-t) = 0, \tag{2}</mrow>
+            </md>
+            in which <m>E</m> is the result obtained by eliminating the symbols <m>x</m> and <m>y</m> from the equation <m>A = 0</m>, <m>E'</m> the result obtained by eliminating from the equation <m>B = 0</m>.
+        </p>
+        <!-- page 157 (PDF 173) -->
+        <p>
+            Now <m>A</m> and <m>B</m> must satisfy the condition
+            <md>
+                <mrow>A(1-A) = 0, \quad B(1-B) = 0.</mrow>
+            </md>
+            Hence <m>A</m> (confining ourselves for the present to this coefficient) will either be 0 or 1, or a constituent, or the sum of a part of the constituents which involve the symbols <m>x</m> and <m>y</m>. If <m>A = 0</m><!-- A speck before the 0 (PDF 173); not transcribed. --> it is evident that <m>E = 0</m>; if <m>A</m> is a single constituent, or the sum of a part of the constituents involving <m>x</m> and <m>y</m>, <m>E</m> will be 0. For the <em>full</em> development of <m>A</m>, with respect to <m>x</m> and <m>y</m>, will contain terms with vanishing coefficients, and <m>E</m> is the product of <em>all</em> the coefficients. Hence when <m>A = 1</m>, <m>E</m> is equal to <m>A</m>, but in other cases <m>E</m> is equal to 0. Similarly, when <m>B = 1</m>, <m>E'</m> is equal to <m>B</m>, but in other cases <m>E'</m> vanishes. Hence the expression <xref ref="ch10-eq-p3-2" text="custom">(2)</xref> will consist of that part, if any there be, of <xref ref="ch10-eq-p3-1" text="custom">(1)</xref> in which the coefficients <m>A</m>, <m>B</m> are unity. And this reasoning is general. Suppose, for instance, that <m>V</m> involved the symbols <m>x</m>, <m>y</m>, <m>z</m>, <m>t</m>, and that it were required to eliminate <m>x</m> and <m>y</m>. Then if the development of <m>V</m>, with reference to <m>z</m> and <m>t</m>, were
+            <md>
+                <!-- A stray mark above the t of (1 - t) (PDF 173); not transcribed. -->
+                <mrow>zt + xz(1-t) + y(1-z)t + (1-z)(1-t),</mrow>
+            </md>
+            the result sought would be
+            <md>
+                <mrow>zt + (1-z)(1-t) = 0,</mrow>
+            </md>
+            this being that portion of the development of which the coefficients are unity.
+        </p>
+        <p>
+            Hence, if from any system of equations we deduce a single equivalent equation <m>V = 0</m>, <m>V</m> satisfying the condition
+            <md>
+                <mrow>V(1-V) = 0,</mrow>
+            </md>
+            the ordinary processes of elimination may be entirely dispensed with, and the single process of development made to supply their place.
+        </p>
+    </section>
+
+    <!-- Original: article 8. -->
+    <section xml:id="ch10-art-8">
+        <title/>
+        <p>
+            It may be that there is no practical advantage in the method thus pointed out, but it possesses a theoretical unity and completeness which render it deserving of regard, and I shall accordingly devote a future chapter (XIV.)<!-- XREF: ch14, Chapter XIV --> to its illustration. The progress of applied mathematics has presented other and signal examples of the reduction of systems of problems or equations to the dominion of some central but pervading law.
+        </p>
+    </section>
+
+    <!-- page 158 (PDF 174) -->
+    <!-- Original: article 9. -->
+    <section xml:id="ch10-art-9">
+        <title/>
+        <p>
+            It is seen from what precedes that there is one class of propositions to which all the special appliances of the above methods of preparation are unnecessary. It is that which is characterized by the following conditions:
+        </p>
+        <p>
+            First, That the propositions are of the ordinary kind, implied by the use of the copula <em>is</em> or <em>are</em>, the predicates being particular.
+        </p>
+        <p>
+            Secondly, That the terms of the proposition are intelligible without the supposition of any understood relation among the elements which enter into the expression of those terms.
+        </p>
+        <p>
+            Thirdly, That the propositions are independent.
+        </p>
+        <p>
+            We may, if such speculation is not altogether vain, permit ourselves to conjecture that these are the conditions which would be obeyed in the employment of language as an instrument of expression and of thought, by unerring beings, declaring simply what they mean, without suppression on the one hand, and without repetition on the other. Considered both in their relation to the idea of a perfect language, and in their relation to the processes of an exact method, these conditions are equally worthy of the attention of the student.
+        </p>
+    </section>
 </chapter>
