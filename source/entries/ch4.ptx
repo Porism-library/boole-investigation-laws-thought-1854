@@ -2,7 +2,461 @@
 <!-- Original: IV. Of the division of propositions into the two classes of “primary” and “secondary;” of the characteristic properties of those classes, and of the laws of the expression of primary propositions -->
 <chapter xml:id="ch4" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Of the division of propositions into the two classes of <q>primary</q> and <q>secondary;</q> of the characteristic properties of those classes, and of the laws of the expression of primary propositions</title>
-    <p>
-        Not yet transcribed (printed pages 52-65).
-    </p>
+    <!-- page 52 (PDF 68) -->
+    <!-- The chapter begins below blank space on p. 52, which Chapter III does not reach; the heading is "CHAPTER IV." with the title in small capitals. -->
+
+    <!-- Original: article 1. (opens with a drop capital "T") -->
+    <section xml:id="ch4-art-1">
+        <title/>
+        <p>
+            The laws of those mental operations which are concerned in the processes of Conception or Imagination having been investigated, and the corresponding laws of the symbols by which they are represented explained, we are led to consider the practical application of the results obtained: first, in the expression of the complex terms of propositions; secondly, in the expression of propositions; and lastly, in the construction of a general method of deductive analysis. In the present chapter we shall be chiefly concerned with the first of these objects, as an introduction to which it is necessary to establish the following Proposition:
+        </p>
+        <!-- Original: Proposition I. (centred heading in small capitals; the enunciation in italics) -->
+        <proposition xml:id="ch4-prop-1">
+            <statement>
+                <p>
+                    All logical propositions may be considered as belonging to one or the other of two great classes, to which the respective names of <q>Primary</q> or <q>Concrete Propositions,</q> and <q>Secondary</q> or <q>Abstract Propositions,</q> may be given.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            Every assertion that we make may be referred to one or the other of the two following kinds. Either it expresses a relation among <em>things</em>, or it expresses, or is equivalent to the expression of, a relation among <em>propositions</em>. An assertion respecting the properties of things, or the phænomena which they manifest, or the circumstances in which they are placed, is, properly speaking, the assertion of a relation among things. To say that <q>snow is white,</q> is for the ends of logic equivalent to saying, that <q>snow is a white thing.</q> An assertion respecting facts or events, their mutual connexion and dependence, is, for the same ends, generally equivalent to the assertion, that such and such propositions con<!-- page 53 (PDF 69) -->cerning those events have a certain relation to each other as respects their mutual truth or falsehood. The former class of propositions, relating to <em>things</em>, I call <q>Primary;</q> the latter class, relating to <em>propositions</em>, I call <q>Secondary.</q> The distinction is in practice nearly but not quite co-extensive with the common logical distinction of propositions as categorical or hypothetical.
+        </p>
+        <p>
+            For instance, the propositions, <q>The sun shines,</q> <q>The earth is warmed,</q> are primary; the proposition, <q>If the sun shines the earth is warmed,</q> is secondary. To say, <q>The sun shines,</q> is to say, <q>The sun is that which shines,</q> and it expresses a relation between two classes of things, viz., <q>the sun</q> and <q>things which shine.</q> The secondary proposition, however, given above, expresses a relation of dependence between the two primary propositions, <q>The sun shines,</q> and <q>The earth is warmed.</q> I do not hereby affirm that the relation between these propositions is, like that which exists between the facts which they express, a relation of causality, but only that the relation among the propositions so implies, and is so implied by, the relation among the facts, that it may for the ends of logic be used as a fit representative of that relation.
+        </p>
+    </section>
+
+    <!-- Original: article 2. -->
+    <section xml:id="ch4-art-2">
+        <title/>
+        <p>
+            If instead of the proposition, <q>The sun shines,</q> we say, <q>It is true that the sun shines,</q> we then speak not directly of things, but of a proposition concerning things, viz., of the proposition, <q>The sun shines.</q> And, therefore, the proposition in which we thus speak is a secondary one. Every primary proposition may thus give rise to a secondary proposition, viz., to that secondary proposition which asserts its truth, or declares its falsehood.
+        </p>
+        <p>
+            It will usually happen, that the particles <em>if</em>, <em>either</em>, <em>or</em>, will indicate that a proposition is secondary; but they do not necessarily imply that such is the case. The proposition, <q>Animals are either rational or irrational,</q> is primary. It cannot be resolved into <q>Either animals are rational or animals are irrational,</q> and it does not therefore express a relation of dependence between the two propositions connected together in the latter disjunctive sentence. The particles, <em>either</em>, <em>or</em>, are in fact no <em>criterion</em> of the nature of propositions, although it happens that they are more frequently found in secondary propositions. Even
+            <!-- page 54 (PDF 70) -->
+            the conjunction <em>if</em> may be found in primary propositions. <q>Men are, if wise, then temperate,</q> is an example of the kind. It cannot be resolved into <q>If all men are wise, then all men are temperate.</q>
+        </p>
+    </section>
+
+    <!-- Original: article 3. -->
+    <section xml:id="ch4-art-3">
+        <title/>
+        <p>
+            As it is not my design to discuss the merits or defects of the ordinary division of propositions, I shall simply remark here, that the principle upon which the present classification is founded is clear and definite in its application, that it involves a real and fundamental distinction in propositions, and that it is of essential importance to the development of a general method of reasoning. Nor does the fact that a primary proposition may be put into a form in which it becomes secondary at all conflict with the views here maintained. For in the case thus supposed, it is not of the things connected together in the primary proposition that any direct account is taken, but only of the proposition itself considered as <em>true</em> or as <em>false</em>.
+        </p>
+    </section>
+
+    <!-- Original: article 4. -->
+    <section xml:id="ch4-art-4">
+        <title/>
+        <p>
+            In the expression both of primary and of secondary propositions, the same symbols, subject, as it will appear, to the same laws, will be employed in this work. The difference between the two cases is a difference not of form but of interpretation. In both cases the actual relation which it is the object of the proposition to express will be denoted by the sign <m>=</m>. In the expression of primary propositions, the members thus connected will usually represent the <q>terms</q> of a proposition, or, as they are more particularly designated, its subject and predicate.
+        </p>
+    </section>
+
+    <!-- Original: article 5. (the centred heading "Proposition II." stands above the article; the numeral "5." opens the italic enunciation) -->
+    <section xml:id="ch4-art-5">
+        <title/>
+        <!-- Original: Proposition II. -->
+        <proposition xml:id="ch4-prop-2">
+            <statement>
+                <p>
+                    To deduce a general method, founded upon the enumeration of possible varieties, for the expression of any class or collection of things, which may constitute a <q>term</q> of a Primary Proposition.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            First, If the class or collection of things to be expressed is defined only by names or qualities common to all the individuals of which it consists, its expression will consist of a single term, in which the symbols expressive of those names or qualities will be combined without any connecting sign, as if by the algebraic process of multiplication. Thus, if <m>x</m> represent opaque substances, <m>y</m> polished substances, <m>z</m> stones, we shall have,
+            <!-- page 55 (PDF 71) -->
+            <!-- Original: the third line runs over, "and are not stones;" indented below it -->
+            <md>
+                <mrow>xyz \amp= \text{opaque polished stones;}</mrow>
+                <mrow>xy(1 - z) \amp= \text{opaque polished substances which are not stones;}</mrow>
+                <mrow>x(1 - y)(1 - z) \amp= \text{opaque substances which are not polished, and are not stones;}</mrow>
+            </md>
+            and so on for any other combination. Let it be observed, that each of these expressions satisfies the same law of duality, as the individual symbols which it contains. Thus,
+            <md>
+                <mrow>xyz \times xyz \amp= xyz;</mrow>
+                <mrow>xy(1 - z) \times xy(1 - z) \amp= xy(1 - z);</mrow>
+            </md>
+            and so on. Any such term as the above we shall designate as a <q>class term,</q> because it expresses a class of things by means of the common properties or names of the individual members of such class.
+        </p>
+        <p>
+            Secondly, If we speak of a collection of things, different portions of which are defined by different properties, names, or attributes, the expressions for those different portions must be separately formed, and then connected by the sign <m>+</m>. But if the collection of which we desire to speak has been formed by excluding from some wider collection a defined portion of its members, the sign <m>-</m> must be prefixed to the symbolical expression of the excluded portion. Respecting the use of these symbols some further observations may be added.
+        </p>
+    </section>
+
+    <!-- Original: article 6. -->
+    <section xml:id="ch4-art-6">
+        <title/>
+        <p>
+            Speaking generally, the symbol <m>+</m> is the equivalent of the conjunctions <q>and,</q> <q>or,</q> and the symbol <m>-</m>, the equivalent of the preposition <q>except.</q> Of the conjunctions <q>and</q> and <q>or,</q> the former is usually employed when the collection to be described forms the subject, the latter when it forms the predicate, of a proposition. <q>The scholar <em>and</em> the man of the world desire happiness,</q> may be taken as an illustration of one of these cases. <q>Things possessing utility are <em>either</em> productive of pleasure <em>or</em> preventive of pain,</q> may exemplify the other. Now whenever an expression involving these particles presents itself in a primary proposition, it becomes very important to know whether the groups or classes separated in thought by them are intended to be quite distinct from each other and mutually exclusive, or not. Does the expression, <q>Scholars and men of the world,</q> include or exclude those who are both? Does the ex<!-- page 56 (PDF 72) -->pression, <q>Either productive of pleasure or preventive of pain,</q> include or exclude things which possess both these qualities? I apprehend that in strictness of meaning the conjunctions <q>and,</q> <q>or,</q> do possess the power of separation or exclusion here referred to; that the formula, <q>All <m>x</m>'s are either <m>y</m>'s or <m>z</m>'s,</q> rigorously interpreted, means, <q>All <m>x</m>'s are either <m>y</m>'s, but not <m>z</m>'s,</q> or, <q><m>z</m>'s but not <m>y</m>'s.</q> But it must at the same time be admitted, that the <q>jus et norma loquendi</q> seems rather to favour an opposite interpretation. The expression, <q>Either <m>y</m>'s or <m>z</m>'s,</q> would generally be understood to include things that are <m>y</m>'s and <m>z</m>'s at the same time, together with things which come under the one, but not the other. Remembering, however, that the symbol <m>+</m> does possess the separating power which has been the subject of discussion, we must resolve any disjunctive expression which may come before us into elements really separated in thought, and then connect their respective expressions by the symbol <m>+</m>.
+        </p>
+        <p>
+            And thus, according to the meaning implied, the expression, <q>Things which are either <m>x</m>'s or <m>y</m>'s,</q> will have two different symbolical equivalents. If we mean, <q>Things which are <m>x</m>'s, but not <m>y</m>'s, or <m>y</m>'s, but not <m>x</m>'s,</q> the expression will be
+            <md>
+                x(1 - y) + y(1 - x);
+            </md>
+            the symbol <m>x</m> standing for <m>x</m>'s, <m>y</m> for <m>y</m>'s. If, however, we mean, <q>Things which are either <m>x</m>'s, or, if not <m>x</m>'s, then <m>y</m>'s,</q> the expression will be
+            <md>
+                x + y(1 - x).
+            </md>
+            This expression supposes the admissibility of things which are both <m>x</m>'s and <m>y</m>'s at the same time. It might more fully be expressed in the form
+            <md>
+                xy + x(1 - y) + y(1 - x);
+            </md>
+            but this expression, on addition of the two first terms, only reproduces the former one.
+        </p>
+        <p>
+            Let it be observed that the expressions above given satisfy the fundamental law of duality (III. 16)<!-- XREF: ch3, article 16 (ch3-art-16) -->. Thus we have
+            <md>
+                <mrow>\{x(1 - y) + y(1 - x)\}^2 \amp= x(1 - y) + y(1 - x),</mrow>
+                <mrow>\{x + y(1 - x)\}^2 \amp= x + y(1 - x).</mrow>
+            </md>
+            It will be seen hereafter, that this is but a particular manifesta<!-- page 57 (PDF 73) -->tion of a general law of expressions representing <q>classes or collections of things.</q>
+        </p>
+    </section>
+
+    <!-- Original: article 7. -->
+    <section xml:id="ch4-art-7">
+        <title/>
+        <p>
+            The results of these investigations may be embodied in the following rule of expression.
+        </p>
+        <!-- Original: run-in "Rule.—" (small capitals), the rule in italics, unnumbered -->
+        <principle xml:id="ch4-rule-1">
+            <title>Rule</title>
+            <statement>
+                <p>
+                    Express simple names or qualities by the symbols <m>x</m>, <m>y</m>, <m>z</m>, &amp;c., their contraries by <m>1 - x</m>, <m>1 - y</m>, <m>1 - z</m>, &amp;c.; classes of things defined by common names or qualities, by connecting the corresponding symbols as in multiplication; collections of things, consisting of portions different from each other, by connecting the expressions of those portions by the sign <m>+</m>. In particular, let the expression, <q>Either <m>x</m>'s or <m>y</m>'s,</q> be expressed by <m>x(1 - y) + y(1 - x)</m>, when the classes denoted by <m>x</m> and <m>y</m> are exclusive, by <m>x + y(1 - x)</m> when they are not exclusive. Similarly let the expression, <q>Either <m>x</m>'s, or <m>y</m>'s, or <m>z</m>'s,</q> be expressed by <m>x(1 - y)(1 - z) + y(1 - x)(1 - z) + z(1 - x)(1 - y)</m>, when the classes denoted by <m>x</m>, <m>y</m>, and <m>z</m>, are designed to be mutually exclusive, by <m>x + y(1 - x) + z(1 - x)(1 - y)</m>, when they are not meant to be exclusive, and so on.
+                </p>
+            </statement>
+        </principle>
+    </section>
+
+    <!-- Original: article 8. -->
+    <section xml:id="ch4-art-8">
+        <title/>
+        <p>
+            On this rule of expression is founded the converse rule of interpretation. Both these will be exemplified with, perhaps, sufficient fulness in the following instances. Omitting for brevity the universal subject <q>things,</q> or <q>beings,</q> let us assume
+            <md>
+                x = \text{hard}, \quad y = \text{elastic}, \quad z = \text{metals};
+            </md>
+            and we shall have the following results:
+            <!-- Original: four lines set apart and centred, each a quoted phrase followed by its expression; the last runs over two lines -->
+            <ul marker="">
+                <li><q>Non-elastic metals,</q> will be expressed by <m>z(1 - y)</m>;</li>
+                <li><q>Elastic substances with non-elastic metals,</q> by <m>y + z(1 - y)</m>;</li>
+                <!-- As printed: "x - y"; the errata (PDF 441) read "Page 57, line 11 from bottom, for y read z." -->
+                <li><q>Hard substances, except metals,</q> by <m>x - y</m>;</li>
+                <li><q>Metallic substances, except those which are neither hard nor elastic,</q> by <m>z - z(1 - x)(1 - y)</m>, or by <m>z\{1 - (1 - x)(1 - y)\}</m>, <em>vide</em> (6), Chap. II.<!-- XREF: ch2, equation (6) (ch2-eq-6) --></li>
+            </ul>
+        </p>
+        <p>
+            In the last example, what we had really to express was <q>Metals, except not hard, not elastic, metals.</q> Conjunctions used between <em>adjectives</em> are usually superfluous, and, therefore, must not be expressed symbolically.
+        </p>
+        <p>
+            Thus, <q>Metals hard and elastic,</q> is equivalent to <q>Hard elastic metals,</q> and expressed by <m>xyz</m>.
+        </p>
+        <p>
+            Take next the expression, <q>Hard substances, except those
+            <!-- page 58 (PDF 74) -->
+            which are metallic and non-elastic, and those which are elastic and non-metallic.</q> Here the word <em>those</em> means hard substances, so that the expression really means, <em>Hard substances except hard substances, metallic, non-elastic, and hard substances non-metallic, elastic;</em> the word <em>except</em> extending to both the classes which follow it. The complete expression is
+            <md>
+                <mrow>\amp x - \{xz(1 - y) + xy(1 - z)\};</mrow>
+                <mrow>\text{or,} \quad \amp x - xz(1 - y) - xy(1 - z).</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: article 9. -->
+    <section xml:id="ch4-art-9">
+        <title/>
+        <p>
+            The preceding Proposition, with the different illustrations which have been given of it, is a necessary preliminary to the following one, which will complete the design of the present chapter.
+        </p>
+        <!-- Original: Proposition III. (centred heading in small capitals; the enunciation in italics) -->
+        <proposition xml:id="ch4-prop-3">
+            <statement>
+                <p>
+                    To deduce from an examination of their possible varieties a general method for the expression of Primary or Concrete Propositions.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            A primary proposition, in the most general sense, consists of two terms, between which a relation is asserted to exist. These terms are not necessarily single-worded names, but may represent any collection of objects, such as we have been engaged in considering in the previous sections. The mode of expressing those terms is, therefore, comprehended in the general precepts above given, and it only remains to discover how the relations between the terms are to be expressed. This will evidently depend upon the nature of the relation, and more particularly upon the question whether, in that relation, the terms are understood to be universal or particular, i. e. whether we speak of the whole of that collection of objects to which a term refers, or indefinitely of the whole or of a part of it, the usual signification of the prefix, <q>some.</q>
+        </p>
+        <p>
+            Suppose that we wish to express a relation of identity between the two classes, <q>Fixed Stars</q> and <q>Suns,</q> i. e. to express that <q>All fixed stars are suns,</q> and <q>All suns are fixed stars.</q> Here, if <m>x</m> stand for fixed stars, and <m>y</m> for suns, we shall have
+            <md>
+                x = y
+            </md>
+            for the equation required.
+        </p>
+        <!-- page 59 (PDF 75) -->
+        <p>
+            In the proposition, <q>All fixed stars are suns,</q> the term <q>all fixed stars</q> would be called the <em>subject</em>, and <q>suns</q> the <em>predicate</em>. Suppose that we extend the meaning of the terms <em>subject</em> and <em>predicate</em> in the following manner. By <em>subject</em> let us mean the first term of any affirmative proposition, i. e. the term which precedes the copula <em>is</em> or <em>are;</em> and by <em>predicate</em> let us agree to mean the second term, i. e. the one which follows the copula; and let us admit the assumption that either of these may be universal or particular, so that, in either case, the whole class may be implied, or only a part of it. Then we shall have the following Rule for cases such as the one in the last example:<mdash/>
+        </p>
+    </section>
+
+    <!-- Original: article 10. (opens with the run-in "Rule.—", the rule in italics, unnumbered) -->
+    <section xml:id="ch4-art-10">
+        <title/>
+        <principle xml:id="ch4-rule-2">
+            <title>Rule</title>
+            <statement>
+                <p>
+                    When both Subject and Predicate of a Proposition are universal, form the separate expressions for them, and connect them by the sign <m>=</m>.
+                </p>
+            </statement>
+        </principle>
+        <p>
+            This case will usually present itself in the expression of the definitions of science, or of subjects treated after the manner of pure science. Mr. Senior's definition of wealth affords a good example of this kind, viz.:
+        </p>
+        <p>
+            <q>Wealth consists of things transferable, limited in supply, and either productive of pleasure or preventive of pain.</q>
+        </p>
+        <p>
+            Before proceeding to express this definition symbolically, it must be remarked that the conjunction <em>and</em> is superfluous. Wealth is really defined by its possession of three properties or qualities, not by its composition out of three classes or collections of objects. Omitting then the conjunction <em>and</em>, let us make
+            <md>
+                <mrow>w \amp= \text{wealth.}</mrow>
+                <mrow>t \amp= \text{things transferable.}</mrow>
+                <mrow>s \amp= \text{limited in supply.}</mrow>
+                <mrow>p \amp= \text{productive of pleasure.}</mrow>
+                <mrow>r \amp= \text{preventive of pain.}</mrow>
+            </md>
+        </p>
+        <p>
+            Now it is plain from the nature of the subject, that the expression, <q>Either productive of pleasure or preventive of pain,</q> in the above definition, is meant to be equivalent to <q>Either productive of pleasure; or, if not productive of pleasure, preventive of pain.</q> Thus the class of things which the above expression, taken alone, would define, would consist of all things productive
+            <!-- page 60 (PDF 76) -->
+            of pleasure, together with all things not productive of pleasure, but preventive of pain, and its symbolical expression would be
+            <md>
+                p + (1 - p)r.
+            </md>
+            If then we attach to this expression placed in brackets to denote that both its terms are referred to, the symbols <m>s</m> and <m>t</m> limiting its application to things <q>transferable</q> and <q>limited in supply,</q> we obtain the following symbolical equivalent for the original definition, viz.:
+            <!-- Original: equation (1) -->
+            <md xml:id="ch4-eq-1" number="yes">
+                w = st\{p + r(1 - p)\}.
+            </md>
+            If the expression, <q>Either productive of pleasure or preventive of pain,</q> were intended to point out merely those things which are productive of pleasure without being preventive of pain, <m>p(1 - r)</m>, or preventive of pain, without being productive of pleasure, <m>r(1 - p)</m> (exclusion being made of those things which are both productive of pleasure and preventive of pain), the expression in symbols of the definition would be
+            <!-- Original: equation (2) -->
+            <md xml:id="ch4-eq-2" number="yes">
+                w = st\{p(1 - r) + r(1 - p)\}.
+            </md>
+            All this agrees with what has before been more generally stated.
+        </p>
+        <p>
+            The reader may be curious to inquire what effect would be produced if we literally translated the expression, <q>Things productive of pleasure or preventive of pain,</q> by <m>p + r</m>, making the symbolical equation of the definition to be
+            <!-- Original: equation (3) -->
+            <md xml:id="ch4-eq-3" number="yes">
+                w = st(p + r).
+            </md>
+            The answer is, that this expression would be equivalent to <xref ref="ch4-eq-2" text="custom">(2)</xref>, with the additional implication that the classes of things denoted by <m>stp</m> and <m>str</m> are quite distinct, so that of things transferable and limited in supply there exist none in the universe which are at the same time both productive of pleasure and preventive of pain. How the full import of any equation may be determined will be explained hereafter. What has been said may show that before attempting to translate our data into the rigorous language of symbols, it is above all things necessary to ascertain the <em>intended</em> import of the words we are using. But this necessity cannot be regarded as an evil by those who value correctness of
+            <!-- page 61 (PDF 77) -->
+            thought, and regard the right employment of language as both its instrument and its safeguard.
+        </p>
+    </section>
+
+    <!-- Original: article 11. -->
+    <section xml:id="ch4-art-11">
+        <title/>
+        <p>
+            Let us consider next the case in which the predicate of the proposition is particular, e. g. <q>All men are mortal.</q>
+        </p>
+        <p>
+            In this case it is clear that our meaning is, <q>All men are some mortal beings,</q> and we must seek the expression of the predicate, <q>some mortal beings.</q> Represent then by <m>v</m>, a class indefinite in every respect but this, viz., that some of its members are mortal beings, and let <m>x</m> stand for <q>mortal beings,</q> then will <m>vx</m> represent <q>some mortal beings.</q> Hence if <m>y</m> represent men, the equation sought will be
+            <md>
+                y = vx.
+            </md>
+        </p>
+        <p>
+            From such considerations we derive the following Rule, for expressing an affirmative universal proposition whose predicate is particular:
+        </p>
+        <!-- Original: run-in "Rule.—" (small capitals), the rule in italics, unnumbered -->
+        <principle xml:id="ch4-rule-3">
+            <title>Rule</title>
+            <statement>
+                <p>
+                    Express as before the subject and the predicate, attach to the latter the indefinite symbol <m>v</m>, and equate the expressions.
+                </p>
+            </statement>
+        </principle>
+        <p>
+            It is obvious that <m>v</m> is a symbol of the same kind as <m>x</m>, <m>y</m>, &amp;c., and that it is subject to the general law,
+            <md>
+                v^2 = v, \quad \text{or} \quad v(1 - v) = 0.
+            </md>
+        </p>
+        <p>
+            Thus, to express the proposition, <q>The planets are either primary or secondary,</q> we should, according to the rule, proceed thus:
+            <md>
+                <mrow>\text{Let } x \amp \text{ represent planets (the subject);}</mrow>
+                <mrow>y \amp= \text{primary bodies;}</mrow>
+                <mrow>z \amp= \text{secondary bodies;}</mrow>
+            </md>
+            then, assuming the conjunction <q>or</q> to separate absolutely the class of <q>primary</q> from that of <q>secondary</q> bodies, so far as they enter into our consideration in the proposition given, we find for the equation of the proposition
+            <!-- Original: equation (4) -->
+            <md xml:id="ch4-eq-4" number="yes">
+                x = v\{y(1 - z) + z(1 - y)\}.
+            </md>
+            It may be worth while to notice, that in this case the <em>literal</em> translation of the premises into the form
+            <!-- Original: equation (5) -->
+            <md xml:id="ch4-eq-5" number="yes">
+                x = v(y + z)
+            </md>
+            <!-- page 62 (PDF 78) -->
+            would be exactly equivalent, <m>v</m> being an indefinite class symbol. The form <xref ref="ch4-eq-4" text="custom">(4)</xref> is, however, the better, as the expression
+            <md>
+                y(1 - z) + z(1 - y)
+            </md>
+            consists of terms representing classes quite distinct from each other, and satisfies the fundamental law of duality.
+        </p>
+        <p>
+            If we take the proposition, <q>The heavenly bodies are either suns, or planets, or comets,</q> representing these classes of things by <m>w</m>, <m>x</m>, <m>y</m>, <m>z</m>, respectively, its expression, on the supposition that none of the heavenly bodies belong at once to two of the divisions above mentioned, will be
+            <md>
+                w = v\{x(1 - y)(1 - z) + y(1 - x)(1 - z) + z(1 - x)(1 - y)\}.
+            </md>
+            If, however, it were meant to be implied that the heavenly bodies were either suns, or, if not suns, planets, or, if neither suns nor planets, fixed stars, a meaning which does not exclude the supposition of some of them belonging at once to two or to all three of the divisions of suns, planets, and fixed stars,<mdash/>the expression required would be
+            <!-- Original: equation (6) -->
+            <md xml:id="ch4-eq-6" number="yes">
+                w = v\{x + y(1 - x) + z(1 - x)(1 - y)\}.
+            </md>
+        </p>
+        <p>
+            The above examples belong to the class of descriptions, not definitions. Indeed the predicates of propositions are usually particular. When this is not the case, either the predicate is a singular term, or we employ, instead of the copula <q>is</q> or <q>are,</q> some form of connexion, which implies that the predicate is to be taken universally.
+        </p>
+    </section>
+
+    <!-- Original: article 12. -->
+    <section xml:id="ch4-art-12">
+        <title/>
+        <p>
+            Consider next the case of universal negative propositions, e. g. <q>No men are perfect beings.</q>
+        </p>
+        <p>
+            Now it is manifest that in this case we do not speak of a class termed <q>no men,</q> and assert of this class that all its members are <q>perfect beings.</q> But we virtually make an assertion about <q><em>all men</em></q> to the effect that they are <q><em>not perfect beings</em>.</q> Thus the true meaning of the proposition is this:
+        </p>
+        <!-- Original: a stray mark (a speck) stands before the opening quotation mark of the next line -->
+        <p>
+            <q>All men (subject) are (copula) not perfect (predicate);</q> whence, if <m>y</m> represent <q>men,</q> and <m>x</m> <q>perfect beings,</q> we shall have
+            <md>
+                y = v(1 - x),
+            </md>
+            <!-- page 63 (PDF 79) -->
+            and similarly in any other case. Thus we have the following Rule:
+        </p>
+        <!-- Original: run-in "Rule.—" (small capitals), the rule in italics, unnumbered -->
+        <principle xml:id="ch4-rule-4">
+            <title>Rule</title>
+            <statement>
+                <p>
+                    To express any proposition of the form <q>No <m>x</m>'s are <m>y</m>'s,</q> convert it into the form <q>All <m>x</m>'s are not <m>y</m>'s,</q> and then proceed as in the previous case.
+                </p>
+            </statement>
+        </principle>
+    </section>
+
+    <!-- Original: article 13. -->
+    <section xml:id="ch4-art-13">
+        <title/>
+        <p>
+            Consider, lastly, the case in which the subject of the proposition is particular, e. g. <q>Some men are not wise.</q> Here, as has been remarked, the negative <em>not</em> may properly be referred, certainly, at least, for the ends of Logic, to the predicate <em>wise;</em> for we do not mean to say that it is not true that <q>Some men are wise,</q> but we intend to predicate of <q>some men</q> a want of wisdom. The requisite form of the given proposition is, therefore, <q>Some men are not-wise.</q> Putting, then, <m>y</m> for <q>men,</q> <m>x</m> for <q>wise,</q> i. e. <q>wise beings,</q> and introducing <m>v</m> as the symbol of a class indefinite in all respects but this, that it contains some individuals of the class to whose expression it is prefixed, we have
+            <md>
+                vy = v(1 - x).
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: article 14. -->
+    <section xml:id="ch4-art-14">
+        <title/>
+        <p>
+            We may comprise all that we have determined in the following general Rule:
+        </p>
+        <!-- Original: centred heading in small capitals "GENERAL RULE FOR THE SYMBOLICAL EXPRESSION OF PRIMARY PROPOSITIONS."; the two clauses in italics, the ordinals "1st." and "2ndly." in roman -->
+        <principle xml:id="ch4-rule-5">
+            <title>General rule for the symbolical expression of primary propositions</title>
+            <statement>
+                <p>
+                    1st. If the proposition is affirmative, form the expression of the subject and that of the predicate. Should either of them be particular, attach to it the indefinite symbol <m>v</m>, and then equate the resulting expressions.
+                </p>
+                <p>
+                    2ndly. If the proposition is negative, express first its true meaning by attaching the negative particle to the predicate, then proceed as above.
+                </p>
+            </statement>
+        </principle>
+        <p>
+            One or two additional examples may suffice for illustration.
+        </p>
+        <!-- Original: run-in "Ex.—", unnumbered -->
+        <example xml:id="ch4-ex-1">
+            <p>
+                <q>No men are placed in exalted stations, and free from envious regards.</q>
+            </p>
+            <p>
+                Let <m>y</m> represent <q>men,</q> <m>x</m>, <q>placed in exalted stations,</q> <m>z</m>, <q>free from envious regards.</q>
+            </p>
+            <p>
+                Now the expression of the class described as <q>placed in
+                <!-- page 64 (PDF 80) -->
+                exalted station,</q> and <q>free from envious regards,</q> is <m>xz</m>. Hence the contrary class, i. e. they to whom this description does not apply, will be represented by <m>1 - xz</m>, and to this class all men are referred. Hence we have
+                <md>
+                    y = v(1 - xz).
+                </md>
+                If the proposition thus expressed had been placed in the equivalent form, <q>Men in exalted stations are not free from envious regards,</q> its expression would have been
+                <md>
+                    yx = v(1 - z).
+                </md>
+                It will hereafter appear that this expression is really equivalent to the previous one, on the particular hypothesis involved, viz., that <m>v</m> is an indefinite class symbol.
+            </p>
+        </example>
+        <!-- Original: run-in "Ex.—", unnumbered -->
+        <example xml:id="ch4-ex-2">
+            <p>
+                <q>No men are heroes but those who unite self-denial to courage.</q>
+            </p>
+            <p>
+                Let <m>x =</m> <q>men,</q> <m>y =</m> <q>heroes,</q> <m>z =</m> <q>those who practise self-denial,</q> <m>w</m>, <q>those who possess courage.</q>
+            </p>
+            <p>
+                The assertion really is, that <q>men who do not possess courage and practise self-denial are not heroes.</q>
+            </p>
+            <p>
+                Hence we have
+                <md>
+                    x(1 - zw) = v(1 - y)
+                </md>
+                for the equation required.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: article 15. -->
+    <section xml:id="ch4-art-15">
+        <title/>
+        <p>
+            In closing this Chapter it may be interesting to compare together the great leading types of propositions symbolically expressed. If we agree to represent by <m>X</m> and <m>Y</m> the symbolical expressions of the <q>terms,</q> or things related, those types will be
+            <md>
+                <mrow>X \amp= vY,</mrow>
+                <mrow>X \amp= Y,</mrow>
+                <mrow>vX \amp= vY.</mrow>
+            </md>
+            In the first, the predicate only is particular; in the second, both terms are universal; in the third, both are particular. Some minor forms are really included under these. Thus, if <m>Y = 0</m>, the second form becomes
+            <md>
+                X = 0;
+            </md>
+            and if <m>Y = 1</m> it becomes
+            <md>
+                X = 1;
+            </md>
+            <!-- page 65 (PDF 81) -->
+            both which forms admit of interpretation. It is further to be noticed, that the expressions <m>X</m> and <m>Y</m>, if founded upon a sufficiently careful analysis of the meaning of the <q>terms</q> of the proposition, will satisfy the fundamental law of duality which requires that we have
+            <md>
+                <mrow>X^2 = X \amp \quad\text{or}\quad X(1 - X) = 0,</mrow>
+                <mrow>Y^2 = Y \amp \quad\text{or}\quad Y(1 - Y) = 0.</mrow>
+            </md>
+        </p>
+    </section>
 </chapter>
