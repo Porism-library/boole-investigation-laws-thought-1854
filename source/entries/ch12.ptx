@@ -2,7 +2,315 @@
 <!-- Original: XII. Of the methods and processes to be adopted in the treatment of secondary propositions -->
 <chapter xml:id="ch12" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Of the methods and processes to be adopted in the treatment of secondary propositions</title>
-    <p>
-        Not yet transcribed (printed pages 177-184).
-    </p>
+    <!-- page 177 (PDF 193) -->
+
+    <!-- Original: article 1. -->
+    <section xml:id="ch12-art-1">
+        <title/>
+        <p>
+            It has appeared from previous researches (XI. 7)<!-- XREF: ch11, article 7 --> that the laws of combination of the literal symbols of Logic are the same, whether those symbols are employed in the expression of primary or in that of secondary propositions, the sole existing difference between the two cases being a difference of interpretation. It has also been established (V. 6)<!-- XREF: ch5, article 6 -->, that whenever distinct systems of thought and interpretation are connected with the same system of formal laws, i. e., of laws relating to the combination and use of symbols, the attendant processes, intermediate between the expression of the primary conditions of a problem and the interpretation of its symbolical solution, are the same in both. Hence, as between the systems of thought manifested in the two forms of primary and of secondary propositions, this community of formal law exists, the processes which have been established and illustrated in our discussion of the former class of propositions will, without any modification, be applicable to the latter.
+        </p>
+    </section>
+
+    <!-- Original: article 2. -->
+    <section xml:id="ch12-art-2">
+        <title/>
+        <p>
+            Thus the laws of the two fundamental processes of elimination and development are the same in the system of secondary as in the system of primary propositions. Again, it has been seen (Chap. vi. Prop. 2)<!-- XREF: ch6, Proposition II --> how, in primary propositions, the interpretation of any proposed equation devoid of fractional forms may be effected by developing it into a series of constituents, and equating to 0 every constituent whose coefficient does not vanish. To the equations of secondary propositions the same method is applicable, and the interpreted result to which it finally conducts us is, as in the former case (VI. 6)<!-- XREF: ch6, article 6 -->, a system of co-existent denials. But while in the former case the force of those denials is expended upon the existence of certain classes of things, in the latter it relates to the truth of certain combinations of the
+            <!-- page 178 (PDF 194) -->
+            elementary propositions involved in the <em>terms</em> of the given premises. And as in primary propositions it was seen that the system of denials admitted of conversion into various other forms of propositions (VI. 7)<!-- XREF: ch6, article 7 -->, &amp;c., such conversion will be found to be possible here also, the sole difference consisting not in the forms of the equations, but in the nature of their interpretation.
+        </p>
+    </section>
+
+    <!-- Original: article 3. -->
+    <section xml:id="ch12-art-3">
+        <title/>
+        <p>
+            Moreover, as in primary propositions, we can find the expression of any element entering into a system of equations, in terms of the remaining elements (VI. 10)<!-- XREF: ch6, article 10 -->, or of any selected number of the remaining elements, and interpret that expression into a logical inference, the same object can be accomplished by the same means, difference of interpretation alone excepted, in the system of secondary propositions. The elimination of those elements which we desire to banish from the final solution, the reduction of the system to a single equation, the algebraic solution and the mode of its development into an interpretable form, differ in no respect from the corresponding steps in the discussion of primary propositions.
+        </p>
+        <p>
+            To remove, however, any possible difficulty, it may be desirable to collect under a general Rule the different cases which present themselves in the treatment of secondary propositions.
+        </p>
+        <!-- Original: unnumbered "Rule.—", PDF 194-195, set in italics with the references in roman; a paragraphs titled Rule gives the run-in heading. -->
+        <paragraphs xml:id="ch12-rule">
+            <title>Rule</title>
+            <p>
+                <em>Express symbolically the given propositions</em> (XI. 11)<!-- XREF: ch11, article 11 -->.
+            </p>
+            <p>
+                <em>Eliminate separately from each equation in which it is found the indefinite symbol <m>v</m></em> (VII. 5)<!-- XREF: ch7, article 5 -->.
+            </p>
+            <p>
+                <em>Eliminate the remaining symbols which it is desired to banish from the final solution: always before elimination reducing to a single equation those equations in which the symbol or symbols to be eliminated are found</em> (VIII. 7)<!-- XREF: ch8, article 7 -->. <em>Collect the resulting equations into a single equation <m>V = 0</m>.</em>
+            </p>
+            <p>
+                <em>Then proceed according to the particular form in which it is desired to express the final relation, as<mdash/></em>
+            </p>
+            <p>
+                1st. <em>If in the form of a denial, or system of denials, develop the function <m>V</m>, and equate to 0 all those constituents whose coefficients do not vanish.</em>
+            </p>
+            <p>
+                2ndly. <em>If in the form of a disjunctive proposition, equate to 1 the sum of those constituents whose coffiecients vanish.</em><!-- "coffiecients" as printed (PDF 194). -->
+            </p>
+            <p>
+                3rdly. <em>If in the form of a conditional proposition having a simple
+                <!-- page 179 (PDF 195) -->
+                element, as <m>x</m> or <m>1 - x</m>, for its antecedent, determine the algebraic expression of that element, and develop that expression.</em>
+            </p>
+            <p>
+                4thly. <em>If in the form of a conditional proposition having a compound expression, as <m>xy</m>, <m>xy + (1-x)(1-y)</m>, &amp;c., for its antecedent, equate that expression to a new symbol <m>t</m>, and determine <m>t</m> as a developed function of the symbols which are to appear in the consequent, either by ordinary methods or by the special method</em> (IX. 9)<!-- XREF: ch9, article 9 -->.
+            </p>
+            <p>
+                5thly. <em>Interpret the results by</em> (XI. 13, 14)<!-- XREF: ch11, articles 13, 14 -->.
+            </p>
+            <p>
+                <em>If it only be desired to ascertain whether a particular elementary proposition <m>x</m> is true or false, we must eliminate all the symbols but <m>x</m>; then the equation <m>x = 1</m> will indicate that the proposition is true, <m>x = 0</m> that it is false, <m>0 = 0</m> that the premises are insufficient to determine whether it is true or false.</em>
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: article 4. -->
+    <section xml:id="ch12-art-4">
+        <title/>
+        <!-- Original: Ex. 1. (run-in "Ex. 1.—"; the example continues into article 5) -->
+        <example xml:id="ch12-ex-1">
+            <p>
+                The following prediction is made the subject of a curious discussion in Cicero's fragmentary treatise, <pubtitle>De Fato</pubtitle>:<mdash/><q>Si quis (Fabius) natus est oriente Canicula, is in mari non morietur.</q> I shall apply to it the method of this chapter. Let <m>y</m> represent the proposition, <q>Fabius was born at the rising of the dogstar;</q> <m>x</m> the proposition, <q>Fabius will die in the sea.</q> In saying that <m>x</m> <em>represents</em> the proposition, <q>Fabius, &amp;c.,</q> it is only meant that <m>x</m> is a symbol so appropriated (XI. 7)<!-- XREF: ch11, article 7 --> to the above proposition, that the equation <m>x = 1</m> declares, and the equation <m>x = 0</m> denies, the truth of that proposition. The equation we have to discuss will be
+                <md>
+                    <mrow xml:id="ch12-ex1-eq-1">y = v(1-x). \tag{1}</mrow>
+                </md>
+            </p>
+            <p>
+                And, first, let it be required to reduce the given proposition to a negation or system of negations (<xref ref="ch12-art-3" text="custom">XII. 3</xref>). We have, on transposition,
+                <md>
+                    <mrow>y - v(1-x) = 0.</mrow>
+                </md>
+                Eliminating <m>v</m>,
+                <md>
+                    <mrow>y\{y - (1-x)\} = 0,</mrow>
+                </md>
+                or,
+                <md>
+                    <mrow>y - y(1-x) = 0,</mrow>
+                </md>
+                or,
+                <md>
+                    <mrow xml:id="ch12-ex1-eq-2">yx = 0. \tag{2}</mrow>
+                </md>
+            </p>
+            <p>
+                The interpretation of this result is:<mdash/><q>It is not true that Fabius was born at the rising of the dogstar, and will die in the sea.</q>
+                <!-- page 180 (PDF 196) -->
+                Cicero terms this form of proposition, <q>Conjunctio ex repugnantibus;</q> and he remarks that Chrysippus thought in this way to evade the difficulty which he imagined to exist in contingent assertions respecting the future: <q>Hoc loco Chrysippus æstuans falli sperat Chaldæos cæterosque divinos, neque eos usuros esse conjunctionibus ut ita sua percepta pronuntient: Si quis natus est oriente Caniculâ is in mari non morietur; sed potius ita dicant: Non et natus est quis oriente Caniculâ, et in mari morietur. O licentiam jocularem! .<nbsp/>.<nbsp/>.<nbsp/>. Multa genera sunt enuntiandi, nec ullum distortius quam hoc quo Chrysippus sperat Chaldæos contentos Stoicorum causâ fore.</q><mdash/><em>Cic.</em> <pubtitle>De Fato</pubtitle>, 7, 8.<!-- A speck before "mari" in the quotation (PDF 196); not transcribed. -->
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: article 5. -->
+    <section xml:id="ch12-art-5">
+        <title/>
+        <p>
+            To reduce the given proposition to a disjunctive form.
+        </p>
+        <p>
+            The constituents not entering into the first member of <xref ref="ch12-ex1-eq-2" text="custom">(2)</xref> are
+            <md>
+                <mrow>x(1-y), \quad (1-x)y, \quad (1-x)(1-y).</mrow>
+            </md>
+            Whence we have
+            <md>
+                <mrow xml:id="ch12-ex1-eq-3">y(1-x) + x(1-y) + (1-x)(1-y) = 1. \tag{3}</mrow>
+            </md>
+            The interpretation of which is:<mdash/><em>Either Fabius was born at the rising of the dogstar, and will not perish in the sea; or he was not born at the rising of the dogstar, and will perish in the sea; or he was not born at the rising of the dogstar, and will not perish in the sea.</em>
+        </p>
+        <p>
+            In cases like the above, however, in which there exist constituents differing from each other only by a single factor, it is, as we have seen (VII. 15)<!-- XREF: ch7, article 15 -->, most convenient to collect such constituents into a single term. If we thus connect the first and third terms of <xref ref="ch12-ex1-eq-3" text="custom">(3)</xref>, we have
+            <md>
+                <mrow>(1-y)x + 1 - x = 1;</mrow>
+            </md>
+            and if we similarly connect the second and third, we have
+            <md>
+                <mrow>y(1-x) + 1 - y = 1.</mrow>
+            </md>
+        </p>
+        <p>
+            These forms of the equation severally give the interpretations<mdash/>
+        </p>
+        <p>
+            <em>Either Fabius was not born under the dogstar, and will die in the sea, or he will not die in the sea.</em>
+        </p>
+        <p>
+            <em>Either Fabius was born under the dogstar, and will not die in the sea, or he was not born under the dogstar.</em>
+        </p>
+        <!-- page 181 (PDF 197) -->
+        <p>
+            It is evident that these interpretations are strictly equivalent to the former one.
+        </p>
+        <p>
+            Let us ascertain, in the form of a conditional proposition, the consequences which flow from the hypothesis, that <q>Fabius will perish in the sea.</q>
+        </p>
+        <p>
+            In the equation <xref ref="ch12-ex1-eq-2" text="custom">(2)</xref>, which expresses the result of the elimination of <m>v</m> from the original equation, we must seek to determine <m>x</m> as a function of <m>y</m>.
+        </p>
+        <p>
+            We have
+            <md>
+                <mrow>x = \frac{0}{y} = 0y + \frac{0}{0}(1-y) \text{ on expansion,}</mrow>
+            </md>
+            or,
+            <md>
+                <mrow>x = \frac{0}{0}(1-y);</mrow>
+            </md>
+            the interpretation of which is,<mdash/><em>If Fabius shall die in the sea, he was not born at the rising of the dogstar.</em>
+        </p>
+        <p>
+            These examples serve in some measure to illustrate the connexion which has been established in the previous sections between primary and secondary propositions, a connexion of which the two distinguishing features are identity of process and analogy of interpretation.
+        </p>
+    </section>
+
+    <!-- Original: article 6. -->
+    <section xml:id="ch12-art-6">
+        <title/>
+        <!-- Original: Ex. 2. (run-in "Ex. 2.—") -->
+        <example xml:id="ch12-ex-2">
+            <p>
+                There is a remarkable argument in the second book of the <pubtitle>Republic</pubtitle> of Plato, the design of which is to prove the immutability of the Divine Nature. It is a very fine example both of the careful induction from familiar instances by which Plato arrives at general principles, and of the clear and connected logic by which he deduces from them the particular inferences which it is his object to establish. The argument is contained in the following dialogue:
+            </p>
+            <p>
+                <q>Must not that which departs from its proper form be changed either by itself or by another thing? Necessarily so. Are not things which are in the best state least changed and disturbed, as the body by meats and drinks, and labours, and every species of plant by heats and winds, and such like affections? Is not the healthiest and strongest the least changed? Assuredly. And does not any trouble from without least disturb and change that soul which is strongest and wisest? And as to all made vessels, and furnitures, and garments, according to the same
+                <!-- page 182 (PDF 198) -->
+                principle, are not those which are well wrought, and in a good condition, least changed by time and other accidents? Even so. And whatever is in a right state, either by nature or by art, or by both these, admits of the smallest change from any other thing. So it seems. But God and things divine are in every sense in the best state. Assuredly. In this way, then, God should least of all bear many forms? Least, indeed, of all. Again, should He transform and change Himself? Manifestly He must do so, if He is changed at all. Changes He then Himself to that which is more good and fair, or to that which is worse and baser? Necessarily to the worse, if he be changed. For never shall we say that God is indigent of beauty or of virtue. You speak most rightly, said I, and the matter being so, seems it to you, O Adimantus, that God or man <em>willingly</em> makes himself in any sense worse? Impossible, said he. Impossible, then, it is, said I, that a god should wish to change himself; but ever being fairest and best, each of them ever remains absolutely in the same form.</q>
+            </p>
+            <p>
+                The premises of the above argument are the following:
+            </p>
+            <p>
+                1st. If the Deity suffers change, He is changed either by Himself or by another.
+            </p>
+            <p>
+                2nd. If He is in the best state, He is not changed by another.
+            </p>
+            <p>
+                3rd. The Deity is in the best state.
+            </p>
+            <p>
+                4th. If the Deity is changed by Himself, He is changed to a worse state.
+            </p>
+            <p>
+                5th. If He acts willingly, He is not changed to a worse state.
+            </p>
+            <p>
+                6th. The Deity acts willingly.
+            </p>
+            <p>
+                Let us express the elements of these premises as follows:
+            </p>
+            <p>
+                Let <m>x</m> represent the proposition, <q>The Deity suffers change.</q>
+                <ul marker="">
+                    <li><m>y</m>, He is changed by Himself.</li>
+                    <li><m>z</m>, He is changed by another.</li>
+                    <li><m>s</m>, He is in the best state.</li>
+                    <li><m>t</m>, He is changed to a worse state.</li>
+                    <li><m>w</m>, He acts willingly.</li>
+                </ul>
+            </p>
+            <p>
+                Then the premises expressed in symbolical language yield, after elimination of the indefinite class symbols <m>v</m>, the following equations:
+                <!-- page 183 (PDF 199) -->
+                <md>
+                    <mrow xml:id="ch12-ex2-eq-1">xyz + x(1-y)(1-z) \amp = 0, \tag{1}</mrow>
+                    <mrow xml:id="ch12-ex2-eq-2">sz \amp = 0, \tag{2}</mrow>
+                    <mrow xml:id="ch12-ex2-eq-3">s \amp = 1, \tag{3}</mrow>
+                    <mrow xml:id="ch12-ex2-eq-4">y(1-t) \amp = 0, \tag{4}</mrow>
+                    <mrow xml:id="ch12-ex2-eq-5">wt \amp = 0, \tag{5}</mrow>
+                    <mrow xml:id="ch12-ex2-eq-6">w \amp = 1. \tag{6}</mrow>
+                </md>
+                Retaining <m>x</m>, I shall eliminate in succession <m>z</m>, <m>s</m>, <m>y</m>, <m>t</m>, and <m>w</m> (this being the order in which those symbols occur in the above system), and interpret the successive results.
+            </p>
+            <p>
+                Eliminating <m>z</m> from <xref ref="ch12-ex2-eq-1" text="custom">(1)</xref> and <xref ref="ch12-ex2-eq-2" text="custom">(2)</xref>, we get
+                <md>
+                    <mrow xml:id="ch12-ex2-eq-7">xs(1-y) = 0. \tag{7}</mrow>
+                </md>
+            </p>
+            <p>
+                Eliminating <m>s</m> from <xref ref="ch12-ex2-eq-3" text="custom">(3)</xref> and <xref ref="ch12-ex2-eq-7" text="custom">(7)</xref>,
+                <md>
+                    <mrow xml:id="ch12-ex2-eq-8">x(1-y) = 0. \tag{8}</mrow>
+                </md>
+            </p>
+            <p>
+                Eliminating <m>y</m> from <xref ref="ch12-ex2-eq-4" text="custom">(4)</xref> and <xref ref="ch12-ex2-eq-8" text="custom">(8)</xref>,
+                <md>
+                    <mrow xml:id="ch12-ex2-eq-9">x(1-t) = 0. \tag{9}</mrow>
+                </md>
+            </p>
+            <p>
+                Eliminating <m>t</m> from <xref ref="ch12-ex2-eq-5" text="custom">(5)</xref> and <xref ref="ch12-ex2-eq-9" text="custom">(9)</xref>,
+                <md>
+                    <mrow xml:id="ch12-ex2-eq-10">xw = 0. \tag{10}</mrow>
+                </md>
+            </p>
+            <p>
+                Eliminating <m>w</m> from <xref ref="ch12-ex2-eq-6" text="custom">(6)</xref> and <xref ref="ch12-ex2-eq-10" text="custom">(10)</xref>,
+                <md>
+                    <mrow xml:id="ch12-ex2-eq-11">x = 0. \tag{11}</mrow>
+                </md>
+            </p>
+            <p>
+                These equations, beginning with <xref ref="ch12-ex2-eq-8" text="custom">(8)</xref>, give the following results:
+            </p>
+            <p>
+                From <xref ref="ch12-ex2-eq-8" text="custom">(8)</xref> we have <m>x = \frac{0}{0}y</m>, therefore, <em>If the Deity suffers change, He is changed by Himself.</em>
+            </p>
+            <p>
+                From <xref ref="ch12-ex2-eq-9" text="custom">(9)</xref>, <m>x = \frac{0}{0}t</m>, <em>If the Deity suffers change, He is changed to a worse state.</em>
+            </p>
+            <p>
+                From <xref ref="ch12-ex2-eq-10" text="custom">(10)</xref>, <m>x = \frac{0}{0}(1-w)</m>. <em>If the Deity suffers change, He does not act willingly.</em>
+            </p>
+            <p>
+                From <xref ref="ch12-ex2-eq-11" text="custom">(11)</xref>, <em>The Deity does not suffer change.</em> This is Plato's result.
+            </p>
+            <p>
+                Now I have before remarked, that the order of elimination is indifferent. Let us in the present case seek to verify this fact by eliminating the same symbols in a reverse order, beginning with <m>w</m>. The resulting equations are,
+                <!-- page 184 (PDF 200) -->
+                <md>
+                    <mrow>t = 0, \quad y = 0, \quad x(1-z) = 0, \quad z = 0, \quad x = 0;</mrow>
+                </md>
+                yielding the following interpretations:
+                <!-- The five interpretations are printed centred, one to a line, in italics. -->
+                <ul marker="">
+                    <li><em>God is not changed to a worse state.</em></li>
+                    <li><em>He is not changed by Himself.</em></li>
+                    <li><em>If He suffers change, He is changed by another.</em></li>
+                    <li><em>He is not changed by another.</em></li>
+                    <li><em>He is not changed.</em></li>
+                </ul>
+            </p>
+            <p>
+                We thus reach by a different route the same conclusion.
+            </p>
+        </example>
+        <p>
+            Though as an exhibition of the <em>power</em> of the method, the above examples are of slight value, they serve as well as more complicated instances would do, to illustrate its nature and character.
+        </p>
+    </section>
+
+    <!-- Original: article 7. -->
+    <section xml:id="ch12-art-7">
+        <title/>
+        <p>
+            It may be remarked, as a final instance of analogy between the system of primary and that of secondary propositions, that in the latter system also the fundamental equation,
+            <md>
+                <mrow>x(1-x) = 0,</mrow>
+            </md>
+            admits of interpretation. It expresses the axiom, <em>A proposition cannot at the same time be true and false.</em> Let this be compared with the corresponding interpretation (III. 15)<!-- XREF: ch3, article 15 -->. Solved under the form
+            <md>
+                <mrow>x = \frac{0}{1-x} = \frac{0}{0}x,</mrow>
+            </md>
+            by development, it furnishes the respective axioms: <q>A thing is what it is:</q> <q>If a proposition is true, it is true:</q> forms of what has been termed <q>The principle of identity.</q> Upon the nature and the value of these axioms the most opposite opinions have been entertained. Some have regarded them as the very pith and marrow of philosophy. Locke devoted to them a chapter, headed, <q>On Trifling Propositions.</q><!-- Original: footnote * --><fn xml:id="ch12-fn-1"><pubtitle>Essay on the Human Understanding</pubtitle>, Book IV. Chap. viii.<!-- XREF: Locke's Essay, not in this book --></fn> In both these views there seems to have been a mixture of truth and error. Regarded as supplanting experience, or as furnishing materials for the vain and wordy janglings of the schools, such propositions are worse than trifling. Viewed, on the other hand, as intimately allied with the very laws and conditions of thought, they rise into at least a speculative importance.
+        </p>
+    </section>
 </chapter>
