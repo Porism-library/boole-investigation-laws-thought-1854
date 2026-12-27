@@ -2,7 +2,370 @@
 <!-- Original: II. Of signs in general, and of the signs appropriate to the science of logic in particular; also of the laws to which that class of signs are subject -->
 <chapter xml:id="ch2" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Of signs in general, and of the signs appropriate to the science of logic in particular; also of the laws to which that class of signs are subject</title>
-    <p>
-        Not yet transcribed (printed pages 24-38).
-    </p>
+    <!-- page 24 (PDF 40) -->
+    <!-- The chapter begins below the running head of p. 24, which Chapter I does not reach; the heading is "CHAPTER II." with the title in small capitals. -->
+
+    <!-- Original: article 1. (opens with a drop capital "T") -->
+    <section xml:id="ch2-art-1">
+        <title/>
+        <p>
+            That Language is an instrument of human reason, and not merely a medium for the expression of thought, is a truth generally admitted. It is proposed in this chapter to inquire what it is that renders Language thus subservient to the most important of our intellectual faculties. In the various steps of this inquiry we shall be led to consider the constitution of Language, considered as a system adapted to an end or purpose; to investigate its elements; to seek to determine their mutual relation and dependence; and to inquire in what manner they contribute to the attainment of the end to which, as co-ordinate parts of a system, they have respect.
+        </p>
+        <p>
+            In proceeding to these inquiries, it will not be necessary to enter into the discussion of that famous question of the schools, whether Language is to be regarded as an <em>essential</em> instrument of reasoning, or whether, on the other hand, it is possible for us to reason without its aid. I suppose this question to be beside the design of the present treatise, for the following reason, viz., that it is the business of Science to investigate laws; and that, whether we regard signs as the representatives of things and of their relations, or as the representatives of the conceptions and operations of the human intellect, in studying the laws of signs, we are in effect studying the manifested laws of reasoning. If there exists a difference between the two inquiries, it is one which does not affect the scientific expressions of formal law, which are the object of investigation in the present stage of this work, but relates only to the mode in which those results are presented to the mental regard. For though in investigating the laws of signs, <em>à posteriori</em>, the immediate subject of examination is Language, with the rules which govern its use; while in making the internal
+            <!-- page 25 (PDF 41) -->
+            processes of thought the direct object of inquiry, we appeal in a more immediate way to our personal consciousness,<mdash/>it will be found that in both cases the results obtained are formally equivalent. Nor could we easily conceive, that the unnumbered tongues and dialects of the earth should have preserved through a long succession of ages so much that is common and universal, were we not assured of the existence of some deep foundation of their agreement in the laws of the mind itself.
+        </p>
+    </section>
+
+    <!-- Original: article 2. -->
+    <section xml:id="ch2-art-2">
+        <title/>
+        <p>
+            The elements of which all language consists are signs or symbols. Words are signs. Sometimes they are said to represent things; sometimes the operations by which the mind combines together the simple notions of things into complex conceptions; sometimes they express the relations of action, passion, or mere quality, which we perceive to exist among the objects of our experience; sometimes the emotions of the perceiving mind. But words, although in this and in other ways they fulfil the office of signs, or representative symbols, are not the only signs which we are capable of employing. Arbitrary marks, which speak only to the eye, and arbitrary sounds or actions, which address themselves to some other sense, are equally of the nature of signs, provided that their representative office is defined and understood. In the mathematical sciences, letters, and the symbols <m>+</m>, <m>-</m>, <m>=</m>, &amp;c., are used as signs, although the term <q>sign</q> is applied to the latter class of symbols, which represent operations or relations, rather than to the former, which represent the elements of number and quantity. As the real import of a sign does not in any way depend upon its particular form or expression, so neither do the laws which determine its use. In the present treatise, however, it is with written signs that we have to do, and it is with reference to these exclusively that the term <q>sign</q> will be employed. The essential properties of signs are enumerated in the following definition.
+        </p>
+        <!-- Original: run-in "Definition.—", in italics, unnumbered -->
+        <definition xml:id="ch2-def-1">
+            <statement>
+                <p>
+                    A sign is an arbitrary mark, having a fixed interpretation, and susceptible of combination with other signs in subjection to fixed laws dependent upon their mutual interpretation.
+                </p>
+            </statement>
+        </definition>
+    </section>
+
+    <!-- Original: article 3. -->
+    <section xml:id="ch2-art-3">
+        <title/>
+        <p>
+            Let us consider the particulars involved in the above definition separately.
+        </p>
+        <!-- page 26 (PDF 42) -->
+        <p>
+            (1.) In the first place, a sign is an <em>arbitrary</em> mark. It is clearly indifferent what particular word or token we associate with a given idea, provided that the association once made is permanent. The Romans expressed by the word <q>civitas</q> what we designate by the word <q>state.</q> But both they and we might equally well have employed any other word to represent the same conception. Nothing, indeed, in the nature of Language would prevent us from using a mere letter in the same sense. Were this done, the laws according to which that letter would require to be used would be essentially the same with the laws which govern the use of <q>civitas</q> in the Latin, and of <q>state</q> in the English language, so far at least as the use of those words is regulated by any general principles common to all languages alike.
+        </p>
+        <p>
+            (2.) In the second place, it is necessary that each sign should possess, within the limits of the same discourse or process of reasoning, a fixed interpretation. The necessity of this condition is obvious, and seems to be founded in the very nature of the subject. There exists, however, a dispute as to the precise nature of the representative office of words or symbols used as names in the processes of reasoning. By some it is maintained, that they represent the conceptions of the mind alone; by others, that they represent things. The question is not of great importance here, as its decision cannot affect the laws according to which signs are employed. I apprehend, however, that the general answer to this and such like questions is, that in the processes of reasoning, signs stand in the place and fulfil the office of the conceptions and operations of the mind; but that as those conceptions and operations represent things, and the connexions and relations of things, so signs represent things with their connexions and relations; and lastly, that as signs stand in the place of the conceptions and operations of the mind, they are subject to the laws of those conceptions and operations. This view will be more fully elucidated in the next chapter<!-- XREF: ch3, the next chapter (Chapter III) -->; but it here serves to explain the third of those particulars involved in the definition of a sign, viz., its subjection to fixed laws of combination depending upon the nature of its interpretation.
+        </p>
+    </section>
+
+    <!-- Original: article 4. -->
+    <section xml:id="ch2-art-4">
+        <title/>
+        <p>
+            The analysis and classification of those signs by which the
+            <!-- page 27 (PDF 43) -->
+            operations of reasoning are conducted will be considered in the following Proposition:
+        </p>
+        <!-- Original: Proposition I. (centred heading in small capitals; the enunciation is in italics, with the ordinals "1st.", "2nd.", "3rd." in roman) -->
+        <proposition xml:id="ch2-prop-1">
+            <statement>
+                <p>
+                    All the operations of Language, as an instrument of reasoning, may be conducted by a system of signs composed of the following elements, viz.:
+                </p>
+                <p>
+                    1st. Literal symbols, as <m>x</m>, <m>y</m>, &amp;c., representing things as subjects of our conceptions.
+                </p>
+                <p>
+                    2nd. Signs of operation, as <m>+</m>, <m>-</m>, <m>\times</m>, standing for those operations of the mind by which the conceptions of things are combined or resolved so as to form new conceptions involving the same elements.
+                </p>
+                <p>
+                    3rd. The sign of identity, <m>=</m>.
+                </p>
+                <p>
+                    And these symbols of Logic are in their use subject to definite laws, partly agreeing with and partly differing from the laws of the corresponding symbols in the science of Algebra.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            Let it be assumed as a criterion of the true elements of rational discourse, that they should be susceptible of combination in the simplest forms and by the simplest laws, and thus combining should generate all other known and conceivable forms of language; and adopting this principle, let the following classification be considered.
+        </p>
+    </section>
+
+    <!-- Original: centred heading "CLASS I.", then article 5., whose first sentence (in italics) states the class -->
+    <section xml:id="ch2-art-5">
+        <title/>
+        <paragraphs xml:id="ch2-class-1">
+            <title>Class I</title>
+            <p>
+                <em>Appellative or descriptive signs, expressing either the name of a thing, or some quality or circumstance belonging to it.</em>
+            </p>
+            <p>
+                To this class we may obviously refer the substantive proper or common, and the adjective. These may indeed be regarded as differing only in this respect, that the former expresses the substantive existence of the individual thing or things to which it refers; the latter implies that existence. If we attach to the adjective the universally understood subject <q>being</q> or <q>thing,</q> it becomes virtually a substantive, and may for all the essential purposes of reasoning be replaced by the substantive. Whether or not, in every particular of the mental regard, it is the same thing to say, <q>Water is a fluid thing,</q> as to say, <q>Water is fluid;</q> it is at least equivalent in the expression of the processes of reasoning.
+            </p>
+            <!-- page 28 (PDF 44) -->
+            <p>
+                It is clear also, that to the above class we must refer any sign which may conventionally be used to express some circumstance or relation, the detailed exposition of which would involve the use of many signs. The epithets of poetic diction are very frequently of this kind. They are usually compounded adjectives, singly fulfilling the office of a many-worded description. Homer's <q>deep-eddying ocean</q> embodies a virtual description in the single word <foreign xml:lang="grc">βαθυδίνης</foreign>. And conventionally any other description addressed either to the imagination or to the intellect might equally be represented by a single sign, the use of which would in all essential points be subject to the same laws as the use of the adjective <q>good</q> or <q>great.</q> Combined with the subject <q>thing,</q> such a sign would virtually become a substantive; and by a single substantive the combined meaning both of thing and quality might be expressed.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: article 6. -->
+    <section xml:id="ch2-art-6">
+        <title/>
+        <p>
+            Now, as it has been defined that a sign is an arbitrary mark, it is permissible to replace all signs of the species above described by letters. Let us then agree to represent the class of individuals to which a particular name or description is applicable, by a single letter, as <m>x</m>. If the name is <q>men,</q> for instance, let <m>x</m> represent <q>all men,</q> or the class <q>men.</q> By a class is usually meant a collection of individuals, to each of which a particular name or description may be applied; but in this work the meaning of the term will be extended so as to include the case in which but a single individual exists, answering to the required name or description, as well as the cases denoted by the terms <q>nothing</q> and <q>universe,</q> which as <q>classes</q> should be understood to comprise respectively <q>no beings,</q> <q>all beings.</q> Again, if an adjective, as <q>good,</q> is employed as a term of description, let us represent by a letter, as <m>y</m>, all things to which the description <q>good</q> is applicable, i.e. <q>all good things,</q> or the class <q>good things.</q> Let it further be agreed, that by the combination <m>xy</m> shall be represented that class of things to which the names or descriptions represented by <m>x</m> and <m>y</m> are simultaneously applicable. Thus, if <m>x</m> alone stands for <q>white things,</q> and <m>y</m> for <q>sheep,</q> let <m>xy</m> stand for <q>white sheep;</q> and in like manner, if <m>z</m> stand for <q>horned things,</q> and <m>x</m> and <m>y</m> retain their previous interpretations, let <m>zxy</m> represent
+            <!-- page 29 (PDF 45) -->
+            <q>horned white sheep,</q> i.e. that collection of things to which the name <q>sheep,</q> and the descriptions <q>white</q> and <q>horned</q> are together applicable.
+        </p>
+        <p>
+            Let us now consider the laws to which the symbols <m>x</m>, <m>y</m>, &amp;c., used in the above sense, are subject.
+        </p>
+    </section>
+
+    <!-- Original: article 7. -->
+    <section xml:id="ch2-art-7">
+        <title/>
+        <p>
+            First, it is evident, that according to the above combinations, the order in which two symbols are written is indifferent. The expressions <m>xy</m> and <m>yx</m> equally represent that class of things to the several members of which the names or descriptions <m>x</m> and <m>y</m> are together applicable. Hence we have,
+            <!-- Original: equation (1) -->
+            <md xml:id="ch2-eq-1" number="yes">
+                xy = yx.
+            </md>
+        </p>
+        <p>
+            In the case of <m>x</m> representing white things, and <m>y</m> sheep, either of the members of this equation will represent the class of <q>white sheep.</q> There may be a difference as to the order in which the conception is formed, but there is none as to the individual things which are comprehended under it. In like manner, if <m>x</m> represent <q>estuaries,</q> and <m>y</m> <q>rivers,</q> the expressions <m>xy</m> and <m>yx</m> will indifferently represent <q>rivers that are estuaries,</q> or <q>estuaries that are rivers,</q> the combination in this case being in ordinary language that of two substantives, instead of that of a substantive and an adjective as in the previous instance. Let there be a third symbol, as <m>z</m>, representing that class of things to which the term <q>navigable</q> is applicable, and any one of the following expressions,
+            <md>
+                zxy, \quad zyx, \quad xyz, \quad \text{\&amp;c.,}
+            </md>
+            will represent the class of <q>navigable rivers that are estuaries.</q>
+        </p>
+        <p>
+            If one of the descriptive terms should have some implied reference to another, it is only necessary to include that reference expressly in its stated meaning, in order to render the above remarks still applicable. Thus, if <m>x</m> represent <q>wise</q> and <m>y</m> <q>counsellor,</q> we shall have to define whether <m>x</m> implies wisdom in the absolute sense, or only the wisdom of counsel. With such definition the law <m>xy = yx</m> continues to be valid.
+        </p>
+        <!-- Original: the following paragraph is set in italics, without a heading -->
+        <p>
+            <em>We are permitted, therefore, to employ the symbols <m>x</m>, <m>y</m>, <m>z</m>, &amp;c., in the place of the substantives, adjectives, and descriptive phrases subject to the rule of interpretation, that any expression in which several of these symbols are written together shall represent all the objects or indi<!-- page 30 (PDF 46) -->viduals to which their several meanings are together applicable, and to the law that the order in which the symbols succeed each other is indifferent.</em>
+        </p>
+        <p>
+            As the rule of interpretation has been sufficiently exemplified, I shall deem it unnecessary always to express the subject <q>things</q> in defining the interpretation of a symbol used for an adjective. When I say, let <m>x</m> represent <q>good,</q> it will be understood that <m>x</m> only represents <q>good</q> when a subject for that quality is supplied by another symbol, and that, used alone, its interpretation will be <q>good things.</q>
+        </p>
+    </section>
+
+    <!-- Original: article 8. -->
+    <section xml:id="ch2-art-8">
+        <title/>
+        <p>
+            Concerning the law above determined, the following observations, which will also be more or less appropriate to certain other laws to be deduced hereafter, may be added.
+        </p>
+        <p>
+            First, I would remark, that this law is a law of thought, and not, properly speaking, a law of things. Difference in the order of the qualities or attributes of an object, apart from all questions of causation, is a difference in conception merely. The law <xref ref="ch2-eq-1" text="custom">(1)</xref> expresses as a general truth, that the same thing may be conceived in different ways, and states the nature of that difference; and it does no more than this.
+        </p>
+        <p>
+            Secondly, As a law of thought, it is actually developed in a law of Language, the product and the instrument of thought. Though the tendency of prose writing is toward uniformity, yet even there the order of sequence of adjectives absolute in their meaning, and applied to the same subject, is indifferent, but poetic diction borrows much of its rich diversity from the extension of the same lawful freedom to the substantive also. The language of Milton is peculiarly distinguished by this species of variety. Not only does the substantive often precede the adjectives by which it is qualified, but it is frequently placed in their midst. In the first few lines of the invocation to Light, we meet with such examples as the following:
+        </p>
+        <blockquote>
+            <p>
+                <q><em>Offspring of heaven first-born.</em></q>
+            </p>
+            <p>
+                <q>The rising world of <em>waters dark and deep.</em></q>
+            </p>
+            <p>
+                <q>Bright effluence of <em>bright essence increate.</em></q>
+            </p>
+        </blockquote>
+        <p>
+            Now these inverted forms are not simply the fruits of a poetic license. They are the natural expressions of a freedom sanc<!-- page 31 (PDF 47) -->tioned by the intimate laws of thought, but for reasons of convenience not exercised in the ordinary use of language.
+        </p>
+        <p>
+            Thirdly, The law expressed by <xref ref="ch2-eq-1" text="custom">(1)</xref> may be characterized by saying that the literal symbols <m>x</m>, <m>y</m>, <m>z</m>, are <em>commutative, like the symbols of Algebra</em>. In saying this, it is not affirmed that the process of multiplication in Algebra, of which the fundamental law is expressed by the equation
+            <md>
+                xy = yx,
+            </md>
+            possesses in itself any analogy with that process of logical combination which <m>xy</m> has been made to represent above; but only that if the arithmetical and the logical process are expressed in the same manner, their symbolical expressions will be subject to the same formal law. The evidence of that subjection is in the two cases quite distinct.
+        </p>
+    </section>
+
+    <!-- Original: article 9. -->
+    <section xml:id="ch2-art-9">
+        <title/>
+        <p>
+            As the combination of two literal symbols in the form <m>xy</m> expresses the whole of that class of objects to which the names or qualities represented by <m>x</m> and <m>y</m> are together applicable, it follows that if the two symbols have exactly the same signification, their combination expresses no more than either of the symbols taken alone would do. In such case we should therefore have
+            <md>
+                xy = x.
+            </md>
+            As <m>y</m> is, however, supposed to have the same meaning as <m>x</m>, we may replace it in the above equation by <m>x</m>, and we thus get
+            <md>
+                xx = x.
+            </md>
+            Now in common Algebra the combination <m>xx</m> is more briefly represented by <m>x^2</m>. Let us adopt the same principle of notation here; for the mode of expressing a particular succession of mental operations is a thing in itself quite as arbitrary as the mode of expressing a single idea or operation <xref ref="ch2-art-3" text="custom">(II. 3)</xref>. In accordance with this notation, then, the above equation assumes the form
+            <!-- Original: equation (2) -->
+            <md xml:id="ch2-eq-2" number="yes">
+                x^2 = x,
+            </md>
+            and is, in fact, the expression of a second general law of those symbols by which names, qualities, or descriptions, are symbolically represented.
+        </p>
+        <!-- page 32 (PDF 48) -->
+        <p>
+            The reader must bear in mind that although the symbols <m>x</m> and <m>y</m> in the examples previously formed received significations distinct from each other, nothing prevents us from attributing to them precisely the same signification. It is evident that the more nearly their actual significations approach to each other, the more nearly does the class of things denoted by the combination <m>xy</m> approach to identity with the class denoted by <m>x</m>, as well as with that denoted by <m>y</m>. The case supposed in the demonstration of the equation <xref ref="ch2-eq-2" text="custom">(2)</xref> is that of <em>absolute</em> identity of meaning. The law which it expresses is practically exemplified in language. To say <q>good, good,</q> in relation to any subject, though a cumbrous and useless pleonasm, is the same as to say <q>good.</q> Thus <q>good, good</q> men, is equivalent to <q>good</q> men. Such repetitions of words are indeed sometimes employed to heighten a quality or strengthen an affirmation. But this effect is merely secondary and conventional; it is not founded in the intrinsic relations of language and thought. Most of the operations which we observe in nature, or perform ourselves, are of such a kind that their effect is augmented by repetition, and this circumstance prepares us to expect the same thing in language, and even to use repetition when we design to speak with emphasis. But neither in strict reasoning nor in exact discourse is there any just ground for such a practice.
+        </p>
+    </section>
+
+    <!-- Original: article 10. -->
+    <section xml:id="ch2-art-10">
+        <title/>
+        <p>
+            We pass now to the consideration of another class of the signs of speech, and of the laws connected with their use.
+        </p>
+    </section>
+
+    <!-- Original: centred heading "CLASS II.", then article 11., whose first sentence (in italics) states the class -->
+    <section xml:id="ch2-art-11">
+        <title/>
+        <paragraphs xml:id="ch2-class-2">
+            <title>Class II</title>
+            <p>
+                <em>Signs of those mental operations whereby we collect parts into a whole, or separate a whole into its parts.</em>
+            </p>
+            <p>
+                We are not only capable of entertaining the conceptions of objects, as characterized by names, qualities, or circumstances, applicable to each individual of the group under consideration, but also of forming the aggregate conception of a group of objects consisting of partial groups, each of which is separately named or described. For this purpose we use the conjunctions <q>and,</q> <q>or,</q> &amp;c. <q>Trees and minerals,</q> <q>barren mountains, or fertile vales,</q> are examples of this kind. In strictness, the words
+                <!-- page 33 (PDF 49) -->
+                <q>and,</q> <q>or,</q> interposed between the terms descriptive of two or more classes of objects, imply that those classes are quite distinct, so that no member of one is found in another. In this and in all other respects the words <q>and</q> <q>or</q> are analogous with the sign <m>+</m> in algebra, and their laws are identical. Thus the expression <q>men and women</q> is, conventional meanings set aside, equivalent with the expression <q>women and men.</q> Let <m>x</m> represent <q>men,</q> <m>y</m>, <q>women;</q> and let <m>+</m> stand for <q><em>and</em></q> and <q><em>or</em>,</q> then we have
+                <!-- Original: equation (3) -->
+                <md xml:id="ch2-eq-3" number="yes">
+                    x + y = y + x,
+                </md>
+                an equation which would equally hold true if <m>x</m> and <m>y</m> represented <em>numbers</em>, and <m>+</m> were the sign of arithmetical addition.
+            </p>
+            <p>
+                Let the symbol <m>z</m> stand for the adjective <q>European,</q> then since it is, in effect, the same thing to say <q>European men and women,</q> as to say <q>European men and European women,</q> we have
+                <!-- Original: equation (4) -->
+                <md xml:id="ch2-eq-4" number="yes">
+                    z(x + y) = zx + zy.
+                </md>
+                And this equation also would be equally true were <m>x</m>, <m>y</m>, and <m>z</m> symbols of number, and were the juxtaposition of two literal symbols to represent their algebraic product, just as in the logical signification previously given, it represents the class of objects to which both the epithets conjoined belong.
+            </p>
+            <p>
+                The above are the laws which govern the use of the sign <m>+</m>, here used to denote the positive operation of aggregating parts into a whole. But the very idea of an operation effecting some positive change seems to suggest to us the idea of an opposite or negative operation, having the effect of undoing what the former one has done. Thus we cannot conceive it possible to collect parts into a whole, and not conceive it also possible to separate a part from a whole. This operation we express in common language by the sign <em>except</em>, as, <q>All men <em>except</em> Asiatics,</q> <q>All states <em>except</em> those which are monarchical.</q> Here it is implied that the things excepted form a part of the things from which they are excepted. As we have expressed the operation of aggregation by the sign <m>+</m>, so we may express the negative operation above described by <m>-</m> minus. Thus if <m>x</m> be taken to represent men, and <m>y</m>, Asiatics, i.e. Asiatic men,
+                <!-- page 34 (PDF 50) -->
+                then the conception of <q>All men except Asiatics</q> will be expressed by <m>x - y</m>. And if we represent by <m>x</m>, <q>states,</q> and by <m>y</m> the descriptive property <q>having a monarchical form,</q> then the conception of <q>All states except<!-- PDF 50: a speck stands over the "e" of "except", like an accent; read as the plain word. --> those which are monarchical</q> will be expressed by <m>x - xy</m>.
+            </p>
+            <p>
+                As it is indifferent for all the <em>essential</em> purposes of reasoning whether we express excepted cases first or last in the order of speech, it is also indifferent in what order we write any series of terms, some of which are affected by the sign <m>-</m>. Thus we have, as in the common algebra,
+                <!-- Original: equation (5) -->
+                <md xml:id="ch2-eq-5" number="yes">
+                    x - y = - y + x.
+                </md>
+                Still representing by <m>x</m> the class <q>men,</q> and by <m>y</m> <q>Asiatics,</q> let <m>z</m> represent the adjective <q>white.</q> Now to apply the adjective <q>white</q> to the collection of men expressed by the phrase <q>Men except Asiatics,</q> is the same as to say, <q>White men, except white Asiatics.</q> Hence we have
+                <!-- Original: equation (6) -->
+                <md xml:id="ch2-eq-6" number="yes">
+                    z(x - y) = zx - zy.
+                </md>
+                This is also in accordance with the laws of ordinary algebra.
+            </p>
+            <p>
+                The equations <xref ref="ch2-eq-4" text="custom">(4)</xref> and <xref ref="ch2-eq-6" text="custom">(6)</xref> may be considered as exemplification of a single general law, which may be stated by saying, <em>that the literal symbols, <m>x</m>, <m>y</m>, <m>z</m>, &amp;c. are distributive in their operation.</em> The general fact which that law expresses is this, viz.:<mdash/>If any quality or circumstance is ascribed to all the members of a group, formed either by aggregation or exclusion of partial groups, the resulting conception is the same as if the quality or circumstance were first ascribed to each member of the partial groups, and the aggregation or exclusion effected afterwards. That which is ascribed to the members of the whole is ascribed to the members of all its parts, howsoever those parts are connected together.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: centred heading "CLASS III.", then article 12., whose first sentence (in italics) states the class -->
+    <section xml:id="ch2-art-12">
+        <title/>
+        <paragraphs xml:id="ch2-class-3">
+            <title>Class III</title>
+            <p>
+                <em>Signs by which relation is expressed, and by which we form propositions.</em>
+            </p>
+            <p>
+                Though all verbs may with propriety be referred to this class, it is sufficient for the purposes of Logic to consider it as including only the substantive verb <em>is</em> or <em>are</em>, since every other verb
+                <!-- page 35 (PDF 51) -->
+                may be resolved into this element, and one of the signs included under <xref ref="ch2-class-1" text="custom">Class I</xref>. For as those signs are used to express quality or circumstance of every kind, they may be employed to express the active or passive relation of the subject of the verb, considered with reference either to past, to present, or to future time. Thus the Proposition, <q>Cæsar conquered the Gauls,</q> may be resolved into <q>Cæsar is he who conquered the Gauls.</q> The ground of this analysis I conceive to be the following:<mdash/>Unless we understand what is meant by having conquered the Gauls, i.e. by the expression <q>One who conquered the Gauls,</q> we cannot understand the sentence in question. It is, therefore, truly an element of that sentence; another element is <q>Cæsar,</q> and there is yet another required, the copula <em>is</em>, to show the connexion of these two. I do not, however, affirm that there is no other mode than the above of contemplating the relation expressed by the proposition, <q>Cæsar conquered the Gauls;</q> but only that the analysis here given is a correct one for the particular point of view which has been taken, and that it suffices for the purposes of logical deduction. It may be remarked that the passive and future participles of the Greek language imply the existence of the principle which has been asserted, viz.: that the sign <em>is</em> or <em>are</em> may be regarded as an element of every personal verb.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: article 13. -->
+    <section xml:id="ch2-art-13">
+        <title/>
+        <p>
+            The above sign, <em>is</em> or <em>are</em>, may be expressed by the symbol <m>=</m>. The laws, or as would usually be said, the axioms which the symbol introduces, are next to be considered.
+        </p>
+        <p>
+            Let us take the Proposition, <q>The stars are the suns and the planets,</q> and let us represent stars by <m>x</m>, suns by <m>y</m>, and planets by <m>z</m>; we have then
+            <!-- Original: equation (7) -->
+            <md xml:id="ch2-eq-7" number="yes">
+                x = y + z.
+            </md>
+            Now if it be true that the stars are the suns and the planets, it will follow that the stars, except the planets, are suns. This would give the equation
+            <!-- Original: equation (8) -->
+            <md xml:id="ch2-eq-8" number="yes">
+                x - z = y,
+            </md>
+            which must therefore be a deduction from <xref ref="ch2-eq-7" text="custom">(7)</xref>. Thus a term <m>z</m> has been removed from one side of an equation to the other by
+            <!-- page 36 (PDF 52) -->
+            changing its sign. This is in accordance with the algebraic rule of transposition.
+        </p>
+        <p>
+            But instead of dwelling upon particular cases, we may at once affirm the general axioms:<mdash/>
+        </p>
+        <p>
+            1st. If equal things are added to equal things, the wholes are equal.
+        </p>
+        <p>
+            2nd. If equal things are taken from equal things, the remainders are equal.
+        </p>
+        <p>
+            And it hence appears that we may add or subtract equations, and employ the rule of transposition above given just as in common algebra.
+        </p>
+        <p>
+            Again: If two classes of things, <m>x</m> and <m>y</m>, be identical, that is, if all the members of the one are members of the other, then those members of the one class which possess a given property <m>z</m> will be identical with those members of the other which possess the same property <m>z</m>. Hence if we have the equation
+            <md>
+                x = y;
+            </md>
+            then whatever class or property <m>z</m> may represent, we have also
+            <md>
+                zx = zy.
+            </md>
+            This is formally the same as the algebraic law:<mdash/>If both members of an equation are multiplied by the same quantity, the products are equal.
+        </p>
+        <p>
+            In like manner it may be shown that if the corresponding members of two equations are multiplied together, the resulting equation is true.
+        </p>
+    </section>
+
+    <!-- Original: article 14. -->
+    <section xml:id="ch2-art-14">
+        <title/>
+        <p>
+            Here, however, the analogy of the present system with that of algebra, as commonly stated, appears to stop. Suppose it true that those members of a class <m>x</m> which possess a certain property <m>z</m> are identical with those members of a class <m>y</m> which possess the same property <m>z</m>, it does not follow that the members of the class <m>x</m> universally are identical with the members of the class <m>y</m>. Hence it cannot be inferred from the equation
+            <md>
+                zx = zy,
+            </md>
+            that the equation
+            <md>
+                x = y
+            </md>
+            is also true. In other words, the axiom of algebraists, that both
+            <!-- page 37 (PDF 53) -->
+            sides of an equation may be divided by the same quantity, has no formal equivalent here. I say no <em>formal equivalent</em>, because, in accordance with the general spirit of these inquiries, it is not even sought to determine whether the mental operation which is represented by removing a logical symbol, <m>z</m>, from a combination <m>zx</m>, is in itself analogous with the operation of division in Arithmetic. That mental operation is indeed identical with what is commonly termed Abstraction, and it will hereafter appear that its laws are dependent upon the laws already deduced in this chapter. What has now been shown is, that there does not exist among those laws anything analogous in <em>form</em> with a commonly received axiom of Algebra.
+        </p>
+        <p>
+            But a little consideration will show that even in common algebra that axiom does not possess the generality of those other axioms which have been considered. The deduction of the equation <m>x = y</m> from the equation <m>zx = zy</m> is only valid when it is known that <m>z</m> is not equal to <m>0</m>. If then the value <m>z = 0</m> is supposed to be admissible in the algebraic system, the axiom above stated ceases to be applicable, and the analogy before exemplified remains at least unbroken.
+        </p>
+    </section>
+
+    <!-- Original: article 15. -->
+    <section xml:id="ch2-art-15">
+        <title/>
+        <p>
+            However, it is not with the symbols of quantity generally that it is of any importance, except as a matter of speculation, to trace such affinities. We have seen <xref ref="ch2-art-9" text="custom">(II. 9)</xref> that the symbols of Logic are subject to the special law,
+            <md>
+                x^2 = x.
+            </md>
+            Now of the symbols of Number there are but two, viz. <m>0</m> and <m>1</m>, which are subject to the same formal law. We know that <m>0^2 = 0</m>, and that <m>1^2 = 1</m>; and the equation <m>x^2 = x</m>, considered as algebraic, has no other roots than <m>0</m> and <m>1</m>. Hence, instead of determining the measure of formal agreement of the symbols of Logic with those of Number generally, it is more immediately suggested to us to compare them with symbols of quantity <em>admitting only of the values <m>0</m> and <m>1</m></em>. Let us conceive, then, of an Algebra in which the symbols <m>x</m>, <m>y</m>, <m>z</m>, &amp;c. admit indifferently of the values <m>0</m> and <m>1</m>, and of these values alone. The laws, the axioms, and the processes, of such an Algebra will be identical in their whole extent with the laws, the axioms, and the processes of an Al<!-- page 38 (PDF 54) -->gebra of Logic. Difference of interpretation will alone divide them. Upon this principle the method of the following work is established.
+        </p>
+    </section>
+
+    <!-- Original: article 16. -->
+    <section xml:id="ch2-art-16">
+        <title/>
+        <p>
+            It now remains to show that those constituent parts of ordinary language which have not been considered in the previous sections of this chapter are either resolvable into the same elements as those which have been considered, or are subsidiary to those elements by contributing to their more precise definition.
+        </p>
+        <p>
+            The substantive, the adjective, and the verb, together with the particles <em>and</em>, <em>except</em>, we have already considered. The pronoun may be regarded as a particular form of the substantive or the adjective. The adverb modifies the meaning of the verb, but does not affect its nature. Prepositions contribute to the expression of circumstance or relation, and thus tend to give precision and detail to the meaning of the literal symbols. The conjunctions <em>if</em>, <em>either</em>, <em>or</em>, are used chiefly in the expression of relation among propositions, and it will hereafter be shown that the same relations can be completely expressed by elementary symbols analogous in interpretation, and identical in form and law with the symbols whose use and meaning have been explained in this Chapter. As to any remaining elements of speech, it will, upon examination, be found that they are used either to give a more definite significance to the terms of discourse, and thus enter into the interpretation of the literal symbols already considered, or to express some emotion or state of feeling accompanying the utterance of a proposition, and thus do not belong to the province of the understanding, with which alone our present concern lies. Experience of its use will testify to the sufficiency of the classification which has been adopted.
+        </p>
+    </section>
 </chapter>
