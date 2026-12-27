@@ -2,7 +2,417 @@
 <!-- Original: XI. Of secondary propositions, and of the principles of their symbolical expression -->
 <chapter xml:id="ch11" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Of secondary propositions, and of the principles of their symbolical expression</title>
-    <p>
-        Not yet transcribed (printed pages 159-176).
-    </p>
+    <!-- page 159 (PDF 175) -->
+
+    <!-- Original: article 1. -->
+    <section xml:id="ch11-art-1">
+        <title/>
+        <p>
+            The doctrine has already been established in Chap. iv.<!-- XREF: ch4, Chap. iv. -->, that every logical proposition may be referred to one or the other of two great classes, viz., Primary Propositions and Secondary Propositions. The former of these classes has been discussed in the preceding chapters of this work, and we are now led to the consideration of Secondary Propositions, i.e. of Propositions concerning, or relating to, other propositions regarded as true or false. The investigation upon which we are entering will, in its general order and progress, resemble that which we have already conducted. The two inquiries differ as to the subjects of thought which they recognise, not as to the formal and scientific laws which they reveal, or the methods or processes which are founded upon those laws. Probability would in some measure favour the expectation of such a result. It consists with all that we know of the uniformity of Nature, and all that we believe of the immutable constancy of the Author of Nature, to suppose, that in the mind, which has been endowed with such high capabilities, not only for converse with surrounding scenes, but for the knowledge of itself, and for reflection upon the laws of its own constitution, there should exist a harmony and uniformity not less real than that which the study of the physical sciences makes known to us. Anticipations such as this are never to be made the primary rule of our inquiries, nor are they in any degree to divert us from those labours of patient research by which we ascertain what is the actual constitution of things within the particular province submitted to investigation. But when the grounds of resemblance have been properly and independently determined, it is not inconsistent, even with purely scientific ends, to make that resemblance a subject of meditation, to trace its extent, and to receive the intimations of truth, yet undiscovered, which it may
+            <!-- page 160 (PDF 176) -->
+            seem to us to convey. The necessity of a final appeal to fact is not thus set aside; nor is the use of analogy extended beyond its proper sphere,<mdash/>the suggestion of relations which independent inquiry must either verify or cause to be rejected.
+        </p>
+    </section>
+
+    <!-- Original: article 2. -->
+    <section xml:id="ch11-art-2">
+        <title/>
+        <p>
+            <em>Secondary Propositions are those which concern or relate to Propositions considered as true or false.</em> The relations of <em>things</em> we express by primary propositions. But we are able to make Propositions themselves also the subject of thought, and to express our judgments concerning them. The expression of any such judgment constitutes a secondary proposition. There exists no proposition whatever of which a competent degree of knowledge would not enable us to make one or the other of these two assertions, viz., either that the proposition is true, or that it is false; and each of these assertions is a secondary proposition. <q>It is true that the sun shines;</q> <q>It is not true that the planets shine by their own light;</q> are examples of this kind. In the former example the Proposition <q>The sun shines,</q> is asserted to be true. In the latter, the Proposition, <q>The planets shine by their own light,</q> is asserted to be false. Secondary propositions also include all judgments by which we express a relation or dependence among propositions. To this class or division we may refer conditional propositions, as, <q>If the sun shine the day will be fair.</q> Also most disjunctive propositions, as, <q>Either the sun will shine, or the enterprise will be postponed.</q> In the former example we express the dependence of the truth of the Proposition, <q>The day will be fair,</q> upon the truth of the Proposition, <q>The sun will shine.</q> In the latter we express a relation between the two Propositions, <q>The sun will shine,</q> <q>The enterprise will be postponed,</q> implying that the truth of the one excludes the truth of the other. To the same class of secondary propositions we must also refer all those propositions which assert the simultaneous truth or falsehood of propositions, as, <q>It is not true both that <sq>the sun will shine</sq> and that <sq>the journey will be postponed.</sq></q> The elements of distinction which we have noticed may even be blended together in the same secondary proposition. It may involve both the disjunctive element expressed by <em>either</em>, <em>or</em>, and the conditional element expressed by <em>if</em>; in addition to which, the connected propositions may themselves be of a compound
+            <!-- page 161 (PDF 177) -->
+            character. <em>If</em> <q>the sun shine,</q> <em>and</em> <q>leisure permit,</q> then <em>either</em> <q>the enterprise shall be commenced,</q> <em>or</em> <q>some preliminary step shall be taken.</q> In this example a number of propositions are connected together, not arbitrarily and unmeaningly, but in such a manner as to express a <em>definite</em> connexion between them,<mdash/>a connexion having reference to their respective truth or falsehood. This combination, therefore, according to our definition, forms a Secondary Proposition.
+        </p>
+        <p>
+            The theory of Secondary Propositions is deserving of attentive study, as well on account of its varied applications, as for that close and harmonious analogy, already referred to, which it sustains with the theory of Primary Propositions. Upon each of these points I desire to offer a few further observations.
+        </p>
+    </section>
+
+    <!-- Original: article 3. -->
+    <section xml:id="ch11-art-3">
+        <title/>
+        <p>
+            I would in the first place remark, that it is in the form of secondary propositions, at least as often as in that of primary propositions, that the reasonings of ordinary life are exhibited. The discourses, too, of the moralist and the metaphysician are perhaps less often concerning things and their qualities, than concerning principles and hypotheses, concerning truths and the mutual connexion and relation of truths. The conclusions which our narrow experience suggests in relation to the great questions of morals and society yet unsolved, manifest, in more ways than one, the limitations of their human origin; and though the existence of universal principles is not to be questioned, the partial formulæ which comprise our knowledge of their application are subject to conditions, and exceptions, and failure. Thus, in those departments of inquiry which, from the nature of their subject-matter, should be the most interesting of all, much of our actual knowledge is hypothetical. That there has been a strong tendency to the adoption of the same forms of thought in writers on speculative philosophy, will hereafter appear. Hence the introduction of a general method for the discussion of hypothetical and the other varieties of secondary propositions, will open to us a more interesting field of applications than we have before met with.
+        </p>
+    </section>
+
+    <!-- Original: article 4. -->
+    <section xml:id="ch11-art-4">
+        <title/>
+        <p>
+            The discussion of the theory of Secondary Propositions is in the next place interesting, from the close and remarkable analogy which it bears with the theory of Primary Propositions. It
+            <!-- page 162 (PDF 178) -->
+            will appear, that the formal laws to which the operations of the mind are subject, are identical in expression in both cases. The mathematical processes which are founded on those laws are, therefore, identical also. Thus the methods which have been investigated in the former portion of this work will continue to be available in the new applications to which we are about to proceed. But while the laws and processes of the method remain unchanged, the rule of interpretation must be adapted to new conditions. Instead of classes of things, we shall have to substitute propositions, and for the relations of classes and individuals, we shall have to consider the connexions of propositions or of events. Still, between the two systems, however differing in purport and interpretation, there will be seen to exist a pervading harmonious relation, an analogy which, while it serves to facilitate the conquest of every yet remaining difficulty, is of itself an interesting subject of study, and a conclusive proof of that unity of character which marks the constitution of the human faculties.
+        </p>
+    </section>
+
+    <!-- Original: article 5. -->
+    <section xml:id="ch11-art-5">
+        <title/>
+        <!-- Original: Proposition I. (a centred heading printed above article 5; the enunciation is the italic opening of article 5) -->
+        <proposition xml:id="ch11-prop-1">
+            <statement>
+                <p>
+                    To investigate the nature of the connexion of Secondary Propositions with the idea of Time.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            It is necessary, in entering upon this inquiry, to state clearly the nature of the analogy which connects Secondary with Primary Propositions.
+        </p>
+        <p>
+            Primary Propositions express relations among things, viewed as component parts of a universe within the limits of which, whether coextensive with the limits of the actual universe or not, the matter of our discourse is confined. The relations expressed are essentially <em>substantive</em>. Some, or all, or none, of the members of a given class, <em>are</em> also members of another class. The subjects to which primary propositions refer<mdash/>the relations among those subjects which they express<mdash/>are all of the above character.
+        </p>
+        <p>
+            But in treating of secondary propositions, we find ourselves concerned with another class both of subjects and relations. For the subjects with which we have to do are themselves propositions, so that the question may be asked,<mdash/>Can we regard these subjects
+            <!-- page 163 (PDF 179) -->
+            also as <em>things</em>, and refer them, by analogy with the previous case, to a universe of their own? Again, the relations among these subject propositions are relations of coexistent truth or falsehood, not of substantive equivalence. We do not say, when expressing the connexion of two distinct propositions, that the one <em>is</em> the other, but use some such forms of speech as the following, according to the meaning which we desire to convey: <q><em>Either</em> the proposition <m>X</m> is true, <em>or</em> the proposition <m>Y</m> is true;</q> <q>If the proposition <m>X</m> is true, the proposition <m>Y</m> is true;</q> <q>The propositions <m>X</m> and <m>Y</m> are jointly true;</q> and so on.
+        </p>
+        <p>
+            Now, in considering any such relations as the above, we are not called upon to inquire into the whole extent of their possible meaning (for this might involve us in metaphysical questions of causation, which are beyond the proper limits of science); but it suffices to ascertain some meaning which they undoubtedly possess, and which is adequate for the purposes of logical deduction. Let us take, as an instance for examination, the conditional proposition, <q>If the proposition <m>X</m> is true, the proposition <m>Y</m> is true.</q> An undoubted meaning of this proposition is, that the <em>time</em> in which the proposition <m>X</m> is true, is <em>time</em> in which the proposition <m>Y</m> is true. This indeed is only a relation of coexistence, and may or may not exhaust the meaning of the proposition, but it is a relation really involved in the statement of the proposition, and further, it suffices for all the purposes of logical inference.
+        </p>
+        <p>
+            The language of common life sanctions this view of the essential connexion of secondary propositions with the notion of time. Thus we limit the application of a primary proposition by the word <q>some,</q> but that of a secondary proposition by the word <q>sometimes.</q> To say, <q>Sometimes injustice triumphs,</q> is equivalent to asserting that there are times in which the proposition <q>Injustice now triumphs,</q> is a true proposition. There are indeed propositions, the truth of which is not thus limited to particular periods or conjunctures; propositions which are true throughout all time, and have received the appellation of <q>eternal truths.</q> The distinction must be familiar to every reader of Plato and Aristotle, by the latter of whom, especially, it is employed to denote the contrast between the abstract verities of science, such as the propositions of geometry which are always
+            <!-- page 164 (PDF 180) -->
+            true, and those contingent or phænomenal relations of things which are sometimes true and sometimes false. But the forms of language in which both kinds of propositions are expressed manifest a common dependence upon the idea of time; in the one case as limited to some finite duration, in the other as stretched out to eternity.
+        </p>
+    </section>
+
+    <!-- Original: article 6. -->
+    <section xml:id="ch11-art-6">
+        <title/>
+        <p>
+            It may indeed be said, that in ordinary reasoning we are often quite unconscious of this notion of time involved in the very language we are using. But the remark, however just, only serves to show that we commonly reason by the aid of words and the forms of a well-constructed language, without attending to the ulterior grounds upon which those very forms have been established. The course of the present investigation will afford an illustration of the very same principle. I shall avail myself of the notion of time in order to determine the laws of the expression of secondary propositions, as well as the laws of combination of the symbols by which they are expressed. But when those laws and those forms are once determined, this notion of time (essential, as I believe it to be, to the above end) may practically be dispensed with. We may then pass from the forms of common language to the closely analogous forms of the symbolical instrument of thought here developed, and use its processes, and interpret its results, without any conscious recognition of the idea of time whatever.
+        </p>
+    </section>
+
+    <!-- Original: article 7. -->
+    <section xml:id="ch11-art-7">
+        <title/>
+        <!-- Original: Proposition II. (a centred heading printed above article 7; the enunciation is the italic opening of article 7) -->
+        <proposition xml:id="ch11-prop-2">
+            <statement>
+                <p>
+                    To establish a system of notation for the expression of Secondary Propositions, and to show that the symbols which it involves are subject to the same laws of combination as the corresponding symbols employed in the expression of Primary Propositions.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            Let us employ the capital letters <m>X</m>, <m>Y</m>, <m>Z</m>, to denote the elementary propositions concerning which we desire to make some assertion touching their truth or falsehood, or among which we seek to express some relation in the form of a secondary proposition. And let us employ the corresponding small letters <m>x</m>, <m>y</m>, <m>z</m>, considered as expressive of mental operations, in the following
+            <!-- page 165 (PDF 181) -->
+            sense, viz.: Let <m>x</m> represent an act of the mind by which we fix our regard upon that portion of time for which the proposition <m>X</m> is true; and let this meaning be understood when it is asserted that <m>x</m> <em>denotes</em> the time for which the proposition <m>X</m> is true. Let us further employ the connecting signs <m>+</m>, <m>-</m>, <m>=</m>, &amp;c., in the following sense, viz.: Let <m>x + y</m> denote the aggregate of those portions of time for which the propositions <m>X</m> and <m>Y</m> are respectively true, those times being entirely separated from each other. Similarly let <m>x - y</m> denote that remainder of time which is left when we take away from the portion of time for which <m>X</m> is true, that (by supposition) included portion for which <m>Y</m> is true. Also, let <m>x = y</m> denote that the time for which the proposition <m>X</m> is true, is identical with the time for which the proposition <m>Y</m> is true. We shall term <m>x</m> the <em>representative symbol</em> of the proposition <m>X</m>, &amp;c.
+        </p>
+        <p>
+            From the above definitions it will follow, that we shall always have
+            <md>
+                x + y = y + x,
+            </md>
+            for either member will denote the same aggregate of time.
+        </p>
+        <p>
+            Let us further represent by <m>xy</m> the performance in succession of the two operations represented by <m>y</m> and <m>x</m>, i.e. the whole mental operation which consists of the following elements, viz., 1st, The mental selection of that portion of time for which the proposition <m>Y</m> is true. 2ndly, The mental selection, out of that portion of time, of such portion as it contains of the time in which the proposition <m>X</m> is true,<mdash/>the result of these successive processes being the fixing of the mental regard upon the whole of that portion of time for which the propositions <m>X</m> and <m>Y</m> are both true.
+        </p>
+        <p>
+            From this definition it will follow, that we shall always have
+            <!-- Original: equation (1) -->
+            <md xml:id="ch11-eq-1" number="yes">
+                xy = yx.
+            </md>
+            For whether we select mentally, first that portion of time for which the proposition <m>Y</m> is true, then out of the result that contained portion for which <m>X</m> is true; or first, that portion of time for which the proposition <m>X</m> is true, then out of the result that contained portion of it for which the proposition <m>Y</m> is true; we shall arrive at the same final result, viz., that portion of time for which the propositions <m>X</m> and <m>Y</m> are both true.
+        </p>
+        <!-- page 166 (PDF 182) -->
+        <p>
+            By continuing this method of reasoning it may be established, that the laws of combination of the symbols <m>x</m>, <m>y</m>, <m>z</m>, &amp;c., in the species of interpretation here assigned to them, are identical in expression with the laws of combination of the same symbols, in the interpretation assigned to them in the first part of this treatise. The reason of this final identity is apparent. For in both cases it is the same faculty, or the same combination of faculties, of which we study the operations; operations, the essential character of which is unaffected, whether we suppose them to be engaged upon that universe of things in which all existence is contained, or upon that whole of time in which all events are realized, and to some part, at least, of which all assertions, truths, and propositions, refer.
+        </p>
+        <p>
+            Thus, in addition to the laws above stated, we shall have by (4), Chap. ii.<!-- XREF: ch2, equation (4) --><!-- XREF: ch2, Chap. ii. -->, the law whose expression is
+            <!-- Original: equation (2) -->
+            <md xml:id="ch11-eq-2" number="yes">
+                x(y + z) = xy + xz;
+            </md>
+            and more particularly the fundamental law of duality (2) Chap. ii.<!-- XREF: ch2, equation (2) --><!-- XREF: ch2, Chap. ii. -->, whose expression is
+            <!-- Original: equation (3) -->
+            <md xml:id="ch11-eq-3" number="yes">
+                x^2 = x, \quad \text{or,} \quad x(1 - x) = 0;
+            </md>
+            a law, which while it serves to distinguish the system of thought in Logic from the system of thought in the science of quantity, gives to the processes of the former a completeness and a generality which they could not otherwise possess.
+        </p>
+    </section>
+
+    <!-- Original: article 8. -->
+    <section xml:id="ch11-art-8">
+        <title/>
+        <p>
+            Again, as this law <xref ref="ch11-eq-3" text="custom">(3)</xref> (as well as the other laws) is satisfied by the symbols 0 and 1, we are led, as before, to inquire whether those symbols do not admit of interpretation in the present system of thought. The same course of reasoning which we before pursued shows that they do, and warrants us in the two following positions, viz.:
+        </p>
+        <p>
+            1st, That in the expression of secondary propositions, 0 represents <em>nothing</em> in reference to the element of time.
+        </p>
+        <p>
+            2nd, That in the same system 1 represents the universe, or whole of time, to which the discourse is supposed in any manner to relate.
+        </p>
+        <p>
+            As in primary propositions the universe of discourse is sometimes limited to a small portion of the actual universe of things, and is sometimes co-extensive with that universe; so in secondary
+            <!-- page 167 (PDF 183) -->
+            propositions, the universe of discourse may be limited to a single day or to the passing moment, or it may comprise the whole duration of time. It may, in the most literal sense, be <q>eternal.</q> Indeed, unless there is some limitation expressed or implied in the nature of the discourse, the proper interpretation of the symbol 1 in secondary propositions is <q>eternity;</q> even as its proper interpretation in the primary system is the actually existent universe.
+        </p>
+    </section>
+
+    <!-- Original: article 9. -->
+    <section xml:id="ch11-art-9">
+        <title/>
+        <p>
+            Instead of appropriating the symbols <m>x</m>, <m>y</m>, <m>z</m>, to the representation of the truths of propositions, we might with equal propriety apply them to represent the occurrence of events. In fact, the occurrence of an event both implies, and is implied by, the truth of a proposition, viz., of the proposition which asserts the occurrence of the event. The one signification of the symbol <m>x</m> necessarily involves the other. It will greatly conduce to convenience to be able to employ our symbols in either of these really equivalent interpretations which the circumstances of a problem may suggest to us as most desirable; and of this liberty I shall avail myself whenever occasion requires. In problems of pure Logic I shall consider the symbols <m>x</m>, <m>y</m>, &amp;c. as representing elementary propositions, among which relation is expressed in the premises. In the mathematical theory of probabilities, which, as before intimated (I. 12)<!-- XREF: ch1, article 12 (ch1-art-12) -->, rests upon a basis of Logic, and which it is designed to treat in a subsequent portion of this work, I shall employ the same symbols to denote the simple events, whose implied or required frequency of occurrence it counts among its elements.
+        </p>
+    </section>
+
+    <!-- Original: article 10. -->
+    <section xml:id="ch11-art-10">
+        <title/>
+        <!-- Original: Proposition III. (a centred heading printed above article 10; the enunciation is the italic opening of article 10) -->
+        <proposition xml:id="ch11-prop-3">
+            <statement>
+                <p>
+                    To deduce general Rules for the expression of Secondary Propositions.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            In the various inquiries arising out of this Proposition, fulness of demonstration will be the less necessary, because of the exact analogy which they bear with similar inquiries already completed with reference to primary propositions. We shall first consider the expression of terms; secondly, that of the propositions by which they are connected.
+        </p>
+        <!-- page 168 (PDF 184) -->
+        <p>
+            As 1 denotes the whole duration of time, and <m>x</m> that portion of it for which the proposition <m>X</m> is true, <m>1 - x</m> will denote that portion of time for which the proposition <m>X</m> is false.
+        </p>
+        <p>
+            Again, as <m>xy</m> denotes that portion of time for which the propositions <m>X</m> and <m>Y</m> are both true, we shall, by combining this and the previous observation, be led to the following interpretations, viz.:
+        </p>
+        <p>
+            The expression <m>x(1 - y)</m> will represent the time during which the proposition <m>X</m> is true, and the proposition <m>Y</m> false. The expression <m>(1 - x)(1 - y)</m> will represent the time during which the propositions <m>X</m> and <m>Y</m> are simultaneously false.
+        </p>
+        <p>
+            The expression <m>x(1 - y) + y(1 - x)</m> will express the time during which either <m>X</m> is true or <m>Y</m> true, but not both; for that time is the sum of the times in which they are singly and exclusively true. The expression <m>xy + (1 - x)(1 - y)</m> will express the time during which <m>X</m> and <m>Y</m> are either both true or both false.
+        </p>
+        <p>
+            If another symbol <m>z</m> presents itself, the same principles remain applicable. Thus <m>xyz</m> denotes the time in which the propositions <m>X</m>, <m>Y</m>, and <m>Z</m> are simultaneously true; <m>(1 - x)(1 - y)(1 - z)</m> the time in which they are simultaneously false; and the sum of these expressions would denote the time in which they are either true or false together.
+        </p>
+        <p>
+            The general principles of interpretation involved in the above examples do not need any further illustrations or more explicit statement.
+        </p>
+    </section>
+
+    <!-- Original: article 11. -->
+    <section xml:id="ch11-art-11">
+        <title/>
+        <p>
+            The laws of the expression of propositions may now be exhibited and studied in the distinct cases in which they present themselves. There is, however, one principle of fundamental importance to which I wish in the first place to direct attention. Although the principles of expression which have been laid down are perfectly general, and enable us to limit our assertions of the truth or falsehood of propositions to any particular portions of that whole of time (whether it be an unlimited eternity, or a period whose beginning and whose end are definitely fixed, or the passing moment) which constitutes the universe of our discourse, yet, in the actual procedure of human reasoning, such limitation is not commonly employed. When we assert that a proposition is true, we generally mean that it is true throughout the whole
+            <!-- page 169 (PDF 185) -->
+            duration of the time to which our discourse refers; and when different assertions of the unconditional truth or falsehood of propositions are jointly made as the premises of a logical demonstration, it is to the same universe of time that those assertions are referred, and not to particular and limited parts of it. In that necessary matter which is the object or field of the exact sciences every assertion of a truth may be the assertion of an <q>eternal truth.</q> In reasoning upon transient phænomena (as of some social conjuncture) each assertion may be qualified by an immediate reference to the present time, <q>Now.</q> But in both cases, unless there is a distinct expression to the contrary, it is to the same period of duration that each separate proposition relates. The cases which then arise for our consideration are the following:
+        </p>
+        <p xml:id="ch11-case-1">
+            1st. <em>To express the Proposition, <q>The proposition <m>X</m> is true.</q></em>
+        </p>
+        <p>
+            We are here required to express that within those limits of time to which the matter of our discourse is confined the proposition <m>X</m> is true. Now the time for which the proposition <m>X</m> is true is denoted by <m>x</m>, and the extent of time to which our discourse refers is represented by 1. Hence we have
+            <!-- Original: equation (4) -->
+            <md xml:id="ch11-eq-4" number="yes">
+                x = 1
+            </md>
+            as the expression required.
+        </p>
+        <p xml:id="ch11-case-2">
+            2nd. <em>To express the Proposition, <q>The proposition <m>X</m> is false.</q></em>
+        </p>
+        <p>
+            We are here to express that within the limits of time to which our discourse relates, the proposition <m>X</m> is false; or that within those limits there is no portion of time for which it is true. Now the portion of time for which it is true is <m>x</m>. Hence the required equation will be
+            <!-- Original: equation (5) -->
+            <md xml:id="ch11-eq-5" number="yes">
+                x = 0.
+            </md>
+            This result might also be obtained by equating to the whole duration of time 1, the expression for the time during which the proposition <m>X</m> is false, viz., <m>1 - x</m>. This gives
+            <md>
+                <mrow>\amp 1 - x = 1,</mrow>
+                <mrow>\text{whence} \qquad \amp x = 0.</mrow>
+            </md>
+        </p>
+        <p xml:id="ch11-case-3">
+            3rd. <em>To express the disjunctive Proposition, <q>Either the proposition <m>X</m> is true or the proposition <m>Y</m> is true;</q>
+            <!-- page 170 (PDF 186) -->
+            it being thereby implied that the said propositions are mutually exclusive, that is to say, that one only of them is true.</em>
+        </p>
+        <p>
+            The time for which either the proposition <m>X</m> is true or the proposition <m>Y</m> is true, but not both, is represented by the expression <m>x(1 - y) + y(1 - x)</m>. Hence we have
+            <!-- Original: equation (6) -->
+            <md xml:id="ch11-eq-6" number="yes">
+                x(1 - y) + y(1 - x) = 1,
+            </md>
+            for the equation required.
+        </p>
+        <p>
+            If in the above Proposition the particles <em>either</em>, <em>or</em>, are supposed not to possess an absolutely disjunctive power, so that the possibility of the simultaneous truth of the propositions <m>X</m> and <m>Y</m> is not excluded, we must add to the first member of the above equations the term <m>xy</m>. We shall thus have
+            <!-- Original: equation (7); the page sets the label once, centred between the two lines -->
+            <md>
+                <mrow>\amp xy + x(1 - y) + (1 - x)y = 1,</mrow>
+                <mrow xml:id="ch11-eq-7" number="yes">\text{or} \qquad \amp x + (1 - x)y = 1.</mrow>
+            </md>
+        </p>
+        <p xml:id="ch11-case-4">
+            4th. <em>To express the conditional Proposition, <q>If the proposition <m>Y</m> is true, the proposition <m>X</m> is true.</q></em>
+        </p>
+        <p>
+            Since whenever the proposition <m>Y</m> is true, the proposition <m>X</m> is true, it is necessary and sufficient here to express, that the time in which the proposition <m>Y</m> is true is time in which the proposition <m>X</m> is true; that is to say, that it is some indefinite portion of the whole time in which the proposition <m>X</m> is true. Now the time in which the proposition <m>Y</m> is true is <m>y</m>, and the whole time in which the proposition <m>X</m> is true is <m>x</m>. Let <m>v</m> be a symbol of time indefinite, then will <m>vx</m> represent an indefinite portion of the whole time <m>x</m>. Accordingly, we shall have
+            <md>
+                y = vx
+            </md>
+            as the expression of the proposition given.
+        </p>
+    </section>
+
+    <!-- Original: article 12. -->
+    <section xml:id="ch11-art-12">
+        <title/>
+        <p>
+            When <m>v</m> is thus regarded as a symbol of time indefinite, <m>vx</m> may be understood to represent the whole, or an indefinite part, or no part, of the whole time <m>x</m>; for any one of these meanings may be realized by a particular determination of the arbitrary symbol <m>v</m>. Thus, if <m>v</m> be determined to represent a time in which the whole time <m>x</m> is included, <m>vx</m> will represent the whole time <m>x</m>. If <m>v</m> be determined to represent a time, some part of which is
+            <!-- page 171 (PDF 187) -->
+            included in the time <m>x</m>, but which does not fill up the measure of that time, <m>vx</m> will represent a part of the time <m>x</m>. If, lastly, <m>v</m> is determined to represent a time, of which no part is common with any part of the time <m>x</m>, <m>vx</m> will assume the value 0, and will be equivalent to <q>no time,</q> or <q>never.</q>
+        </p>
+        <p>
+            Now it is to be observed that the proposition, <q>If <m>Y</m> is true, <m>X</m> is true,</q> contains no assertion of the truth of either of the propositions <m>X</m> and <m>Y</m>. It may equally consist with the supposition that the truth of the proposition <m>Y</m> is a condition indispensable to the truth of the proposition <m>X</m>, in which case we shall have <m>v = 1</m>; or with the supposition that although <m>Y</m> expresses a condition which, when realized, assures us of the truth of <m>X</m>, yet <m>X</m> may be true without implying the fulfilment of that condition, in which case <m>v</m> denotes a time, some part of which is contained in the whole time <m>x</m>; or, lastly, with the supposition that the proposition <m>Y</m> is not true at all, in which case <m>v</m> represents some time, no part of which is common with any part of the time <m>x</m>. All these cases are involved in the general supposition that <m>v</m> is a symbol of time indefinite.
+        </p>
+        <p xml:id="ch11-case-5">
+            5th. <em>To express a proposition in which the conditional and the disjunctive characters both exist.</em>
+        </p>
+        <p>
+            The general form of a conditional proposition is, <q>If <m>Y</m> is true, <m>X</m> is true,</q> and its expression is, by the last section, <m>y = vx</m>. We may properly, in analogy with the usage which has been established in primary propositions, designate <m>Y</m> and <m>X</m> as the <em>terms</em> of the conditional proposition into which they enter; and we may further adopt the language of the ordinary Logic, which designates the term <m>Y</m>, to which the particle <em>if</em> is attached, the <q>antecedent</q> of the proposition, and the term <m>X</m> the <q>consequent.</q>
+        </p>
+        <p>
+            Now instead of the terms, as in the above case, being simple propositions, let each or either of them be a disjunctive proposition involving different terms connected by the particles <em>either</em>, <em>or</em>, as in the following illustrative examples, in which <m>X</m>, <m>Y</m>, <m>Z</m>, &amp;c. denote simple propositions.
+        </p>
+        <p>
+            1st. If either <m>X</m> is true or <m>Y</m> is true, then <m>Z</m> is true.
+        </p>
+        <p>
+            2nd. If <m>X</m> is true, then either <m>Y</m> is true or <m>Z</m> true.
+        </p>
+        <!-- page 172 (PDF 188) -->
+        <p>
+            3rd. If either <m>X</m> is true or <m>Y</m> is true, then either <m>Z</m> and <m>W</m> are both true, or they are both false.
+        </p>
+        <p>
+            It is evident that in the above cases the relation of the antecedent to the consequent is not affected by the circumstance that one of those terms or both are of a disjunctive character. Accordingly it is only necessary to obtain, in conformity with the principles already established, the proper expressions for the antecedent and the consequent, to affect the latter with the indefinite symbol <m>v</m>, and to equate the results. Thus for the propositions above stated we shall have the respective equations,
+            <md>
+                <mrow>\text{1st.} \qquad \amp x(1 - y) + (1 - x)y = vz.</mrow>
+                <mrow>\text{2nd.} \qquad \amp x = v\{y(1 - z) + z(1 - y)\}.</mrow>
+                <mrow>\text{3rd.} \qquad \amp x(1 - y) + y(1 - x) = v\{zw + (1 - z)(1 - w)\}.</mrow>
+            </md>
+            The rule here exemplified is of general application.
+        </p>
+        <p>
+            Cases in which the disjunctive and the conditional elements enter in a manner different from the above into the expression of a compound proposition, are conceivable, but I am not aware that they are ever presented to us by the natural exigencies of human reason, and I shall therefore refrain from any discussion of them. No serious difficulty will arise from this omission, as the general principles which have formed the basis of the above applications are perfectly general, and a slight effort of thought will adapt them to any imaginable case.
+        </p>
+    </section>
+
+    <!-- Original: article 13. -->
+    <section xml:id="ch11-art-13">
+        <title/>
+        <p>
+            In the laws of expression above stated those of interpretation are implicitly involved. The equation
+            <md>
+                x = 1
+            </md>
+            must be understood to express that the proposition <m>X</m> is true; the equation
+            <md>
+                x = 0,
+            </md>
+            that the proposition <m>X</m> is false. The equation
+            <md>
+                xy = 1
+            </md>
+            will express that the propositions <m>X</m> and <m>Y</m> are both true together; and the equation
+            <md>
+                xy = 0
+            </md>
+            that they are not both together true.
+        </p>
+        <!-- page 173 (PDF 189) -->
+        <p>
+            In like manner the equations
+            <md>
+                <mrow>x(1 - y) + y(1 - x) = 1,</mrow>
+                <mrow>x(1 - y) + y(1 - x) = 0,</mrow>
+            </md>
+            will respectively assert the truth and the falsehood of the disjunctive Proposition, <q>Either <m>X</m> is true or <m>Y</m> is true.</q> The equations
+            <md>
+                <mrow>y = vx</mrow>
+                <mrow>y = v(1 - x)</mrow>
+            </md>
+            will respectively express the Propositions, <q>If the proposition <m>Y</m> is true, the proposition <m>X</m> is true.</q> <q>If the proposition <m>Y</m> is true, the proposition <m>X</m> is false.</q>
+        </p>
+        <p>
+            Examples will frequently present themselves, in the succeeding chapters of this work, of a case in which some terms of a particular member of an equation are affected by the indefinite symbol <m>v</m>, and others not so affected. The following instance will serve for illustration. Suppose that we have
+            <md>
+                y = xz + vx(1 - z).
+            </md>
+            Here it is implied that the time for which the proposition <m>Y</m> is true consists of all the time for which <m>X</m> and <m>Z</m> are together true, together with an indefinite portion of the time for which <m>X</m> is true and <m>Z</m> false. From this it may be seen, 1st, That if <m>Y</m> is true, either <m>X</m> and <m>Z</m> are together true, or <m>X</m> is true and <m>Z</m> false; 2ndly, If <m>X</m> and <m>Z</m> are together true, <m>Y</m> is true. The latter of these may be called the reverse interpretation, and it consists in taking the antecedent out of the second member, and the consequent from the first member of the equation. The existence of a term in the second member, whose coefficient is unity, renders this latter mode of interpretation possible. The general principle which it involves may be thus stated:
+        </p>
+    </section>
+
+    <!-- Original: article 14. -->
+    <section xml:id="ch11-art-14">
+        <title/>
+        <!-- Original: Principle. (run-in label in small capitals, followed by the italic statement) -->
+        <principle xml:id="ch11-principle">
+            <statement>
+                <p>
+                    Any constituent term or terms in a particular member of an equation which have for their coefficient unity, may be taken as the antecedent of a proposition, of which all the terms in the other member form the consequent.
+                </p>
+            </statement>
+        </principle>
+        <p>
+            Thus the equation
+            <md>
+                y = xz + vx(1 - z) + (1 - x)(1 - z)
+            </md>
+            would have the following interpretations:
+        </p>
+        <!-- page 174 (PDF 190) -->
+        <!-- The two interpretations are run-in labels in small capitals, each followed by an italic statement. -->
+        <paragraphs xml:id="ch11-direct-interpretation">
+            <title>Direct Interpretation</title>
+            <p>
+                <em>If the proposition <m>Y</m> is true, then either <m>X</m> and <m>Z</m> are true, or <m>X</m> is true and <m>Z</m> false, or <m>X</m> and <m>Z</m> are both false.</em>
+            </p>
+        </paragraphs>
+        <paragraphs xml:id="ch11-reverse-interpretation">
+            <title>Reverse Interpretation</title>
+            <p>
+                <em>If either <m>X</m> and <m>Z</m> are true, or <m>X</m> and <m>Z</m> are false, <m>Y</m> is true.</em>
+            </p>
+        </paragraphs>
+        <p>
+            The aggregate of these partial interpretations will express the whole significance of the equation given.
+        </p>
+    </section>
+
+    <!-- Original: article 15. -->
+    <section xml:id="ch11-art-15">
+        <title/>
+        <p>
+            We may here call attention again to the remark, that although the idea of time appears to be an essential element in the theory of the interpretation of secondary propositions, it may practically be neglected as soon as the laws of expression and of interpretation are definitely established. The forms to which those laws give rise seem, indeed, to correspond with the forms of a perfect language. Let us imagine any known or existing language freed from idioms and divested of superfluity, and let us express in that language any given proposition in a manner the most simple and literal,<mdash/>the most in accordance with those principles of pure and universal thought upon which all languages are founded, of which all bear the manifestation, but from which all have more or less departed. The transition from such a language to the notation of analysis would consist of no more than the substitution of one set of signs for another, without essential change either of form or character. For the elements, whether things or propositions, among which relation is expressed, we should substitute letters; for the disjunctive conjunction we should write <m>+</m>; for the connecting copula or sign of relation, we should write <m>=</m>. This analogy I need not pursue. Its reality and completeness will be made more apparent from the study of those forms of expression which will present themselves in subsequent applications of the present theory, viewed in more immediate comparison with that imperfect yet noble instrument of thought<mdash/>the English language.
+        </p>
+    </section>
+
+    <!-- Original: article 16. -->
+    <section xml:id="ch11-art-16">
+        <title/>
+        <p>
+            Upon the general analogy between the theory of Primary and that of Secondary Propositions, I am desirous of adding a few remarks before dismissing the subject of the present chapter.
+        </p>
+        <p>
+            We might undoubtedly have established the theory of Primary Propositions upon the simple notion of space, in the same
+            <!-- page 175 (PDF 191) -->
+            way as that of secondary propositions has been established upon the notion of time. Perhaps, had this been done, the analogy which we are contemplating would have been in somewhat closer accordance with the view of those who regard space and time as merely <q>forms of the human understanding,</q> conditions of knowledge imposed by the very constitution of the mind upon all that is submitted to its apprehension. But this view, while on the one hand it is incapable of demonstration, on the other hand ties us down to the recognition of <q>place,</q> <foreign xml:lang="el">τὸ ποῦ</foreign>, as an essential category of existence. The question, indeed, whether it is so or not, lies, I apprehend, beyond the reach of our faculties; but it may be, and I conceive has been, established, that the formal processes of reasoning in primary propositions do not require, as an essential condition, the manifestation in space of the things about which we reason; that they would remain applicable, with equal strictness of demonstration, to forms of existence, if such there be, which lie beyond the realm of sensible extension. It is a fact, perhaps, in some degree analogous to this, that we are able in many known examples in geometry and dynamics, to exhibit the formal analysis of problems founded upon some intellectual conception of space different from that which is presented to us by the senses, or which can be realized by the imagination.<fn xml:id="ch11-fn-1"><!-- The footnote prints two paragraphs, the second beginning "The existence of space"; a fn holds no p, so they are run together here. -->Space is presented to us in perception, as possessing the three dimensions of length, breadth, and depth. But in a large class of problems relating to the properties of curved surfaces, the rotations of solid bodies around axes, the vibrations of elastic media, &amp;c., this limitation appears in the analytical investigation to be of an arbitrary character, and if attention were paid to the processes of solution alone, no reason could be discovered why space should not exist in four or in any greater number of dimensions. The intellectual procedure in the imaginary world thus suggested can be apprehended by the clearest light of analogy. The existence of space in three dimensions, and the views thereupon of the religious and philosophical mind of antiquity, are thus set forth by Aristotle:<mdash/><foreign xml:lang="el">Μεγέθος δὲ τὸ μὲν ἐφ ἓν, γραμμή, τὸ δ᾽ ἐπὶ δύο ἐπίπεδον, τὸ δ᾽ ἐπὶ τρία σῶμα· Καὶ παρὰ ταῦτα οὐκ ἔστιν ἄλλο μέγεθος, διὰ τὸ τριά πάντα εἶναι καὶ τὸ τρὶς πάντῃ. Κάθαπερ γάρ φασι καὶ οἱ Πυθαγόρειοι, τὸ πᾶν καὶ τὰ πάντα τοῖς τρισὶν ὥρισται. Τελευτὴ γὰρ καὶ μέσον καὶ ἀρχὴ τὸν ἀριθμὸν ἔχει τὸν τοῦ παντός· ταῦτα δὲ τὸν τῆς τριάδος. Διὸ παρὰ τῆς φύσεως εἰληφότες ὥσπερ νόμους ἐκείνης, καὶ πρὸς τὰς ἀγιστείας χρώμεθα τῶν θεῶν τῷ ἀριθμῷ τούτῳ.</foreign><mdash/><pubtitle>De Cælo</pubtitle>, 1.</fn> I conceive, therefore, that the idea of space is not
+            <!-- page 176 (PDF 192) -->
+            essential to the development of a theory of primary propositions, but am disposed, though desiring to speak with diffidence upon a question of such extreme difficulty, to think that the idea of time is essential to the establishment of a theory of secondary propositions. There seem to be grounds for thinking, that without any change in those faculties which are concerned in <em>reasoning</em>, the manifestation of space to the human mind might have been different from what it is, but not (at least the same) grounds for supposing that the manifestation of time could have been otherwise than we perceive it to be. Dismissing, however, these speculations as possibly not altogether free from presumption, let it be affirmed that the real ground upon which the symbol 1 represents in primary propositions the universe of things, and not the space they occupy, is, that the sign of identity <m>=</m> connecting the members of the corresponding equations, implies that the things which they represent are identical, not simply that they are found in the same portion of space. Let it in like manner be affirmed, that the reason why the symbol 1 in secondary propositions represents, not the universe of events, but the eternity in whose successive moments and periods they are evolved, is, that the same sign of identity connecting the logical members of the corresponding equations implies, not that the events which those members represent are identical, but that the times of their occurrence are the same. These reasons appear to me to be decisive of the immediate question of interpretation. In a former treatise on this subject (<pubtitle>Mathematical Analysis of Logic</pubtitle>, p. 49)<!-- XREF: Boole, The Mathematical Analysis of Logic (1847), not in this book -->, following the theory of Wallis respecting the Reduction of Hypothetical Propositions, I was led to interpret the symbol 1 in secondary propositions as the universe of <q>cases</q> or <q>conjunctures of circumstances;</q> but this view involves the necessity of a definition of what is meant by a <q>case,</q> or <q>conjuncture of circumstances;</q> and it is certain, that whatever is involved in the term beyond the notion of time is alien to the objects, and restrictive of the processes, of formal Logic.
+        </p>
+    </section>
 </chapter>
