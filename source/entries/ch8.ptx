@@ -33,7 +33,7 @@
             </statement>
         </proposition>
         <p>
-            By Prop. 2, Chap. vi.<!-- XREF: ch6, Proposition II -->, the interpretation of any single equation, <m>f(x, y \twodots) = 0</m> is obtained by equating to 0 those constituents of the development of the first member, whose coefficients do not vanish. And hence, if there be given two equations, <m>f(x, y \twodots) = 0</m>, and <m>F(x, y \twodots) = 0</m>, their united import will be contained in the system of results formed by equating to 0 all those constituents which thus present themselves in both, or in either, of the given equations developed according to the Rule of Chap. vi.<!-- XREF: ch6, Chap. vi., the Rule --> Thus let it be supposed, that we have the two equations
+            By Prop. 2, <xref ref="ch6" text="custom">Chap. vi</xref>., the interpretation of any single equation, <m>f(x, y \twodots) = 0</m> is obtained by equating to 0 those constituents of the development of the first member, whose coefficients do not vanish. And hence, if there be given two equations, <m>f(x, y \twodots) = 0</m>, and <m>F(x, y \twodots) = 0</m>, their united import will be contained in the system of results formed by equating to 0 all those constituents which thus present themselves in both, or in either, of the given equations developed according to the Rule of <xref ref="ch6" text="custom">Chap. vi</xref>. Thus let it be supposed, that we have the two equations
             <md>
                 <mrow xml:id="ch8-eq-2-1">xy - 2x = 0, \tag{1}</mrow>
                 <mrow xml:id="ch8-eq-2-2">x - y = 0; \tag{2}</mrow>
@@ -380,7 +380,7 @@
             It remains then only to determine what equations in the actual expression of propositions belong to the former, and what to the latter, class.
         </p>
         <p>
-            Now the general types of propositions have been set forth in the conclusion of Chap. iv.<!-- XREF: ch4, Chap. iv., its conclusion (general types of propositions) --> The division of propositions which they represent is as follows:
+            Now the general types of propositions have been set forth in the conclusion of <xref ref="ch4" text="custom">Chap. iv</xref>. The division of propositions which they represent is as follows:
         </p>
         <p>
             1st. Propositions, of which the subject is universal, and the predicate particular.
@@ -471,7 +471,7 @@
         <paragraphs xml:id="ch8-note">
             <title>Note</title>
             <p>
-                It has been seen in Chapter iv.<!-- XREF: ch4, Chapter iv. --> that in literally translating the terms of a proposition, without attending to its real meaning, into the language of symbols, we may produce equations in which the terms <m>X</m> and <m>Y</m> do not obey the law of duality. The equation <m>w = st(p + r)</m>, given in <xref ref="ch4-eq-3" text="custom">(3)</xref> <xref ref="ch4-prop-3" text="custom">Prop. 3</xref> of
+                It has been seen in <xref ref="ch4" text="custom">Chapter iv</xref>. that in literally translating the terms of a proposition, without attending to its real meaning, into the language of symbols, we may produce equations in which the terms <m>X</m> and <m>Y</m> do not obey the law of duality. The equation <m>w = st(p + r)</m>, given in <xref ref="ch4-eq-3" text="custom">(3)</xref> <xref ref="ch4-prop-3" text="custom">Prop. 3</xref> of
                 <!-- page 125 (PDF 141) -->
                 the chapter referred to, is of this kind. Such equations, however, as it has been seen, have a meaning. Should it, for curiosity, or for any other motive, be determined to employ them, it will be best to reduce them by the Rule (VI. 5)<!-- XREF: ch6, article 5 (the Rule) -->.
             </p>
@@ -568,7 +568,7 @@
     <section xml:id="ch8-art-12">
         <title/>
         <p>
-            A reduction which is always advantageous (VII. 15)<!-- XREF: ch7, article 15 --> consists in collecting the terms of the immediate description sought, as of the second member of <xref ref="ch8-eq-10-5" text="custom">(5)</xref> or <xref ref="ch8-eq-10-6" text="custom">(6)</xref>, into as few groups as possible. Thus the third and fourth terms of the second member of <xref ref="ch8-eq-10-6" text="custom">(6)</xref> produce by addition the single term <m>(1 - t)(1 - q)</m>. If this reduction be combined with the last, we have
+            A reduction which is always advantageous (VII. <xref ref="ch7-art-15" text="custom">15</xref>) consists in collecting the terms of the immediate description sought, as of the second member of <xref ref="ch8-eq-10-5" text="custom">(5)</xref> or <xref ref="ch8-eq-10-6" text="custom">(6)</xref>, into as few groups as possible. Thus the third and fourth terms of the second member of <xref ref="ch8-eq-10-6" text="custom">(6)</xref> produce by addition the single term <m>(1 - t)(1 - q)</m>. If this reduction be combined with the last, we have
             <md>
                 <mrow>1 - s = t(1 - r) + (1 - t)q(1 - r) + (1 - t)(1 - q),</mrow>
             </md>

@@ -8,7 +8,7 @@
     <section xml:id="ch12-art-1">
         <title/>
         <p>
-            It has appeared from previous researches (XI. 7)<!-- XREF: ch11, article 7 --> that the laws of combination of the literal symbols of Logic are the same, whether those symbols are employed in the expression of primary or in that of secondary propositions, the sole existing difference between the two cases being a difference of interpretation. It has also been established (V. 6)<!-- XREF: ch5, article 6 -->, that whenever distinct systems of thought and interpretation are connected with the same system of formal laws, i. e., of laws relating to the combination and use of symbols, the attendant processes, intermediate between the expression of the primary conditions of a problem and the interpretation of its symbolical solution, are the same in both. Hence, as between the systems of thought manifested in the two forms of primary and of secondary propositions, this community of formal law exists, the processes which have been established and illustrated in our discussion of the former class of propositions will, without any modification, be applicable to the latter.
+            It has appeared from previous researches (XI. <xref ref="ch11-art-7" text="custom">7</xref>) that the laws of combination of the literal symbols of Logic are the same, whether those symbols are employed in the expression of primary or in that of secondary propositions, the sole existing difference between the two cases being a difference of interpretation. It has also been established (V. <xref ref="ch5-art-6" text="custom">6</xref>), that whenever distinct systems of thought and interpretation are connected with the same system of formal laws, i. e., of laws relating to the combination and use of symbols, the attendant processes, intermediate between the expression of the primary conditions of a problem and the interpretation of its symbolical solution, are the same in both. Hence, as between the systems of thought manifested in the two forms of primary and of secondary propositions, this community of formal law exists, the processes which have been established and illustrated in our discussion of the former class of propositions will, without any modification, be applicable to the latter.
         </p>
     </section>
 
@@ -16,7 +16,7 @@
     <section xml:id="ch12-art-2">
         <title/>
         <p>
-            Thus the laws of the two fundamental processes of elimination and development are the same in the system of secondary as in the system of primary propositions. Again, it has been seen (Chap. vi. Prop. 2)<!-- XREF: ch6, Proposition II --> how, in primary propositions, the interpretation of any proposed equation devoid of fractional forms may be effected by developing it into a series of constituents, and equating to 0 every constituent whose coefficient does not vanish. To the equations of secondary propositions the same method is applicable, and the interpreted result to which it finally conducts us is, as in the former case (VI. 6)<!-- XREF: ch6, article 6 -->, a system of co-existent denials. But while in the former case the force of those denials is expended upon the existence of certain classes of things, in the latter it relates to the truth of certain combinations of the
+            Thus the laws of the two fundamental processes of elimination and development are the same in the system of secondary as in the system of primary propositions. Again, it has been seen (<xref ref="ch6" text="custom">Chap. vi</xref>. Prop. 2) how, in primary propositions, the interpretation of any proposed equation devoid of fractional forms may be effected by developing it into a series of constituents, and equating to 0 every constituent whose coefficient does not vanish. To the equations of secondary propositions the same method is applicable, and the interpreted result to which it finally conducts us is, as in the former case (VI. <xref ref="ch6-art-6" text="custom">6</xref>), a system of co-existent denials. But while in the former case the force of those denials is expended upon the existence of certain classes of things, in the latter it relates to the truth of certain combinations of the
             <!-- page 178 (PDF 194) -->
             elementary propositions involved in the <em>terms</em> of the given premises. And as in primary propositions it was seen that the system of denials admitted of conversion into various other forms of propositions (VI. 7)<!-- XREF: ch6, article 7 -->, &amp;c., such conversion will be found to be possible here also, the sole difference consisting not in the forms of the equations, but in the nature of their interpretation.
         </p>
@@ -26,7 +26,7 @@
     <section xml:id="ch12-art-3">
         <title/>
         <p>
-            Moreover, as in primary propositions, we can find the expression of any element entering into a system of equations, in terms of the remaining elements (VI. 10)<!-- XREF: ch6, article 10 -->, or of any selected number of the remaining elements, and interpret that expression into a logical inference, the same object can be accomplished by the same means, difference of interpretation alone excepted, in the system of secondary propositions. The elimination of those elements which we desire to banish from the final solution, the reduction of the system to a single equation, the algebraic solution and the mode of its development into an interpretable form, differ in no respect from the corresponding steps in the discussion of primary propositions.
+            Moreover, as in primary propositions, we can find the expression of any element entering into a system of equations, in terms of the remaining elements (VI. <xref ref="ch6-art-10" text="custom">10</xref>), or of any selected number of the remaining elements, and interpret that expression into a logical inference, the same object can be accomplished by the same means, difference of interpretation alone excepted, in the system of secondary propositions. The elimination of those elements which we desire to banish from the final solution, the reduction of the system to a single equation, the algebraic solution and the mode of its development into an interpretable form, differ in no respect from the corresponding steps in the discussion of primary propositions.
         </p>
         <p>
             To remove, however, any possible difficulty, it may be desirable to collect under a general Rule the different cases which present themselves in the treatment of secondary propositions.
@@ -35,13 +35,13 @@
         <paragraphs xml:id="ch12-rule">
             <title>Rule</title>
             <p>
-                <em>Express symbolically the given propositions</em> (XI. 11)<!-- XREF: ch11, article 11 -->.
+                <em>Express symbolically the given propositions</em> (XI. <xref ref="ch11-art-11" text="custom">11</xref>).
             </p>
             <p>
-                <em>Eliminate separately from each equation in which it is found the indefinite symbol <m>v</m></em> (VII. 5)<!-- XREF: ch7, article 5 -->.
+                <em>Eliminate separately from each equation in which it is found the indefinite symbol <m>v</m></em> (VII. <xref ref="ch7-art-5" text="custom">5</xref>).
             </p>
             <p>
-                <em>Eliminate the remaining symbols which it is desired to banish from the final solution: always before elimination reducing to a single equation those equations in which the symbol or symbols to be eliminated are found</em> (VIII. 7)<!-- XREF: ch8, article 7 -->. <em>Collect the resulting equations into a single equation <m>V = 0</m>.</em>
+                <em>Eliminate the remaining symbols which it is desired to banish from the final solution: always before elimination reducing to a single equation those equations in which the symbol or symbols to be eliminated are found</em> (VIII. <xref ref="ch8-art-7" text="custom">7</xref>). <em>Collect the resulting equations into a single equation <m>V = 0</m>.</em>
             </p>
             <p>
                 <em>Then proceed according to the particular form in which it is desired to express the final relation, as<mdash/></em>
@@ -58,10 +58,10 @@
                 element, as <m>x</m> or <m>1 - x</m>, for its antecedent, determine the algebraic expression of that element, and develop that expression.</em>
             </p>
             <p>
-                4thly. <em>If in the form of a conditional proposition having a compound expression, as <m>xy</m>, <m>xy + (1-x)(1-y)</m>, &amp;c., for its antecedent, equate that expression to a new symbol <m>t</m>, and determine <m>t</m> as a developed function of the symbols which are to appear in the consequent, either by ordinary methods or by the special method</em> (IX. 9)<!-- XREF: ch9, article 9 -->.
+                4thly. <em>If in the form of a conditional proposition having a compound expression, as <m>xy</m>, <m>xy + (1-x)(1-y)</m>, &amp;c., for its antecedent, equate that expression to a new symbol <m>t</m>, and determine <m>t</m> as a developed function of the symbols which are to appear in the consequent, either by ordinary methods or by the special method</em> (IX. <xref ref="ch9-art-9" text="custom">9</xref>).
             </p>
             <p>
-                5thly. <em>Interpret the results by</em> (XI. 13, 14)<!-- XREF: ch11, articles 13, 14 -->.
+                5thly. <em>Interpret the results by</em> (XI. <xref ref="ch11-art-13" text="custom">13</xref>, <xref ref="ch11-art-14" text="custom">14</xref>).
             </p>
             <p>
                 <em>If it only be desired to ascertain whether a particular elementary proposition <m>x</m> is true or false, we must eliminate all the symbols but <m>x</m>; then the equation <m>x = 1</m> will indicate that the proposition is true, <m>x = 0</m> that it is false, <m>0 = 0</m> that the premises are insufficient to determine whether it is true or false.</em>
@@ -75,7 +75,7 @@
         <!-- Original: Ex. 1. (run-in "Ex. 1.—"; the example continues into article 5) -->
         <example xml:id="ch12-ex-1">
             <p>
-                The following prediction is made the subject of a curious discussion in Cicero's fragmentary treatise, <pubtitle>De Fato</pubtitle>:<mdash/><q>Si quis (Fabius) natus est oriente Canicula, is in mari non morietur.</q> I shall apply to it the method of this chapter. Let <m>y</m> represent the proposition, <q>Fabius was born at the rising of the dogstar;</q> <m>x</m> the proposition, <q>Fabius will die in the sea.</q> In saying that <m>x</m> <em>represents</em> the proposition, <q>Fabius, &amp;c.,</q> it is only meant that <m>x</m> is a symbol so appropriated (XI. 7)<!-- XREF: ch11, article 7 --> to the above proposition, that the equation <m>x = 1</m> declares, and the equation <m>x = 0</m> denies, the truth of that proposition. The equation we have to discuss will be
+                The following prediction is made the subject of a curious discussion in Cicero's fragmentary treatise, <pubtitle>De Fato</pubtitle>:<mdash/><q>Si quis (Fabius) natus est oriente Canicula, is in mari non morietur.</q> I shall apply to it the method of this chapter. Let <m>y</m> represent the proposition, <q>Fabius was born at the rising of the dogstar;</q> <m>x</m> the proposition, <q>Fabius will die in the sea.</q> In saying that <m>x</m> <em>represents</em> the proposition, <q>Fabius, &amp;c.,</q> it is only meant that <m>x</m> is a symbol so appropriated (XI. <xref ref="ch11-art-7" text="custom">7</xref>) to the above proposition, that the equation <m>x = 1</m> declares, and the equation <m>x = 0</m> denies, the truth of that proposition. The equation we have to discuss will be
                 <md>
                     <mrow xml:id="ch12-ex1-eq-1">y = v(1-x). \tag{1}</mrow>
                 </md>
@@ -124,7 +124,7 @@
             The interpretation of which is:<mdash/><em>Either Fabius was born at the rising of the dogstar, and will not perish in the sea; or he was not born at the rising of the dogstar, and will perish in the sea; or he was not born at the rising of the dogstar, and will not perish in the sea.</em>
         </p>
         <p>
-            In cases like the above, however, in which there exist constituents differing from each other only by a single factor, it is, as we have seen (VII. 15)<!-- XREF: ch7, article 15 -->, most convenient to collect such constituents into a single term. If we thus connect the first and third terms of <xref ref="ch12-ex1-eq-3" text="custom">(3)</xref>, we have
+            In cases like the above, however, in which there exist constituents differing from each other only by a single factor, it is, as we have seen (VII. <xref ref="ch7-art-15" text="custom">15</xref>), most convenient to collect such constituents into a single term. If we thus connect the first and third terms of <xref ref="ch12-ex1-eq-3" text="custom">(3)</xref>, we have
             <md>
                 <mrow>(1-y)x + 1 - x = 1;</mrow>
             </md>
@@ -306,7 +306,7 @@
             <md>
                 <mrow>x(1-x) = 0,</mrow>
             </md>
-            admits of interpretation. It expresses the axiom, <em>A proposition cannot at the same time be true and false.</em> Let this be compared with the corresponding interpretation (III. 15)<!-- XREF: ch3, article 15 -->. Solved under the form
+            admits of interpretation. It expresses the axiom, <em>A proposition cannot at the same time be true and false.</em> Let this be compared with the corresponding interpretation (III. <xref ref="ch3-art-15" text="custom">15</xref>). Solved under the form
             <md>
                 <mrow>x = \frac{0}{1-x} = \frac{0}{0}x,</mrow>
             </md>

@@ -8,7 +8,7 @@
     <section xml:id="ch20-art-1">
         <title/>
         <p>
-            So to apprehend in all particular instances the relation of cause and effect, as to connect the two extremes in thought according to the order in which they are connected in nature (for the <em>modus operandi</em> is, and must ever be, unknown to us), is the final object of science. This treatise has shown, that there is special reference to such an object in the constitution of the intellectual faculties. There is a sphere of thought which comprehends things only as coexistent parts of a universe; but there is also a sphere of thought (Chap. xi.<!-- XREF: ch11, Chap. xi. -->) in which they are apprehended as links of an unbroken, and, to human appearance, an endless chain<mdash/>as having their place in an order connecting them both with that which has gone before, and with that which shall follow after. In the contemplation of such a series, it is impossible not to feel the pre-eminence which is due, above all other relations, to the relation of cause and effect.
+            So to apprehend in all particular instances the relation of cause and effect, as to connect the two extremes in thought according to the order in which they are connected in nature (for the <em>modus operandi</em> is, and must ever be, unknown to us), is the final object of science. This treatise has shown, that there is special reference to such an object in the constitution of the intellectual faculties. There is a sphere of thought which comprehends things only as coexistent parts of a universe; but there is also a sphere of thought (<xref ref="ch11" text="custom">Chap. xi</xref>.) in which they are apprehended as links of an unbroken, and, to human appearance, an endless chain<mdash/>as having their place in an order connecting them both with that which has gone before, and with that which shall follow after. In the contemplation of such a series, it is impossible not to feel the pre-eminence which is due, above all other relations, to the relation of cause and effect.
         </p>
         <p>
             Here I propose to consider, in their abstract form, some problems in which the above relation is involved. There exists among such problems, as might be anticipated from the nature of the relation with which they are concerned, a wide diversity. From the probabilities of causes assigned <em>à priori</em>, or given by experience, and their respective probabilities of association with an effect contemplated, it may be required to determine the probability of that effect; and this either, 1st, absolutely, or 2ndly, under given conditions. To such an object some of the earlier of the following problems relate. On the other hand, it may be required to determine the probability of a particular cause, or of some particular connexion among a system of causes, from observed effects, and the known tendencies of the said causes, singly or in connexion, to the production of such effects. This class of questions will be considered in a subsequent portion of the
@@ -63,7 +63,7 @@
             <md>
                 <mrow xml:id="ch20-p1-eq-3">xz = s, \qquad yz = t. \tag{3}</mrow>
             </md>
-            Then, reducing these equations (VIII. 7)<!-- XREF: ch8, article 7 -->, and connecting the result with (<xref ref="ch20-p1-eq-2" text="custom">2</xref>),
+            Then, reducing these equations (VIII. <xref ref="ch8-art-7" text="custom">7</xref>), and connecting the result with (<xref ref="ch20-p1-eq-2" text="custom">2</xref>),
             <md>
                 <mrow xml:id="ch20-p1-eq-4">xz(1-s) + s(1-xz) + yz(1-t) + t(1-yz) + z(1-x)(1-y) = 0. \tag{4}</mrow>
             </md>
@@ -91,7 +91,7 @@
         </p>
         <!-- page 323 (PDF 339) -->
         <p>
-            From this result we find (XVII. 17)<!-- XREF: ch17, article 17 -->,
+            From this result we find (XVII. <xref ref="ch17-art-17" text="custom">17</xref>),
             <md>
                 <mrow>V \amp = stxy + s\bar{t}x\bar{y} + \bar{s}t\bar{x}y + \bar{s}\bar{t}xy + \bar{s}\bar{t}x\bar{y}</mrow>
                 <mrow>\amp \quad + \bar{s}\bar{t}\bar{x}y + \bar{s}\bar{t}\bar{x}\bar{y}</mrow>
@@ -155,7 +155,7 @@
     <section xml:id="ch20-art-3">
         <title/>
         <p>
-            It has been shown (XIX. 12)<!-- XREF: ch19, article 12 --> that the quantity <m>u</m>, in order that it may represent the probability required in the above case, must exceed each of the quantities <m>c_1 p_1</m>, <m>c_2 p_2</m>, and fall short of each of the quantities <m>1 - c_1(1 - p_1)</m>, <m>1 - c_2(1 - p_2)</m>, and <m>c_1 p_1 + c_2 p_2</m>; the condition among the constants, moreover, being that the three last quantities must individually exceed each of the two former ones. Now I shall show that these conditions being satisfied, the final equation (<xref ref="ch20-p1-eq-10" text="custom">10</xref>) has but one root which falls within the limits assigned. That root will therefore be the required value of <m>u</m>.
+            It has been shown (XIX. <xref ref="ch19-art-12" text="custom">12</xref>) that the quantity <m>u</m>, in order that it may represent the probability required in the above case, must exceed each of the quantities <m>c_1 p_1</m>, <m>c_2 p_2</m>, and fall short of each of the quantities <m>1 - c_1(1 - p_1)</m>, <m>1 - c_2(1 - p_2)</m>, and <m>c_1 p_1 + c_2 p_2</m>; the condition among the constants, moreover, being that the three last quantities must individually exceed each of the two former ones. Now I shall show that these conditions being satisfied, the final equation (<xref ref="ch20-p1-eq-10" text="custom">10</xref>) has but one root which falls within the limits assigned. That root will therefore be the required value of <m>u</m>.
         </p>
         <p>
             Let us represent the lower limits <m>c_1 p_1</m>, <m>c_2 p_2</m>, by <m>a</m>, <m>b</m> respectively, and the upper limits <m>1 - c_1(1 - p_1)</m>, <m>1 - c_2(1 - p_2)</m>, and <m>c_1 p_1 + c_2 p_2</m>, by <m>a'</m>, <m>b'</m>, <m>c'</m> respectively. Then the general equation may be expressed in the form
@@ -589,7 +589,7 @@
             <md>
                 <mrow xml:id="ch20-p4-eq-3">\text{Prob. } xy = ab. \tag{3}</mrow>
             </md>
-            Now the assumption <m>q = c</m> involves, by Definition (Chap. XVI.)<!-- XREF: ch16, Chap. XVI. --> the independence of the events <m>B</m> and <m>E</m>. If then <m>B</m> and <m>E</m> are independent, no relation which may exist between <m>A</m> and <m>E</m> can establish a relation between <m>A</m> and <m>B</m>; wherefore <m>A</m> and <m>B</m> are also independent, as the above equation (<xref ref="ch20-p4-eq-3" text="custom">3</xref>) implies.
+            Now the assumption <m>q = c</m> involves, by Definition (<xref ref="ch16" text="custom">Chap. XVI</xref>.) the independence of the events <m>B</m> and <m>E</m>. If then <m>B</m> and <m>E</m> are independent, no relation which may exist between <m>A</m> and <m>E</m> can establish a relation between <m>A</m> and <m>B</m>; wherefore <m>A</m> and <m>B</m> are also independent, as the above equation (<xref ref="ch20-p4-eq-3" text="custom">3</xref>) implies.
         </p>
         <p>
             It may readily be shown from (<xref ref="ch20-p4-eq-2" text="custom">2</xref>) that the value of Prob. <m>z</m>, which renders Prob. <m>xy</m> a minimum, is
@@ -883,7 +883,7 @@
     <section xml:id="ch20-art-11">
         <title/>
         <p>
-            Now the very same analysis by which the limits were determined in the particular case in which <m>n = 2</m>, (XIX. 12)<!-- XREF: ch19, article 12 --> conducts us in the present case to the following result. The quantity <m>u</m>, in order that it may represent the value of Prob. <m>z</m>, must must<!-- As printed: "must" at the end of one line and again at the start of the next (PDF 358). --> have for its inferior limits the quantities <m>a_1, a_2, \ldots a_n</m>, and for its superior limits the quantities <m>b_1, b_2, \ldots b_n, a_1 + a_2 \ldots + a_n</m>. We may hence infer, <em>à priori</em>, that there will always exist one root, and only one root, of the equation (<xref ref="ch20-p6-eq-14" text="custom">14</xref>) satisfying these conditions. I deem it sufficient, for practical verification, to show that there will exist one, and only one, root of the equation (<xref ref="ch20-p6-eq-14" text="custom">14</xref>), between the limits <m>a_1, a_2, \ldots a_n</m>, and <m>b_1, b_2, \ldots b_n</m>.
+            Now the very same analysis by which the limits were determined in the particular case in which <m>n = 2</m>, (XIX. <xref ref="ch19-art-12" text="custom">12</xref>) conducts us in the present case to the following result. The quantity <m>u</m>, in order that it may represent the value of Prob. <m>z</m>, must must<!-- As printed: "must" at the end of one line and again at the start of the next (PDF 358). --> have for its inferior limits the quantities <m>a_1, a_2, \ldots a_n</m>, and for its superior limits the quantities <m>b_1, b_2, \ldots b_n, a_1 + a_2 \ldots + a_n</m>. We may hence infer, <em>à priori</em>, that there will always exist one root, and only one root, of the equation (<xref ref="ch20-p6-eq-14" text="custom">14</xref>) satisfying these conditions. I deem it sufficient, for practical verification, to show that there will exist one, and only one, root of the equation (<xref ref="ch20-p6-eq-14" text="custom">14</xref>), between the limits <m>a_1, a_2, \ldots a_n</m>, and <m>b_1, b_2, \ldots b_n</m>.
         </p>
         <p>
             First, let us consider the nature of the changes to which <m>\mu</m> is subject in (<xref ref="ch20-p6-eq-15" text="custom">15</xref>), as <m>u</m> varies from <m>a_1</m>, which we will suppose the greatest of its minor limits, to <m>b_1</m>, which we will suppose the least of its major limits. When <m>u = a_1</m>, it is evident that <m>\mu</m> is positive and greater than <m>a_1</m>. When <m>u = b_1</m>, we have <m>\mu = b_1</m>, which is also positive. Between the limits <m>u = a_1</m>, <m>u = b_1</m>, it may be shown that <m>\mu</m> increases with <m>u</m>. Thus we have
@@ -1277,7 +1277,7 @@
             probably sufficient, may also be established by other considerations.
         </p>
         <p>
-            Thus from the demonstration of the general method in probabilities, Chap. XVII. Prop. iv.<!-- XREF: ch17, Prop. IV -->, it appears that the quantities <m>x_1, \ldots x_n, t_1, \ldots t_n</m>, in the primary system of algebraic equations, must be <em>positive proper fractions</em>. Now
+            Thus from the demonstration of the general method in probabilities, <xref ref="ch17" text="custom">Chap. XVII</xref>. Prop. iv., it appears that the quantities <m>x_1, \ldots x_n, t_1, \ldots t_n</m>, in the primary system of algebraic equations, must be <em>positive proper fractions</em>. Now
             <md>
                 <mrow>\frac{x_r}{1 - x_r} = n_r = \frac{c_r(1 - p_r)}{\nu - c_r(1 - p_r)}.</mrow>
             </md>
@@ -1606,7 +1606,7 @@
                 <md>
                     <mrow xml:id="ch20-p10-eq-3">\frac{\text{Prob. } x_1 x_2 \ldots x_{n+1}}{\text{Prob. } x_1 x_2 \ldots x_n} = \frac{a + (p - a)\left(\dfrac{p - a}{1 - a}\right)^n}{a + (p - a)\left(\dfrac{p - a}{1 - a}\right)^{n-1}} \tag{3}</mrow>
                 </md>
-                as the expression of the probability that if the phænomenon be <m>n</m> times repeated, it will also present itself the <m>n + 1^{\text{th}}</m> time. By the method of Chapter XIX.<!-- XREF: ch19, Chapter XIX --> it is found that <m>a</m> cannot exceed <m>p</m> in value.
+                as the expression of the probability that if the phænomenon be <m>n</m> times repeated, it will also present itself the <m>n + 1^{\text{th}}</m> time. By the method of <xref ref="ch19" text="custom">Chapter XIX</xref>. it is found that <m>a</m> cannot exceed <m>p</m> in value.
             </p>
             <p>
                 The following verifications are obvious:<mdash/>
@@ -2005,7 +2005,7 @@
     <section xml:id="ch20-art-26">
         <title/>
         <p>
-            These results only illustrate the fact, that when the defect of data is supplied by hypothesis, the solutions will, in general, vary with the nature of the hypotheses assumed; so that the question still remains, only more definite in form, whether the principles of the theory of probabilities serve to guide us in the election of such hypotheses. I have already expressed my conviction that they do not<mdash/>a conviction strengthened by other reasons than those above stated. Thus, a definite solution of a problem having been found by the method of this work, an equally definite solution is sometimes attainable by the same method when one of the data, suppose Prob. <m>x = p_1</m> is omitted. But I have not been able to discover any mode of deducing the second solution from the first by <em>integration</em>, with respect to <m>p</m> supposed variable within limits determined by Chap. xix.<!-- XREF: ch19, Chap. xix. --> This deduction would, however, I conceive, be possible, were the principle adverted to in <xref ref="ch20-art-23" text="custom">Art. 23</xref> valid. Still it is with diffidence that I express my dissent on these points from mathematicians generally, and more especially from one who, of English writers, has most fully entered into the spirit and the methods of Laplace; and I venture to hope, that a question, second to none other in the Theory of Probabilities in importance, will receive the careful attention which it deserves.
+            These results only illustrate the fact, that when the defect of data is supplied by hypothesis, the solutions will, in general, vary with the nature of the hypotheses assumed; so that the question still remains, only more definite in form, whether the principles of the theory of probabilities serve to guide us in the election of such hypotheses. I have already expressed my conviction that they do not<mdash/>a conviction strengthened by other reasons than those above stated. Thus, a definite solution of a problem having been found by the method of this work, an equally definite solution is sometimes attainable by the same method when one of the data, suppose Prob. <m>x = p_1</m> is omitted. But I have not been able to discover any mode of deducing the second solution from the first by <em>integration</em>, with respect to <m>p</m> supposed variable within limits determined by <xref ref="ch19" text="custom">Chap. xix</xref>. This deduction would, however, I conceive, be possible, were the principle adverted to in <xref ref="ch20-art-23" text="custom">Art. 23</xref> valid. Still it is with diffidence that I express my dissent on these points from mathematicians generally, and more especially from one who, of English writers, has most fully entered into the spirit and the methods of Laplace; and I venture to hope, that a question, second to none other in the Theory of Probabilities in importance, will receive the careful attention which it deserves.
         </p>
     </section>
 </chapter>

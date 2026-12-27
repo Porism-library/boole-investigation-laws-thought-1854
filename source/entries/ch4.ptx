@@ -110,7 +110,7 @@
             but this expression, on addition of the two first terms, only reproduces the former one.
         </p>
         <p>
-            Let it be observed that the expressions above given satisfy the fundamental law of duality (III. 16)<!-- XREF: ch3, article 16 (ch3-art-16) -->. Thus we have
+            Let it be observed that the expressions above given satisfy the fundamental law of duality (III. <xref ref="ch3-art-16" text="custom">16</xref>). Thus we have
             <md>
                 <mrow>\{x(1 - y) + y(1 - x)\}^2 \amp= x(1 - y) + y(1 - x),</mrow>
                 <mrow>\{x + y(1 - x)\}^2 \amp= x + y(1 - x).</mrow>
@@ -151,7 +151,7 @@
                 <li><q>Elastic substances with non-elastic metals,</q> by <m>y + z(1 - y)</m>;</li>
                 <!-- As printed: "x - y"; the errata (PDF 441) read "Page 57, line 11 from bottom, for y read z." -->
                 <li><q>Hard substances, except metals,</q> by <m>x - y</m>;</li>
-                <li><q>Metallic substances, except those which are neither hard nor elastic,</q> by <m>z - z(1 - x)(1 - y)</m>, or by <m>z\{1 - (1 - x)(1 - y)\}</m>, <em>vide</em> (6), Chap. II.<!-- XREF: ch2, equation (6) (ch2-eq-6) --></li>
+                <li><q>Metallic substances, except those which are neither hard nor elastic,</q> by <m>z - z(1 - x)(1 - y)</m>, or by <m>z\{1 - (1 - x)(1 - y)\}</m>, <em>vide</em> <xref ref="ch2-eq-6" text="custom">(6)</xref>, Chap. II.</li>
             </ul>
         </p>
         <p>

@@ -7,7 +7,7 @@
          the ditto mark (printed ,,) repeats the page number above it. -->
     <tabular halign="left">
         <row>
-            <cell>Page 57<!-- XREF: ch4, art. 8, page 57 (PDF 73), line 11 from bottom -->,</cell>
+            <cell><xref ref="ch4-art-8" text="custom">Page 57</xref>,</cell>
             <cell>line</cell>
             <cell>11 from bottom, <em>for</em> <m>y</m> <em>read</em> <m>z</m>.</cell>
         </row>

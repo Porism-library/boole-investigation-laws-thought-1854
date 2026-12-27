@@ -79,7 +79,7 @@
             <md>
                 <mrow>\bar{t} + v + \bar{z} + tzw;</mrow>
             </md>
-            and its reduced form (X. 3<!-- XREF: ch10, article 3 -->) is
+            and its reduced form (X. <xref ref="ch10-art-3" text="custom">3</xref>) is
             <md>
                 <mrow>\bar{t} + tv + t\bar{v}\bar{z} + t\bar{v}zw.</mrow>
             </md>
@@ -98,7 +98,7 @@
     <section xml:id="ch14-art-2">
         <title/>
         <p>
-            Now according to the principle asserted in Prop. iii., Chap. x.<!-- XREF: ch10, Proposition III -->, the whole relation connecting any particular set of the symbols in the above equation may be deduced by developing that equation with reference to the particular symbols in question, and retaining in the result only those constituents whose coefficients are unity. Thus, if <m>x</m> and <m>y</m> are the symbols chosen, we are immediately conducted to the equation
+            Now according to the principle asserted in Prop. iii., <xref ref="ch10" text="custom">Chap. x</xref>., the whole relation connecting any particular set of the symbols in the above equation may be deduced by developing that equation with reference to the particular symbols in question, and retaining in the result only those constituents whose coefficients are unity. Thus, if <m>x</m> and <m>y</m> are the symbols chosen, we are immediately conducted to the equation
             <md>
                 <mrow>xy = 0,</mrow>
             </md>
@@ -189,7 +189,7 @@
             <md>
                 <mrow>xw + x\bar{w}y + x\bar{w}\bar{y}\bar{z} = 0.</mrow>
             </md>
-            And if we write <m>u = xy</m>, and then eliminate the symbols <m>x</m> and <m>y</m> by the general problem, Chap. ix.<!-- XREF: ch9, Chapter IX -->, we find
+            And if we write <m>u = xy</m>, and then eliminate the symbols <m>x</m> and <m>y</m> by the general problem, <xref ref="ch9" text="custom">Chap. ix</xref>., we find
             <!-- As printed (PDF 239): "u = xy" and "eliminate the symbols x and y", although the hypothesis was written u = wz above and the result expresses u in x and y. -->
             <md>
                 <mrow>\amp xu + xy\bar{u} = 0,</mrow>

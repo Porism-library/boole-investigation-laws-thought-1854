@@ -345,7 +345,7 @@
                 <mrow>\text{All } X\text{'s are } Z\text{'s.}</mrow>
             </md>
             Or, proceeding rigorously in accordance with the method developed
-            in (VIII. 7)<!-- XREF: ch8, art. 7 -->, we deduce
+            in (VIII. <xref ref="ch8-art-7" text="custom">7</xref>), we deduce
             <md>
                 <mrow>x(1-y) = 0, \qquad y(1-z) = 0.</mrow>
             </md>
@@ -740,11 +740,11 @@
             like middle terms, and of the system <xref ref="ch15-eq-4" text="custom">(4)</xref>, <xref ref="ch15-eq-5" text="custom">(5)</xref>, when the middle
             terms are unlike. Moreover, that analysis has been actually
             conducted by a method founded upon certain general laws deduced
-            immediately from the constitution of language, Chap. ii.<!-- XREF: ch2, Chap. ii. -->,
+            immediately from the constitution of language, <xref ref="ch2" text="custom">Chap. ii</xref>.,
             confirmed by the study of the operations of the human mind,
-            Chap. iii.<!-- XREF: ch3, Chap. iii. -->, and proved to be applicable to the analysis of all systems
+            <xref ref="ch3" text="custom">Chap. iii</xref>., and proved to be applicable to the analysis of all systems
             of equations whatever, by which propositions, or combinations
-            of propositions, can be represented, Chap. viii.<!-- XREF: ch8, Chap. viii. --> Here, then,
+            of propositions, can be represented, <xref ref="ch8" text="custom">Chap. viii</xref>. Here, then,
             we have the means of definitely resolving the question, whether
             syllogism is indeed the fundamental type of reasoning,<mdash/>whether
             <!-- page 239 (PDF 255) -->
@@ -823,7 +823,7 @@
             when he assigned to the <q>principle of contradiction</q> a
             fundamental place in Logic;<!-- Original: footnote * --><fn xml:id="ch15-fn-4"><pubtitle>Nouveaux Essais sur l'entendement humain</pubtitle>. Liv. iv. cap. 2. <pubtitle>Theodicée</pubtitle> Pt. I. sec. 44.</fn> for we have seen the consequences
             of that law of thought of which it is the axiomatic expression
-            (III. 15)<!-- XREF: ch3, art. 15 -->. But enough has been said upon the nature of deductive
+            (III. <xref ref="ch3-art-15" text="custom">15</xref>). But enough has been said upon the nature of deductive
             inference and upon its constitutive elements. The subject of
             <!-- page 241 (PDF 257) -->
             induction may probably receive some attention in another part of

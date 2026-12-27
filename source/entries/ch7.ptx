@@ -83,7 +83,7 @@
             </statement>
         </proposition>
         <p>
-            Developing the first member of the equation <m>f(x) = 0</m>, we have (V. 10)<!-- XREF: ch5, art. 10 -->,
+            Developing the first member of the equation <m>f(x) = 0</m>, we have (V. <xref ref="ch5-art-10" text="custom">10</xref>),
             <md>
                 <mrow>f(1)\, x + f(0)\, (1 - x) = 0;</mrow>
                 <intertext>or,</intertext>
@@ -337,7 +337,7 @@
         <p>
             It will generally be the most convenient course, in the treatment of propositions, to eliminate first the indefinite class symbol <m>v</m>, wherever it occurs in the corresponding equations.
             This will only modify their form, without impairing their significance.
-            Let us apply this process to one of the examples of Chap. iv.<!-- XREF: ch4, Chap. iv. -->
+            Let us apply this process to one of the examples of <xref ref="ch4" text="custom">Chap. iv</xref>.
             For the Proposition, <q>No men are placed in exalted stations and free from envious regards,</q> we found the expression
             <md>
                 y = v\, (1 - xz),
