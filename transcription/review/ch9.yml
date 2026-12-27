@@ -1,0 +1,10 @@
+entry: ch9
+decisions:
+  - pdf_page: 149
+    where: "§ 6, Ex. 1, first sentence, last line of printed p. 133"
+    reviewers: [claude]
+    severity: meaning
+    verdict: fixed
+    cause: dropped
+    note: "The page prints 'a certain character, but as implying a cer-' / 'tain condition of mind'; the words 'character, but as implying a certain' were missing at the page break and are now restored."
+summary: "The single finding was confirmed on the scan: a phrase dropped at the page break in Ex. 1 (PDF 149–150). It is now restored. No other changes."
