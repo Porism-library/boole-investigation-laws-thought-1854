@@ -2,7 +2,2010 @@
 <!-- Original: XX. Problems relating to the connexion of causes and effects -->
 <chapter xml:id="ch20" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Problems relating to the connexion of causes and effects</title>
-    <p>
-        Not yet transcribed (printed pages 320-375).
-    </p>
+    <!-- page 320 (PDF 336) -->
+
+    <!-- Original: article 1. -->
+    <section xml:id="ch20-art-1">
+        <title/>
+        <p>
+            So to apprehend in all particular instances the relation of cause and effect, as to connect the two extremes in thought according to the order in which they are connected in nature (for the <em>modus operandi</em> is, and must ever be, unknown to us), is the final object of science. This treatise has shown, that there is special reference to such an object in the constitution of the intellectual faculties. There is a sphere of thought which comprehends things only as coexistent parts of a universe; but there is also a sphere of thought (Chap. xi.<!-- XREF: ch11, Chap. xi. -->) in which they are apprehended as links of an unbroken, and, to human appearance, an endless chain<mdash/>as having their place in an order connecting them both with that which has gone before, and with that which shall follow after. In the contemplation of such a series, it is impossible not to feel the pre-eminence which is due, above all other relations, to the relation of cause and effect.
+        </p>
+        <p>
+            Here I propose to consider, in their abstract form, some problems in which the above relation is involved. There exists among such problems, as might be anticipated from the nature of the relation with which they are concerned, a wide diversity. From the probabilities of causes assigned <em>à priori</em>, or given by experience, and their respective probabilities of association with an effect contemplated, it may be required to determine the probability of that effect; and this either, 1st, absolutely, or 2ndly, under given conditions. To such an object some of the earlier of the following problems relate. On the other hand, it may be required to determine the probability of a particular cause, or of some particular connexion among a system of causes, from observed effects, and the known tendencies of the said causes, singly or in connexion, to the production of such effects. This class of questions will be considered in a subsequent portion of the
+            <!-- page 321 (PDF 337) -->
+            chapter, and other forms of the general inquiry will also be noticed. I would remark, that although these examples are designed chiefly as illustrations of a <em>method</em>, no regard has been paid to the question of ease or convenience in the application of that method. On the contrary, they have been devised, with whatever success, as types of the class of problems which might be expected to arise from the study of the relation of cause and effect in the more complex of its actual and visible manifestations.
+        </p>
+    </section>
+
+    <!-- Original: article 2. -->
+    <section xml:id="ch20-art-2">
+        <title/>
+        <!-- Original: Problem I. (run-in "PROBLEM I.—", small capitals) -->
+        <problem xml:id="ch20-problem-1">
+            <p>
+                The probabilities of two causes <m>A_1</m> and <m>A_2</m> are <m>c_1</m> and <m>c_2</m> respectively. The probability that if the cause <m>A_1</m> present itself, an event <m>E</m> will accompany it (whether as a consequence of the cause <m>A_1</m> or not) is <m>p_1</m>, and the probability that if the cause <m>A_2</m> present itself, that event <m>E</m> will accompany it, whether as a consequence of it or not, is <m>p_2</m>. Moreover, the event <m>E</m> cannot appear in the absence of both the causes <m>A_1</m> and <m>A_2</m>.<fn xml:id="ch20-fn-1">The mode in which such data as the above might be furnished by experience is easily conceivable. Opposite the window of the room in which I write is a field, liable to be overflowed from two causes, distinct, but capable of being combined, viz., floods from the upper sources of the River Lee, and tides from the ocean. Suppose that observations made on <m>N</m> separate occasions have yielded the following results: On <m>A</m> occasions the river was swollen by freshets, and on <m>P</m> of those occasions it was inundated, whether from this cause or not. On <m>B</m> occasions the river was swollen by the tide, and on <m>Q</m> of those occasions it was inundated, whether from this cause or not. Supposing, then, that the field cannot be inundated in the absence of <em>both</em> the causes above mentioned, let it be required to determine the total probability of its inundation. Here the elements <m>a</m>, <m>b</m>, <m>p</m>, <m>q</m> of the general problem represent the ratios <m>\frac{A}{N}, \frac{P}{A}, \frac{B}{N}, \frac{Q}{B}</m>, or rather the values to which those ratios approach, as the value of <m>N</m> is indefinitely increased.<!-- The footnote prints its second paragraph ("Here the elements ...") as a new paragraph, with the four ratios as a centred display; a footnote holds neither paragraphs nor displays, so both are run in here. --></fn> Required the probability of the event <m>E</m>.
+            </p>
+        </problem>
+        <p>
+            The solution of what this problem becomes in the case in which the causes <m>A_1</m>, <m>A_2</m> are mutually exclusive, is well known to be
+            <md>
+                <mrow>\text{Prob. } E = c_1 p_1 + c_2 p_2;</mrow>
+            </md>
+            and it expresses a particular case of a fundamental and very important principle in the received theory of probabilities. Here it is proposed to solve the problem free from the restriction above stated.
+        </p>
+        <!-- page 322 (PDF 338) -->
+        <p>
+            Let us represent
+            <ul marker="">
+                <li>The cause <m>A_1</m> by <m>x</m>.</li>
+                <li>The cause <m>A_2</m> by <m>y</m>.</li>
+                <li>The effect <m>E</m> by <m>z</m>.</li>
+            </ul>
+        </p>
+        <p>
+            Then we have the following numerical data:
+            <md>
+                <mrow>\text{Prob. } x \amp = c_1, \amp \text{Prob. } y \amp = c_2,</mrow>
+                <mrow xml:id="ch20-p1-eq-1">\text{Prob. } xz \amp = c_1 p_1, \amp \text{Prob. } yz \amp = c_2 p_2. \tag{1}</mrow>
+            </md>
+            <!-- The label (1) is printed once, centred between the two lines. -->
+        </p>
+        <p>
+            Again, it is provided that if the causes <m>A_1</m>, <m>A_2</m> are both absent, the effect <m>E</m> does not occur; whence we have the logical equation
+            <md>
+                <mrow>(1 - x)(1 - y) = v(1 - z).</mrow>
+            </md>
+            Or, eliminating <m>v</m>,
+            <md>
+                <mrow xml:id="ch20-p1-eq-2">z(1 - x)(1 - y) = 0. \tag{2}</mrow>
+            </md>
+            Now assume,
+            <md>
+                <mrow xml:id="ch20-p1-eq-3">xz = s, \qquad yz = t. \tag{3}</mrow>
+            </md>
+            Then, reducing these equations (VIII. 7)<!-- XREF: ch8, article 7 -->, and connecting the result with (<xref ref="ch20-p1-eq-2" text="custom">2</xref>),
+            <md>
+                <mrow xml:id="ch20-p1-eq-4">xz(1-s) + s(1-xz) + yz(1-t) + t(1-yz) + z(1-x)(1-y) = 0. \tag{4}</mrow>
+            </md>
+        </p>
+        <p>
+            From this equation, <m>z</m> must be determined as a developed logical function of <m>x</m>, <m>y</m>, <m>s</m>, and <m>t</m>, and its probability thence deduced by means of the data,
+            <md>
+                <mrow xml:id="ch20-p1-eq-5">\text{Prob. } x = c_1, \quad \text{Prob. } y = c_2, \quad \text{Prob. } s = c_1 p_1, \quad \text{Prob. } t = c_2 p_2. \tag{5}</mrow>
+            </md>
+        </p>
+        <p>
+            Now developing (<xref ref="ch20-p1-eq-4" text="custom">4</xref>) with respect to <m>z</m>, and putting <m>\bar{x}</m> for <m>1 - x</m>, <m>\bar{y}</m> for <m>1 = y</m>,<!-- As printed: "1 = y" for "1 - y" (PDF 338, zoomed at 600 dpi). --> and so on, we have
+            <md>
+                <mrow>(x\bar{s} + s\bar{x} + y\bar{t} + t\bar{y} + \bar{x}\bar{y})z + (s + t)\bar{z} = 0,</mrow>
+            </md>
+            <!-- A reader's pencil stroke runs through the "=" after "z" in the next display (PDF 338); not transcribed. -->
+            <md>
+                <mrow>\therefore\ z \amp = \frac{s + t}{s + t - x\bar{s} - s\bar{x} - y\bar{t} - t\bar{y} - \bar{x}\bar{y}}</mrow>
+                <mrow>\amp = stxy + \frac{1}{0}stx\bar{y} + \frac{1}{0}st\bar{x}y + \frac{1}{0}st\bar{x}\bar{y}</mrow>
+                <mrow>\amp \quad + \frac{1}{0}s\bar{t}xy + s\bar{t}x\bar{y} + \frac{1}{0}s\bar{t}\bar{x}y + \frac{1}{0}s\bar{t}\bar{x}\bar{y}</mrow>
+                <mrow>\amp \quad + \frac{1}{0}\bar{s}txy + \frac{1}{0}\bar{s}tx\bar{y} + \bar{s}t\bar{x}y + \frac{1}{0}\bar{s}t\bar{x}\bar{y}</mrow>
+                <mrow xml:id="ch20-p1-eq-6">\amp \quad + 0\bar{s}\bar{t}xy + 0\bar{s}tx\bar{y} + 0\bar{s}\bar{t}\bar{x}y + 0\bar{s}\bar{t}\bar{x}\bar{y}. \tag{6}</mrow>
+            </md>
+            <!-- Last line, second term (PDF 338, zoomed at 600 dpi): the page prints two bars over s and none over t. The Errata (PDF 441): "322, bottom line, read the second term as s̄t̄xȳ". Kept as printed, t unbarred. -->
+        </p>
+        <!-- page 323 (PDF 339) -->
+        <p>
+            From this result we find (XVII. 17)<!-- XREF: ch17, article 17 -->,
+            <md>
+                <mrow>V \amp = stxy + s\bar{t}x\bar{y} + \bar{s}t\bar{x}y + \bar{s}\bar{t}xy + \bar{s}\bar{t}x\bar{y}</mrow>
+                <mrow>\amp \quad + \bar{s}\bar{t}\bar{x}y + \bar{s}\bar{t}\bar{x}\bar{y}</mrow>
+                <mrow>\amp = stxy + s\bar{t}x\bar{y} + \bar{s}t\bar{x}y + \bar{s}\bar{t}.</mrow>
+            </md>
+            Whence, passing from Logic to Algebra, we have the following system of equations, <m>u</m> standing for the probability sought:
+            <md>
+                <mrow>\amp \frac{stxy + s\bar{t}x\bar{y} + \bar{s}\bar{t}x}{c_1} = \frac{stxy + \bar{s}t\bar{x}y + \bar{s}\bar{t}y}{c_2}</mrow>
+                <mrow>\amp \quad = \frac{stxy + s\bar{t}x\bar{y}}{c_1 p_1} = \frac{stxy + \bar{s}t\bar{x}y}{c_2 p_2}</mrow>
+                <mrow xml:id="ch20-p1-eq-7">\amp = \frac{stxy + s\bar{t}x\bar{y} + \bar{s}t\bar{x}y}{u} = \frac{stxy + s\bar{t}x\bar{y} + \bar{s}t\bar{x}y + \bar{s}\bar{t}}{1} = V, \tag{7}</mrow>
+            </md>
+            <!-- The label (7) is printed against the middle line. -->
+            from which we must eliminate <m>s</m>, <m>t</m>, <m>x</m>, <m>y</m>, and <m>V</m>.
+        </p>
+        <p>
+            Now if we have any series of equal fractions, as
+            <md>
+                <mrow>\frac{a}{a'} = \frac{b}{b'} = \frac{c}{c'} \ldots = \lambda,</mrow>
+            </md>
+            we know that
+            <md>
+                <mrow>\frac{la + mb + nc}{la' + mb' + nc'} = \lambda.</mrow>
+            </md>
+            And thus from the above system of equations we may deduce
+            <md>
+                <mrow>\frac{\bar{s}t\bar{x}y}{u - c_1 p_1} = \frac{s\bar{t}x\bar{y}}{u - c_2 p_2} = \frac{\bar{s}\bar{t}}{1 - u} = V;</mrow>
+            </md>
+            whence we have, on equating the product of the three first members to the cube of the last,
+            <md>
+                <mrow xml:id="ch20-p1-eq-8">\frac{s\bar{s}^2 t\bar{t}^2 x\bar{x}y\bar{y}}{(u - c_1 p_1)(u - c_2 p_2)(1 - u)} = V^3. \tag{8}</mrow>
+            </md>
+        </p>
+        <p>
+            Again, from the system (<xref ref="ch20-p1-eq-7" text="custom">7</xref>) we have
+            <md>
+                <mrow>\frac{\bar{s}\bar{t}\bar{x}}{1 - u - c_1 + c_1 p_1} = \frac{\bar{s}\bar{t}\bar{y}}{1 - u - c_2 + c_2 p_2} = \frac{stxy}{c_1 p_1 + c_2 p_2 - u} = V,</mrow>
+            </md>
+            whence proceeding as before
+            <md>
+                <mrow xml:id="ch20-p1-eq-9">\frac{s\bar{s}^2 t\bar{t}^2 x\bar{x}y\bar{y}}{(1 - c_1 + c_1 p_1 - u)(1 - c_2 + c_2 p_2 - u)(c_1 p_1 + c_2 p_2 - u)} = V^3. \tag{9}</mrow>
+            </md>
+        </p>
+        <!-- page 324 (PDF 340) -->
+        <p>
+            Equating the values of <m>V^3</m> in (<xref ref="ch20-p1-eq-8" text="custom">8</xref>) and (<xref ref="ch20-p1-eq-9" text="custom">9</xref>), we have
+            <md>
+                <mrow>\amp (u - c_1 p_1)(u - c_2 p_2)(1 - u)</mrow>
+                <mrow>\amp \quad = \{1 - c_1(1 - p_1) - u\}\{1 - c_2(1 - p_2) - u\}(c_1 p_1 + c_2 p_2 - u),</mrow>
+            </md>
+            which may be more conveniently written in the form
+            <md>
+                <mrow xml:id="ch20-p1-eq-10">\frac{(u - c_1 p_1)(u - c_2 p_2)}{c_1 p_1 + c_2 p_2 - u} = \frac{\{1 - c_1(1 - p_1) - u\}\{1 - c_2(1 - p_2) - u\}}{1 - u}. \tag{10}</mrow>
+            </md>
+        </p>
+        <p>
+            From this equation the value of <m>u</m> may be found. It remains only to determine which of the roots must be taken for this purpose.
+        </p>
+    </section>
+
+    <!-- Original: article 3. -->
+    <section xml:id="ch20-art-3">
+        <title/>
+        <p>
+            It has been shown (XIX. 12)<!-- XREF: ch19, article 12 --> that the quantity <m>u</m>, in order that it may represent the probability required in the above case, must exceed each of the quantities <m>c_1 p_1</m>, <m>c_2 p_2</m>, and fall short of each of the quantities <m>1 - c_1(1 - p_1)</m>, <m>1 - c_2(1 - p_2)</m>, and <m>c_1 p_1 + c_2 p_2</m>; the condition among the constants, moreover, being that the three last quantities must individually exceed each of the two former ones. Now I shall show that these conditions being satisfied, the final equation (<xref ref="ch20-p1-eq-10" text="custom">10</xref>) has but one root which falls within the limits assigned. That root will therefore be the required value of <m>u</m>.
+        </p>
+        <p>
+            Let us represent the lower limits <m>c_1 p_1</m>, <m>c_2 p_2</m>, by <m>a</m>, <m>b</m> respectively, and the upper limits <m>1 - c_1(1 - p_1)</m>, <m>1 - c_2(1 - p_2)</m>, and <m>c_1 p_1 + c_2 p_2</m>, by <m>a'</m>, <m>b'</m>, <m>c'</m> respectively. Then the general equation may be expressed in the form
+            <md>
+                <mrow xml:id="ch20-p1-eq-11">(u - a)(u - b)(1 - u) - (a' - u)(b' - u)(c' - u) = 0, \tag{11}</mrow>
+            </md>
+            or
+            <md>
+                <mrow>(1 - a' - b')u^2 - \{ab - a'b' + (1 - a' - b')c'\}u + ab - a'b'c' = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            Representing the first member of the above equation by <m>V</m>, we have
+            <md>
+                <mrow xml:id="ch20-p1-eq-12">\frac{d^2 V}{du^2} = 2(1 - a' - b'). \tag{12}</mrow>
+            </md>
+        </p>
+        <p>
+            Now let us suppose <m>a</m> the highest of the lower limits of <m>u</m>, <m>a'</m> the lowest of its higher limits, and trace the progress of the values of <m>V</m> between the limits <m>u = a</m> and <m>u = a'</m>.
+        </p>
+        <p>
+            When <m>u = a</m>, we see from the form of the first member of (<xref ref="ch20-p1-eq-11" text="custom">11</xref>) that <m>V</m> is negative, and when <m>u = a'</m> we see that <m>V</m> is positive.
+            <!-- page 325 (PDF 341) -->
+            Between those limits <m>V</m> varies continuously without becoming infinite, and <m>\frac{d^2 V}{du^2}</m> is always of the same sign.
+        </p>
+        <p>
+            Hence if <m>u</m> represent the abscissa <m>V</m> the ordinate of a plane curve, it is evident that the curve will pass from a point below the axis of <m>u</m> corresponding to <m>u = a</m>, to a point above the axis of <m>u</m> corresponding to <m>u = a'</m>, the curve remaining continuous, and having its concavity or convexity always turned in the same direction. A little attention will show that, under these circumstances, it must cut the axis of <m>u</m> once, and only once.
+        </p>
+        <p>
+            Hence between the limits <m>u = a</m>, <m>u = a'</m>, there exists one value of <m>u</m>, and only one, which satisfies the equation (<xref ref="ch20-p1-eq-11" text="custom">11</xref>). It will further appear, if in thought the curve be traced, that the other value of <m>u</m> will be less than <m>a</m> when the quantity <m>1 - a' - b'</m> is positive and greater than any one of the quantities <m>a'</m>, <m>b'</m>, <m>c'</m> when <m>1 - a' - b'</m> is negative. It hence follows that in the solution of (<xref ref="ch20-p1-eq-11" text="custom">11</xref>) the positive sign of the radical must be taken. We thus find
+            <md>
+                <mrow xml:id="ch20-p1-eq-13">u = \frac{ab - a'b' + (1 - a' - b')c' + \sqrt{Q}}{2(1 - a' - b')}, \tag{13}</mrow>
+            </md>
+            where
+            <md>
+                <mrow>Q = \{ab - a'b' + (1 - a' - b')c'\}^2 - 4(1 - a' - b')(ab - a'b'c').</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: article 4. -->
+    <section xml:id="ch20-art-4">
+        <title/>
+        <p>
+            The results of this investigation may to some extent be verified. Thus, it is evident that the probability of the event <m>E</m> must in general exceed the probability of the concurrence of the event <m>E</m> and the cause <m>A_1</m> or <m>A_2</m>. Hence we must have, as the solution indicates,
+            <md>
+                <mrow>u \gt c_1 p_1, \quad u \gt c_2 p_2.</mrow>
+            </md>
+        </p>
+        <p>
+            Again, it is clear that the probability of the effect <m>E</m> must in general be less than it would be if the causes <m>A_1</m>, <m>A_2</m> were mutually exclusive. Hence
+            <md>
+                <mrow>u \overset{=}{\lt} c_1 p_1 + c_2 p_2.</mrow>
+            </md>
+        </p>
+        <p>
+            Lastly, since the probability of the failure of the effect <m>E</m> concurring with the presence of the cause <m>A_1</m> must, in general, be less than the absolute probability of the failure of <m>E</m>, we have
+            <md>
+                <mrow>c_1(1 - p_1) \amp \overset{=}{\lt} 1 - u,</mrow>
+                <mrow>\therefore\ u \amp \overset{=}{\lt} 1 - c_1(1 - p_1).</mrow>
+            </md>
+            <!-- page 326 (PDF 342) -->
+            Similarly,
+            <md>
+                <mrow>u \overset{=}{\lt} 1 - c_2(1 - p_2).</mrow>
+            </md>
+        </p>
+        <p>
+            And thus the conditions by which the general solution was limited are confirmed.
+        </p>
+        <p>
+            Again, let <m>p_1 = 1</m>, <m>p_2 = 1</m>. This is to suppose that when either of the causes <m>A_1</m>, <m>A_2</m> is present, the event <m>E</m> will occur. We have then <m>a = c_1</m>, <m>b = c_2</m>, <m>a' = 1</m>, <m>b' = 1</m>, <m>c' = c_1 + c_2</m>, and substituting in (<xref ref="ch20-p1-eq-13" text="custom">13</xref>) we get
+            <md>
+                <mrow>u \amp = \frac{c_1 c_2 - c_1 - c_2 - 1 + \sqrt{\{(c_1 c_2 - c_1 - c_2 - 1)^2 + 4(c_1 c_2 - c_1 - c_2)\}}}{-2}</mrow>
+                <mrow>\amp = c_1 + c_2 - c_1 c_2 \text{ on reduction}</mrow>
+                <mrow>\amp = 1 - (1 - c_1)(1 - c_2).</mrow>
+            </md>
+            Now this is the known expression for the probability that one cause at least will be present, which, under the circumstances, is evidently the probability of the event <m>E</m>.
+        </p>
+        <p>
+            Finally, let it be supposed that <m>c_1</m> and <m>c_2</m> are very small, so that their product may be neglected; then the expression for <m>u</m> reduces to <m>c_1 p_1 + c_2 p_2</m>. Now the smaller the probability of each cause, the smaller, in a much higher degree, is the probability of a conjunction of causes. Ultimately, therefore, such reduction continuing, the probability of the event <m>E</m> becomes the same as if the causes were mutually exclusive.
+        </p>
+        <p>
+            I have dwelt at greater length upon this solution, because it serves in some respect as a model for those which follow, some of which, being of a more complex character, might, without such preparation, appear difficult.
+        </p>
+    </section>
+
+    <!-- Original: article 5. -->
+    <section xml:id="ch20-art-5">
+        <title/>
+        <!-- Original: Problem II. (run-in "PROBLEM II.—", small capitals) -->
+        <problem xml:id="ch20-problem-2">
+            <p>
+                In place of the supposition adopted in the previous problem, that the event <m>E</m> cannot happen when both the causes <m>A_1</m>, <m>A_2</m> are absent, let it be assumed that the causes <m>A_1</m>, <m>A_2</m> cannot both be absent, and let the other circumstances remain as before. Required, then, the probability of the event <m>E</m>.
+            </p>
+        </problem>
+        <p>
+            Here, in place of the equation (<xref ref="ch20-p1-eq-2" text="custom">2</xref>) of the previous solution, we have the equation
+            <md>
+                <mrow>(1 - x)(1 - y) = 0.</mrow>
+            </md>
+            The developed logical expression of <m>z</m> is found to be
+            <!-- page 327 (PDF 343) -->
+            <md>
+                <mrow>z \amp = stxy + \frac{1}{0}stx\bar{y} + \frac{1}{0}st\bar{x}y + \frac{1}{0}st\bar{x}\bar{y}</mrow>
+                <mrow>\amp \quad + \frac{1}{0}s\bar{t}xy + s\bar{t}x\bar{y} + \frac{1}{0}s\bar{t}\bar{x}y + \frac{1}{0}s\bar{t}\bar{x}\bar{y}</mrow>
+                <mrow>\amp \quad + \frac{1}{0}\bar{s}txy + \frac{1}{0}\bar{s}tx\bar{y} + \bar{s}t\bar{x}y + \frac{1}{0}\bar{s}t\bar{x}\bar{y}</mrow>
+                <mrow>\amp \quad + 0\bar{s}\bar{t}xy + 0\bar{s}\bar{t}x\bar{y} + 0\bar{s}\bar{t}\bar{x}y + \frac{1}{0}\bar{s}\bar{t}\bar{x}\bar{y};</mrow>
+            </md>
+            and the final solution is
+            <md>
+                <mrow>\text{Prob. } E = u;</mrow>
+            </md>
+            the quantity <m>u</m> being determined by the solution of the equation
+            <md>
+                <mrow xml:id="ch20-p2-eq-1">\frac{(u - a)(u - b)}{a + b - u} = \frac{(a' - u)(b' - u)}{u - a' - b' + 1}, \tag{1}</mrow>
+            </md>
+            wherein <m>a = c_1 p_1</m>, <m>b = c_2 p_2</m>, <m>a' = 1 - c_1(1 - p_1)</m>, <m>b' = 1 - c_2(1 - p_2)</m>.
+        </p>
+        <p>
+            The conditions of limitation are the following:<mdash/>That value of <m>u</m> must be chosen which exceeds each of the three quantities
+            <md>
+                <mrow>a, \ b, \text{ and } a' + b' - 1,</mrow>
+            </md>
+            and which at the same time falls short of each of the three quantities
+            <md>
+                <mrow>a', \ b', \text{ and } a + b.</mrow>
+            </md>
+        </p>
+        <p>
+            Exactly as in the solution of the previous problem, it may be shown that the quadratic equation (<xref ref="ch20-p2-eq-1" text="custom">1</xref>) will have one root, and only one root, satisfying these conditions. The conditions themselves were deduced by the same rule as before, excepting that the minor limit <m>a' + b' - 1</m> was found by seeking the major limit of <m>1 - z</m>.
+        </p>
+        <p>
+            It may be added that the constants in the data, beside satisfying the conditions implied above, viz., that the quantities <m>a'</m>, <m>b'</m>, and <m>a + b</m>, must individually exceed <m>a</m>, <m>b</m>, and <m>a' + b' - 1</m>, must also satisfy the condition <m>c_1 + c_2 \overset{=}{\gt} 1</m>. This also appears from the application of the rule.
+        </p>
+    </section>
+
+    <!-- Original: article 6. -->
+    <section xml:id="ch20-art-6">
+        <title/>
+        <!-- Original: Problem III. (run-in "PROBLEM III.—", small capitals) -->
+        <problem xml:id="ch20-problem-3">
+            <p>
+                The probabilities of two events <m>A</m> and <m>B</m> are <m>a</m> and <m>b</m> respectively, the probability that if the event <m>A</m> take place an event <m>E</m> will accompany it is <m>p</m>, and the probability that
+                <!-- page 328 (PDF 344) -->
+                if the event <m>B</m> take place, the same event <m>E</m> will accompany it is <m>q</m>. Required the probability that if the event <m>A</m> take place the event <m>B</m> will take place, or <em>vice versâ</em>, the probability that if <m>B</m> take place, <m>A</m> will take place.
+            </p>
+        </problem>
+        <p>
+            Let us represent the event <m>A</m> by <m>x</m>, the event <m>B</m> by <m>y</m>, and the event <m>E</m> by <m>z</m>. Then the data are<mdash/>
+            <md>
+                <mrow>\text{Prob. } x \amp = a, \amp \text{Prob. } y \amp = b.</mrow>
+                <mrow>\text{Prob. } xz \amp = ap, \amp \text{Prob. } yz \amp = bq.</mrow>
+            </md>
+            Whence it is required to find
+            <md>
+                <mrow>\frac{\text{Prob. } xy}{\text{Prob. } x} \text{ or } \frac{\text{Prob. } xy}{\text{Prob. } y}.</mrow>
+            </md>
+            Let
+            <md>
+                <mrow>xy = s, \quad yz = t, \quad xy = w.</mrow>
+            </md>
+            <!-- As printed: "xy = s" (for xz = s), PDF 344, zoomed at 600 dpi; a reader has pencilled a z over the y. -->
+            Eliminating <m>z</m>, we have, on reduction,
+            <md>
+                <mrow>s\bar{x} + t\bar{y} + sy\bar{t} + xt\bar{s} + xy\bar{w} + (1 - xy)w = 0,</mrow>
+            </md>
+            <md>
+                <mrow>\therefore\ w \amp = \frac{s\bar{x} + t\bar{y} + sy\bar{t} + xt\bar{s} + xy}{2xy - 1}</mrow>
+                <mrow>\amp = xyst + \frac{1}{0}x\bar{y}st + \frac{1}{0}\bar{x}yst + \frac{1}{0}\bar{x}\bar{y}st</mrow>
+                <mrow>\amp \quad + \frac{1}{0}xys\bar{t} + 0x\bar{y}s\bar{t} + \frac{1}{0}\bar{x}ys\bar{t} + \frac{1}{0}\bar{x}\bar{y}s\bar{t}</mrow>
+                <mrow>\amp \quad + \frac{1}{0}xy\bar{s}t + \frac{1}{0}x\bar{y}\bar{s}t + 0\bar{x}y\bar{s}t + \frac{1}{0}\bar{x}\bar{y}\bar{s}t</mrow>
+                <mrow xml:id="ch20-p3-eq-1">\amp \quad + xy\bar{s}\bar{t} + 0x\bar{y}\bar{s}\bar{t} + 0\bar{x}y\bar{s}\bar{t} + 0\bar{x}\bar{y}\bar{s}\bar{t}. \tag{1}</mrow>
+            </md>
+            Hence, passing from Logic to Algebra,
+            <md>
+                <mrow>\text{Prob. } xy = \frac{xyst + xy\bar{s}\bar{t}}{V},</mrow>
+            </md>
+            <m>x</m>, <m>y</m>, <m>s</m>, and <m>t</m> being determined by the system of equations
+            <md>
+                <mrow>\amp \frac{xyst + x\bar{y}s\bar{t} + xy\bar{s}\bar{t} + x\bar{y}\bar{s}\bar{t}}{a} = \frac{xyst + \bar{x}y\bar{s}t + xy\bar{s}\bar{t} + \bar{x}y\bar{s}\bar{t}}{b}</mrow>
+                <mrow>\amp \quad = \frac{xyst + x\bar{y}s\bar{t}}{ap} = \frac{xyst + \bar{x}y\bar{s}t}{bq}</mrow>
+                <mrow>\amp = xyst + x\bar{y}s\bar{t} + \bar{x}y\bar{s}t + xy\bar{s}\bar{t} + x\bar{y}\bar{s}\bar{t} + \bar{x}y\bar{s}\bar{t} + \bar{x}\bar{y}\bar{s}\bar{t} = V.</mrow>
+            </md>
+        </p>
+        <!-- page 329 (PDF 345) -->
+        <p>
+            To reduce the above system to a more convenient form, let every member be divided by <m>\bar{x}\bar{y}\bar{s}\bar{t}</m>, and in the result let
+            <md>
+                <mrow>\frac{xs}{\bar{x}\bar{s}} = m, \quad \frac{yt}{\bar{y}\bar{t}} = m', \quad \frac{x}{\bar{x}} = n, \quad \frac{y}{\bar{y}} = n'.</mrow>
+            </md>
+            We then find
+            <md>
+                <mrow>\amp \frac{mm' + m + nn' + n}{a} = \frac{mm' + m' + nn' + n'}{b}</mrow>
+                <mrow>\amp \quad = \frac{mm' + m}{ap} = \frac{mm' + m'}{bq}</mrow>
+                <mrow>\amp \quad = mm' + m + m' + nn' + n + n' + 1.</mrow>
+            </md>
+            Also,
+            <md>
+                <mrow>\text{Prob. } xy = \frac{mm' + nn'}{mm' + m + m' + nn' + n + n' + 1}.</mrow>
+            </md>
+            These equations may be reduced to the form
+            <md>
+                <mrow>\amp \frac{mm' + m}{ap} = \frac{mm' + m'}{bq} = \frac{nn' + n}{a(1 - p)} = \frac{nn' + n'}{b(1 - q)}</mrow>
+                <mrow>\amp \quad = (m + 1)(m' + 1) + (n + 1)(n' + 1) - 1.</mrow>
+            </md>
+            <md>
+                <mrow>\text{Prob. } xy = \frac{mm' + nn'}{(m + 1)(m' + 1) + (n + 1)(n' + 1) - 1}.</mrow>
+            </md>
+            Now assume
+            <md>
+                <mrow xml:id="ch20-p3-eq-2">(m + 1)(m' + 1) = \frac{\mu}{\nu + \mu - 1}, \quad (n + 1)(n' + 1) = \frac{\nu}{\nu + \mu - 1}. \tag{2}</mrow>
+            </md>
+            Then since
+            <md>
+                <mrow>mm' + m = \frac{m(m' + 1)(m + 1)}{m + 1} = \frac{m\mu}{(m + 1)(\nu + \mu - 1)},</mrow>
+            </md>
+            and so on for the other numerators of the system, we find, on substituting and multiplying each member of the system by <m>\nu + \mu - 1</m>, the following results:
+            <md>
+                <mrow>\frac{m\mu}{(m + 1)ap} = \frac{m'\mu}{(m' + 1)bq} = \frac{n\nu}{(n + 1)a(1 - p)} = \frac{n'\nu}{(n' + 1)b(1 - q)} = 1.</mrow>
+            </md>
+            <md>
+                <mrow xml:id="ch20-p3-eq-3">\text{Prob. } xy = (mm' + nn')(\nu + \mu - 1). \tag{3}</mrow>
+            </md>
+        </p>
+        <p>
+            From the above system we have
+            <md>
+                <mrow>\frac{m}{m + 1} = \frac{ap}{\mu}, \text{ whence } m = \frac{ap}{\mu - ap}.</mrow>
+            </md>
+            <!-- page 330 (PDF 346) -->
+            Similarly
+            <md>
+                <mrow>m' = \frac{bq}{\mu - bq}, \quad n = \frac{a(1 - p)}{\nu - a(1 - p)}, \quad n' = \frac{b(1 - q)}{\nu - b(1 - q)}.</mrow>
+            </md>
+            Hence
+            <md>
+                <mrow>m + 1 = \frac{\mu}{\mu - ap}, \quad n + 1 = \frac{\nu}{\nu - a(1 - p)}, \text{ \&amp;c.}</mrow>
+            </md>
+            Substitute these values in (<xref ref="ch20-p3-eq-2" text="custom">2</xref>) reduced to the form
+            <md>
+                <mrow>\nu + \mu - 1 = \frac{\mu}{(m + 1)(m' + 1)} = \frac{\nu}{(n + 1)(\nu' + 1)},</mrow>
+            </md>
+            <!-- As printed: "(ν′ + 1)" for "(n′ + 1)" (PDF 346, zoomed); the Errata (PDF 441): "330, line 6, for ν′ read n′". A reader has pencilled a mark under it. -->
+            and we have
+            <md>
+                <mrow xml:id="ch20-p3-eq-4">\nu + \mu - 1 = \frac{(\mu - ap)(\mu - bq)}{\mu} = \frac{\{\nu - a(1 - p)\}\{\nu - b(1 - q)\}}{\nu}. \tag{4}</mrow>
+            </md>
+            Substitute also for <m>m</m>, <m>m'</m>, &amp;c. their values in (<xref ref="ch20-p3-eq-3" text="custom">3</xref>), and we have
+            <md>
+                <mrow>\amp \text{Prob. } xy</mrow>
+                <mrow>\amp = \left[\frac{abpq}{(\mu - ap)(\mu - bq)} + \frac{ab(1 - p)(1 - q)}{\{\nu - a(1 - p)\}\{\nu - b(1 - q)\}}\right](\nu + \mu - 1)</mrow>
+                <mrow>\amp = \frac{abpq}{\mu} + \frac{ab(1 - p)(1 - q)}{\nu} \text{ by (4).}</mrow>
+            </md>
+        </p>
+        <p>
+            Now the first equation of the system (<xref ref="ch20-p3-eq-4" text="custom">4</xref>) gives
+            <md>
+                <mrow xml:id="ch20-p3-eq-5">\nu + \mu - 1 \amp = \mu - ap - bq + \frac{apbq}{\mu}, \tag{5}</mrow>
+                <mrow>\therefore\ \frac{abpq}{\mu} \amp = \nu - 1 + ap + bq.</mrow>
+            </md>
+            Similarly,
+            <md>
+                <mrow>\frac{ab(1 - p)(1 - q)}{\nu} = \mu - 1 + a(1 - p) + b(1 - q).</mrow>
+            </md>
+        </p>
+        <p>
+            Adding these equations together, and observing that the first member of the result becomes identical with the expression just found for Prob. <m>xy</m>, we have
+            <md>
+                <mrow>\text{Prob. } xy = \nu + \mu + a + b - 2.</mrow>
+            </md>
+            Let us represent Prob. <m>xy</m> by <m>u</m>, and let <m>a + b - 2 = m</m>, then
+            <md>
+                <mrow xml:id="ch20-p3-eq-6">\mu + \nu = u - m. \tag{6}</mrow>
+            </md>
+            Again, from (<xref ref="ch20-p3-eq-5" text="custom">5</xref>) we have
+            <md>
+                <mrow xml:id="ch20-p3-eq-7">\mu\nu = abpq - (ap + bq - 1)\mu. \tag{7}</mrow>
+            </md>
+        </p>
+        <!-- page 331 (PDF 347) -->
+        <p>
+            Similarly from the first and third members of (<xref ref="ch20-p3-eq-4" text="custom">4</xref>) equated we have
+            <md>
+                <mrow>\mu\nu = ab(1 - p)(1 - q) - \{a(1 - p) + b(1 - q) - 1\}\nu.</mrow>
+            </md>
+            Let us represent <m>ap + bq - 1</m> by <m>h</m>, and <m>a(1 - p) + b(1 - q) - 1</m> by <m>h'</m>. We find on equating the above values of <m>\mu\nu</m>,
+            <md>
+                <mrow>h\mu - h'\nu \amp = ab\{pq + (1 - p)(1 - q)\}</mrow>
+                <mrow>\amp = ab(p + q - 1).</mrow>
+            </md>
+            Let <m>ab(p + q - 1) = l</m>, then
+            <md>
+                <mrow xml:id="ch20-p3-eq-8">h\mu - h'\nu = l. \tag{8}</mrow>
+            </md>
+            Now from (<xref ref="ch20-p3-eq-6" text="custom">6</xref>) and (<xref ref="ch20-p3-eq-8" text="custom">8</xref>) we get
+            <md>
+                <mrow>\mu = \frac{h'(u - m) + l}{m}, \quad \nu = \frac{h(u - m) - l}{m}.</mrow>
+            </md>
+            Substitute these values in (<xref ref="ch20-p3-eq-7" text="custom">7</xref>) reduced to the form
+            <md>
+                <mrow>\mu(\nu + h) = abpq,</mrow>
+            </md>
+            and we have
+            <md>
+                <mrow xml:id="ch20-p3-eq-9">(hu - l)\{h'(u - m) + l\} = abpqm^2, \tag{9}</mrow>
+            </md>
+            a quadratic equation, the solution of which determines <m>u</m>, the value of Prob. <m>xy</m> sought.
+        </p>
+        <p>
+            The solution may readily be put in the form
+            <md>
+                <mrow>h = \frac{lh' + h(h'm - l) \pm \sqrt{[\{lh' - h(h'm - l)\}^2 + 4hh'abpqm^2]}}{2hh'}.</mrow>
+            </md>
+            <!-- As printed: "h =" for "u =" (PDF 347, zoomed at 700 dpi). -->
+            But if we further observe that
+            <md>
+                <mrow>lh' - h(h'm - l) = l(h + h') - hh'm = (l - hh')m,</mrow>
+            </md>
+            since
+            <md>
+                <mrow>h = ap + bq - 1, \quad h' = a(1 - p) + b(1 - q) - 1,</mrow>
+            </md>
+            whence
+            <md>
+                <mrow>h + h' = a + b - 2 = m,</mrow>
+            </md>
+            we find
+            <md>
+                <mrow xml:id="ch20-p3-eq-10">\text{Prob. } xy = \frac{lh' + h(p'm - l) \pm m\sqrt{\{(l - hh')^2 + 4hh'abpq\}}}{2hh'}. \tag{10}</mrow>
+            </md>
+            <!-- As printed: "h(p′m − l)" for "h(h′m − l)" (PDF 347, zoomed at 700 dpi); the Errata (PDF 441): "331, 5 from bottom, for p′m read h′m". -->
+        </p>
+        <p>
+            It remains to determine which sign must be given to the radical. We might ascertain this by the general method exemplified in the last problem, but it is far easier, and it fully suffices in the present instance, to determine the sign by a comparison of the
+            <!-- page 332 (PDF 348) -->
+            above formula with the result proper to some known case. For instance, if it were certain that the event <m>A</m> is <em>always</em>, and the event <m>B</m> <em>never</em>, associated with the event <m>E</m>, then it is certain that the events <m>A</m> and <m>B</m> are never conjoined. Hence if <m>p = 1</m>, <m>q = 0</m>, we ought to have <m>u = 0</m>. Now the assumptions <m>p = 1</m>, <m>q = 0</m>, give
+            <md>
+                <mrow>h = a - 1, \quad h' = b - 1, \quad l = 0, \quad m = a + b - 2.</mrow>
+            </md>
+            Substituting in (<xref ref="ch20-p3-eq-10" text="custom">10</xref>) we have
+            <md>
+                <mrow>\text{Prob. } xy = \frac{(a - 1)\, b - 1)(a + b - 2) \pm (a + b - 2)(a - 1)(b - 1)}{2(a - 1)(b - 1)},</mrow>
+            </md>
+            <!-- As printed: "(a − 1) b − 1)", the opening bracket before b missing (PDF 348, zoomed at 600 dpi). -->
+            and this expression vanishes when the lower sign is taken. Hence the final solution of the general problem will be expressed in the form
+            <md>
+                <mrow>\frac{\text{Prob. } xy}{\text{Prob. } x} = \frac{lh' + h(h'm - l) - m\sqrt{\{(l - hh')^2 + 4hh'abpq\}}}{2ahh'},</mrow>
+            </md>
+            wherein
+            <md>
+                <mrow>\amp h = ap + bq - 1, \quad h' = a(1 - p) + b(1 - q) - 1,</mrow>
+                <mrow>\amp \quad l = ab(p + q - 1), \quad m = a + b - 2.</mrow>
+            </md>
+        </p>
+        <p>
+            As the terms in the final logical solution affected by the coefficient <m>\frac{1}{0}</m> are the same as in the first problem of this chapter, the conditions among the constants will be the same, viz.,
+            <md>
+                <mrow>ap \overset{=}{\lt} 1 - b(1 - q), \quad bq \overset{=}{\lt} 1 - a(1 - p).</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: article 7. -->
+    <section xml:id="ch20-art-7">
+        <title/>
+        <p>
+            It is a confirmation of the correctness of the above solution that the expression obtained is symmetrical with respect to the two sets of quantities <m>p</m>, <m>q</m>, and <m>1 - p</m>, <m>1 - q</m>, i. e. that on changing <m>p</m> into <m>1 - p</m>, and <m>q</m> into <m>1 - q</m>, the expression is unaltered<!-- As printed: no full stop after "unaltered" (PDF 348, zoomed at 600 dpi). --> This is apparent from the equation
+            <md>
+                <mrow>\text{Prob. } xy = ab\left\{\frac{pq}{\mu} + \frac{(1 - p)(1 - q)}{\nu}\right\}</mrow>
+            </md>
+            employed in deducing the final result. Now if there exist probabilities <m>p</m>, <m>q</m> of the event <m>E</m>, as consequent upon a knowledge of the occurrences of <m>A</m> and <m>B</m>, there exist probabilities <m>1 - p</m>, <m>1 - q</m> of the contrary event, that is, of the non-occurrence of <m>E</m> under the same circumstances. As then the data are unchanged in
+            <!-- page 333 (PDF 349) -->
+            form, whether we take account in them of the occurrence or of the non-occurrence of <m>E</m>, it is evident that the solution ought to be, as it is, a symmetrical function of <m>p</m>, <m>q</m> and <m>1 - p</m>, <m>1 - q</m>.
+        </p>
+        <p>
+            Let us examine the particular case in which <m>p = 1</m>, <m>q = 1</m>. We find
+            <md>
+                <mrow>h = a + b - 1, \quad h' = -1, \quad l = ab, \quad m = a + b - 2,</mrow>
+            </md>
+            and substituting
+            <md>
+                <mrow>\frac{\text{Prob. } xy}{\text{Prob. } x} \amp = \frac{-ab + (a + b - 1)(2 - a - b - ab) - (a + b - 2)(ab - a - b + 1)}{-2a(a + b - 1)}</mrow>
+                <mrow>\amp = \frac{-2ab(a + b - 1)}{-2a(a + b - 1)} = b.</mrow>
+            </md>
+            It would appear, then, that in this case the events <m>A</m> and <m>B</m> are virtually independent of each other. The supposition of their invariable association with some other event <m>E</m>, of the frequency of whose occurrence, except as it may be inferred from this particular connexion, absolutely nothing is known, does not establish any dependence between the events <m>A</m> and <m>B</m> themselves. I apprehend that this conclusion is agreeable to reason, though particular examples may appear at first sight to indicate a different result. For instance, if the probabilities of the casting up, 1st, of a particular species of weed, 2ndly, of a certain description of zoophytes upon the sea-shore, had been separately determined, and if it had also been ascertained that neither of these events could happen except during the agitation of the waves caused by a tempest, it would, I think, justly be concluded that the events in question were not independent. The picking up of a piece of seaweed of the kind supposed would, it is presumed, render more probable the discovery of the zoophytes than it would otherwise have been. But I apprehend that this fact is due to our knowledge of another circumstance not implied in the actual conditions of the problem, viz., that the occurrence of a tempest is but an <em>occasional</em> phænomenon. Let the range of observation be confined to a sea <em>always</em> vexed with storm. It would then, I suppose, be seen that the casting up of the weeds and of the zoophytes ought to be regarded as independent events. Now, to speak more generally, there are conditions common to all phæ<!-- page 334 (PDF 350) -->nomena,<mdash/>conditions which, it is felt, do not affect their mutual independence. I apprehend therefore that the solution indicates, that when a particular condition has prevailed through the whole of our <em>recorded experience</em>, it assumes the above character with reference to the class of phænomena over which that experience has extended.
+        </p>
+    </section>
+
+    <!-- Original: article 8. -->
+    <section xml:id="ch20-art-8">
+        <title/>
+        <!-- Original: Problem IV. (run-in "PROBLEM IV.—", small capitals) -->
+        <problem xml:id="ch20-problem-4">
+            <p>
+                To illustrate in some degree the above observations, let there be given, in addition to the data of the last problem, the absolute probability of the event <m>E</m>, the completed system of data being
+                <md>
+                    <mrow>\amp \text{Prob. } x = a, \quad \text{Prob. } y = b, \quad \text{Prob. } z = c,</mrow>
+                    <mrow>\amp \quad \text{Prob. } xz = ap, \quad \text{Prob. } yz = bq,</mrow>
+                </md>
+                and let it be required to find Prob. <m>xy</m>.
+            </p>
+        </problem>
+        <p>
+            Assuming, as before, <m>xz = s</m>, <m>yz = t</m>, <m>xy = w</m>, the final logical equation is
+            <md>
+                <mrow>w = xystz + xy\bar{s}\bar{t}\bar{z} + 0(\amp x\bar{y}s\bar{t}z + \bar{x}y\bar{\phantom{s}}tz + x\bar{y}\bar{z}\bar{s}\bar{t} + \bar{x}y\bar{z}\bar{s}\bar{t}</mrow>
+                <mrow>\amp \quad + \bar{x}\bar{y}z\bar{s}\bar{t} + \bar{x}\bar{y}\bar{z}\bar{s}\bar{t}).</mrow>
+                <mrow xml:id="ch20-p4-eq-1">\amp + \text{terms whose coefficients are } \frac{1}{0}. \tag{1}</mrow>
+            </md>
+            <!-- As printed: "x̄y¯tz", a bar with no letter under it, the s missing (PDF 350, zoomed); the Errata (PDF 441): "334, 16, supply the letter s". The last line is printed centred, its "+" after the full stop of the line above. -->
+            The algebraic system having been formed, the subsequent eliminations may be simplified by the transformations adopted in the previous problem. The final result is
+            <md>
+                <mrow xml:id="ch20-p4-eq-2">\text{Prob. } xy = ab\left\{\frac{pq}{c} + \frac{(1 - p)(1 - q)}{1 - c}\right\}. \tag{2}</mrow>
+            </md>
+            The conditions among the constants are
+            <md>
+                <mrow>c \overset{=}{\gt} ap, \quad c \overset{=}{\gt} bq, \quad c \overset{=}{\lt} 1 - a(1 - p), \quad c \overset{=}{\lt} 1 - b(1 - q).</mrow>
+            </md>
+        </p>
+        <p>
+            Now if <m>p = 1</m>, <m>q = 1</m>, we find
+            <md>
+                <mrow>\text{Prob. } xy = \frac{ab}{c},</mrow>
+            </md>
+            <m>c</m> not admitting of any value less than <m>a</m> or <m>b</m>. It follows hence that if the event <m>E</m> is known to be an <em>occasional</em> one, its invariable attendance on the events <m>x</m> and <m>y</m> <em>increases</em> the probability of their conjunction in the inverse ratio of its own frequency.
+        </p>
+        <!-- page 335 (PDF 351) -->
+        <p>
+            The formula (<xref ref="ch20-p4-eq-2" text="custom">2</xref>) may be verified in a large number of cases. As a particular instance, let <m>q = c</m>, we find
+            <md>
+                <mrow xml:id="ch20-p4-eq-3">\text{Prob. } xy = ab. \tag{3}</mrow>
+            </md>
+            Now the assumption <m>q = c</m> involves, by Definition (Chap. XVI.)<!-- XREF: ch16, Chap. XVI. -->, the independence of the events <m>B</m> and <m>E</m>. If then <m>B</m> and <m>E</m> are independent, no relation which may exist between <m>A</m> and <m>E</m> can establish a relation between <m>A</m> and <m>B</m>; wherefore <m>A</m> and <m>B</m> are also independent, as the above equation (<xref ref="ch20-p4-eq-3" text="custom">3</xref>) implies.
+        </p>
+        <p>
+            It may readily be shown from (<xref ref="ch20-p4-eq-2" text="custom">2</xref>) that the value of Prob. <m>z</m>, which renders Prob. <m>xy</m> a minimum, is
+            <md>
+                <mrow>\text{Prob. } z = \frac{\sqrt{(pq)}}{\sqrt{(pq)} + \sqrt{(1 - p)(1 - q)}}.</mrow>
+            </md>
+            <!-- The second radical in the denominator is printed short, over "(1 − p)" only; it is set over both factors, as the symmetry of the result with √(pq) requires (PDF 351). -->
+            If <m>p = q</m>, this gives
+            <md>
+                <mrow>\text{Prob. } z = p;</mrow>
+            </md>
+            a result, the correctness of which may be shown by the same considerations which have been applied to (<xref ref="ch20-p4-eq-3" text="custom">3</xref>).
+        </p>
+        <!-- Original: Problem V. (run-in "PROBLEM V.—", small capitals; no article number) -->
+        <problem xml:id="ch20-problem-5">
+            <p>
+                Given the probabilities of any three events, and the probability of their conjunction; required the probability of the conjunction of any two of them.
+            </p>
+        </problem>
+        <p>
+            Suppose the data to be
+            <md>
+                <mrow>\text{Prob. } x = p, \quad \text{Prob. } y = q, \quad \text{Prob. } z = r, \quad \text{Prob. } xyz = m,</mrow>
+            </md>
+            and the quæsitum to be Prob. <m>xy</m>.
+        </p>
+        <p>
+            Assuming <m>xyz = s</m>, <m>xy = t</m>, we find as the final logical equation,
+            <md>
+                <mrow>t = xyzs + xy\bar{z}\bar{s} + 0(x\bar{y}\bar{s} + \bar{x}\bar{s}) + \frac{1}{0}(\text{sum of all other constituents});</mrow>
+            </md>
+            whence, finally,
+            <md>
+                <mrow>\text{Prob. } xy = \frac{H - \sqrt{(H^2 - 4pq\bar{r}^2 - 4\bar{p}\bar{q}\bar{r}m)}}{2\bar{r}},</mrow>
+            </md>
+            wherein
+            <md>
+                <mrow>\bar{p} = 1 - p, \text{ \&amp;c.} \qquad H = \bar{p}\bar{q} + (p + q)\bar{r}.</mrow>
+            </md>
+            This admits of verification when <m>p = 1</m>, when <m>q = 1</m>, when <m>r = 0</m>, and therefore <m>m = 0</m>, &amp;c.
+        </p>
+        <p>
+            Had the condition, Prob. <m>z = r</m>, been omitted, the solution would still have been definite. We should have had
+            <!-- page 336 (PDF 352) -->
+            <md>
+                <mrow>\text{Prob. } xy = \frac{pq(1 - m) + (1 - p)(1 - q)m}{1 - m};</mrow>
+            </md>
+            and it may be added, as a final confirmation of their correctness, that the above results become identical when <m>m = pqr</m>.
+        </p>
+    </section>
+
+    <!-- Original: article 9. -->
+    <section xml:id="ch20-art-9">
+        <title/>
+        <p>
+            The following problem is a generalization of <xref ref="ch20-problem-1" text="custom">Problem I.</xref>, and its solution, though necessarily more complex, is obtained by a similar analysis.
+        </p>
+        <!-- Original: Problem VI. (run-in "PROBLEM VI.—", small capitals) -->
+        <problem xml:id="ch20-problem-6">
+            <p>
+                If an event can only happen as a consequence of one or more of certain causes <m>A_1, A_2, \ldots A_n</m>, and if generally <m>c_i</m> represent the probability of the cause <m>A_i</m>, and <m>p_i</m> the probability that if the cause <m>A_i</m> exist, the event <m>E</m> will occur, then the series of values of <m>c_i</m> and <m>p_i</m> being given, required the probability of the event <m>E</m>.<fn xml:id="ch20-fn-2">It may be proper to remark, that the above problem was proposed to the notice of mathematicians by the author in the <pubtitle>Cambridge and Dublin Mathematical Journal</pubtitle>, Nov. 1851, accompanied by the subjoined observations: <q>The motives which have led me, after much consideration, to adopt, with reference to this question, a course unusual in the present day, and not upon slight grounds to be revived, are the following:<mdash/>First, I propose the question as a test of the sufficiency of received methods. Secondly, I anticipate that its discussion will in some measure add to our knowledge of an important branch of pure analysis. However, it is upon the former of these grounds alone that I desire to rest my apology. While hoping that some may be found who, without departing from the line of their previous studies, may deem this question worthy of their attention, I wholly disclaim the notion of its being offered as a trial of personal skill or knowledge, but desire that it may be viewed solely with reference to those public and scientific ends for the sake of which alone it is proposed.</q> The author thinks it right to add, that the publication of the above problem led to some interesting private correspondence, but did not elicit a solution.<!-- The footnote is printed in four paragraphs, the quotation's two each opening with quotation marks; a footnote holds one paragraph, so they are run together, the quotation as one q. --></fn>
+            </p>
+        </problem>
+        <p>
+            Let the causes <m>A_1, A_2, \ldots A_n</m> be represented by <m>x_1, x_2, \ldots x_n</m>; and the event <m>E</m> by <m>z</m>.
+        </p>
+        <p>
+            Then we have generally,
+            <md>
+                <mrow>\text{Prob. } x_i = c_i, \qquad \text{Prob. } x_i z = c_i p_i.</mrow>
+            </md>
+            Further, the condition that <m>E</m> can only happen in connexion with some one or more of the causes <m>A_1, A_2, \ldots A_n</m> establishes the logical condition,
+            <md>
+                <mrow xml:id="ch20-p6-eq-1">z(1 - x_1)(1 - x_2) \ldots (1 - x_n) = 0. \tag{1}</mrow>
+            </md>
+            <!-- page 337 (PDF 353) -->
+            Now let us assume generally
+            <md>
+                <mrow>x_i z = t_i,</mrow>
+            </md>
+            which is reducible to the form
+            <md>
+                <mrow>x_i z(1 - t_i) + t_i(1 - x_i z) = 0,</mrow>
+            </md>
+            forming the type of a system of <m>n</m> equations which, together with (<xref ref="ch20-p6-eq-1" text="custom">1</xref>), express the logical conditions of the problem. Adding all these equations together, as after the previous reduction we are permitted to do, we have
+            <md>
+                <mrow xml:id="ch20-p6-eq-2">\Sigma\{x_i z(1 - t_i) + t_i(1 - x_i z)\} + z(1 - x_1)(1 - x_2) \ldots (1 - x_n) = 0, \tag{2}</mrow>
+            </md>
+            (the summation implied by <m>\Sigma</m> extending from <m>i = 1</m> to <m>i = n</m>), and this single and sufficient logical equation, together with the <m>2n</m> data, represented by the general equations
+            <md>
+                <mrow xml:id="ch20-p6-eq-3">\text{Prob. } x_i = c_i, \quad \text{Prob. } t_i = c_i p_i, \tag{3}</mrow>
+            </md>
+            constitute the elements from which we are to determine Prob. <m>z</m>.
+        </p>
+        <p>
+            Let (<xref ref="ch20-p6-eq-2" text="custom">2</xref>) be developed with respect to <m>z</m>. We have
+            <md>
+                <mrow>\amp [\Sigma\{x_i(1 - t_i) + t_i(1 - x_i)\} + (1 - x_1)(1 - x_2) \ldots (1 - x_n)]z</mrow>
+                <mrow>\amp \qquad + \Sigma t_i(1 - z) = 0,</mrow>
+            </md>
+            whence
+            <md>
+                <mrow xml:id="ch20-p6-eq-4">z = \frac{\Sigma t_i}{\Sigma t_i - \Sigma\{x_i(1 - t_i) + t_i(1 - x_i)\} - (1 - x_1)(1 - x_2) \ldots (1 - x_n)}. \tag{4}</mrow>
+            </md>
+        </p>
+        <p>
+            Now any constituent in the expansion of the second member of the above equation will consist of <m>2n</m> factors, of which <m>n</m> are taken out of the set <m>x_1, x_2, \ldots x_n, 1 - x_1, 1 - x_2, \ldots 1 - x_n</m>, and <m>n</m> out of the set <m>t_1, t_2, \ldots t_n, 1 - t_1, 1 - t_2, \ldots 1 - t_n</m>, no such combination as <m>x_1(1 - x_1)</m>, <m>t_1(1 - t_1)</m>, being admissible. Let us consider first those constituents of which <m>(1 - t_1)</m>, <m>(1 - t_2) \ldots (1 - t_n)</m> forms the <m>t</m>-factor, that is the factor derived from the set <m>t_1, \ldots 1 - t_1</m>.
+        </p>
+        <p>
+            The coefficient of any such constituent will be found by changing <m>t_1, t_2, \ldots t_n</m> respectively into 0 in the second member of (<xref ref="ch20-p6-eq-4" text="custom">4</xref>), and then assigning to <m>x_1, x_2, \ldots x_n</m> their values as dependent upon the nature of the <m>x</m>-factor of the constituent. Now simply substituting for <m>t_1, t_2, \ldots t_n</m> the value 0, the second member becomes
+            <md>
+                <mrow>\frac{0}{-\Sigma x_i - (1 - x_1)(1 - x_2) \ldots (1 - x_n)},</mrow>
+            </md>
+            <!-- page 338 (PDF 354) -->
+            and this vanishes whatever values, 0, 1, we subsequently assign to <m>x_1, x_2, \ldots x_n</m>. For if those values are not all equal to 0, the term <m>\Sigma x_i</m> does not vanish, and if they are all equal to 0, the term <m>-(1 - x_1) \ldots (1 - x_n)</m> becomes <m>-1</m>, so that in either case the denominator does not vanish, and therefore the fraction does. Hence the coefficients of all constituents of which <m>(1 - t_1) \ldots (1 - t_n)</m> is a factor will be 0, and as the sum of all possible <m>x</m>-constituents is unity, there will be an aggregate term <m>0(1 - t_1) \ldots (1 - t_n)</m> in the development of <m>z</m>.
+        </p>
+        <p>
+            Consider, in the next place, any constituent of which the <m>t</m>-factor is <m>t_1 t_2 \ldots t_r(1 - t_{r+1}) \ldots (1 - t_n)</m>, <m>r</m> being equal to or greater than unity. Making in the second member of (<xref ref="ch20-p6-eq-4" text="custom">4</xref>), <m>t_1 = 1, \ldots t_r = 1</m>, <m>t_{r+1} = 0, \ldots t_n = 0</m>, we get the expression
+            <md>
+                <mrow>\frac{r}{x_1 \ldots + x_r - x_{r+1} \ldots - x_n - (1 - x_1)(1 - x_2) \ldots (1 - x_n)}.</mrow>
+            </md>
+        </p>
+        <p>
+            Now the only admissible values of the symbols being 0 and 1, it is evident that the above expression will be equal to 1 when <m>x_1 = 1 \ldots x_r = 1</m>, <m>x_{r+1} = 0, \ldots x_n = 0</m>, and that for all other combinations of value that expression will assume a value greater than unity. Hence the coefficient 1 will be applied to all constituents of the final development which are of the form
+            <md>
+                <mrow>x_1 \ldots x_r(1 - x_{r+1}) \ldots (1 - x_n) t_1 \ldots t_r(1 - t_{r+1}) \ldots (1 - t_n),</mrow>
+            </md>
+            the <m>x</m>-factor being similar to the <m>t</m>-factor, while other constituents included under the present case will have the virtual coefficient <m>\frac{1}{0}</m>. Also, it is manifest that this reasoning is independent of the particular arrangement and succession of the individual symbols.
+        </p>
+        <p>
+            Hence the complete expansion of <m>z</m> will be of the form
+            <md>
+                <mrow>z = \amp \Sigma(XT) + 0(1 - t_1)(1 - t_2) \ldots (1 - t_n)</mrow>
+                <mrow xml:id="ch20-p6-eq-5">\amp \qquad + \text{constituents whose coefficients are } \frac{1}{0}, \tag{5}</mrow>
+            </md>
+            where <m>T</m> represents any <m>t</m>-constituent except <m>(1 - t_1) \ldots (1 - t_n)</m>, and <m>X</m> the corresponding or similar constituent of <m>x_1 \ldots x_n</m>.
+        </p>
+        <!-- page 339 (PDF 355) -->
+        <p>
+            For instance, if <m>n = 2</m>, we shall have
+            <md>
+                <mrow>\Sigma(XT) = x_1 x_2 t_1 t_2 + x_1\bar{x}_2 t_1\bar{t}_2 + \bar{x}_1 x_2\bar{t}_1 t_2,</mrow>
+            </md>
+            <m>\bar{x}_1</m>, <m>\bar{x}_2</m>, &amp;c. standing for <m>1 - x_1</m>, <m>1 - x_2</m>, &amp;c.; whence
+            <md>
+                <mrow>z = \amp x_1 x_2 t_1 t_2 + x_1\bar{x}_2 t_1\bar{t}_2 + \bar{x}_1 x_2\bar{t}_1 t_2</mrow>
+                <mrow xml:id="ch20-p6-eq-6">\amp + 0(x_1 x_2\bar{t}_1\bar{t}_2 + x_1\bar{x}_2\bar{t}_1\bar{t}_2 + \bar{x}_1 x_2\bar{t}_1\bar{t}_2 + \bar{x}_1\bar{x}_2\bar{t}_1\bar{t}_2) \tag{6}</mrow>
+                <mrow>\amp \qquad + \text{constituents whose coefficients are } \frac{1}{0}.</mrow>
+            </md>
+            This result agrees, difference of notation being allowed for, with the developed form of <m>z</m> in <xref ref="ch20-problem-1" text="custom">Problem I.</xref> of this chapter, as it evidently ought to do.
+        </p>
+    </section>
+
+    <!-- Original: article 10. -->
+    <section xml:id="ch20-art-10">
+        <title/>
+        <p>
+            To avoid complexity, I purpose to deduce from the above equation (<xref ref="ch20-p6-eq-6" text="custom">6</xref>) the necessary conditions for the determination of Prob. <m>z</m> for the particular case in which <m>n = 2</m>, in such a form as may enable us, by pursuing in thought the same line of investigation, to assign the corresponding conditions for the more general case in which <m>n</m> possesses any integral value whatever.
+        </p>
+        <p>
+            Supposing then <m>n = 2</m>, we have
+            <md>
+                <mrow>V = \amp x_1 x_2 t_1 t_2 + x_1\bar{x}_2 t_1\bar{t}_2 + \bar{x}_1 x_2\bar{t}_1 t_2 + x_1 x_2\bar{t}_1\bar{t}_2 + x_1\bar{x}_2\bar{t}_1\bar{t}_2</mrow>
+                <mrow>\amp \qquad + \bar{x}_1 x_2\bar{t}_1\bar{t}_2 + \bar{x}_1\bar{x}_2\bar{t}_1\bar{t}_2.</mrow>
+            </md>
+            <md>
+                <mrow>\text{Prob. } z = \frac{x_1 x_2 t_1 t_2 + x_1\bar{x}_2 t_1\bar{t}_2 + \bar{x}_1 x_2\bar{t}_1 t_2}{V},</mrow>
+            </md>
+            the conditions for the determination of <m>x_1</m>, <m>t_1</m>, &amp;c., being
+            <md>
+                <mrow>\amp \frac{x_1 x_2 t_1 t_2 + x_1\bar{x}_2 t_1\bar{t}_2 + x_1 x_2\bar{t}_1\bar{t}_2 + x_1\bar{x}_2\bar{t}_1\bar{t}_2}{c_1}</mrow>
+                <mrow>\amp = \frac{x_1 x_2 t_1 t_2 + \bar{x}_1 x_2\bar{t}_1 t_2 + x_1 x_2\bar{t}_1\bar{t}_2 + \bar{x}_1 x_2\bar{t}_1\bar{t}_2}{c_2}</mrow>
+                <mrow>\amp = \frac{x_1 x_2 t_1 t_2 + x_1\bar{x}_2 t_1\bar{t}_2}{c_1 p_1} = \frac{x_1 x_2 t_1 t_2 + \bar{x}_1 x_2\bar{t}_1 t_2}{c_2 p_2} = V.</mrow>
+            </md>
+        </p>
+        <p>
+            Divide the members of this system of equations by <m>\bar{x}_1\bar{x}_2\bar{t}_1\bar{t}_2</m>, and the numerator and denominator of Prob. <m>z</m> by the same quantity, and in the results assume
+            <md>
+                <mrow xml:id="ch20-p6-eq-7">\frac{x_1 t_1}{\bar{x}_1\bar{t}_1} = m_1, \quad \frac{x_2 t_2}{\bar{x}_2\bar{t}_2} = m_2, \quad \frac{x_1}{\bar{x}_1} = n_1, \quad \frac{x_2}{\bar{x}_2} = n_2; \tag{7}</mrow>
+            </md>
+            <!-- page 340 (PDF 356) -->
+            we find
+            <md>
+                <mrow>\text{Prob. } z = \frac{m_1 m_2 + m_1 + m_2}{m_1 m_2 + m_1 + m_2 + n_1 n_2 + n_1 + n_2 + 1},</mrow>
+            </md>
+            and
+            <md>
+                <mrow>\amp \frac{m_1 m_2 + m_1 + n_1 n_2 + n_1}{c_1} = \frac{m_1 m_2 + m_2 + n_1 n_2 + n_2}{c_2}</mrow>
+                <mrow xml:id="ch20-p6-eq-8">\amp = \frac{m_1 m_2 + m_1}{c_1 p_1} = \frac{m_1 m_2 + m_2}{c_2 p_2} = m_1 m_2 + m_1 + m_2 + n_1 n_2 + n_1 + n_2 + 1, \tag{8}</mrow>
+            </md>
+            whence, if we assume,
+            <md>
+                <mrow xml:id="ch20-p6-eq-9">(m_1 + 1)(m_2 + 1) = M, \quad (n_1 + 1)(n_2 + 1) = N, \tag{9}</mrow>
+            </md>
+            we have, after a slight reduction,
+            <md>
+                <mrow>\text{Prob. } z = \frac{M - 1}{M + N - 1},</mrow>
+            </md>
+            <md>
+                <mrow>\frac{n_1(n_2 + 1)}{c_1(1 - p_1)} = \frac{n_2(n_1 + 1)}{c_2(1 - p_2)} = \frac{m_1(m_2 + 1)}{c_1 p_1} = \frac{m_2(m_1 + 1)}{c_2 p_2} = M + N - 1;</mrow>
+            </md>
+            or,
+            <md>
+                <mrow>\amp \frac{m_1 M}{(m_1 + 1)c_1 p_1} = \frac{m_2 M}{(m_2 + 1)c_2 p_2} = \frac{n_1 N}{(n_1 + 1)c_1(1 - p_1)}</mrow>
+                <mrow>\amp \quad = \frac{n_2 N}{(n_2 + 1)c_2(1 - p_2)} = M + N - 1.</mrow>
+            </md>
+        </p>
+        <p>
+            Now let a similar series of transformations and reductions be performed in thought upon the final logical equation (<xref ref="ch20-p6-eq-5" text="custom">5</xref>). We shall obtain for the determination of Prob. <m>z</m> the following expression:
+            <md>
+                <mrow xml:id="ch20-p6-eq-10">\text{Prob. } z = \frac{M - 1}{M + N - 1}, \tag{10}</mrow>
+            </md>
+            wherein
+            <md>
+                <mrow>M \amp = (m_1 + 1)(m_2 + 1) \ldots (m_n + 1),</mrow>
+                <mrow>N \amp = (n_1 + 1)(n_2 + 1) \ldots (n_n + 1),</mrow>
+            </md>
+            <m>m_1, \ldots m_n, n_1, \ldots n_n</m>, being given by the system of equations,
+            <md>
+                <mrow>\amp \frac{m_1 M}{(m_1 + 1)c_1 p_1} = \frac{m_2 M}{(m_2 + 1)c_2 p_2} \ldots = \frac{m_n M}{(m_n + 1)c_n p_n}</mrow>
+                <mrow xml:id="ch20-p6-eq-11">\amp = \frac{n_1 N}{(n_1 + 1)c_1(1 - p_1)} \ldots = \frac{n_n N}{(n_n + 1)c_n(1 - p_n)} = M + N - 1. \tag{11}</mrow>
+            </md>
+        </p>
+        <p>
+            Still further to simplify the results, assume
+            <!-- page 341 (PDF 357) -->
+            <md>
+                <mrow>\frac{M + N - 1}{M} = \frac{1}{\mu}, \quad \frac{M + N - 1}{N} = \frac{1}{\nu};</mrow>
+            </md>
+            whence
+            <md>
+                <mrow>M = \frac{\mu}{\mu + \nu - 1}, \quad N = \frac{\nu}{\mu + \nu - 1}.</mrow>
+            </md>
+            We find
+            <md>
+                <mrow>\frac{m_1}{(m_1 + 1)c_1 p_1} \amp = \frac{m_2}{(m_2 + 1)c_2 p_2} \ldots = \frac{m_n}{(m_n + 1)c_n p_n} = \frac{1}{\mu},</mrow>
+                <mrow>\frac{n_1}{(n_1 + 1)c_1(1 - p_1)} \amp = \frac{n_2}{(n_2 + 1)c_2(1 - p_2)} \ldots = \frac{n_n}{(n_n + 1)c_n(1 - p_n)} = \frac{1}{\nu};</mrow>
+            </md>
+            whence
+            <md>
+                <mrow>m_1 = \frac{c_1 p_1}{\mu - c_1 p_1}, \ldots m_n = \frac{c_n p_n}{\mu - c_n p_n};</mrow>
+            </md>
+            and finally,
+            <md>
+                <mrow>m_1 + 1 \amp = \frac{\mu}{\mu - c_1 p_1}, \ldots m_n + 1 = \frac{\mu}{\mu - c_n p_n},</mrow>
+                <mrow>n_1 + 1 \amp = \frac{\nu}{\nu - c_1(1 - p_1)}, \ldots n_n + 1 = \frac{\nu}{\nu - c_n(1 - p_n)}.</mrow>
+            </md>
+        </p>
+        <p>
+            Substitute these values with those of <m>M</m> and <m>N</m> in (<xref ref="ch20-p6-eq-9" text="custom">9</xref>), and we have
+            <md>
+                <mrow>\frac{\mu^n}{(\mu - c_1 p_1)(\mu - c_2 p_2) \ldots (\mu - c_n p_n)} \amp = \frac{\mu}{\mu + \nu - 1},</mrow>
+                <mrow>\frac{\nu^n}{\{\nu - c_1(1 - p_1)\}\{\nu - c_2(1 - p_2)\} \ldots \{\nu - c_n(1 - p_n)\}} \amp = \frac{\nu}{\mu + \nu - 1},</mrow>
+            </md>
+            which may be reduced to the symmetrical form
+            <md>
+                <mrow>\mu + \nu - 1 \amp = \frac{(\mu - c_1 p_1) \ldots (\mu - c_n p_n)}{\mu^{n-1}}</mrow>
+                <mrow xml:id="ch20-p6-eq-12">\amp = \frac{\{\nu - c_1(1 - p_1)\} \ldots \{\nu - c_n(1 - p_n)\}}{\nu^{n-1}}. \tag{12}</mrow>
+            </md>
+            Finally,
+            <md>
+                <mrow xml:id="ch20-p6-eq-13">\text{Prob. } z = \frac{M - 1}{M + N - 1} = 1 - \nu. \tag{13}</mrow>
+            </md>
+            Let us then assume <m>1 - \nu = u</m>, we have then
+            <md>
+                <mrow>\mu - u \amp = \frac{(\mu - c_1 p_1) \ldots (\mu - c_n p_n)}{\mu^{n-1}}</mrow>
+                <mrow>\amp = \frac{\{1 - c_1(1 - p_1) - u\} \ldots \{1 - c_n(1 - p_n) - u\}}{(1 - u)^{n-1}}.</mrow>
+            </md>
+        </p>
+        <!-- page 342 (PDF 358) -->
+        <p>
+            If we make for simplicity
+            <md>
+                <mrow>c_1 p_1 = a_1, \qquad c_n p_n = a_n, \qquad 1 - c_1(1 - p_1) = b_1, \text{ \&amp;c.,}</mrow>
+            </md>
+            the above equations may be written as follows:
+            <md>
+                <mrow xml:id="ch20-p6-eq-14">\mu - u = \frac{(\mu - a_1) \ldots (\mu - a_n)}{\mu^{n-1}}, \tag{14}</mrow>
+            </md>
+            wherein
+            <md>
+                <mrow xml:id="ch20-p6-eq-15">\mu = u + \frac{(b_1 - u) \ldots (b_n - u)}{(1 - u)^{n-1}}. \tag{15}</mrow>
+            </md>
+        </p>
+        <p>
+            This value of <m>\mu</m> substituted in (<xref ref="ch20-p6-eq-14" text="custom">14</xref>) will give an equation involving only <m>u</m>, the solution of which will determine Prob. <m>z</m>, since by (<xref ref="ch20-p6-eq-13" text="custom">13</xref>) Prob. <m>z = u</m>. It remains to assign the limits of <m>u</m>.
+        </p>
+    </section>
+
+    <!-- Original: article 11. -->
+    <section xml:id="ch20-art-11">
+        <title/>
+        <p>
+            Now the very same analysis by which the limits were determined in the particular case in which <m>n = 2</m>, (XIX. 12)<!-- XREF: ch19, article 12 --> conducts us in the present case to the following result. The quantity <m>u</m>, in order that it may represent the value of Prob. <m>z</m>, must must<!-- As printed: "must" at the end of one line and again at the start of the next (PDF 358). --> have for its inferior limits the quantities <m>a_1, a_2, \ldots a_n</m>, and for its superior limits the quantities <m>b_1, b_2, \ldots b_n, a_1 + a_2 \ldots + a_n</m>. We may hence infer, <em>à priori</em>, that there will always exist one root, and only one root, of the equation (<xref ref="ch20-p6-eq-14" text="custom">14</xref>) satisfying these conditions. I deem it sufficient, for practical verification, to show that there will exist one, and only one, root of the equation (<xref ref="ch20-p6-eq-14" text="custom">14</xref>), between the limits <m>a_1, a_2, \ldots a_n</m>, and <m>b_1, b_2, \ldots b_n</m>.
+        </p>
+        <p>
+            First, let us consider the nature of the changes to which <m>\mu</m> is subject in (<xref ref="ch20-p6-eq-15" text="custom">15</xref>), as <m>u</m> varies from <m>a_1</m>, which we will suppose the greatest of its minor limits, to <m>b_1</m>, which we will suppose the least of its major limits. When <m>u = a_1</m>, it is evident that <m>\mu</m> is positive and greater than <m>a_1</m>. When <m>u = b_1</m>, we have <m>\mu = b_1</m>, which is also positive. Between the limits <m>u = a_1</m>, <m>u = b_1</m>, it may be shown that <m>\mu</m> increases with <m>u</m>. Thus we have
+            <md>
+                <mrow>\frac{d\mu}{du} = 1 \amp - \frac{(b_2 - u) \ldots (b_n - u)}{(1 - u)^{n-1}} - \frac{(b_1 - u)(b_3 - u) \ldots (b_n - u)}{(1 - u)^{n-1}} \ldots</mrow>
+                <mrow xml:id="ch20-p6-eq-16">\amp + (n - 1)\frac{(b_1 - u)(b_2 - u) \ldots (b_n - u)}{(1 - u)^n}. \tag{16}</mrow>
+            </md>
+        </p>
+        <p>
+            Now let
+            <md>
+                <mrow>\frac{b_1 - u}{1 - u} = x_1 \ldots \frac{b_n - u}{1 - u} = x_n.</mrow>
+            </md>
+            <!-- page 343 (PDF 359) -->
+            Evidently <m>x_1, x_2, \ldots x_n</m>, will be proper fractions, and we have
+            <md>
+                <mrow>\frac{d\mu}{du} \amp = 1 - x_2 x_3 \ldots x_n - x_1 x_3 \ldots x_n \ldots - x_1 x_2 \ldots x_{n-1} + (n - 1)x_1 x_2 \ldots x_n</mrow>
+                <mrow>\amp = 1 - (1 - x_1)x_2 x_3 \ldots x_n - x_1(1 - x_2)x_3 \ldots x_n \ldots</mrow>
+                <mrow>\amp \qquad - x_1 x_2 \ldots x_{n-1}(1 - x_n) - x_1 x_2 \ldots x_n.</mrow>
+            </md>
+        </p>
+        <p>
+            Now the negative terms in the second member are (if we may borrow the language of the logical developments) <em>constituents</em> formed from the fractional quantities <m>x_1, x_2, \ldots x_n</m>. Their sum cannot therefore exceed unity; whence <m>\frac{d\mu}{du}</m> is positive, and <m>\mu</m> increases with <m>u</m> between the limits specified.
+        </p>
+        <p>
+            Now let (<xref ref="ch20-p6-eq-14" text="custom">14</xref>) be written in the form
+            <md>
+                <mrow xml:id="ch20-p6-eq-17">\frac{(\mu - a_1) \ldots (\mu - a_n)}{\mu^{n-1}} - (\mu - u) = 0, \tag{17}</mrow>
+            </md>
+            and assume <m>u = a_1</m>. The first member becomes
+            <md>
+                <mrow xml:id="ch20-p6-eq-18">(\mu - a_1)\left\{\frac{(\mu - a_2) \ldots (\mu - a_n)}{\mu^{n-1}} - 1\right\}, \tag{18}</mrow>
+            </md>
+            and this expression is negative in value. For, making the same assumption in (<xref ref="ch20-p6-eq-15" text="custom">15</xref>), we find
+            <md>
+                <mrow>\mu - a_1 = \frac{(b_1 - u) \ldots (b_n - u)}{(1 - u)^{n-1}} = \text{a positive quantity.}</mrow>
+            </md>
+            At the same time we have
+            <md>
+                <mrow>\frac{(\mu - a_2) \ldots (\mu - a_n)}{\mu^{n-1}} = \frac{\mu - a_2}{\mu} \ldots \frac{\mu - a_n}{\mu},</mrow>
+            </md>
+            and since the factors of the second member are positive fractions, that member is less than unity, whence (<xref ref="ch20-p6-eq-18" text="custom">18</xref>) is negative. Wherefore <em>the assumption <m>u = a_1</m> makes the first member of</em> (<xref ref="ch20-p6-eq-17" text="custom">17</xref>) <em>negative.</em>
+        </p>
+        <p>
+            Secondly, let <m>u = b_1</m>, then by (<xref ref="ch20-p6-eq-15" text="custom">15</xref>) <m>\mu = u = b_1</m>, and <em>the first member of</em> (<xref ref="ch20-p6-eq-17" text="custom">17</xref>) <em>becomes positive.</em>
+        </p>
+        <p>
+            Lastly, between the limits <m>u = a_1</m> and <m>u = b_1</m>, the first member of (<xref ref="ch20-p6-eq-17" text="custom">17</xref>) continuously increases. For the first term of that expression written under the form
+            <md>
+                <mrow>(\mu - a_1)\frac{\mu - a_1}{\mu} \ldots \frac{\mu - a_n}{\mu}</mrow>
+            </md>
+            <!-- As printed: the first fraction is "(μ − a₁)/μ" (where (μ − a₂)/μ is meant), PDF 359, zoomed at 700 dpi. -->
+            <!-- page 344 (PDF 360) -->
+            increases, since <m>\mu</m> increases, and, with it, every factor contained. Again, the negative term <m>\mu - u</m> diminishes with the increase of <m>u</m>, as appears from its value deduced from (<xref ref="ch20-p6-eq-15" text="custom">15</xref>), viz.,
+            <md>
+                <mrow>\frac{(b_1 - u) \ldots (b_n - u)}{(1 - u)^{n-1}}.</mrow>
+            </md>
+        </p>
+        <p>
+            Hence then, between the limits <m>u = a_1</m>, <m>u = b_1</m>, the first member of (<xref ref="ch20-p6-eq-17" text="custom">17</xref>) continuously increases, changing in so doing from a negative to a positive value. Wherefore, between the limits assigned, there exists one value of <m>u</m>, and only one, by which the said equation is satisfied.
+        </p>
+    </section>
+
+    <!-- Original: article 12. -->
+    <section xml:id="ch20-art-12">
+        <title/>
+        <p>
+            Collecting these results together, we arrive at the following solution of the general problem.
+        </p>
+        <p>
+            The probability of the event <m>E</m> will be that value of <m>u</m> deduced from the equation
+            <md>
+                <mrow xml:id="ch20-p6-eq-19">\mu - u = \frac{(\mu - c_1 p_1) \ldots (\mu - c_n p_n)}{\mu^{n-1}}, \tag{19}</mrow>
+            </md>
+            wherein
+            <md>
+                <mrow>\mu = u + \frac{\{1 - c_1(1 - p_1) - u\} \ldots \{1 - c_n(1 - p_n) - u\}}{(1 - u)^{n-1}},</mrow>
+            </md>
+            which (value) lies between the two sets of quantities,
+            <md>
+                <mrow>c_1 p_1, c_2 p_2, \ldots c_n p_n \text{ and } 1 - c_1(1 - p_1), 1 - c_2(1 - p_2) \ldots 1 - c_n(1 - p_n),</mrow>
+            </md>
+            the former set being its inferior, the latter its superior, limits.
+        </p>
+        <p>
+            And it may further be inferred in the general case, as it has been proved in the particular case of <m>n = 2</m>, that the value of <m>u</m>, determined as above, will not exceed the quantity
+            <md>
+                <mrow>c_1 p_1 + c_2 p_2 \ldots + c_n p_n.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: article 13. -->
+    <section xml:id="ch20-art-13">
+        <title/>
+        <p>
+            Particular verifications are subjoined.
+        </p>
+        <p>
+            1st. Let <m>p_1 = 1, p_2 = 1, \ldots p_n = 1</m>. This is to suppose it certain, that if any one of the events <m>A_1, A_2 \ldots A_n</m>, happen, the event <m>E</m> will happen. In this case, then, the probability of the occurrence of <m>E</m> will simply be the probability that the events or causes <m>A_1, A_2 \ldots A_n</m> do not all fail of occurring, and its expression will therefore be <m>1 - (1 - c_1)(1 - c_2) \ldots (1 - c_n)</m>.
+        </p>
+        <p>
+            Now the general solution (<xref ref="ch20-p6-eq-19" text="custom">19</xref>) gives
+            <!-- page 345 (PDF 361) -->
+            <md>
+                <mrow>\mu - u = \frac{(\mu - c_1) \ldots (\mu - c_n)}{\mu^{n-1}},</mrow>
+            </md>
+            wherein
+            <md>
+                <mrow>\mu = u + \frac{(1 - u)^n}{(1 - u)^{n-1}} = 1.</mrow>
+            </md>
+            Hence,
+            <md>
+                <mrow>1 - u \amp = (1 - c_1) \ldots (1 - c_n),</mrow>
+                <mrow>\therefore\ u \amp = 1 - (1 - c_1) \ldots (1 - c_n),</mrow>
+            </md>
+            equivalent to the <em>à priori</em> determination above.
+        </p>
+        <p>
+            2nd. Let <m>p_1 = 0</m>, <m>p_2 = 0</m>, <m>p_n = 0</m>, then (<xref ref="ch20-p6-eq-19" text="custom">19</xref>) gives
+            <md>
+                <mrow>\mu - u \amp = \mu,</mrow>
+                <mrow>\therefore\ u \amp = 0,</mrow>
+            </md>
+            as it evidently ought to be.
+        </p>
+        <p>
+            3rd. Let <m>c_1, c_2 \ldots c_n</m> be small quantities, so that their squares and products may be neglected. Then developing the second members of the equation (<xref ref="ch20-p6-eq-19" text="custom">19</xref>),
+            <md>
+                <mrow>\mu - u \amp = \frac{\mu^n - (c_1 p_1 + c_2 p_2 \ldots + c_n p_n)\mu^{n-1}}{\mu^{n-1}}</mrow>
+                <mrow>\amp = \mu - (c_1 p_1 + c_2 p_2 \ldots + c_n p_n),</mrow>
+                <mrow>\therefore\ u \amp = c_1 p_1 + c_2 p_2 \ldots + c_n p_n.</mrow>
+            </md>
+        </p>
+        <p>
+            Now this is what the solution would be were the causes <m>A_1, A_2 \ldots A_n</m> mutually exclusive. But the smaller the probabilities of those causes, the more do they approach the condition of being mutually exclusive, since the smaller is the probability of any concurrence among them. Hence the result above obtained will undoubtedly be the limiting form of the expression for the probability of <m>E</m>.
+        </p>
+        <p>
+            4th. In the particular case of <m>n = 2</m>, we may readily eliminate <m>\mu</m> from the general solution. The result is
+            <md>
+                <mrow>\frac{(u - c_1 p_1)(u - c_2 p_2)}{c_1 p_1 + c_2 p_2 - u} = \frac{\{1 - c_1(1 - p_1) - u\}\{1 - c_2(1 - p_2) - u\}}{1 - u},</mrow>
+            </md>
+            which agrees with the particular solution before obtained for this case, <xref ref="ch20-problem-1" text="custom">Problem i.</xref>
+        </p>
+        <p>
+            Though by the system (<xref ref="ch20-p6-eq-19" text="custom">19</xref>), the solution is in general made to depend upon the solution of an equation of a high order, its
+            <!-- page 346 (PDF 362) -->
+            practical difficulty will not be great. For the conditions relating to the limits enable us to select at once a near value of <m>u</m>, and the forms of the system (<xref ref="ch20-p6-eq-19" text="custom">19</xref>) are suitable for the processes of successive approximation.
+        </p>
+    </section>
+
+    <!-- Original: article 14. -->
+    <section xml:id="ch20-art-14">
+        <title/>
+        <!-- Original: Problem 7. (run-in "PROBLEM 7.—", small capitals, printed with an arabic numeral) -->
+        <problem xml:id="ch20-problem-7">
+            <p>
+                The data being the same as in the last problem, required the probability, that if any definite and given combination of the causes <m>A_1, A_2, \ldots A_n</m>, present itself, the event <m>E</m> will be realized.
+            </p>
+        </problem>
+        <p>
+            The cases <m>A_1, A_2, \ldots A_n</m>, being represented as before by <m>x_1, x_2, \ldots x_n</m> respectively, let the definite combination of them, referred to in the statement of the problem, be represented by the <m>\phi(x_1, x_2 \ldots x_n)</m> so that the actual occurrence of that combination will be expressed by the logical equation,
+            <md>
+                <mrow>\phi(x_1, x_2, \ldots x_n) = 1.</mrow>
+            </md>
+            The data are
+            <md>
+                <mrow>\amp \text{Prob. } x_1 = c_1, \ \ldots \ \text{Prob. } x_n = c_n,</mrow>
+                <mrow xml:id="ch20-p7-eq-1">\amp \text{Prob. } x_1 z = c_1 p_1, \ \text{Prob. } x_n z = c_n p_n; \tag{1}</mrow>
+            </md>
+            and the object of investigation is
+            <md>
+                <mrow xml:id="ch20-p7-eq-2">\frac{\text{Prob. } \phi(x_1, x_2 \ldots x_n)z}{\text{Prob. } \phi(x_1, x_2 \ldots x_n)}. \tag{2}</mrow>
+            </md>
+            We shall first seek the value of the numerator.
+        </p>
+        <p>
+            Let us assume,
+            <md>
+                <mrow xml:id="ch20-p7-eq-3">x_1 z = t_1 \ldots x_n z = t_n, \tag{3}</mrow>
+                <mrow xml:id="ch20-p7-eq-4">\phi(x_1, x_2 \ldots x_n)z = w. \tag{4}</mrow>
+            </md>
+            Or, if for simplicity, we represent <m>\phi(x_1, x_2 \ldots x_n)</m> by <m>\phi</m>, the last equation will be
+            <md>
+                <mrow xml:id="ch20-p7-eq-5">\phi z = w, \tag{5}</mrow>
+            </md>
+            to which must be added the equation
+            <md>
+                <mrow xml:id="ch20-p7-eq-6">\bar{x}_1\bar{x}_2 \ldots \bar{x}_n z = 0. \tag{6}</mrow>
+            </md>
+        </p>
+        <p>
+            Now any equation <m>x_r z = t_r</m> of the system (<xref ref="ch20-p7-eq-3" text="custom">3</xref>) may be reduced to the form
+            <md>
+                <mrow>x_r z\bar{t}_r + t_r(1 - x_r z) = 0.</mrow>
+            </md>
+            Similarly reducing (<xref ref="ch20-p7-eq-5" text="custom">5</xref>), and adding the different results together, we obtain the logical equation
+            <!-- page 347 (PDF 363) -->
+            <md>
+                <mrow xml:id="ch20-p7-eq-7">\Sigma\{x_r z\bar{t}_r + t_r(1 - x_r z)\} + \bar{x}_1 \ldots \bar{x}_n z + \phi z\bar{w} + w(1 - \phi z) = 0, \tag{7}</mrow>
+            </md>
+            from which <m>z</m> being eliminated, <m>w</m> must be determined as a developed logical function of <m>x_1, \ldots x_n, t_1, \ldots t_n</m>.
+        </p>
+        <p>
+            Now making successively <m>z = 1</m>, <m>z = 0</m> in the above equation, and multiplying the results together, we have
+            <md>
+                <mrow>\{\Sigma(x_r\bar{t}_r + \bar{x}_r t_r) + \bar{x}_1 \ldots \bar{x}_n + \phi\bar{w} + w\bar{\phi}\} \times (\Sigma t_r + w) = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            Developing this equation with reference to <m>w</m>, and replacing in the result <m>\Sigma t_r + 1</m> by 1, in accordance with Prop. i. Chap. ix.<!-- XREF: ch9, Prop. 1 -->, we have
+            <md>
+                <mrow>Ew + E'(1 - w) = 0;</mrow>
+            </md>
+            wherein
+            <md>
+                <mrow>E \amp = \Sigma(x_r\bar{t}_r + t_r\bar{x}_r) + \bar{x}_1 \ldots \bar{x}_n + \bar{\phi},</mrow>
+                <mrow>E' \amp = \Sigma t_r\{\Sigma(x_r\bar{t}_r + t_r\bar{x}_r) + \bar{x}_1 \ldots \bar{x}_n + \phi\}.</mrow>
+            </md>
+            And hence
+            <md>
+                <mrow xml:id="ch20-p7-eq-8">w = \frac{E'}{E' - E}. \tag{8}</mrow>
+            </md>
+        </p>
+        <p>
+            The second member of this equation we must now develop with respect to the double series of symbols <m>x_1, x_2, \ldots x_n, t_1, t_2, \ldots t_n</m>. In effecting this object, it will be most convenient to arrange the constituents of the resulting development in three distinct classes, and to determine the coefficients proper to those classes separately.
+        </p>
+        <p>
+            First, let us consider those constituents of which <m>\bar{t}_1 \ldots \bar{t}_n</m> is a factor. Making <m>t_1 = 0 \ldots t_n = 0</m>, we find
+            <md>
+                <mrow>E' = 0, \quad E = \Sigma x_r + \bar{x}_1 \ldots \bar{x}_n + \bar{\phi}.</mrow>
+            </md>
+            It is evident, that whatever values (0, 1) are given to the <m>x</m>-symbols, <m>E</m> does not vanish. Hence the coefficients of all constituents involving <m>\bar{t}_1 \ldots \bar{t}_n</m> are 0.
+        </p>
+        <p>
+            Consider secondly, those constituents which do not involve the factor <m>\bar{t}_1 \ldots \bar{t}_n</m>, and which are symmetrical with reference to the two sets of symbols <m>x_1 \ldots x_n</m> and <m>t_1 \ldots t_n</m>. By symmetrical constituents is here meant those which would remain unchanged if <m>x_1</m> were converted into <m>t_1</m>, <m>x_2</m> into <m>t_2</m>, &amp;c., and <em>vice versâ</em>. The constituents <m>x_1 \ldots x_n t_1 \ldots t_n</m>, <m>\bar{x}_1 \ldots \bar{x}_n\bar{t}_1 \ldots \bar{t}_n</m>, &amp;c., are in this sense symmetrical.
+        </p>
+        <!-- page 348 (PDF 364) -->
+        <p>
+            For all symmetrical constituents it is evident that
+            <md>
+                <mrow>\Sigma(x_r\bar{t}_r + t_r\bar{x}_r)</mrow>
+            </md>
+            vanishes. For those which do not involve <m>\bar{t}_1 \ldots \bar{t}_n</m>, it is further evident that <m>\bar{x}_1 \ldots \bar{x}_n</m> also vanishes, whence
+            <md>
+                <mrow>E \amp = \bar{\phi} \qquad E' = \Sigma t_r(\phi),</mrow>
+                <mrow>w \amp = \frac{\Sigma t_r(\phi)}{\Sigma t_r(\phi) - \bar{\phi}}.</mrow>
+            </md>
+        </p>
+        <p>
+            For those constituents of which the <m>x</m>-factor is found in <m>\phi</m> the second member of the above equation becomes 1; for those of which the <m>x</m>-factor is found in <m>\bar{\phi}</m> it becomes 0. Hence <em>the coefficients of symmetrical constituents not involving <m>\bar{t}_1 \ldots \bar{t}_n</m>, of which the <m>x</m>-factor is found in <m>\phi</m> will be</em> 1<em>; of those of which the <m>x</m>-factor is not found in <m>\phi</m> it will be</em> 0.
+        </p>
+        <p>
+            Consider lastly, those constituents which are unsymmetrical with reference to the two sets of symbols, and which at the same time do not involve <m>\bar{t}_1 \ldots \bar{t}_n</m>.
+        </p>
+        <p>
+            Here it is evident, that neither <m>E</m> nor <m>E'</m> can vanish, whence the numerator of the fractional value of <m>w</m> in (<xref ref="ch20-p7-eq-8" text="custom">8</xref>) must exceed the denominator. That value cannot therefore be represented by 1, 0, or <m>\frac{0}{0}</m>. It must then, in the logical development, be represented by <m>\frac{1}{0}</m>. Such then will be the coefficient of this class of constituents.
+        </p>
+    </section>
+
+    <!-- Original: article 15. -->
+    <section xml:id="ch20-art-15">
+        <title/>
+        <p>
+            Hence the final logical equation by which <m>w</m> is expressed as a developed logical function of <m>x_1, \ldots x_n, t_1, \ldots t_n</m>, will be of the form
+            <md>
+                <mrow xml:id="ch20-p7-eq-9">w = \Sigma_1(XT) + 0\{\Sigma_2(XT) + \bar{t}_1 \ldots \bar{t}_n\} + \frac{1}{0}(\text{sum of other constituents}), \tag{9}</mrow>
+            </md>
+            wherein <m>\Sigma_1(XT)</m> represents the sum of all symmetrical constituents of which the factor <m>X</m> is found in <m>\phi</m>, and <m>\Sigma_2(XT)</m>, the sum of all symmetrical constituents of which the factor <m>X</m> is not found in <m>\phi</m>,<mdash/>the constituent <m>\bar{x}_1 \ldots \bar{x}_n\bar{t}_1 \ldots \bar{t}_n</m>, should it appear, being in either case rejected.
+        </p>
+        <p>
+            Passing from Logic to Algebra, it may be observed, that
+            <!-- page 349 (PDF 365) -->
+            here and in all similar instances, the function <m>V</m>, by the aid of which the algebraic system of equations for the determination of the values of <m>x_1, \ldots x_n, t_1, \ldots t_n</m> is formed, is independent of the nature of any function <m>\phi</m> involved, not in the expression of the <em>data</em>, but in that of the <em>quæsitum</em> of the problem proposed. Thus we have in the present example,
+            <md>
+                <mrow>\text{Prob. } w = \frac{\Sigma_1(XT)}{V},</mrow>
+            </md>
+            wherein
+            <md>
+                <mrow>V \amp = \Sigma_1(XT) + \Sigma_2(XT) + t_1 \ldots \bar{t}_n</mrow>
+                <mrow xml:id="ch20-p7-eq-10">\amp = \Sigma(XT) + \bar{t}_1 \ldots t_n. \tag{10}</mrow>
+            </md>
+            <!-- As printed (PDF 365, zoomed at 700 dpi): "t₁ . . t̄ₙ" in the first line and "t̄₁ . . tₙ" in the second, each with a single bar, where t̄₁ . . t̄ₙ is meant. -->
+            Here <m>\Sigma(XT)</m> represents the sum of all symmetrical constituents of the <m>x</m> and <m>t</m> symbols, except the constituent <m>\bar{x}_1 \ldots \bar{x}_n, \bar{t}_1 \ldots \bar{t}_n</m>. This value of <m>V</m> is the same as that virtually employed in the solution of the preceding problem, and hence we may avail ourselves of the results there obtained.
+        </p>
+        <p>
+            If then, as in the solution referred to, we assume
+            <md>
+                <mrow>\frac{x_1 t_1}{\bar{x}_1\bar{t}_1} = m_1, \quad \frac{x_n t_n}{\bar{x}_n\bar{t}_n} = m_n, \quad \frac{x_1}{\bar{x}_1} = n_1, \text{ \&amp;c.,}</mrow>
+            </md>
+            we shall obtain a result which may be thus written:
+            <md>
+                <mrow xml:id="ch20-p7-eq-11">\text{Prob. } w = \frac{M_1}{M + N - 1}, \tag{11}</mrow>
+            </md>
+            <m>M_1</m> being formed by rejecting from the function <m>\phi</m> the constituent <m>x_1 \ldots \bar{x}_n</m>,<!-- As printed: "x₁ . . x̄ₙ", the first x without its bar (PDF 365, zoomed at 700 dpi). --> if it is there found, dividing the result by the same constituent <m>\bar{x}_1 \ldots \bar{x}_n</m>, and then changing <m>\frac{x_1}{\bar{x}_1}</m> into <m>m_1</m>, <m>\frac{x_2}{\bar{x}_2}</m> into <m>m_2</m>, and so on. The values of <m>M</m> and <m>N</m> are the same as in the preceding problem. Reverting to these and to the corresponding values of <m>m_1</m>, <m>m_2</m>, &amp;c., we find
+            <md>
+                <mrow>\text{Prob. } w = M_1(\mu + \nu - 1),</mrow>
+            </md>
+            the general values of <m>m_r</m>, <m>n_r</m> being
+            <md>
+                <mrow>m_r = \frac{c_r p_r}{\mu - c_r p_r}, \qquad n_r = \frac{c_r(1 - p_r)}{\mu - c_r(1 - p_r)},</mrow>
+            </md>
+            <!-- As printed: "μ − c_r(1 − p_r)" in the denominator of n_r, where ν is meant (PDF 365, zoomed at 700 dpi). -->
+            and <m>\mu</m> and <m>\nu</m> being given by the solution of the system of equations,
+            <!-- page 350 (PDF 366) -->
+            <md>
+                <mrow>\mu + \nu - 1 = \frac{(\mu - c_1 p_1) \ldots (\mu - c_n p_n)}{\mu^{n-1}} = \frac{\{\nu - c_1(1 - p_1)\} \ldots \{\nu - c_n(1 - p_n)\}}{\nu^{n-1}}.</mrow>
+            </md>
+            The above value of Prob. <m>w</m> will be the numerator of the fraction (<xref ref="ch20-p7-eq-2" text="custom">2</xref>). It now remains to determine its denominator.
+        </p>
+        <p>
+            For this purpose assume
+            <md>
+                <mrow>\phi(x_1, x_2 \ldots x_n) = v,</mrow>
+            </md>
+            or
+            <md>
+                <mrow>\phi = v;</mrow>
+            </md>
+            whence
+            <md>
+                <mrow>\phi\bar{v} + v\bar{\phi} = 0.</mrow>
+            </md>
+            Substituting the first member of this equation in (<xref ref="ch20-p7-eq-7" text="custom">7</xref>) in place of the corresponding form <m>\phi z\bar{w} + w(1 - \phi z)</m> we obtain as the primary logical equation,
+            <md>
+                <mrow>\Sigma\{x_r z\bar{t}_r + t_r(1 - x_r z)\} + \bar{x}_1 \ldots \bar{x}_n z + \phi\bar{v} + v\bar{\phi} = 0,</mrow>
+            </md>
+            whence eliminating <m>z</m>, and reducing by Prop. ii. Chap. IX.<!-- XREF: ch9, Prop. 2 -->,
+            <md>
+                <mrow>\phi\bar{v} + v\bar{\phi} + \Sigma t_r\{\Sigma(x_r\bar{t}_r + t_r\bar{x}_r) + \bar{x}_1 \ldots \bar{x}_n\} = 0.</mrow>
+            </md>
+            Hence
+            <md>
+                <mrow>v = \frac{\phi + \Sigma t_r\{\Sigma(x_r\bar{t}_r + t_r\bar{x}_r) + \bar{x}_1 \ldots \bar{x}_n\}}{2\phi - 1},</mrow>
+            </md>
+            and developing as before,
+            <md>
+                <mrow>v = \amp \Sigma_1(XT) + \bar{t}_1 \ldots \bar{t}_n\Sigma_1(X) + 0\{\Sigma_2(XT) + \bar{t}_1 \ldots \bar{t}_n\Sigma_2(X)\}</mrow>
+                <mrow xml:id="ch20-p7-eq-12">\amp \qquad + \frac{1}{0}(\text{sum of other constituents}). \tag{12}</mrow>
+            </md>
+        </p>
+        <p>
+            Here <m>\Sigma_1(X)</m> indicates the sum of all constituents found in <m>\phi</m>, <m>\Sigma_2(X)</m> the sum of all constituents not found in <m>\phi</m>. The expressions are indeed used in place of <m>\phi</m> and <m>1 - \phi</m> to preserve symmetry.
+        </p>
+        <p>
+            It follows hence that <m>\Sigma_1(X) + \Sigma_2(X) = 1</m>, and that, as before, <m>\Sigma_1(XT) + \Sigma_2(XT) = \Sigma(XT)</m>. Hence <m>V</m> will have the same value as before, and we shall have
+            <md>
+                <mrow>\text{Prob. } v = \frac{\Sigma_1(XT) + \bar{t}_1 \ldots \bar{t}_n\Sigma_1(X)}{V},</mrow>
+            </md>
+            Or transforming, as in the previous case,
+            <md>
+                <mrow xml:id="ch20-p7-eq-13">\text{Prob. } v = \frac{M_1 + N_1}{M + N - 1}, \tag{13}</mrow>
+            </md>
+            <!-- page 351 (PDF 367) -->
+            wherein <m>N_1</m> is formed by dividing <m>\phi</m> by <m>\bar{x}_1 \ldots \bar{x}_n</m>, and changing in the result <m>\frac{x_1}{\bar{x}_1}</m> into <m>n_1</m>, <m>\frac{x_2}{\bar{x}_2}</m> into <m>n_2</m>, &amp;c.
+        </p>
+        <p>
+            Now the final solution of the problem proposed will be given by assigning their determined values to the terms of the fraction
+            <md>
+                <mrow>\frac{\text{Prob. } \phi(x_1, \ldots x_n)z}{\text{Prob. } \phi(x_1, \ldots x_n)}, \text{ or } \frac{\text{Prob. } w}{\text{Prob. } v}.</mrow>
+            </md>
+            Hence, therefore, by (<xref ref="ch20-p7-eq-11" text="custom">11</xref>) and (<xref ref="ch20-p7-eq-13" text="custom">13</xref>) we have
+            <md>
+                <mrow>\text{Prob. sought} = \frac{M_1}{M_1 + N_1}.</mrow>
+            </md>
+        </p>
+        <p>
+            A very slight attention to the mode of formation of the functions <m>M_1</m> and <m>N_1</m> will show that the process may be greatly simplified. We may, indeed, exhibit the solution of the general problem in the form of a rule, as follows:
+        </p>
+        <!-- The rule below is set in italics in the original. -->
+        <p>
+            <em>Reject from the function <m>\phi(x_1, x_2 \ldots x_n)</m> the constituent <m>\bar{x}_1 \ldots \bar{x}_n</m> if it is therein contained, suppress in all the remaining constituents the factors <m>\bar{x}_1</m>, <m>\bar{x}_2</m>, &amp;c., and change generally in the result <m>x_r</m> into <m>\frac{c_r p_r}{\mu - c_r p_r}</m>. Call this result <m>M_1</m>.</em>
+        </p>
+        <p>
+            <em>Again, replace in the function <m>\phi(x_1, x_2 \ldots x_n)</m> the constituent <m>\bar{x}_1 \ldots \bar{x}_n</m> if it is therein found, by unity; suppress in all the remaining constituents the factors <m>\bar{v}_1</m>,<!-- As printed: "v̄₁" for "x̄₁" (PDF 367, zoomed at 650 dpi); the Errata (PDF 441): "351, 10 from bottom, for v₁ read x₁". --> <m>\bar{x}_2</m>, &amp;c., and change generally in the result <m>x_r</m> into <m>\frac{c_r(1 - p_r)}{\nu - c_r(1 - p_r)}</m>.</em>
+        </p>
+        <p>
+            <em>Then the solution required will be expressed by the formula</em>
+            <md>
+                <mrow xml:id="ch20-p7-eq-14">\frac{M_1}{M_1 + N_1}, \tag{14}</mrow>
+            </md>
+            <em><m>\mu</m> and <m>\nu</m> being determined by the solution of the system of equations</em>
+            <md>
+                <mrow>\mu + \nu - 1 \amp = \frac{(\mu - c_1 p_1) \ldots (\mu - c_n p_n)}{\mu^{n-1}}</mrow>
+                <mrow xml:id="ch20-p7-eq-15">\amp = \frac{\{\nu - c_1(1 - p_1)\} \ldots \{\nu - c_n(1 - p_n)\}}{\nu^{n-1}}. \tag{15}</mrow>
+            </md>
+        </p>
+        <p>
+            It may be added, that the limits of <m>\mu</m> and <m>\nu</m> are the same as in the previous problem. This might be inferred from the general principle of continuity; but conditions of limitation, which are
+            <!-- page 352 (PDF 368) -->
+            probably sufficient, may also be established by other considerations.
+        </p>
+        <p>
+            Thus from the demonstration of the general method in probabilities, Chap. XVII. Prop. iv.<!-- XREF: ch17, Prop. IV -->, it appears that the quantities <m>x_1, \ldots x_n, t_1, \ldots t_n</m>, in the primary system of algebraic equations, must be <em>positive proper fractions</em>. Now
+            <md>
+                <mrow>\frac{x_r}{1 - x_r} = n_r = \frac{c_r(1 - p_r)}{\nu - c_r(1 - p_r)}.</mrow>
+            </md>
+            Hence generally <m>n_r</m> must be a positive quantity, and therefore we must have
+            <md>
+                <mrow>\nu \overset{=}{\gt} c_r(1 - p_r).</mrow>
+            </md>
+            In like manner since we have
+            <md>
+                <mrow>\frac{x_r t_r}{(1 - x_r)(1 - t_r)} = m_r = \frac{c_r p_r}{\mu - c_r p_r},</mrow>
+            </md>
+            we must have generally
+            <md>
+                <mrow>\mu \overset{=}{\gt} c_r p_r.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: article 16. -->
+    <section xml:id="ch20-art-16">
+        <title/>
+        <p>
+            It is probable that the two classes of conditions thus represented are together sufficient to determine generally which of the roots of the equations determining <m>\mu</m> and <m>\nu</m> are to be taken. Let us take in particular the case in which <m>n = 2</m>. Here we have
+            <md>
+                <mrow>\mu + \nu - 1 \amp = \frac{(\mu - c_1 p_1)(\mu - c_2 p_2)}{\mu} = \mu - (c_1 p_1 + c_2 p_2) + \frac{c_1 p_1 c_2 p_2}{\mu},</mrow>
+                <mrow>\therefore\ \nu \amp = 1 - c_1 p_1 - c_2 p_2 + \frac{c_1 p_1 c_2 p_2}{\mu} = 1 - c_1 p_1 - \frac{(\mu - c_1 p_1)c_2 p_2}{\mu}.</mrow>
+            </md>
+            Whence, since <m>\mu \overset{=}{\gt} c_1 p_1</m> we have generally
+            <md>
+                <mrow>\nu \overset{=}{\lt} 1 - c_1 p_1.</mrow>
+            </md>
+            In like manner we have
+            <md>
+                <mrow>\nu \overset{=}{\lt} 1 - c_2 p_2, \quad \mu \overset{=}{\lt} 1 - c_1(1 - p_1), \quad \mu \overset{=}{\lt} 1 - c_2(1 - p_2).</mrow>
+            </md>
+        </p>
+        <p>
+            Now it has already been shown that there will exist but one value of <m>\mu</m> satisfying the whole of the above conditions relative to that quantity, viz.
+            <md>
+                <mrow>\mu \overset{=}{\gt} c_r p_r, \quad \mu \overset{=}{\lt} 1 - c_r(1 - p_r),</mrow>
+            </md>
+            whence the solution for this case, at least, is determinate. And I
+            <!-- page 353 (PDF 369) -->
+            apprehend that the same method is generally applicable and sufficient. But this is a question upon which a further degree of light is desirable.
+        </p>
+        <p>
+            To verify the above results, suppose <m>\phi(x_1, \ldots x_n) = 1</m>, which is virtually the case considered in the previous problem. Now the development of 1 gives all possible constituents of the symbols <m>x_1, \ldots x_n</m>. Proceeding then according to the Rule, we find
+            <md>
+                <mrow>M_1 \amp = \frac{\mu^n}{(\mu - c_1 p_1) \ldots (\mu - c_n p_n)} - 1 = \frac{\mu}{\mu + \nu - 1} - 1 \text{ by (15).}</mrow>
+                <mrow>N_1 \amp = \frac{\nu^n}{\{\nu - c_1(1 - p_1)\} \ldots \{\nu - c_n(1 - p_n)\}} - 1 = \frac{\nu}{\mu + \nu - 1} - 1.</mrow>
+            </md>
+            Substituting in (<xref ref="ch20-p7-eq-14" text="custom">14</xref>) we find
+            <md>
+                <mrow>\text{Prob. } z = 1 - \nu,</mrow>
+            </md>
+            which agrees with the previous solution.
+        </p>
+        <p>
+            Again, let <m>\phi(x_1, \ldots x_n) = x_1</m>, which, after development and suppression of the factors <m>\bar{x}_2, \ldots \bar{x}_n</m>, gives <m>x_1(x_2 + 1) \ldots (x_n + 1)</m>, whence we find
+            <md>
+                <mrow>M_1 \amp = \frac{c_1 p_1\mu^{n-1}}{(\mu - c_1 p_1) \ldots (\mu - c_n p_n)} = \frac{c_1 p_1}{\mu + \nu - 1} \text{ by (15).}</mrow>
+                <mrow>N_1 \amp = \frac{c_1(1 - p_1)\nu^{n-1}}{\{\nu - c_1(1 - p_1)\} \ldots \{\nu - c_n(1 - p_n)\}} = \frac{c_1(1 - p_1)}{\mu + \nu - 1}.</mrow>
+            </md>
+            Substituting, we have
+            <md>
+                <mrow>\text{Probability that if the event } A_1 \text{ occur, } E \text{ will occur} = p_1.</mrow>
+            </md>
+            And this result is verified by the data. Similar verifications might easily be added.
+        </p>
+        <p>
+            Let us examine the case in which
+            <md>
+                <mrow>\phi(x_1, \ldots x_n) = x_1\bar{x}_2 \ldots \bar{x}_n + x_2\bar{x}_1\bar{x}_3 \ldots \bar{x}_n \ldots + x_n\bar{x}_1 \ldots \bar{x}_{n-1}.</mrow>
+            </md>
+            Here we find
+            <md>
+                <mrow>M_1 \amp = \frac{c_1 p_1}{\mu - c_1 p_1} \ldots + \frac{c_n p_n}{\mu - c_n p_n},</mrow>
+                <mrow>N_1 \amp = \frac{c_1(1 - p_1)}{\nu - c_1(1 - p_1)} \ldots + \frac{c_n(1 - p_n)}{\nu - c_n(1 - p_n)};</mrow>
+            </md>
+            whence we have the following result<mdash/>
+            <!-- page 354 (PDF 370) -->
+            <md>
+                <mrow>\left.\begin{array}{l} \text{Probability that if some one} \\ \quad \text{alone of the causes } A_1, A_2 \ldots A_n \\ \quad \text{present itself, the event } E \\ \quad \text{will follow.} \end{array}\right\} = \frac{\Sigma\dfrac{c_r p_r}{\mu - c_r p_r}}{\Sigma\dfrac{c_r p_r}{\mu - c_r p_r} + \Sigma\dfrac{c_r(1 - p_r)}{\nu - c_r(1 - p_r)}}</mrow>
+            </md>
+        </p>
+        <p>
+            Let it be observed that this case is quite different from the well-known one in which the mutually exclusive character of the causes <m>A_1, \ldots A_n</m> is one of the elements of the data, expressing a condition under which the very observations by which the probabilities of <m>A_1</m>, <m>A_2</m>, &amp;c. are supposed to have been determined, were made.
+        </p>
+        <p>
+            Consider, lastly, the case in which <m>\phi(x_1, \ldots x_n) = x_1 x_2 \ldots x_n</m>. Here
+            <md>
+                <mrow>M_1 \amp = \frac{c_1 p_1 \ldots c_n p_n}{(\mu - c_1 p_1) \ldots (\mu - c_n p_n)} = \frac{c_1 p_1 \ldots c_n p_n}{\mu^{n-1}(\mu + \nu - 1)},</mrow>
+                <mrow>N_1 \amp = \frac{c_1(1 - p_1) \ldots c_n(1 - p_n)}{\{\nu - c_1(1 - p_1)\} \ldots \{\nu - c_n(1 - p_n)\}} = \frac{c_1(1 - p_1) \ldots c_n(1 - p_n)}{\nu^{n-1}(\mu + \nu - 1)}.</mrow>
+            </md>
+            Hence the following result<mdash/>
+            <md>
+                <mrow>\left.\begin{array}{l} \text{Probability that if all the} \\ \quad \text{causes } A_1, \ldots A_n \text{ conspire, the event } E \text{ will} \\ \quad \text{follow.} \end{array}\right\} = \frac{p_1 \ldots p_n\nu^{n-1}}{p_1 \ldots p_n\nu^{n-1} + (1 - p_1) \ldots (1 - p_n)\mu^{n-1}}.</mrow>
+            </md>
+            <!-- The words to the left of the brace are printed in four narrow lines ("causes A₁, . . Aₙ con-" / "spire, the event E will"); joined here as "conspire" on fewer lines. -->
+            This expression assumes, as it ought to do, the value 1 when any one of the quantities <m>p_1, \ldots p_n</m> is equal to 1.
+        </p>
+    </section>
+
+    <!-- Original: article 17. -->
+    <section xml:id="ch20-art-17">
+        <title/>
+        <!-- Original: Problem VIII. (run-in "PROBLEM VIII.—", small capitals) -->
+        <problem xml:id="ch20-problem-8">
+            <p>
+                Certain causes <m>A_1, A_2 \ldots A_n</m> being so restricted that they cannot all fail, but still can only occur in certain definite combinations denoted by the equation
+                <md>
+                    <mrow>\phi(A_1, A_2 \ldots A_n) = 1,</mrow>
+                </md>
+                and there being given the separate probabilities <m>c_1, \ldots c_n</m> of the said causes, and the corresponding probabilities <m>p_1, \ldots p_n</m> that an event <m>E</m> will follow if those respective causes are realized, required the probability of the event <m>E</m>.
+            </p>
+        </problem>
+        <p>
+            This problem differs from the one last considered in several particulars, but chiefly in this, that the restriction denoted by the equation <m>\phi(A_1, \ldots A_n) = 1</m>, forms one of the data, and is supposed
+            <!-- page 355 (PDF 371) -->
+            to be furnished by or to be accordant with the very experience from which the knowledge of the numerical elements of the problem is derived.
+        </p>
+        <p>
+            Representing the events <m>A_1, \ldots A_n</m> by <m>x_1, \ldots x_n</m> respectively, and the event <m>E</m> by <m>z</m>, we have<mdash/>
+            <md>
+                <mrow xml:id="ch20-p8-eq-1">\text{Prob. } x_r = c_r, \qquad \text{Prob. } x_r z = c_r p_r. \tag{1}</mrow>
+            </md>
+            Let us assume, generally,
+            <md>
+                <mrow>x_r z = t_r,</mrow>
+            </md>
+            then combining the system of equations thus indicated with the equations
+            <md>
+                <mrow>\bar{x}_1 \ldots \bar{x}_n = 0, \quad \phi(x_1, \ldots x_n) = 1, \quad \text{or } \phi = 1,</mrow>
+            </md>
+            furnished in the data, we ultimately find, as the developed expression of <m>z</m>,
+            <md>
+                <mrow xml:id="ch20-p8-eq-2">z = \Sigma(XT) + 0\bar{t}_1\bar{t}_2 \ldots \bar{t}_n\Sigma(X), \tag{2}</mrow>
+            </md>
+            where <m>X</m> represents in succession each constituent found in <m>\phi</m>, and <m>T</m> a similar series of constituents of the symbols <m>t_1, \ldots t_n</m>; <m>\Sigma(XT)</m> including only <em>symmetrical</em> constituents with reference to the two sets of symbols.
+        </p>
+        <p>
+            The method of reduction to be employed in the present case is so similar to the one already exemplified in former problems, that I shall merely exhibit the results to which it leads. We find
+            <md>
+                <mrow xml:id="ch20-p8-eq-3">\text{Prob. } z = \frac{M}{M + N}, \tag{3}</mrow>
+            </md>
+            with the relations
+            <md>
+                <mrow xml:id="ch20-p8-eq-4">\frac{M_1}{c_1 p_1} \ldots = \frac{M_n}{c_n p_n} = \frac{N_1}{c_1(1 - p_1)} = \frac{N_n}{c_n(1 - p_n)} = M + N. \tag{4}</mrow>
+            </md>
+            Wherein <m>M</m> is formed by suppressing in <m>\phi(x_1, \ldots x_n)</m> all the factors <m>\bar{x}_1, \ldots \bar{x}_n</m>, and changing in the result <m>x_1</m> into <m>m_1</m>, <m>x_n</m> into <m>m_n</m>, while <m>N</m> is formed by substituting in <m>M</m>, <m>n_1</m> for <m>m_1</m>, &amp;c.; moreover <m>M_1</m> consists of that portion of <m>M</m> of which <m>m_1</m> is a factor, <m>N_1</m> of that portion of <m>N</m> of which <m>n_1</m> is a factor; and so on.
+        </p>
+        <p>
+            Let us take, in illustration, the particular case in which the causes <m>A_1 \ldots A_n</m> are mutually exclusive. Here we have
+            <md>
+                <mrow>\phi(x_1, \ldots x_n) = x_1\bar{x}_2 \ldots \bar{x}_n \ldots + x_n\bar{x}_1 \ldots \bar{x}_{n-1}.</mrow>
+            </md>
+            <!-- page 356 (PDF 372) -->
+            Whence
+            <md>
+                <mrow>M \amp = m_1 + m_2 \ldots + m_n,</mrow>
+                <mrow>N \amp = n_1 + n_2 \ldots + n_n,</mrow>
+                <mrow>M_1 \amp = m_1, \quad N_1 = n_1, \text{ \&amp;c.}</mrow>
+            </md>
+            Substituting, we have
+            <md>
+                <mrow>\frac{m_1}{c_1 p_1} \ldots = \frac{m_n}{c_n p_n} = \frac{n_1}{c_1(1 - p_1)} \ldots = \frac{n_n}{c_n(1 - p_n)} = M + N.</mrow>
+            </md>
+            Hence we find
+            <md>
+                <mrow>\frac{m_1 + m_2 \ldots + m_n}{c_1 p_1 + c_2 p_2 \ldots + c_n p_n} = M + N,</mrow>
+            </md>
+            or
+            <md>
+                <mrow>\frac{M}{c_1 p_1 \ldots + c_n p_n} = M + N.</mrow>
+            </md>
+            Hence, by (<xref ref="ch20-p8-eq-3" text="custom">3</xref>),
+            <md>
+                <mrow>\text{Prob. } z = c_1 p_1 \ldots + c_n p_n,</mrow>
+            </md>
+            a known result.
+        </p>
+        <p>
+            There are other particular cases in which the system (<xref ref="ch20-p8-eq-4" text="custom">4</xref>) admits of ready solution. It is, however, obvious that in most instances it would lead to results of great complexity. Nor does it seem probable that the existence of a functional relation among causes, such as is assumed in the data of the general problem, will often be presented in actual experience; if we except only the particular cases above discussed.
+        </p>
+        <p>
+            Had the general problem been modified by the restriction that the event <m>E</m> cannot occur, all the causes <m>A_1 \ldots A_n</m> being absent, instead of the restriction that the said causes cannot all fail, the remaining condition denoted by the equation <m>\phi(A_1, \ldots A_n) = 1</m> being retained, we should have found for the final logical equation
+            <md>
+                <mrow>z = \Sigma_1(XT) + 0\Sigma(X),</mrow>
+            </md>
+            <m>\Sigma(X)</m> being, as before, equal to <m>\phi(x_1, \ldots x_n)</m>, but <m>\Sigma_1(XT)</m> formed by rejecting from <m>\phi</m> the particular constituent <m>\bar{x}_1 \ldots \bar{x}_n</m> if therein contained, and then multiplying each <m>x</m>-constituent of the result by the corresponding <m>t</m>-constituent. It is obvious that in the particular case in which the causes are mutually exclusive the value of Prob. <m>z</m> hence deduced will be the same as before.
+        </p>
+    </section>
+
+    <!-- Original: article 18. -->
+    <section xml:id="ch20-art-18">
+        <title/>
+        <!-- Original: Problem IX. (run-in "PROBLEM IX.—", small capitals) -->
+        <problem xml:id="ch20-problem-9">
+            <p>
+                Assuming the data of any of the pre<!-- page 357 (PDF 373) -->vious problems, let it be required to determine the probability that if the event <m>E</m> present itself, it will be associated with the particular cause <m>A_r</m>; in other words, to determine the <em>à posteriori</em> probability of the cause <m>A_r</m> when the event <m>E</m> has been observed to occur.
+            </p>
+        </problem>
+        <p>
+            In this case we must seek the value of the fraction
+            <md>
+                <mrow xml:id="ch20-p9-eq-1">\frac{\text{Prob. } x_r z}{\text{Prob. } z}, \text{ or } \frac{c_r p_r}{\text{Prob. } z}, \text{ by the data.} \tag{1}</mrow>
+            </md>
+            As in the previous problems, the value of Prob. <m>z</m> has been assigned upon different hypotheses relative to the connexion or want of connexion of the causes, it is evident that in all those cases the present problem is susceptible of a determinate solution by simply substituting in (<xref ref="ch20-p9-eq-1" text="custom">1</xref>) the value of that element thus determined.
+        </p>
+        <p>
+            If the <em>à priori</em> probabilities of the causes are equal, we have <m>c_1 = c_2 \ldots = c_r</m>. Hence for the different causes the value (<xref ref="ch20-p9-eq-1" text="custom">1</xref>) will vary directly as the quantity <m>p_r</m>. Wherefore <em>whatever the nature of the connexion among the causes</em>, the <em>à posteriori</em> probability of each cause will be proportional to the probability of the observed event <m>E</m> when that cause is known to exist. The particular case of this theorem, which presents itself when the causes are mutually exclusive, is well known. We have then
+            <md>
+                <mrow>\frac{\text{Prob. } x_r z}{\text{Prob. } z} = \frac{c_r p_r}{\Sigma c_r p_r} = \frac{p_r}{p_1 + p_2 \ldots + p_n},</mrow>
+            </md>
+            the values of <m>c_1, \ldots c_n</m> being equal.
+        </p>
+        <p>
+            Although, for the demonstration of these and similar theorems in the particular case in which the causes are mutually exclusive, it is not necessary to introduce the functional symbol <m>\phi</m>, which is, indeed, to claim for ourselves the choice of all possible and conceivable hypotheses of the connexion of the causes, yet, under every form, the solution by the method of this work of problems, in which the number of the data is indefinitely great, must always partake of a somewhat complex character. Whether the systematic evolution which it presents, first, of the logical, secondly, of the numerical relations of a problem, furnishes any compensation for the length and occasional tediousness of its
+            <!-- page 358 (PDF 374) -->
+            processes, I do not presume to inquire. Its chief value undoubtedly consists in its power,<mdash/>in the mastery which it gives us over questions which would apparently baffle the unassisted strength of human reason. For this cause it has not been deemed superfluous to exhibit in this chapter its application to problems, some of which may possibly be regarded as repulsive, from their difficulty, without being recommended by any prospect of immediate utility. Of the ulterior value of such speculations it is, I conceive, impossible for us, at present, to form any decided judgment.
+        </p>
+    </section>
+
+    <!-- Original: article 19. -->
+    <section xml:id="ch20-art-19">
+        <title/>
+        <p>
+            The following problem is of a much easier description than the previous ones.
+        </p>
+        <!-- Original: Problem X. (run-in "PROBLEM X.—", small capitals; the statement is set in italics) -->
+        <problem xml:id="ch20-problem-10">
+            <p>
+                <em>The probability of the occurrence of a certain natural phænomenon under given circumstances is <m>p</m>. Observation has also recorded a probability <m>a</m> of the existence of a permanent cause of that phænomenon, i.e. of a cause which would always produce the event under the circumstances supposed. What is the probability that if the phænomenon is observed to occur <m>n</m> times in succession under the given circumstances, it will occur the <m>n + 1^{\text{th}}</m> time? What also is the probability, after such observation, of the existence of the permanent cause referred to?</em>
+            </p>
+        </problem>
+        <!-- "First Case" and "Second Case" are run-in heads in small capitals. -->
+        <paragraphs xml:id="ch20-p10-first-case">
+            <title>First Case</title>
+            <p>
+                Let <m>t</m> represent the existence of a permanent cause, and <m>x_1, x_2 \ldots x_{n+1}</m> the successive occurrences of the natural phænomenon.
+            </p>
+            <p>
+                If the permanent cause exist, the events <m>x_1, x_2 \ldots x_{n+1}</m> are necessary consequences. Hence
+                <md>
+                    <mrow>t = vx_1, \quad t = vx_2, \text{ \&amp;c.,}</mrow>
+                </md>
+                and eliminating the indefinite symbols,
+                <md>
+                    <mrow>t(1 - x_1) = 0, \quad t(1 - x_2) = 0, \quad t(1 - x_{n+1}) = 0.</mrow>
+                </md>
+                Now we are to seek the probability that if the combination <m>x_1 x_2 \ldots x_n</m> happen, the event <m>x_{n+1}</m> will happen, i. e. we are to seek the value of the fraction
+                <md>
+                    <mrow>\frac{\text{Prob. } x_1 x_2 \ldots x_{n+1}}{\text{Prob. } x_1 x_2 \ldots x_n}.</mrow>
+                </md>
+            </p>
+            <p>
+                We will first seek the value of Prob. <m>x_1 x_2 \ldots x_n</m>.
+            </p>
+            <!-- page 359 (PDF 375) -->
+            <p>
+                Represent the combination <m>x_1 x_2 \ldots x_n</m> by <m>w</m>, then we have the following logical equations:
+                <md>
+                    <mrow>\amp t(1 - x_1) = 0, \quad t(1 - x_2) = 0 \ldots t(1 - x_n) = 0,</mrow>
+                    <mrow>\amp \qquad x_1 x_2 \ldots x_n = w.</mrow>
+                </md>
+                Reducing the last to the form
+                <md>
+                    <mrow>(x_1 x_2 \ldots x_n)(1 - w) + w(1 - x_1 x_2 \ldots x_n) = 0,</mrow>
+                </md>
+                and adding it to the former ones, we have
+                <md>
+                    <mrow xml:id="ch20-p10-eq-1">\Sigma t(1 - x_i) + x_1 x_2 \ldots x_n(1 - w) + w(1 - x_1 x_2 \ldots x_n) = 0, \tag{1}</mrow>
+                </md>
+                wherein <m>\Sigma</m> extends to all values of <m>i</m> from 1 to <m>n</m>, for the one logical equation of the data. With this we must connect the numerical conditions,
+                <md>
+                    <mrow>\text{Prob. } x_1 = \text{Prob. } x_2 \ldots = \text{Prob. } x_n = p, \quad \text{Prob. } t = a;</mrow>
+                </md>
+                and our object is to find Prob. <m>w</m>.
+            </p>
+            <p>
+                From (<xref ref="ch20-p10-eq-1" text="custom">1</xref>) we have
+                <md>
+                    <mrow>w \amp = \frac{\Sigma t(1 - x_i) + x_1 x_2 \ldots x_n}{2x_1 x_2 \ldots x_n - 1}</mrow>
+                    <mrow xml:id="ch20-p10-eq-2">\amp = \frac{\Sigma(1 - x_i) + x_1 x_2 \ldots x_n}{2x_1 x_2 \ldots x_n - 1}t + \frac{x_1 x_2 \ldots x_n}{2x_1 x_2 \ldots x_n - 1}(1 - t), \tag{2}</mrow>
+                </md>
+                on developing with respect to <m>t</m>. This result must further be developed with respect to <m>x_1, x_2, \ldots x_n</m>.
+            </p>
+            <p>
+                Now if we make <m>x_1 = 1</m>, <m>x_2 = 1, \ldots x_n = 1</m>, the coefficients both of <m>t</m> and of <m>1 - t</m> become 1. If we give to the same symbols any other set of values formed by the interchange of 0 and 1, it is evident that the coefficient of <m>t</m> will become negative, while that of <m>1 - t</m> will become 0. Hence the full development (<xref ref="ch20-p10-eq-2" text="custom">2</xref>) will be
+                <md>
+                    <mrow>w = \amp x_1 x_2 \ldots x_n t + x_1 x_2 \ldots x_n(1 - t) + 0(1 - x_1 x_2 \ldots x_n)(1 - t)</mrow>
+                    <mrow>\amp \qquad + \text{constituents whose coefficients are } \frac{1}{0}, \text{ or equivalent to } \frac{1}{0}.</mrow>
+                </md>
+                Here we have
+                <md>
+                    <mrow>V \amp = x_1 x_2 \ldots x_n t + x_1 x_2 \ldots x_n(1 - t) + (1 - x_1 x_2 \ldots x_n)(1 - t)</mrow>
+                    <mrow>\amp = x_1 x_2 \ldots x_n t + 1 - t;</mrow>
+                </md>
+                whence, passing from Logic to Algebra,
+                <!-- page 360 (PDF 376) -->
+                <md>
+                    <mrow>\amp \frac{x_1 x_2 \ldots x_n t + x_1(1 - t)}{p} = \frac{x_1 x_2 \ldots x_n t + x_2(1 - t)}{p} \ldots</mrow>
+                    <mrow>\amp \quad = \frac{x_1 x_2 \ldots x_n t + x_n(1 - t)}{p} = \frac{x_1 x_2 \ldots x_n t}{a} = x_1 x_2 \ldots x_n t + 1 - t.</mrow>
+                </md>
+                <md>
+                    <mrow>\text{Prob. } w = \frac{x_1 x_2 \ldots x_n}{x_1 x_2 \ldots x_n t + 1 - t}.</mrow>
+                </md>
+            </p>
+            <p>
+                From the forms of the above equations it is evident that we have <m>x_1 = x_2 \ldots = x_n</m>. Replace then each of these quantities by <m>x</m>, and the system becomes
+                <md>
+                    <mrow>\frac{x^n t + (1 - t)x}{p} = \frac{x^n t}{a} = x^n t + 1 - t,</mrow>
+                </md>
+                <md>
+                    <mrow>\text{Prob. } w = \frac{x^n}{x^n t + 1 - t};</mrow>
+                </md>
+                from which we readily deduce
+                <md>
+                    <mrow>\text{Prob. } w = \text{Prob. } x_1 x_2 \ldots x_n = a + (p - a)\left(\frac{p - a}{1 - a}\right)^{n-1}</mrow>
+                </md>
+                If in this result we change <m>n</m> into <m>n + 1</m>, we get
+                <md>
+                    <mrow>\text{Prob. } x_1 x_2 \ldots x_{n+1} = a + (p - a)\left(\frac{p - a}{1 - a}\right)^n.</mrow>
+                </md>
+                Hence we find<mdash/>
+                <md>
+                    <mrow xml:id="ch20-p10-eq-3">\frac{\text{Prob. } x_1 x_2 \ldots x_{n+1}}{\text{Prob. } x_1 x_2 \ldots x_n} = \frac{a + (p - a)\left(\dfrac{p - a}{1 - a}\right)^n}{a + (p - a)\left(\dfrac{p - a}{1 - a}\right)^{n-1}} \tag{3}</mrow>
+                </md>
+                as the expression of the probability that if the phænomenon be <m>n</m> times repeated, it will also present itself the <m>n + 1^{\text{th}}</m> time. By the method of Chapter XIX.<!-- XREF: ch19, Chapter XIX --> it is found that <m>a</m> cannot exceed <m>p</m> in value.
+            </p>
+            <p>
+                The following verifications are obvious:<mdash/>
+            </p>
+            <p>
+                1st. If <m>a = 0</m>, the expression reduces to <m>p</m>, as it ought to do. For when it is certain that no permanent cause exists, the successive occurrences of the phænomenon are independent.
+            </p>
+            <p>
+                2nd. If <m>p = 1</m>, the expression becomes 1, as it ought to do.
+            </p>
+            <p>
+                3rd. If <m>p = a</m>, the expression becomes 1, unless <m>a = 0</m>. If the probability of a phænomenon is equal to the probability that there
+                <!-- page 361 (PDF 377) -->
+                exists a cause which under given circumstances would always produce it, then the fact that that phænomenon has ever been noticed under those circumstances, renders certain its re-appearance under the same.<fn xml:id="ch20-fn-3">As we can neither re-enter nor recall the state of infancy, we are unable to say how far such results as the above serve to explain the confidence with which young children connect events whose association they have once perceived. But we may conjecture, generally, that the strength of their expectations is due to the necessity of inferring (as a part of their rational nature), and the narrow but impressive experience upon which the faculty is exercised. Hence the reference of every kind of sequence to that of cause and effect. A little friend of the author's, on being put to bed, was heard to ask his brother the pertinent question,<mdash/><q>Why does going to sleep at night make it light in the morning?</q> The brother, who was a year older, was able to reply, that it would be light in the morning even if little boys did not go to sleep at night.</fn>
+            </p>
+            <p>
+                4th. As <m>n</m> increases, the expression approaches in value to unity. This indicates that the probability of the recurrence of the event increases with the frequency of its successive appearances,<mdash/>a result agreeable to the natural laws of expectation.
+            </p>
+        </paragraphs>
+        <paragraphs xml:id="ch20-p10-second-case">
+            <title>Second Case</title>
+            <p>
+                We are now to seek the probability <em>à posteriori</em> of the existence of a permanent cause of the phænomenon. This requires that we ascertain the value of the fraction
+                <md>
+                    <mrow>\frac{\text{Prob. } tx_1 x_2 \ldots x_n}{\text{Prob. } x_1 x_2 \ldots x_n},</mrow>
+                </md>
+                the denominator of which has already been determined.
+            </p>
+            <p>
+                To determine the numerator assume
+                <md>
+                    <mrow>tx_1 x_2 \ldots x_n = w,</mrow>
+                </md>
+                then proceeding as before, we obtain for the logical development,
+                <md>
+                    <mrow>w = tx_1 x_2 \ldots x_n + 0(1 - t).</mrow>
+                </md>
+                Whence, passing from Logic to Algebra, we have at once
+                <md>
+                    <mrow>\text{Prob. } w = a,</mrow>
+                </md>
+                a result which might have been anticipated. Substituting then for the numerator and denominator of the above fraction their values, we have for the <em>à posteriori</em> probability of a permanent cause, the expression
+                <!-- page 362 (PDF 378) -->
+                <md>
+                    <mrow>\frac{a}{a + (p - a)\left(\dfrac{p - a}{1 - a}\right)^{n-1}}</mrow>
+                </md>
+                It is obvious that the value of this expression increases with the value of <m>n</m>.
+            </p>
+            <p>
+                I am indebted to a learned correspondent,<fn xml:id="ch20-fn-4">Professor Donkin.</fn> whose original contributions to the theory of probabilities have already been referred to, for the following verification of the first of the above results (<xref ref="ch20-p10-eq-3" text="custom">3</xref>).
+            </p>
+            <!-- Donkin's verification is printed as ordinary paragraphs opening with a quotation mark ("The whole à priori ...") and closing with one after "with (3)." on PDF 379. Quotation marks cannot enclose displays, so the quotation is a blockquote. -->
+            <blockquote>
+                <p>
+                    The whole <em>à priori</em> probability of the event (under the circumstances) being <m>p</m>, and the probability of some cause <m>C</m> which would necessarily produce it, <m>a</m>, let <m>x</m> be the probability that it will happen if no such cause as <m>C</m> exist. Then we have the equation
+                    <md>
+                        <mrow>p = a + (1 - a)x,</mrow>
+                    </md>
+                    whence
+                    <md>
+                        <mrow>x = \frac{p - a}{1 - a}.</mrow>
+                    </md>
+                    Now the phænomenon observed is the occurrence of the event <m>n</m> times. The <em>à priori</em> probability of this would be<mdash/>
+                    <md>
+                        <mrow>\amp 1 \text{ supposing } C \text{ to exist,}</mrow>
+                        <mrow>\amp x^n \text{ supposing } C \text{ not to exist;}</mrow>
+                    </md>
+                    whence the <em>à posteriori</em> probability that <m>C</m> exists is
+                    <md>
+                        <mrow>\frac{a}{a + (1 - a)x^n},</mrow>
+                    </md>
+                    that <m>C</m> does not exist is
+                    <md>
+                        <mrow>\frac{(1 - a)x^n}{a + (1 - a)x^n}.</mrow>
+                    </md>
+                    Consequently the probability of another occurrence is
+                    <md>
+                        <mrow>\frac{a}{a + (1 - a)x^n} \times 1 + \frac{(1 - a)x^n}{a + (1 - a)x^n} \times a,</mrow>
+                    </md>
+                    <!-- As printed: "× a" at the end of the second term, where "× x" is meant (PDF 378, zoomed at 800 dpi). -->
+                    or
+                    <md>
+                        <mrow>\frac{a + (1 - a)x^{n+1}}{a + (1 - a)x^n},</mrow>
+                    </md>
+                    <!-- page 363 (PDF 379) -->
+                    which, on replacing <m>n</m> by its value <m>\frac{p - a}{1 - a}</m>, will be found to agree with (<xref ref="ch20-p10-eq-3" text="custom">3</xref>).
+                    <!-- As printed: "replacing n by its value", where x is meant (PDF 379, zoomed at 800 dpi). -->
+                </p>
+            </blockquote>
+            <p>
+                Similar verifications might, it is probable, also be found for the following results, obtained by the direct application of the general method.
+            </p>
+            <p>
+                The probability, under the same circumstances, that if, out of <m>n</m> occasions, the event happen <m>r</m> times, and fail <m>n - r</m> times, it will happen on the <m>n + 1^{\text{th}}</m> time is
+                <md>
+                    <mrow>\frac{a + m(p - a)\left(\dfrac{p - la}{1 - a}\right)^r}{a + m(p - la)\left(\dfrac{p - la}{1 - a}\right)^{r-1}}</mrow>
+                </md>
+                <!-- As printed: "m(p − a)" in the numerator and "m(p − la)" in the denominator (PDF 379, zoomed at 700 dpi). -->
+                wherein
+                <md>
+                    <mrow>m = \frac{n(n - 1) \ldots n - r + 1}{1 \,.\, 2 \ldots r} \text{ and } l = \frac{r}{n}.</mrow>
+                </md>
+            </p>
+            <p>
+                The probability of a permanent cause (<m>r</m> being less than <m>n</m>) is 0. This is easily verified.
+            </p>
+            <p>
+                If <m>p</m> be the probability of an event, and <m>c</m> the probability that if it occur it will be due to a permanent cause; the probability after <m>n</m> successive observed occurrences that it will recur on the <m>n + 1^{\text{th}}</m> similar occasion is
+                <md>
+                    <mrow>\frac{c + (1 - c)x^n}{c + (1 - c)x^{n-1}},</mrow>
+                </md>
+                wherein
+                <md>
+                    <mrow>x = \frac{p(1 - c)}{1 - cp}.</mrow>
+                </md>
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: article 20. -->
+    <section xml:id="ch20-art-20">
+        <title/>
+        <p>
+            It is remarkable that the solutions of the previous problems are void of any arbitrary element. We should scarcely, from the appearance of the data, have anticipated such a circumstance. It is, however, to be observed, that in all those problems the probabilities of the <em>causes</em> involved are supposed to be known <em>à priori</em>. In the absence of this assumed element of knowledge, it seems probable that arbitrary constants would <em>necessarily</em> appear in the final solution. Some confirmation of this remark is afforded by a class of problems to which considerable attention has been directed, and which, in conclusion, I shall briefly consider.
+        </p>
+        <!-- page 364 (PDF 380) -->
+        <p>
+            It has been observed that there exists in the heavens a large number of double stars of extreme closeness. Either these apparent instances of connexion have some physical ground or they have not. If they have not, we may regard the phænomenon of a double star as the accidental result of a <q>random distribution</q> of stars over the celestial vault, i. e. of a distribution which would render it just as probable that either member of the binary system should appear in one spot as in another. If this hypothesis be assumed, and if the number of stars of a requisite brightness be known, we can determine what is the probability that two of them should be found within such limits of mutual distance as to constitute the observed phænomenon. Thus Mitchell,<fn xml:id="ch20-fn-5"><pubtitle>Phil. Transactions</pubtitle>, An. 1767.</fn> estimating that there are 230 stars in the heavens equal in brightness to <m>\beta</m> Capricorni, determines that it is 80 to 1 against such a combination being presented were those stars distributed at random. The probability, when such a combination has been observed, that there exists between its members a physical ground of connexion, is then required.
+        </p>
+        <p>
+            Again, the sum of the inclinations of the orbits of the ten known planets to the plane of the ecliptic in the year 1801 was 91<degree/> 4187,<!-- As printed: "91° 4187" (PDF 380); the Errata (PDF 441): "364, 21, for 91° 4187 read 91°·4187". --> according to the French measures.<!-- An ink blot covers the a of "measures" (PDF 380). --> Were all inclinations equally probable, Laplace<fn xml:id="ch20-fn-6"><pubtitle>Théorie Analytique des Probabilités</pubtitle>, p. 276.</fn> determines, that there would be only the excessively small probability .00000011235 that the mean of the inclinations should fall within the limit thus assigned. And he hence concludes, that there is a very high probability in favour of a disposing cause, by which the inclinations of the planetary orbits have been confined within such narrow bounds. Professor De Morgan,<fn xml:id="ch20-fn-7"><pubtitle>Encyclopædia Metropolitana</pubtitle>. Art. Probabilities.</fn> taking the sum of the inclinations at 92<degree/>, gives to the above probability the value .00000012, and infers that <q>it is 1 : .00000012, that there was a necessary cause in the formation of the solar system for the inclinations being what they are.</q> An equally determinate conclusion has been drawn from observed coincidences between the direction of
+            <!-- page 365 (PDF 381) -->
+            circular polarization in rock-crystal, and that of certain oblique faces in its crystalline structure.<fn xml:id="ch20-fn-8"><pubtitle>Edinburgh Review</pubtitle>, No. 185, p. 32. This article, though not entirely free from error, is well worthy of attention.</fn>
+        </p>
+        <p>
+            These problems are all of a similar character. A certain hypothesis is framed, of the various possible consequences of which we are able to assign the probabilities with perfect rigour. Now some actual result of observation being found among those consequences, and its <em>hypothetical</em> probability being therefore known, it is required thence to determine the probability of the hypothesis assumed, or its contrary. In Mitchell's problem, the hypothesis is that of a <q>random distribution of the stars,</q><mdash/>the possible and observed consequence, the appearance of a close double star. The very small probability of such a result is held to imply that the probability of the hypothesis is equally small, or, at least, of the same order of smallness. And hence the high and, and as some think,<!-- As printed: "and, and" (PDF 381). --> <em>determinate</em> probability of a disposing cause in the stellar arrangements is inferred. Similar remarks apply to the other examples adduced.
+        </p>
+    </section>
+
+    <!-- Original: article 21. -->
+    <section xml:id="ch20-art-21">
+        <title/>
+        <p>
+            The general problem, in whatsoever form it may be presented, admits only of an <em>indefinite</em> solution. Let <m>x</m> represent the proposed hypothesis, <m>y</m> a phænomenon which might occur as one of its possible consequences, and whose calculated probability, on the assumption of the truth of the hypothesis, is <m>p</m>, and let it be required to determine the probability that if the phænomenon <m>y</m> is observed, the hypothesis <m>x</m> is true. The very data of this problem cannot be expressed without the introduction of an arbitrary element. We can only write
+            <md>
+                <mrow xml:id="ch20-art21-eq-1">\text{Prob. } x = a, \qquad \text{Prob. } xy = ap; \tag{1}</mrow>
+            </md>
+            <m>a</m> being perfectly arbitrary, except that it must fall within the limits 0 and 1 inclusive. If then <m>P</m> represent the conditional probability sought, we have
+            <md>
+                <mrow xml:id="ch20-art21-eq-2">P = \frac{\text{Prob. } xy}{\text{Prob. } y} = \frac{ap}{\text{Prob. } y}. \tag{2}</mrow>
+            </md>
+            It remains then to determine Prob. <m>y</m>.
+        </p>
+        <!-- page 366 (PDF 382) -->
+        <p>
+            Let <m>xy = t</m>, then
+            <md>
+                <mrow xml:id="ch20-art21-eq-3">y = \frac{t}{x} = tx + \frac{1}{0}t(1 - x) + 0(1 - t)x + \frac{0}{0}(1 - t)(1 - x). \tag{3}</mrow>
+            </md>
+            Hence observing that Prob. <m>x = a</m>, Prob. <m>t = ap</m>, and passing from Logic to Algebra, we have
+            <md>
+                <mrow>\text{Prob. } y = \frac{tx + c(1 - t)x}{tx + 1 - t},</mrow>
+            </md>
+            with the relations
+            <md>
+                <mrow>\frac{tx + (1 - t)x}{a} = \frac{tx}{ap} = tx + 1 - t.</mrow>
+            </md>
+        </p>
+        <p>
+            Hence we readily find
+            <md>
+                <mrow xml:id="ch20-art21-eq-4">\text{Prob. } y = ap + c(1 - a). \tag{4}</mrow>
+            </md>
+        </p>
+        <p>
+            Now recurring to (<xref ref="ch20-art21-eq-3" text="custom">3</xref>), we find that <m>c</m> is the probability, that if the event <m>(1 - t)(1 - x)</m> occur, the event <m>y</m> will occur. But
+            <md>
+                <mrow>(1 - t)(1 - x) = (1 - xy)(1 - x) = 1 - x.</mrow>
+            </md>
+        </p>
+        <p>
+            Hence <m>c</m> is the probability <em>that if the event <m>x</m> do not occur, the event <m>y</m> will occur.</em>
+        </p>
+        <p>
+            Substituting the value of Prob. <m>y</m> in (<xref ref="ch20-art21-eq-2" text="custom">2</xref>), we have the following theorem:
+        </p>
+        <!-- The theorem below is printed in italics, with no heading. -->
+        <theorem xml:id="ch20-thm-hypothesis">
+            <statement>
+                <p>
+                    The calculated probability of any phænomenon <m>y</m>, upon an assumed physical hypothesis <m>x</m>, being <m>p</m>, the à posteriori probability <m>P</m> of the physical hypothesis, when the phænomenon has been observed, is expressed by the equation
+                    <md>
+                        <mrow xml:id="ch20-art21-eq-5">P = \frac{ap}{ap + c(1 - a)}, \tag{5}</mrow>
+                    </md>
+                    where <m>a</m> and <m>c</m> are arbitrary constants, the former representing the à priori probability of the hypothesis, the latter the probability that if the hypothesis were false, the event <m>y</m> would present itself.
+                </p>
+            </statement>
+        </theorem>
+        <p>
+            The principal conclusion deducible from the above theorem is that, other things being the same, the value of <m>P</m> increases and diminishes simultaneously with that of <m>p</m>. Hence the greater or less the probability of the phænomenon when the <em>hypothesis</em> is <em>assumed</em>, the greater or less is the probability of the hypothesis when the <em>phænomenon</em> has been <em>observed</em>. When <m>p</m> is very small, then generally <m>P</m> also is small, unless either <m>a</m> is large or <m>c</m> small.
+            <!-- page 367 (PDF 383) -->
+            Hence, secondly, if the probability of the phænomenon is very small when the hypothesis is assumed, the probability of the hypothesis is very small when the phænomenon is observed, unless either the <em>à priori</em> probability <m>a</m> of the hypothesis is large, or the probability of the phænomenon upon any other hypothesis small.
+        </p>
+        <p>
+            The formula (<xref ref="ch20-art21-eq-5" text="custom">5</xref>) admits of exact verification in various cases, as when <m>c = 0</m>, or <m>a = 1</m>, or <m>a = 0</m>. But it is evident that it does not, unless there be means for determining the values of <m>a</m> and <m>c</m>, yield a <em>definite</em> value of <m>P</m>. Any solutions which profess to accomplish this object, either are erroneous in principle, or involve a tacit assumption respecting the above arbitrary elements. Mr. De Morgan's solution of Laplace's problem concerning the existence of a determining cause of the narrow limits within which the inclinations of the planetary orbits to the plane of the ecliptic are confined, appears to me to be of the latter description. Having found a probability <m>p = .00000012</m>, that the sum of the inclinations would be less than 92<degree/> were all degrees of inclination equally probable in each orbit, this able writer remarks: <q>If there be a reason for the inclinations being as described, the probability of the event is 1. Consequently, it is 1 : .00000012 (i. e. <m>1 : p</m>), that there was a necessary cause in the formation of the solar system for the inclinations being what they are.</q> Now this result is what the equation (<xref ref="ch20-art21-eq-5" text="custom">5</xref>) would really give, if, assigning to <m>p</m> the above value, we should assume <m>c = 1</m>, <m>a = \frac{1}{2}</m>. For we should thus find,
+            <md>
+                <mrow>P \amp = \frac{\frac{1}{2}p}{\frac{1}{2}p + \frac{1}{2}} = \frac{p}{1 + p}</mrow>
+                <mrow xml:id="ch20-art21-eq-6">\therefore\ 1 - P \amp : P :: 1 : p. \tag{6}</mrow>
+            </md>
+        </p>
+        <p>
+            But <m>P</m> representing the probability, <em>à posteriori</em>, that all inclinations are equally probable, <m>1 - P</m> is the probability, <em>à posteriori</em>, that such is not the case, or, adopting Mr. De Morgan's alternative, that a determining cause exists. The equation (<xref ref="ch20-art21-eq-6" text="custom">6</xref>), therefore, agrees with Mr. De Morgan's result.
+        </p>
+    </section>
+
+    <!-- Original: article 22. -->
+    <section xml:id="ch20-art-22">
+        <title/>
+        <p>
+            Are we, however, justified in assigning to <m>a</m> and <m>c</m> particular values? I am strongly disposed to think that we are not.
+            <!-- page 368 (PDF 384) -->
+            The question is of less importance in the special instance than in its ulterior bearings. In the received applications of the theory of probabilities, arbitrary constants do not explicitly appear; but in the above, and in many other instances sanctioned by the highest authorities, some virtual determination of them has been attempted. And this circumstance has given to the results of the theory, especially in reference to questions of causation, a character of definite precision, which, while on the one hand it has seemed to exalt the dominion and extend the province of numbers, even beyond the measure of their ancient claim to rule the world;<fn xml:id="ch20-fn-9"><foreign xml:lang="la">Mundum regunt numeri.</foreign></fn> on the other hand has called forth vigorous protests<fn xml:id="ch20-fn-10">See an interesting paper by Prof. Forbes in the <pubtitle>Philosophical Magazine</pubtitle>, Dec. 1850; also Mill's <pubtitle>Logic</pubtitle>, chap. xviii.</fn><!-- The page prints no dagger in the text for this footnote (PDF 384, zoomed at 600 and 900 dpi: only a speck at the end of the line "vigorous protests"). The note is attached here, after "protests", which its matter fits; see the notes. --> against their intrusion into realms in which conjecture is the only basis of inference. The very fact of the appearance of arbitrary constants in the solutions of problems like the above, treated by the method of this work, seems to imply, that definite solution is impossible, and to mark the point where inquiry ought to stop. We possess indeed the means of interpreting those constants, but the experience which is thus indicated is as much beyond our reach as the experience which would preclude the necessity of any attempt at solution whatever.
+        </p>
+        <p>
+            Another difficulty attendant upon these questions, and inherent, perhaps, in the very constitution of our faculties, is that of precisely defining what is meant by Order. The manifestations of that principle, except in very complex instances, we have no difficulty in detecting, nor do we hesitate to impute to it an almost necessary foundation in causes operating under Law. But to assign to it a standard of <em>numerical</em> value would be a vain, not to say a presumptuous, endeavour. Yet must the attempt be made, before we can aspire to weigh with accuracy the probabilities of different constitutions of the universe, so as to determine the elements upon which alone a definite solution of the problems in question can be established.
+        </p>
+    </section>
+
+    <!-- Original: article 23. -->
+    <section xml:id="ch20-art-23">
+        <title/>
+        <p>
+            The most usual mode of endeavouring to evade the <em>necessary</em> arbitrariness of the solution of problems in the theory of
+            <!-- page 369 (PDF 385) -->
+            probabilities which rest upon insufficient data, is to assign to some element whose real probability is unknown all possible degrees of probability; to suppose that these degrees of probability are themselves equally probable; and, regarding them as so many distinct causes of the phænomenon observed, to apply the theorems which represent the case of an effect due to some one of a number of equally probable but mutually exclusive causes (<xref ref="ch20-problem-9" text="custom">Problem 9</xref>). For instance, the rising of the sun after a certain interval of darkness having been observed <m>m</m> times in succession, the probability of its again rising under the same circumstances is determined, on received principles, in the following manner. Let <m>p</m> be any unknown probability between 0 and 1, and <m>c</m> (infinitesimal and constant) the probability, that the probability of the sun's rising after an interval of darkness lies between the limits <m>p</m> and <m>p + dp</m>. Then the probability that the sun will rise <m>m</m> times in succession is
+            <md>
+                <mrow>c\int_0^1 p^m\,dp;</mrow>
+            </md>
+            and the probability that he will do this, and will rise again, or, which is the same thing, that he will rise <m>m + 1</m> times in succession, is
+            <md>
+                <mrow>c\int_0^1 p^{m+1}\,dp,</mrow>
+            </md>
+            Hence the probability that if he rise <m>m</m> times in succession, he will rise the <m>m + 1^{\text{th}}</m> time, is
+            <md>
+                <mrow>\frac{c\int_0^1 p^{m+1}\,dp}{c\int_0^1 p^m\,dp} = \frac{m + 1}{m + 2},</mrow>
+            </md>
+            the known and generally received solution.
+        </p>
+        <p>
+            The above solution is usually founded upon a supposed analogy of the problem with that of the drawing of balls from an urn containing a mixture of black and white balls, between which all possible numerical ratios are assumed to be equally probable. And it is remarkable, that there are two or three distinct hypotheses which lead to the same final result. For instance, if the balls are finite in number, and those which are drawn are not
+            <!-- page 370 (PDF 386) -->
+            replaced, or if they are infinite in number, whether those drawn are replaced or not, then, supposing that <m>m</m> successive drawings have yielded only white balls, the probability of the issue of a white ball at the <m>m + 1^{\text{th}}</m> drawing is
+            <md>
+                <mrow>\frac{m + 1}{m + 2}.</mrow>
+            </md>
+            <fn xml:id="ch20-fn-11">See a memoir by Bishop Terrot, <pubtitle>Edinburgh Phil. Trans.</pubtitle> vol. xx. Part iv.</fn><!-- The footnote mark is printed after the display, at its full stop (PDF 386); a footnote cannot stand inside a display, so it follows it. -->
+        </p>
+        <p>
+            It has been said, that the principle involved in the above and in similar applications is that of the equal distribution of our knowledge, or rather of our ignorance<mdash/>the assigning to different states of things of which we know nothing, and upon the very ground that we know nothing, equal degrees of probability. I apprehend, however, that this is an arbitrary method of procedure. Instances may occur, and one such has been adduced, in which different hypotheses lead to the same final conclusion. But those instances are exceptional. With reference to the particular problem in question, it is shown in the memoir cited, that there is one hypothesis, viz., when the balls are finite in number and not replaced, which leads to a different conclusion, and it is easy to see that there are other hypotheses, as strictly involving the principle of the <q>equal distribution of knowledge or ignorance,</q> which would also conduct to conflicting results.
+        </p>
+    </section>
+
+    <!-- Original: article 24. -->
+    <section xml:id="ch20-art-24">
+        <title/>
+        <p>
+            For instance, let the case of sunrise be represented by the drawing of a white ball from a bag containing an infinite number of balls, which are all either black or white, and let the assumed principle be, that <em>all possible constitutions of the system of balls are equally probable.</em> By a constitution of the system, I mean an arrangement which assigns to every ball in the system a determinate colour, either black or white. Let us thence seek the probability, that if <m>m</m> white balls are drawn in <m>m</m> drawings, a white ball will be drawn in the <m>m + 1^{\text{th}}</m> drawing.
+        </p>
+        <p>
+            First, suppose the number of the balls to be <m>\mu</m>, and let the symbols <m>x_1, x_2, \ldots x_\mu</m> be appropriated to them in the following manner. Let <m>x_i</m> denote that event which consists in the <m>i^{\text{th}}</m> ball of the system being white, the proposition declaratory of such a state of things being <m>x_i = 1</m>. In like manner the compound
+            <!-- page 371 (PDF 387) -->
+            symbol <m>1 - x_i</m> will represent the circumstance of the <m>i^{\text{th}}</m> ball being black. It is evident that the several constituents formed of the entire set of symbols <m>x_1, x_2, \ldots x_\mu</m> will represent in like manner the several possible constitutions of the system of balls with respect to blackness and whiteness, and the number of such constitutions being <m>2^\mu</m>, the probability of each will, in accordance with the hypothesis, be <m>\frac{1}{2^\mu}</m>. This is the value which we should find if we substituted in the expression of any constituent for each of the symbols <m>x_1, x_2, \ldots x_\mu</m>, the value <m>\frac{1}{2}</m>. Hence, then, the probability of any event which can be expressed as a series of constituents of the above description, will be found by substituting in such expression the value <m>\frac{1}{2}</m> for each of the above symbols.
+        </p>
+        <p>
+            Now the larger <m>\mu</m> is, the less probable it is that any ball which has been drawn and replaced will be drawn again. As <m>\mu</m> approaches to infinity, this probability approaches to 0. And this being the case, the state of the balls actually drawn can be expressed as a logical function of <m>m</m> of the symbols <m>x_1, \ldots x_2 \ldots x_\mu</m>, and therefore, by development, as a series of constituents of the said <m>m</m> symbols. Hence, therefore, its probability will be fonnd<!-- As printed: "fonnd" (PDF 387, zoomed at 800 dpi). --> by substituting for each of the symbols, whether in the undeveloped or the developed form, the value <m>\frac{1}{2}</m>. But this is the very substitution which it would be necessary, and which it would suffice, to make, if the probability of a white ball at each drawing were known, <em>à priori</em>, to be <m>\frac{1}{2}</m>.
+        </p>
+        <p>
+            It follows, therefore, that if the number of balls be infinite, and all constitutions of the system equally probable, the probability of drawing <m>m</m> white balls in succession will be <m>\frac{1}{2^m}</m>, and the probability of drawing <m>m + 1</m> white balls in succession <m>\frac{1}{2^{m+1}}</m>; whence the probability that after <m>m</m> white balls have been drawn, the next drawing will furnish a white one, will be <m>\frac{1}{2}</m>. In other
+            <!-- page 372 (PDF 388) -->
+            words, past experience does not in this case affect future expectation.
+        </p>
+    </section>
+
+    <!-- Original: article 25. -->
+    <section xml:id="ch20-art-25">
+        <title/>
+        <p>
+            It may be satisfactory to verify this result by ordinary methods. To accomplish this, we shall seek<mdash/>
+        </p>
+        <p>
+            First: The probability of drawing <m>r</m> white balls, and <m>p - r</m> black balls, in <m>p</m> trials, out of a bag containing <m>\mu</m> balls, every ball being replaced after drawing, and all constitutions of the systems being equally probable, <em>à priori</em>.
+        </p>
+        <p>
+            Secondly: The value which this probability assumes when <m>\mu</m> becomes infinite.
+        </p>
+        <p>
+            Thirdly: The probability hence derived, that if <m>m</m> white balls are drawn in succession, the <m>m + 1^{\text{th}}</m> ball drawn will be white also.
+        </p>
+        <p>
+            The probability that <m>r</m> white balls and <m>p - r</m> black ones will be drawn in <m>p</m> trials out of an urn containing <m>\mu</m> balls, each ball being replaced after trial, and all constitutions of the system as above defined being equally probable, is equal to the sum of the probabilities of the same result upon the separate hypotheses of there being no white balls, 1 white ball,<mdash/>lastly <m>\mu</m> white balls in the urn. Therefore, it is the sum of the probabilities of this result on the hypothesis of there being <m>n</m> white balls, <m>n</m> varying from 0 to <m>\mu</m>.
+        </p>
+        <p>
+            Now supposing that there are <m>n</m> white balls, the probability of drawing a white ball in a single drawing is <m>\frac{n}{\mu}</m>, and the probability of drawing <m>r</m> white balls and <m>p - r</m> black ones in a particular order in <m>p</m> drawings, is
+            <md>
+                <mrow>\left(\frac{n}{\mu}\right)^r\left(1 - \frac{n}{\mu}\right)^{p-r}.</mrow>
+            </md>
+            But there being as many such orders as there are combinations of <m>r</m> things in <m>p</m> things, the total probability of drawing <m>r</m> white balls in <m>p</m> drawings out of the system of <m>\mu</m> balls of which <m>n</m> are white, is
+            <md>
+                <mrow xml:id="ch20-art25-eq-1">\frac{p(p - 1) \ldots (p - r + 1)}{1 \,.\, 2 \ldots r}\left(\frac{n}{\mu}\right)^r\left(1 - \frac{n}{\mu}\right)^{p-r}. \tag{1}</mrow>
+            </md>
+            Again, the number of constitutions of the system of <m>\mu</m> balls, which admit of exactly <m>n</m> balls being white, is
+            <!-- page 373 (PDF 389) -->
+            <md>
+                <mrow>\frac{\mu(\mu - 1) \ldots (\mu - n + 1)}{1 \,.\, 2 \ldots n},</mrow>
+            </md>
+            and the number of possible constitutions of the system is <m>2^\mu</m>.
+        </p>
+        <p>
+            Hence the probability that exactly <m>n</m> balls are white is
+            <md>
+                <mrow>\frac{\mu(\mu - 1) \ldots (\mu - n + 1)}{1 \,.\, 2 \ldots n 2^\mu}.</mrow>
+            </md>
+            Multiplying (<xref ref="ch20-art25-eq-1" text="custom">1</xref>) by this expression, and taking the sum of the products from <m>n = 0</m> to <m>n = \mu</m>, we have
+            <md>
+                <mrow xml:id="ch20-art25-eq-2">\frac{p(p - 1) \ldots p - r + 1}{1 \,.\, 2 \ldots r}\Sigma_{n=0}^{n=\mu}\frac{\mu(\mu - 1) \ldots \mu - n + 1}{1 \,.\, 2 \ldots n 2^\mu}\left(\frac{n}{\mu}\right)^r\left(1 - \frac{n}{\mu}\right)^{p=r}, \tag{2}</mrow>
+            </md>
+            <!-- As printed: the exponent "p = r" (PDF 389, zoomed); the Errata (PDF 441): "373, 7, for p=r read p − r". -->
+            for the expression of the total probability, that out of a system of <m>\mu</m> balls of which all constitutions are equally probable, <m>r</m> white balls will issue in <m>p</m> drawings. Now
+            <md>
+                <mrow>\amp \Sigma_{n=0}^{n=\mu}\frac{\mu(\mu - 1) \ldots (\mu - n + 1)}{1 \,.\, 2 \ldots n \,.\, 2^\mu}\left(\frac{n}{\mu}\right)^r\left(1 - \frac{n}{\mu}\right)^{p-r}</mrow>
+                <mrow>\amp = \Sigma_{n=0}^{n=\mu}\frac{\mu(\mu - 1) \ldots (\mu - n + 1)}{1 \,.\, 2 \ldots n 2^\mu}\left(\frac{n}{\mu}\right)^r\left(1 - \frac{n}{\mu}\right)^{p-r}\varepsilon^{n\theta} \ldots (\theta = 0)</mrow>
+                <mrow>\amp = \frac{1}{2^\mu}\left(\frac{D}{\mu}\right)^r\left(1 - \frac{D}{\mu}\right)^{p-r}\Sigma_{n=0}^{n=\mu}\frac{\mu(\mu - 1) \ldots (\mu - n + 1)}{1 \,.\, 2 \ldots n}\varepsilon^{n\theta}</mrow>
+                <mrow xml:id="ch20-art25-eq-3">\amp = \frac{1}{2^\mu}\left(\frac{D}{\mu}\right)^r\left(1 - \frac{D}{\mu}\right)^{p-r}(1 + \varepsilon^\theta)^\mu, \tag{3}</mrow>
+            </md>
+            <m>D</m> standing for the symbol <m>\frac{d}{d\theta}</m>, so that <m>\phi(D)\varepsilon_{n\theta} = \phi(n)\varepsilon^{n\theta}</m>.<!-- As printed: "ε" with the subscript "nθ" in the first member (PDF 389, zoomed at 700 dpi). --> But by a known theorem,
+            <md>
+                <mrow>t^m = 1 + \Delta 0^m t + \frac{\Delta^2 0^m}{1 \,.\, 2}t(t - 1) + \frac{\Delta^3 0^m}{1 \,.\, 2 \,.\, 3}t(t - 1)(t - 2).</mrow>
+                <mrow>\therefore\ D^m(1 + \varepsilon^\theta)^\mu = \{1 + \Delta 0^m D + \frac{\Delta^2 0^m}{1 \,.\, 2}D(D - 1) + \text{\&amp;c.}\}(1 + \varepsilon^\theta)^\mu.</mrow>
+            </md>
+            <!-- As printed: the leading term "1" in these two lines and in the next display; the Errata (PDF 441): "373, 3, 5, and 6 from bottom, for 1 read 0^m". -->
+            In the second member let <m>\varepsilon^\theta = x</m>, then
+            <md>
+                <mrow>D^m(1 + \varepsilon^\theta)^\mu = (1 + \Delta 0^m x\frac{d}{dx} + \frac{\Delta^2 0^m}{1 \,.\, 2}x^2\frac{d^2}{dx^2} + \text{\&amp;c.})(1 + x)^\mu,</mrow>
+            </md>
+            since
+            <md>
+                <mrow>D(D - 1) \ldots (D - i + 1) = x^i\left(\frac{d}{dx}\right)^i.</mrow>
+            </md>
+        </p>
+        <!-- page 374 (PDF 390) -->
+        <p>
+            In the second member of the above equation, performing the differentiations and making <m>x = 1</m> (since <m>\theta = 0</m>), we get
+            <md>
+                <mrow>D^m(1 + \varepsilon^\theta)^\mu = \mu(\Delta 0^m)2^{\mu-1} + \frac{\mu(\mu - 1)}{1 \,.\, 2}(\Delta^2 0^m)2^{\mu-2} + \text{\&amp;c.}</mrow>
+            </md>
+            The last term of the second member of this equation will be
+            <md>
+                <mrow>\frac{\mu(\mu - 1) \ldots (\mu - m + 1)\Delta^m 0^m}{1 \,.\, 2 \ldots m}2^{\mu-m} = \mu(\mu - 1) \ldots (\mu - m + 1)2^{\mu-m};</mrow>
+            </md>
+            since <m>\Delta^m 0^m = 1 \,.\, 2 \ldots m</m>. When <m>\mu</m> is a large quantity this term exceeds all the others in value, and as <m>\mu</m> approaches to infinity tends to become infinitely great in comparison with them. And as moreover it assumes the form <m>\mu^m 2^{\mu-m}</m>, we have, on passing to the limit,
+            <md>
+                <mrow>D^m(1 + \varepsilon^\theta)^\mu = \mu^m 2^{\mu-m} = \left(\frac{\mu}{2}\right)^m 2^\mu.</mrow>
+            </md>
+        </p>
+        <p>
+            Hence if <m>\phi(D)</m> represent any function of the symbol <m>D</m>, which is capable of being expanded in a series of ascending powers of <m>D</m>, we have
+            <md>
+                <mrow xml:id="ch20-art25-eq-4">\phi(D)(1 + \varepsilon^\theta)^\mu = \phi\left(\frac{\mu}{2}\right)2^\mu, \tag{4}</mrow>
+            </md>
+            if <m>\theta = 0</m> and <m>\mu = \infty</m>. Strictly speaking, this implies that the ratio of the two members of the above equation approaches a state of equality, as <m>\mu</m> increases towards infinity, <m>\theta</m> being equal to 0.
+        </p>
+        <p>
+            By means of this theorem, the last member of (<xref ref="ch20-art25-eq-3" text="custom">3</xref>) reduces to the form
+            <md>
+                <mrow>\frac{1}{2^\mu}\left(\frac{1}{2}\right)^r\left(1 - \frac{1}{2}\right)^{p-r}2^\mu = \left(\frac{1}{2}\right)^p.</mrow>
+            </md>
+            Hence (<xref ref="ch20-art25-eq-2" text="custom">2</xref>) gives
+            <md>
+                <mrow>\frac{p(p - 1) \ldots (p - r + 1}{1 \,.\, 2 \ldots r}\left(\frac{1}{2}\right)^p,</mrow>
+            </md>
+            <!-- As printed: "(p − r + 1" without its closing bracket, and no equation number (PDF 390). -->
+            as the expression for the probability that from an urn containing an infinite number of black and white balls, all constitutions of the system being equally probable, <m>r</m> white balls will issue in <m>p</m> drawings.
+        </p>
+        <p>
+            Hence, making <m>p = m</m>, <m>r = m</m>, the probability that in <m>m</m> drawings all the balls will be white is <m>\left(\frac{1}{2}\right)^m</m>, and the probability that this
+            <!-- page 375 (PDF 391) -->
+            will be the case, and that moreover the <m>m + 1^{\text{th}}</m> drawing will yield a white ball is <m>\left(\frac{1}{2}\right)^{m+1}</m>, whence the probability, that if the first <m>m</m> drawings yield white balls only, the <m>m + 1^{\text{th}}</m> drawing will also yield a white ball, is
+            <md>
+                <mrow>\left(\frac{1}{2}\right)^{m+1} \div \left(\frac{1}{2}\right)^m = \frac{1}{2};</mrow>
+            </md>
+            and generally, any proposed result will have the same probability as if it were an even chance whether each particular drawing yielded a white or a black ball. This agrees with the conclusion before obtained.
+        </p>
+    </section>
+
+    <!-- Original: article 26. -->
+    <section xml:id="ch20-art-26">
+        <title/>
+        <p>
+            These results only illustrate the fact, that when the defect of data is supplied by hypothesis, the solutions will, in general, vary with the nature of the hypotheses assumed; so that the question still remains, only more definite in form, whether the principles of the theory of probabilities serve to guide us in the election of such hypotheses. I have already expressed my conviction that they do not<mdash/>a conviction strengthened by other reasons than those above stated. Thus, a definite solution of a problem having been found by the method of this work, an equally definite solution is sometimes attainable by the same method when one of the data, suppose Prob. <m>x = p_1</m> is omitted. But I have not been able to discover any mode of deducing the second solution from the first by <em>integration</em>, with respect to <m>p</m> supposed variable within limits determined by Chap. xix.<!-- XREF: ch19, Chap. xix. --> This deduction would, however, I conceive, be possible, were the principle adverted to in <xref ref="ch20-art-23" text="custom">Art. 23</xref> valid. Still it is with diffidence that I express my dissent on these points from mathematicians generally, and more especially from one who, of English writers, has most fully entered into the spirit and the methods of Laplace; and I venture to hope, that a question, second to none other in the Theory of Probabilities in importance, will receive the careful attention which it deserves.
+        </p>
+    </section>
 </chapter>
