@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Transcribed from: George Boole, An investigation of the laws of thought, London, Walton and Maberly, 1854. -->
+<!-- Catalog record: books/boole-investigation-laws-thought-1854.yml.  Scan: internet-archive investigationofl00boolrich. -->
+<!-- Each entry is its own file in entries/, written by one entry job; the working papers are in ../transcription. -->
+<pretext xml:lang="en-GB" xmlns:xi="http://www.w3.org/2001/XInclude">
+    <docinfo>
+        <directories external="../assets"/>
+        <!-- Macros for the whole book, in forms MathJax accepts.  An entry job adds the -->
+        <!-- ones its entry needs, one per line, and never changes or removes another's.  -->
+        <macros>
+        </macros>
+    </docinfo>
+
+    <book xml:id="book-boole-investigation-laws-thought-1854">
+        <title>An investigation of the laws of thought</title>
+        <subtitle>On which are founded the mathematical theories of logic and probabilities</subtitle>
+
+        <frontmatter>
+            <!-- The authors and the colophon's text, kept up to date by the catalog. -->
+            <xi:include href="bibinfo.ptx"/>
+            <titlepage>
+                <titlepage-items/>
+            </titlepage>
+            <colophon xml:id="porism-colophon">
+                <colophon-items/>
+            </colophon>
+            <!-- Original: Dedication, printed pages ? -->
+            <xi:include href="entries/dedication.ptx"/>
+            <!-- Original: Preface, printed pages iii-v -->
+            <xi:include href="entries/preface.ptx"/>
+        </frontmatter>
+
+        <!-- Original: I. Nature and design of this work, printed pages 1-23 -->
+        <xi:include href="entries/ch1.ptx"/>
+        <!-- Original: II. Of signs in general, and of the signs appropriate to the science of logic in particular; also of the laws to which that class of signs are subject, printed pages 24-38 -->
+        <xi:include href="entries/ch2.ptx"/>
+        <!-- Original: III. Derivation of the laws of the symbols of logic from the laws of the operations of the human mind, printed pages 39-51 -->
+        <xi:include href="entries/ch3.ptx"/>
+        <!-- Original: IV. Of the division of propositions into the two classes of “primary” and “secondary;” of the characteristic properties of those classes, and of the laws of the expression of primary propositions, printed pages 52-65 -->
+        <xi:include href="entries/ch4.ptx"/>
+        <!-- Original: V. Of the fundamental principles of symbolical reasoning, and of the expansion or development of expressions involving logical symbols, printed pages 66-79 -->
+        <xi:include href="entries/ch5.ptx"/>
+        <!-- Original: VI. Of the general interpretation of logical equations, and the resulting analysis of propositions. Also, of the condition of interpretability of logical functions, printed pages 80-98 -->
+        <xi:include href="entries/ch6.ptx"/>
+        <!-- Original: VII. On elimination, printed pages 99-113 -->
+        <xi:include href="entries/ch7.ptx"/>
+        <!-- Original: VIII. On the reduction of systems of propositions, printed pages 114-129 -->
+        <xi:include href="entries/ch8.ptx"/>
+        <!-- Original: IX. On certain methods of abbreviation, printed pages 130-149 -->
+        <xi:include href="entries/ch9.ptx"/>
+        <!-- Original: X. Of the conditions of a perfect method, printed pages 150-158 -->
+        <xi:include href="entries/ch10.ptx"/>
+        <!-- Original: XI. Of secondary propositions, and of the principles of their symbolical expression, printed pages 159-176 -->
+        <xi:include href="entries/ch11.ptx"/>
+        <!-- Original: XII. Of the methods and processes to be adopted in the treatment of secondary propositions, printed pages 177-184 -->
+        <xi:include href="entries/ch12.ptx"/>
+        <!-- Original: XIII. Analysis of a portion of Dr. Samuel Clarke’s “Demonstration of the Being and Attributes of God,” and of a portion of the “Ethica Ordine Geometrico Demonstrata” of Spinoza, printed pages 185-218 -->
+        <xi:include href="entries/ch13.ptx"/>
+        <!-- Original: XIV. Example of the analysis of a system of equations by the method of reduction to a single equivalent equation V = 0, wherein V satisfies the condition V (1 - V) = 0, printed pages 219-225 -->
+        <xi:include href="entries/ch14.ptx"/>
+        <!-- Original: XV. The Aristotelian logic and its modern extensions, examined by the method of this treatise, printed pages 226-242 -->
+        <xi:include href="entries/ch15.ptx"/>
+        <!-- Original: XVI. On the theory of probabilities, printed pages 243-252 -->
+        <xi:include href="entries/ch16.ptx"/>
+        <!-- Original: XVII. Demonstration of a general method for the solution of problems in the theory of probabilities, printed pages 253-275 -->
+        <xi:include href="entries/ch17.ptx"/>
+        <!-- Original: XVIII. Elementary illustrations of the general method in probabilities, printed pages 276-294 -->
+        <xi:include href="entries/ch18.ptx"/>
+        <!-- Original: XIX. Of statistical conditions, printed pages 295-319 -->
+        <xi:include href="entries/ch19.ptx"/>
+        <!-- Original: XX. Problems relating to the connexion of causes and effects, printed pages 320-375 -->
+        <xi:include href="entries/ch20.ptx"/>
+        <!-- Original: XXI. Particular application of the previous general method to the question of the probability of judgments, printed pages 376-398 -->
+        <xi:include href="entries/ch21.ptx"/>
+        <!-- Original: XXII. On the nature of science, and the constitution of the intellect, printed pages 399-424 -->
+        <xi:include href="entries/ch22.ptx"/>
+
+        <backmatter>
+            <!-- Original: Errata, printed pages ? -->
+            <xi:include href="entries/errata.ptx"/>
+        </backmatter>
+    </book>
+</pretext>
