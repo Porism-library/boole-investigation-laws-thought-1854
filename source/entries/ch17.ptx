@@ -2,7 +2,738 @@
 <!-- Original: XVII. Demonstration of a general method for the solution of problems in the theory of probabilities -->
 <chapter xml:id="ch17" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Demonstration of a general method for the solution of problems in the theory of probabilities</title>
-    <p>
-        Not yet transcribed (printed pages 253-275).
-    </p>
+    <!-- page 253 (PDF 269) -->
+
+    <!-- Original: article 1. -->
+    <section xml:id="ch17-art-1">
+        <title/>
+        <p>
+            It has been defined (XVI. 2<!-- XREF: ch16, article 2 -->), that <q>the measure of the probability of an event is the ratio of the number of cases favourable to that event, to the total number of cases favourable or unfavourable, and all equally possible.</q> In the following investigations the term probability will be used in the above sense of <q>measure of probability.</q>
+        </p>
+        <p>
+            From the above definition we may deduce the following conclusions.
+        </p>
+        <!-- Original: I. (a numbered principle, run in as a paragraph with no heading word; its justification follows in the same printed paragraph from "For the cases") -->
+        <principle xml:id="ch17-principle-1">
+            <statement>
+                <p>
+                    When it is certain that an event will occur, the probability of that event, in the above mathematical sense, is 1.
+                </p>
+            </statement>
+        </principle>
+        <p>
+            For the cases which are favourable to the event, and the cases which are possible, are in this instance the same.
+        </p>
+        <p>
+            Hence, also, if <m>p</m> be the probability that an event <m>x</m> will happen, <m>1 - p</m> will be the probability that the said event will not happen. To deduce this result directly from the definition, let <m>m</m> be the number of cases favourable to the event <m>x</m>, <m>n</m> the number of cases possible, then <m>n - m</m> is the number of cases unfavourable to the event <m>x</m>. Hence, by definition,
+            <md>
+                <mrow>\frac{m}{n} = \text{probability that } x \text{ will happen.}</mrow>
+                <mrow>\frac{n-m}{n} = \text{probability that } x \text{ will not happen.}</mrow>
+            </md>
+            But
+            <md>
+                <mrow>\frac{n-m}{n} = 1 - \frac{m}{n} = 1 - p.</mrow>
+            </md>
+        </p>
+        <!-- Original: II. -->
+        <principle xml:id="ch17-principle-2">
+            <statement>
+                <p>
+                    The probability of the concurrence of any two events is the product of the probability of either of those events by the probability that if that event occur, the other will occur also.
+                </p>
+            </statement>
+        </principle>
+        <p>
+            Let <m>m</m> be the number of cases favourable to the happening of the first event, and <m>n</m> the number of equally possible cases unfavourable to it; then the probability of the first event is, by defini<!-- page 254 (PDF 270) -->tion, <m>\frac{m}{m+n}</m>. Of the <m>m</m> cases favourable to the first event, let <m>l</m> cases be favourable to the conjunction of the first and second events, then, by definition, <m>\frac{l}{m}</m> is the probability that if the first event happen, the second also will happen. Multiplying these fractions together, we have
+            <md>
+                <mrow>\frac{m}{m+n} \times \frac{l}{m} = \frac{l}{m+n}.</mrow>
+            </md>
+            But the resulting fraction <m>\frac{l}{m+n}</m> has for its numerator the number of cases favourable to the conjunction of events, and for its denominator, the number <m>m + n</m> of possible cases. Therefore, it represents the probability of the joint occurrence of the two events.
+        </p>
+        <p>
+            Hence, if <m>p</m> be the probability of any event <m>x</m>, and <m>q</m> the probability that if <m>x</m> occur <m>y</m> will occur, the probability of the conjunction <m>xy</m> will be <m>pq</m>.
+        </p>
+        <!-- Original: III. -->
+        <principle xml:id="ch17-principle-3">
+            <statement>
+                <p>
+                    The probability that if an event <m>x</m> occur, the event <m>y</m> will occur, is a fraction whose numerator is the probability of their joint occurrence, and denominator the probability of the occurrence of the event <m>x</m>.
+                </p>
+            </statement>
+        </principle>
+        <p>
+            This is an immediate consequence of <xref ref="ch17-principle-2" text="custom">Principle 2nd</xref>.
+        </p>
+        <!-- Original: IV. -->
+        <principle xml:id="ch17-principle-4">
+            <statement>
+                <p>
+                    The probability of the occurrence of some one of a series of exclusive events is equal to the sum of their separate probabilities.
+                </p>
+            </statement>
+        </principle>
+        <p>
+            For let <m>n</m> be the number of possible cases; <m>m_1</m> the number of those cases favourable to the first event; <m>m_2</m> the number of cases favourable to the second, &amp;c. Then the separate probabilities of the events are <m>\frac{m_1}{n}</m>, <m>\frac{m_2}{n}</m>, &amp;c. Again, as the events are exclusive, none of the cases favourable to one of them is favourable to another; and, therefore, the number of cases favourable to some one of the series will be <m>m_1 + m_2 \ldotp\ldotp</m>, and the probability of some one of the series happening will be <m>\frac{m_1 + m_2 \ldots}{n}</m>. But this is the sum of the previous fractions, <m>\frac{m_1}{n}</m>, <m>\frac{m_2}{n}</m>, &amp;c. Whence the principle is manifest.
+        </p>
+    </section>
+
+    <!-- page 255 (PDF 271) -->
+    <!-- Original: article 2. -->
+    <section xml:id="ch17-art-2">
+        <title/>
+        <!-- Original: unnumbered "Definition.—" (small capitals), run in after the article number -->
+        <definition xml:id="ch17-definition-independent">
+            <statement>
+                <p>
+                    Two events are said to be independent when the probability of the happening of either of them is unaffected by our expectation of the occurrence or failure of the other.
+                </p>
+            </statement>
+        </definition>
+        <p>
+            From this definition, combined with <xref ref="ch17-principle-2" text="custom">Principle II.</xref>, we have the following conclusion:
+        </p>
+        <!-- Original: V. -->
+        <principle xml:id="ch17-principle-5">
+            <statement>
+                <p>
+                    The probability of the concurrence of two independent events is equal to the product of the separate probabilities of those events.
+                </p>
+            </statement>
+        </principle>
+        <p>
+            For if <m>p</m> be the probability of an event <m>x</m>, <m>q</m> that of an event <m>y</m> regarded as quite independent of <m>x</m>, then is <m>q</m> also the probability that if <m>x</m> occur <m>y</m> will occur. Hence, by <xref ref="ch17-principle-2" text="custom">Principle II.</xref>, <m>pq</m> is the probability of the concurrence of <m>x</m> and <m>y</m>.
+        </p>
+        <p>
+            Under the same circumstances, the probability that <m>x</m> will occur and <m>y</m> not occur will be <m>p(1 - q)</m>. For <m>p</m> is the probability that <m>x</m> will occur, and <m>1 - q</m> the probability that <m>y</m> will not occur. In like manner <m>(1 - p)(1 - q)</m> will be the probability that both the events fail of occurring.
+        </p>
+    </section>
+
+    <!-- Original: article 3. -->
+    <section xml:id="ch17-art-3">
+        <title/>
+        <p>
+            There exists yet another principle, different in kind from the above, but necessary to the subsequent investigations of this chapter, before proceeding to the explicit statement of which I desire to make one or two preliminary observations.
+        </p>
+        <p>
+            I would, in the first place, remark that the distinction between simple and compound events is not one founded in the nature of events themselves, but upon the mode or connexion in which they are presented to the mind. How many separate particulars, for instance, are implied in the terms <q>To be in health,</q> <q>To prosper,</q> &amp;c., each of which might still be regarded as expressing a <q>simple event</q>? The prescriptive usages of language, which have assigned to particular combinations of events single and definite appellations, and have left unnumbered other combinations to be expressed by corresponding combinations of distinct terms or phrases, is essentially arbitrary. When, then, we designate as simple events those which are expressed by a single verb, or by what grammarians term a simple sentence, we do not thereby imply any real simplicity in the events themselves, but use the term solely with reference to grammatical expression.
+        </p>
+    </section>
+
+    <!-- page 256 (PDF 272) -->
+    <!-- Original: article 4. -->
+    <section xml:id="ch17-art-4">
+        <title/>
+        <p>
+            Now if this distinction of events, as simple or compound, is not founded in their real nature, but rests upon the accidents of language, it cannot affect the question of their mutual dependence or independence. If my knowledge of two simple events is confined to this particular fact, viz., that the probability of the occurrence of one of them is <m>p</m>, and that of the other <m>q</m>; then I regard the events as independent, and thereupon affirm that the probability of their joint occurrence is <m>pq</m>. But the ground of this affirmation is not that the events are simple ones, but that the data afford no information whatever concerning any connexion or dependence between them. When the probabilities of events are given, but all information respecting their dependence withheld, the mind regards them as independent. And this mode of thought is equally correct whether the events, judged according to actual expression, are simple or compound, i. e., whether each of them is expressed by a single verb or by a combination of verbs.
+        </p>
+    </section>
+
+    <!-- Original: article 5. -->
+    <section xml:id="ch17-art-5">
+        <title/>
+        <p>
+            Let it, however, be supposed that, together with the probabilities of certain events, we possess some definite information respecting their possible combinations. For example, let it be known that certain combinations are excluded from happening, and therefore that the remaining combinations alone are possible. Then still is the same general principle applicable. The mode in which we avail ourselves of this information in the calculation of the probability of any conceivable issue of events depends not upon the nature of the events whose probabilities and whose limits of possible connexion are given. It matters not whether they are simple or compound. It is indifferent from what source, or by what methods, the knowledge of their probabilities and of their connecting relations has been derived. We must regard the events as independent of any connexion beside that of which we have information, <em>deeming it of no consequence whether such information has been explicitly conveyed to us in the data, or thence deduced by logical inference.</em> And this leads us to the statement of the general principle in question, viz.:
+        </p>
+        <!-- Original: VI. -->
+        <principle xml:id="ch17-principle-6">
+            <statement>
+                <p>
+                    The events whose probabilities are given are to be regarded as independent of any connexion but such as is either expressed, or necessarily implied, in the data; and the mode in
+                    <!-- page 257 (PDF 273) -->
+                    which our knowledge of that connexion is to be employed is independent of the nature of the source from which such knowledge has been derived.
+                </p>
+            </statement>
+        </principle>
+        <p>
+            The practical importance of the above principle consists in the circumstance, that whatever may be the nature of the events whose probabilities are given,<mdash/>whatever the nature of the event whose probability is sought, we are always able, by an application of the Calculus of Logic, to determine the expression of the latter event as a definite combination of the former events, and definitely to assign the whole of the implied relations connecting the former events with each other. In other words, we can determine what that combination of the given events is whose probability is required, and what combinations of them are alone possible. It follows then from the above principle, that we can reason upon those events as if they were simple events, whose conditions of possible combination had been directly given by experience, and of which the probability of some definite combination is sought. The possibility of a general method in probabilities depends upon this reduction.
+        </p>
+    </section>
+
+    <!-- Original: article 6. -->
+    <section xml:id="ch17-art-6">
+        <title/>
+        <p>
+            As the investigations upon which we are about to enter are based upon the employment of the Calculus of Logic, it is necessary to explain certain terms and modes of expression which are derived from this application.
+        </p>
+        <p>
+            By the event <m>x</m>, I mean that event of which the proposition which affirms the occurrence is symbolically expressed by the equation
+            <md>
+                <mrow>x = 1.</mrow>
+            </md>
+        </p>
+        <p>
+            By the event <m>\phi(x, y, z, \ldotp\ldotp)</m>, I mean that event of which the occurrence is expressed by the equation
+            <md>
+                <mrow>\phi(x, y, z, \ldotp\ldotp) = 1.</mrow>
+            </md>
+            Such an event may be termed a compound event, in relation to the simple events <m>x</m>, <m>y</m>, <m>z</m>, which its conception involves. Thus, if <m>x</m> represent the event <q>It rains,</q> <m>y</m> the event <q>It thunders,</q> the separate occurrences of those events being expressed by the logical equations
+            <md>
+                <mrow>x = 1, \qquad y = 1,</mrow>
+            </md>
+            then will <m>x(1 - y) + y(1 - x)</m> represent the event or state of
+            <!-- page 258 (PDF 274) -->
+            things denoted by the Proposition, <q>It either rains or thunders, but not both;</q> the expression of that state of things being
+            <md>
+                <mrow>x(1-y) + y(1-x) = 1.</mrow>
+            </md>
+            If for brevity we represent the function <m>\phi(x, y, z, \ldotp\ldotp)</m>, used in the above acceptation by <m>V</m>, it is evident (VI. 13<!-- XREF: ch6, article 13 -->) that the law of duality
+            <md>
+                <mrow>V(1 - V) = 0,</mrow>
+            </md>
+            will be identically satisfied.
+        </p>
+        <p>
+            The simple events <m>x</m>, <m>y</m>, <m>z</m> will be said to be <q>conditioned</q> when they are not free to occur in every possible combination; in other words, when some compound event depending upon them is precluded from occurring. Thus the events denoted by the propositions, <q>It rains,</q> <q>It thunders,</q> are <q>conditioned</q> if the event denoted by the proposition, <q>It thunders, but does not rain,</q> is excluded from happening, so that the range of possible is less than the range of conceivable combination. Simple unconditioned events are by definition independent.
+        </p>
+        <p>
+            Any compound event is similarly said to be conditioned if it is assumed that it can only occur under a certain condition, that is, in combination with some other event constituting, by its presence, that condition.
+        </p>
+    </section>
+
+    <!-- Original: article 7. -->
+    <section xml:id="ch17-art-7">
+        <title/>
+        <p>
+            We shall proceed in the natural order of thought, from simple and unconditioned, to compound and conditioned events.
+        </p>
+        <!-- Original: Proposition I. (centred heading, small capitals; the statement is in two italic parts headed "1st." and "2ndly." in roman) -->
+        <proposition xml:id="ch17-prop-1">
+            <statement>
+                <p>
+                    1st. If <m>p</m>, <m>q</m>, <m>r</m> are the respective probabilities of any unconditioned simple events <m>x</m>, <m>y</m>, <m>z</m>, the probability of any compound event <m>V</m> will be <m>[V]</m>, this function <m>[V]</m> being formed by changing, in the function <m>V</m>, the symbols <m>x</m>, <m>y</m>, <m>z</m> into <m>p</m>, <m>q</m>, <m>r</m>, &amp;c.
+                </p>
+                <p>
+                    2ndly. Under the same circumstances, the probability that if the event <m>V</m> occur, any other event <m>V'</m> will also occur, will be <m>\frac{[VV']}{[V]}</m>, wherein <m>[VV']</m> denotes the result obtained by multiplying together the logical functions <m>V</m> and <m>V'</m>, and changing in the result <m>x</m>, <m>y</m>, <m>z</m>, &amp;c. into <m>p</m>, <m>q</m>, <m>r</m>, &amp;c.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            Let us confine our attention in the first place to the pos<!-- page 259 (PDF 275) -->sible combinations of the two simple events, <m>x</m> and <m>y</m>, of which the respective probabilities are <m>p</m> and <m>q</m>. The primary combinations of those events (V. 11<!-- XREF: ch5, article 11 -->), and their corresponding probabilities, are as follows:
+        </p>
+        <!-- Original: unnumbered, uncaptioned table, column heads "EVENTS." and "PROBABILITIES." in small capitals; the middle column has no head -->
+        <tabular halign="left">
+            <row header="yes">
+                <cell>Events.</cell>
+                <cell/>
+                <cell>Probabilities.</cell>
+            </row>
+            <row>
+                <cell><m>xy</m>,</cell>
+                <cell>Concurrence of <m>x</m> and <m>y</m>,</cell>
+                <cell><m>pq</m>.</cell>
+            </row>
+            <row>
+                <cell><m>x(1 - y)</m>,</cell>
+                <cell>Occurrence of <m>x</m> without <m>y</m>,</cell>
+                <cell><m>p(1 - q)</m>.</cell>
+            </row>
+            <row>
+                <cell><m>(1 - x)y</m>,</cell>
+                <cell>Occurrence of <m>y</m> without <m>x</m>,</cell>
+                <cell><m>(1 - p)q</m>.</cell>
+            </row>
+            <row>
+                <cell><m>(1 - x)(1 - y)</m>,</cell>
+                <cell>Conjoint failure of <m>x</m> and <m>y</m>,</cell>
+                <cell><m>(1 - p)(1 - q)</m>.</cell>
+            </row>
+        </tabular>
+        <p>
+            We see that in these cases the probability of the compound event represented by a constituent is the same function of <m>p</m> and <m>q</m> as the logical expression of that event is of <m>x</m> and <m>y</m>; and it is obvious that this remark applies, whatever may be the number of the simple events whose probabilities are given, and whose <em>joint existence or failure</em> is involved in the compound event of which we seek the probability.
+        </p>
+        <p>
+            Consider, in the second place, any <em>disjunctive</em> combination of the above constituents. The compound event, expressed in ordinary language as the occurrence of <q>either the event <m>x</m> without the event <m>y</m>, or the event <m>y</m> without the event <m>x</m>,</q> is symbolically expressed in the form <m>x(1 - y) + y(1 - x)</m>, and its probability, determined by Principles <xref ref="ch17-principle-4" text="custom">iv.</xref> and <xref ref="ch17-principle-5" text="custom">v.</xref>, is <m>p(1 - q) + q(1 - p)</m>. The latter of these expressions is the same function of <m>p</m> and <m>q</m> as the former is of <m>x</m> and <m>y</m>. And it is obvious that this is also a particular illustration of a general rule. The events which are expressed by any two or more constituents are mutually exclusive. The only possible combination of them is a <em>disjunctive</em> one, expressed in ordinary language by the conjunction <em>or</em>, in the language of symbolical logic by the sign <m>+</m>. Now the probability of the occurrence of some one out of a set of mutually exclusive events is the sum of their separate probabilities, and is expressed by connecting the expressions for those separate probabilities by the sign <m>+</m>. Thus the law above exemplified is seen to be <em>general</em>. The probability of any unconditioned event <m>V</m> will be found by changing in <m>V</m> the symbols <m>x</m>, <m>y</m>, <m>z</m>, <m>\ldotp\ldotp</m> into <m>p</m>, <m>q</m>, <m>r</m>, <m>\ldotp\ldotp</m>
+        </p>
+    </section>
+
+    <!-- Original: article 8. -->
+    <section xml:id="ch17-art-8">
+        <title/>
+        <p>
+            Again, by <xref ref="ch17-principle-3" text="custom">Principle iii.</xref>, the probability that if the event <m>V</m> occur, the event <m>V'</m> will occur with it, is expressed by a frac<!-- page 260 (PDF 276) -->tion whose numerator is the probability of the joint occurrence of <m>V</m> and <m>V'</m>, and denominator the probability of the occurrence of <m>V</m>.
+        </p>
+        <p>
+            Now the expression of that event, or state of things, which is constituted by the joint occurrence of the events <m>V</m> and <m>V'</m>, will be formed by multiplying together the expressions <m>V</m> and <m>V'</m> according to the rules of the Calculus of Logic; since whatever constituents are found in both <m>V</m> and <m>V'</m> will appear in the product, and no others. Again, by what has just been shown, the probability of the event represented by that product will be determined by changing therein <m>x</m>, <m>y</m>, <m>z</m> into <m>p</m>, <m>q</m>, <m>r</m>, <m>\ldotp\ldotp</m> Hence the numerator sought will be what <m>[VV']</m> by definition represents. And the denominator will be <m>[V]</m>, wherefore
+            <md>
+                <mrow>\text{Probability that if } V \text{ occur, } V' \text{ will occur with it} = \frac{[VV']}{[V]}.</mrow>
+            </md>
+        </p>
+    </section>
+
+    <!-- Original: article 9. -->
+    <section xml:id="ch17-art-9">
+        <title/>
+        <p>
+            For example, if the probabilities of the simple events <m>x</m>, <m>y</m>, <m>z</m> are <m>p</m>, <m>q</m>, <m>r</m> respectively, and it is required to find the probability that if either <m>x</m> or <m>y</m> occur, then either <m>y</m> or <m>z</m> will occur, we have for the logical expressions of the antecedent and consequent<mdash/>
+            <md>
+                <mrow>\text{1st.}\quad \text{Either } x \text{ or } y \text{ occurs,}\quad x(1-y) + y(1-x).</mrow>
+                <mrow>\text{2nd.}\quad \text{Either } y \text{ or } z \text{ occurs,}\quad y(1-z) + z(1-y).</mrow>
+            </md>
+            If now we multiply these two expressions together according to the rules of the Calculus of Logic, we shall have for the expression of the concurrence of antecedent and consequent,
+            <md>
+                <mrow>xz(1-y) + y(1-x)(1-z).</mrow>
+            </md>
+            Changing in this result <m>x</m>, <m>y</m>, <m>z</m> into <m>p</m>, <m>q</m>, <m>r</m>, and similarly transforming the expression of the antecedent, we find for the probability sought the value
+            <md>
+                <mrow>\frac{pr(1-q) + q(1-p)(1-r)}{p(1-q) + q(1-p)}.</mrow>
+            </md>
+            The special function of the calculus, in a case like the above, is to supply the office of the reason in determining what are the conjunctures involved at once in the consequent and the antecedent. But the advantage of this application is almost entirely
+            <!-- page 261 (PDF 277) -->
+            prospective, and will be made manifest in a subsequent proposition.
+        </p>
+    </section>
+
+    <!-- Original: article 10. -->
+    <section xml:id="ch17-art-10">
+        <title/>
+        <!-- Original: Proposition II. (centred heading above the article number "10.", which opens the italic statement) -->
+        <proposition xml:id="ch17-prop-2">
+            <statement>
+                <p>
+                    It is known that the probabilities of certain simple events <m>x</m>, <m>y</m>, <m>z</m>, <m>\ldotp\ldotp</m> are <m>p</m>, <m>q</m>, <m>r</m>, <m>\ldotp\ldotp</m> respectively when a certain condition <m>V</m> is satisfied; <m>V</m> being in expression a function of <m>x</m>, <m>y</m>, <m>z</m>, <m>\ldotp\ldotp</m> Required the absolute probabilities of the events <m>x</m>, <m>y</m>, <m>z</m>, <m>\ldotp\ldotp</m>, that is, the probabilities of their respective occurrence independently of the condition <m>V</m>.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            Let <m>p'</m>, <m>q'</m>, <m>r'</m>, &amp;c., be the probabilities required, i. e. the probabilities of the events <m>x</m>, <m>y</m>, <m>z</m>, <m>\ldotp\ldotp</m>, regarded not only as simple, but as independent events. Then by <xref ref="ch17-prop-1" text="custom">Prop. i.</xref> the probabilities that these events will occur when the condition <m>V</m>, represented by the logical equation <m>V = 1</m>, is satisfied, are
+            <md>
+                <mrow>\frac{[xV]}{[V]}, \quad \frac{[yV]}{[V]}, \quad \frac{[zV]}{[V]}, \text{ \&amp;c.,}</mrow>
+            </md>
+            in which <m>[xV]</m> denotes the result obtained by multiplying <m>V</m> by <m>x</m>, according to the rules of the Calculus of Logic, and changing in the result <m>x</m>, <m>y</m>, <m>z</m>, into <m>p'</m>, <m>q'</m>, <m>r'</m>, &amp;c. But the above conditioned probabilities are by hypothesis equal to <m>p</m>, <m>q</m>, <m>r</m>, <m>\ldotp\ldotp</m> respectively. Hence we have,
+            <md>
+                <mrow>\frac{[xV]}{[V]} = p, \quad \frac{[yV]}{[V]} = q, \quad \frac{[zV]}{[V]} = r, \text{ \&amp;c.,}</mrow>
+            </md>
+            from which system of equations equal in number to the quantities <m>p'</m>, <m>q'</m>, <m>r'</m>, <m>\ldotp\ldotp</m>, the values of those quantities may be determined.
+        </p>
+        <p>
+            Now <m>xV</m> consists simply of those constituents in <m>V</m> of which <m>x</m> is a factor. Let this sum be represented by <m>V_x</m>, and in like manner let <m>yV</m> be represented by <m>V_y</m>, &amp;c. Our equations then assume the form
+            <md>
+                <!-- Original: (1) -->
+                <mrow xml:id="ch17-eq-p2-1">\frac{[V_x]}{[V]} = p, \quad \frac{[V_y]}{[V]} = q, \text{ \&amp;c.;} \tag{1}</mrow>
+            </md>
+            where <m>[V_x]</m> denotes the results obtained by changing in <m>V_x</m> the symbols <m>x</m>, <m>y</m>, <m>z</m>, &amp;c., into <m>p</m>, <m>q</m>, <m>r</m>, &amp;c.<!-- As printed (PDF 277, checked on a zoom): p, q, r without primes. -->
+        </p>
+        <p>
+            To render the meaning of the general problem and the prin<!-- page 262 (PDF 278) -->ciple of its solution more evident, let us take the following example. Suppose that in the drawing of balls from an urn attention had only been paid to those cases in which the balls drawn were either of a particular colour, <q>white,</q> or of a particular composition, <q>marble,</q> or were marked by both these characters, no record having been kept of those cases in which a ball that was neither white nor of marble had been drawn. Let it then have been found, that whenever the supposed condition was satisfied, there was a probability <m>p</m> that a white ball would be drawn, and a probability <m>q</m> that a marble ball would be drawn: and from these data alone let it be required to find the probability that in the next drawing, without reference at all to the condition above mentioned, a white ball will be drawn; also the probability that a marble ball will be drawn.
+        </p>
+        <p>
+            Here if <m>x</m> represent the drawing of a white ball, <m>y</m> that of a marble ball, the condition <m>V</m> will be represented by the logical function
+            <md>
+                <mrow>xy + x(1-y) + (1-x)y.</mrow>
+            </md>
+            Hence we have
+            <md>
+                <mrow>V_x = xy + x(1-y) = x, \qquad V_y = xy + (1-x)y = y;</mrow>
+            </md>
+            whence
+            <md>
+                <mrow>[V_x] = p', \qquad [V_y] = q';</mrow>
+            </md>
+            and the final equations of the problem are
+            <md>
+                <mrow>\frac{p'}{p'q' + p'(1-q') + q'(1-p')} = p, \quad \frac{q'}{p'q' + p'(1-q') + q'(1-p')} = q;</mrow>
+            </md>
+            from which we find
+            <md>
+                <mrow>p' = \frac{p+q-1}{q}, \quad q' = \frac{p+q-1}{p}.</mrow>
+            </md>
+        </p>
+        <p>
+            It is seen that <m>p'</m> and <m>q'</m> are respectively proportional to <m>p</m> and <m>q</m>, as by Professor Donkin's principle they ought to be. The solution of this class of problems might indeed, by a direct application of that principle, be obtained.
+        </p>
+        <p>
+            To meet a possible objection, I here remark, that the above reasoning does not require that the drawings of a white and a marble ball should be independent, in virtue of the physical constitution of the balls. The assumption of their independence is indeed involved in the solution, but it does not rest upon any
+            <!-- page 263 (PDF 279) -->
+            prior assumption as to the nature of the balls, and their relations, or freedom from relations, of form, colour, structure, &amp;c. It is founded upon our total ignorance of all these things. Probability always has reference to the state of our <em>actual</em> knowledge, and its numerical value varies with varying information.
+        </p>
+    </section>
+
+    <!-- Original: article 11. -->
+    <section xml:id="ch17-art-11">
+        <title/>
+        <!-- Original: Proposition III. (centred heading above the article number "11.", which opens the italic statement) -->
+        <proposition xml:id="ch17-prop-3">
+            <statement>
+                <p>
+                    To determine in any question of probabilities the logical connexion of the quæsitum with the data; that is, to assign the event whose probability is sought, as a logical function of the event whose probabilities are given.<!-- "event" (singular) as printed, PDF 279, checked on a zoom. -->
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            Let <m>S</m>, <m>T</m>, &amp;c., represent any compound events whose probabilities are given, <m>S</m> and <m>T</m> being in expression known functions of the symbols <m>x</m>, <m>y</m>, <m>z</m>, &amp;c., representing simple events. Similarly let <m>W</m> represent any event whose probability is sought, <m>W</m> being also a known function of <m>x</m>, <m>y</m>, <m>z</m>, &amp;c. As <m>S, T, \ldotp\ldotp W</m> must satisfy the fundamental law of duality, we are permitted to replace them by single logical symbols, <m>s, t, \ldotp\ldotp w</m>. Assume then
+            <md>
+                <mrow>s = S, \quad t = T, \quad w = W.</mrow>
+            </md>
+        </p>
+        <p>
+            These, by the definition of <m>S, T, \ldotp\ldotp W</m>, will be a series of logical equations connecting the symbols <m>s, t, \ldotp\ldotp w</m>, with the symbols <m>x, y, z \ldotp\ldotp</m>
+        </p>
+        <p>
+            By the methods of the Calculus of Logic we can eliminate from the above system any of the symbols <m>x</m>, <m>y</m>, <m>z</m>, <m>\ldotp\ldotp</m>, representing events whose probabilities are not given, and determine <m>w</m> as a developed function of <m>s</m>, <m>t</m>, &amp;c., and of such of the symbols <m>x</m>, <m>y</m>, <m>z</m>, &amp;c., if any such there be, as correspond to events whose probabilities are given. The result will be of the form
+            <md>
+                <mrow>w = A + 0B + \frac{0}{0}C + \frac{1}{0}D,</mrow>
+            </md>
+            where <m>A</m>, <m>B</m>, <m>C</m>, and <m>D</m> comprise among them all the possible <em>constituents</em> which can be formed from the symbols <m>s</m>, <m>t</m>, &amp;c., i. e. from all the symbols representing events whose probabilities are given.
+        </p>
+        <p>
+            The above will evidently be the complete expression of the relation sought. For it fully determines the event <m>W</m>, repre<!-- page 264 (PDF 280) -->sented by the single symbol <m>w</m>, as a function or combination of the events similarly denoted by the symbols <m>s</m>, <m>t</m>, &amp;c., and it assigns by the laws of the Calculus of Logic the condition
+            <md>
+                <mrow>D = 0,</mrow>
+            </md>
+            as connecting the events <m>s</m>, <m>t</m>, &amp;c., among themselves. We may, therefore, by <xref ref="ch17-principle-6" text="custom">Principle vi.</xref>, regard <m>s</m>, <m>t</m>, &amp;c., as <em>simple</em> events, of which the combination <m>w</m>, and the condition with which it is associated <m>D</m>, are definitely determined.
+        </p>
+        <p>
+            Uniformity in the logical processes of reduction being desirable, I shall here state the order which will generally be pursued.
+        </p>
+    </section>
+
+    <!-- Original: article 12. -->
+    <section xml:id="ch17-art-12">
+        <title/>
+        <p>
+            By (VIII. 8<!-- XREF: ch8, article 8 -->), the primitive equations are reducible to the forms
+            <md>
+                <!-- Original: (1), one label for the system of four lines; the third line is a row of dots -->
+                <mrow xml:id="ch17-eq-a12-1">\begin{aligned} \amp s(1-S) + S(1-s) = 0;\\ \amp t(1-T) + T(1-t) = 0;\\ \amp \cdot\quad\cdot\quad\cdot\quad\cdot\quad\cdot\quad\cdot\quad\cdot\quad\cdot\quad\cdot\quad\cdot\\ \amp w(1-W) + W(1-w) = 0; \end{aligned} \tag{1}</mrow>
+            </md>
+            under which they can be added together without impairing their significance. We can then eliminate the symbols <m>x</m>, <m>y</m>, <m>z</m>, either separately or together. If the latter course is chosen, it is necessary, after adding together the equations of the system, to develop the result with reference to all the symbols to be eliminated, and equate to 0 the product of all the coefficients of the constituents (VII. 9<!-- XREF: ch7, article 9 -->).
+        </p>
+        <p>
+            As <m>w</m> is the symbol whose expression is sought, we may also, by Prop. iii. Chap. ix.<!-- XREF: ch9, Proposition III -->, express the result of elimination in the form
+            <md>
+                <mrow>Ew + E'(1-w) = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            <m>E</m> and <m>E'</m> being successively determined by making in the general system <xref ref="ch17-eq-a12-1" text="custom">(1)</xref>, <m>w = 1</m> and <m>w = 0</m>, and eliminating the symbols <m>x</m>, <m>y</m>, <m>z</m>, <m>\ldotp\ldotp</m> Thus the single equations from which <m>E</m> and <m>E'</m> are to be respectively determined become
+            <md>
+                <mrow>s(1-S) + S(1-s) + t(1-T) + T(1-t) \ldotp\ldotp + 1 - W = 0;</mrow>
+                <mrow>s(1-S) + S(1-s) + t(1-T) + T(1-t) + W = 0.</mrow>
+            </md>
+            From these it only remains to eliminate <m>x</m>, <m>y</m>, <m>z</m>, &amp;c., and to determine <m>w</m> by subsequent developments.
+        </p>
+        <p>
+            <!-- page 265 (PDF 281) -->
+            In the process of elimination we may, if needful, avail ourselves of the simplifications of Props. i. and ii. Chap. ix.<!-- XREF: ch9, Propositions I, II -->
+        </p>
+    </section>
+
+    <!-- Original: article 13. -->
+    <section xml:id="ch17-art-13">
+        <title/>
+        <p>
+            Should the data, beside informing us of the probabilities of events, further assign among them any explicit connexion, such connexion must be logically expressed, and the equation or equations thus formed be introduced into the general system.
+        </p>
+    </section>
+
+    <!-- Original: article 14. -->
+    <section xml:id="ch17-art-14">
+        <title/>
+        <!-- Original: Proposition IV. (centred heading above the article number "14.", which opens the italic statement) -->
+        <proposition xml:id="ch17-prop-4">
+            <statement>
+                <p>
+                    Given the probabilities of any system of events; to determine by a general method the consequent or derived probability of any other event.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            As in the last Proposition, let <m>S</m>, <m>T</m>, &amp;c., be the events whose probabilities are given, <m>W</m> the event whose probability is sought, these being known functions of <m>x</m>, <m>y</m>, <m>z</m>, &amp;c. Let us represent the data as follows:
+            <md>
+                <!-- Original: (1), one label for both lines -->
+                <mrow xml:id="ch17-eq-p4-1">\begin{aligned} \amp\text{Probability of } S = p;\\ \amp\text{Probability of } T = q; \end{aligned} \tag{1}</mrow>
+            </md>
+            and so on, <m>p</m>, <m>q</m>, &amp;c., being known numerical values. If then we represent the compound event <m>S</m> by <m>s</m>, <m>T</m> by <m>t</m>, and <m>W</m> by <m>w</m>, we find by the last proposition,
+            <md>
+                <!-- Original: (2) -->
+                <mrow xml:id="ch17-eq-p4-2">w = A + 0B + \frac{0}{0}C + \frac{1}{0}D; \tag{2}</mrow>
+            </md>
+            <m>A</m>, <m>B</m>, <m>C</m>, and <m>D</m> being functions of <m>s</m>, <m>t</m>, &amp;c. Moreover the data <xref ref="ch17-eq-p4-1" text="custom">(1)</xref> are transformed into
+            <md>
+                <!-- Original: (3) -->
+                <mrow xml:id="ch17-eq-p4-3">\text{Prob. } s = p, \quad \text{Prob. } t = q, \quad \text{\&amp;c.} \tag{3}</mrow>
+            </md>
+        </p>
+        <p>
+            Now the equation <xref ref="ch17-eq-p4-2" text="custom">(2)</xref> is resolvable into the system
+            <md>
+                <!-- Original: (4), the two lines joined by a right brace -->
+                <mrow xml:id="ch17-eq-p4-4">\left.\begin{aligned} w \amp= A + qC\\ D \amp= 0, \end{aligned}\right\} \tag{4}</mrow>
+            </md>
+            <m>q</m> being an indefinite class symbol (VI. 12<!-- XREF: ch6, article 12 -->). But since by the properties of constituents (V. Prop. iii.<!-- XREF: ch5, Proposition III -->), we have
+            <md>
+                <mrow>A + B + C + D = 1,</mrow>
+            </md>
+            the second equation of the above system may be expressed in the form
+            <md>
+                <mrow>A + B + C = 1.</mrow>
+            </md>
+        </p>
+        <p>
+            <!-- page 266 (PDF 282) -->
+            If we represent the function <m>A + B + C</m> by <m>V</m>, the system <xref ref="ch17-eq-p4-4" text="custom">(4)</xref> becomes
+            <md>
+                <!-- Original: (5) -->
+                <mrow xml:id="ch17-eq-p4-5">w = A + qC; \tag{5}</mrow>
+                <!-- Original: (6) -->
+                <mrow xml:id="ch17-eq-p4-6">V = 1. \tag{6}</mrow>
+            </md>
+        </p>
+        <p>
+            Let us for a moment consider this result. Since <m>V</m> is the sum of a series of constituents of <m>s</m>, <m>t</m>, &amp;c., it represents the compound event in which the simple events involved are those denoted by <m>s</m>, <m>t</m>, &amp;c. Hence <xref ref="ch17-eq-p4-6" text="custom">(6)</xref> shows that the events denoted by <m>s</m>, <m>t</m>, &amp;c., and whose probabilities are <m>p</m>, <m>q</m>, &amp;c., have such probabilities not as <em>independent events</em>, but as events subject to a certain condition <m>V</m>. Equation <xref ref="ch17-eq-p4-5" text="custom">(5)</xref> expresses <m>w</m> as a similarly conditioned combination of the same events.
+        </p>
+        <p>
+            Now by <xref ref="ch17-principle-6" text="custom">Principle vi.</xref> the mode in which this knowledge of the connexion of events has been obtained does not influence the mode in which, when obtained, it is to be employed. We must reason upon it as if experience had presented to us the events <m>s</m>, <m>t</m>, &amp;c., as simple events, free to enter into every combination, but possessing, when actually subject to the condition <m>V</m>, the probabilities <m>p</m>, <m>q</m>, &amp;c., respectively.
+        </p>
+        <p>
+            Let then <m>p'</m>, <m>q'</m>, <m>\ldotp\ldotp</m>, be the corresponding probabilities of such events, when the restriction <m>V</m> is removed. Then by <xref ref="ch17-prop-2" text="custom">Prop. ii.</xref> of the present chapter, these quantities will be determined by the system of equations,
+            <md>
+                <!-- Original: (7) -->
+                <mrow xml:id="ch17-eq-p4-7">\frac{[V_s]}{[V]} = p, \quad \frac{[V_t]}{[V]} = q, \text{ \&amp;c.;} \tag{7}</mrow>
+            </md>
+            and by <xref ref="ch17-prop-1" text="custom">Prop. i.</xref> the probability of the event <m>w</m> under the same condition <m>V</m> will be
+            <md>
+                <!-- Original: (8) -->
+                <mrow xml:id="ch17-eq-p4-8">\text{Prob. } w = \frac{[A + cC]}{[V]}; \tag{8}</mrow>
+            </md>
+            wherein <m>V_s</m> denotes the sum of those constituents in <m>V</m> of which <m>s</m> is a factor, and <m>[V_s]</m> what that sum becomes when <m>s</m>, <m>t</m>, <m>\ldotp\ldotp</m>, are changed into <m>p'</m>, <m>q'</m>, <m>\ldotp\ldotp</m>, respectively. The constant <m>c</m> represents the probability of the indefinite event <m>q</m>; it is, therefore, arbitrary, and admits of any value from 0 to 1.
+        </p>
+        <p>
+            Now it will be observed, that the values of <m>p'</m>, <m>q'</m>, &amp;c., are determined from <xref ref="ch17-eq-p4-7" text="custom">(7)</xref> only in order that they may be substituted in <xref ref="ch17-eq-p4-8" text="custom">(8)</xref>, so as to render Prob. <m>w</m> a function of known quantities, <m>p</m>, <m>q</m>,
+            <!-- page 267 (PDF 283) -->
+            &amp;c. It is obvious, therefore, that instead of the letters <m>p'</m>, <m>q'</m>, &amp;c., we might employ any others as <m>s</m>, <m>t</m>, &amp;c., in the same <em>quantitative</em> acceptations. This particular step would simply involve a change of meaning of the symbols <m>s</m>, <m>t</m>, &amp;c.<mdash/>their ceasing to be <em>logical</em>, and becoming <em>quantitative</em>. The systems <xref ref="ch17-eq-p4-7" text="custom">(7)</xref> and <xref ref="ch17-eq-p4-8" text="custom">(8)</xref> would then become
+            <md>
+                <!-- Original: (9) -->
+                <mrow xml:id="ch17-eq-p4-9">\frac{V_s}{V} = p, \quad \frac{V_t}{V} = q, \text{ \&amp;c.;} \tag{9}</mrow>
+                <!-- Original: (10) -->
+                <mrow xml:id="ch17-eq-p4-10">\text{Prob. } w = \frac{A + cC}{V}. \tag{10}</mrow>
+            </md>
+            In employing these, it is only necessary to determine from <xref ref="ch17-eq-p4-9" text="custom">(9)</xref> <m>s</m>, <m>t</m>, &amp;c., regarded as quantitative symbols, in terms of <m>p</m>, <m>q</m>, &amp;c., and substitute the resulting values in <xref ref="ch17-eq-p4-10" text="custom">(10)</xref>. It is evident, that <m>s</m>, <m>t</m>, &amp;c., inasmuch as they represent <em>probabilities</em>, will be positive proper fractions.
+        </p>
+        <p>
+            The system <xref ref="ch17-eq-p4-9" text="custom">(9)</xref> may be more symmetrically expressed in the form
+            <md>
+                <!-- Original: (11) -->
+                <mrow xml:id="ch17-eq-p4-11">\frac{V_s}{p} = \frac{V_t}{q} \ldotp\ldotp = V. \tag{11}</mrow>
+            </md>
+            Or we may express both <xref ref="ch17-eq-p4-9" text="custom">(9)</xref> and <xref ref="ch17-eq-p4-10" text="custom">(10)</xref> together in the symmetrical system
+            <md>
+                <!-- Original: (12) -->
+                <mrow xml:id="ch17-eq-p4-12">\frac{V_s}{p} = \frac{V_t}{q} \ldotp\ldotp = \frac{A + cC}{u} = V; \tag{12}</mrow>
+            </md>
+            wherein <m>u</m> represents Prob. <m>w</m>.
+        </p>
+    </section>
+
+    <!-- Original: article 15. -->
+    <section xml:id="ch17-art-15">
+        <title/>
+        <p>
+            It remains to interpret the constant <m>c</m> assumed to represent the probability of the indefinite event <m>q</m>. Now the <em>logical</em> equation
+            <md>
+                <mrow>w = A + qC,</mrow>
+            </md>
+            interpreted in the reverse order, implies that if either the event <m>A</m> take place, or the event <m>C</m> in connexion with the event <m>q</m>, the event <m>w</m> will take place, and not otherwise. Hence <m>q</m> represents that condition under which, if the event <m>C</m> take place, the event <m>w</m> will take place. But the probability of <m>q</m> is <m>c</m>. Hence, therefore, <m>c =</m> probability that if the event <m>C</m> take place the event <m>w</m> will take place.
+        </p>
+        <p>
+            Wherefore by <xref ref="ch17-principle-2" text="custom">Principle ii.</xref>,
+            <md>
+                <mrow>c = \frac{\text{Probability of concurrence of } C \text{ and } w}{\text{Probability of } C}.</mrow>
+            </md>
+        </p>
+        <p>
+            <!-- page 268 (PDF 284) -->
+            We may hence determine the nature of that new experience from which the actual value of <m>c</m> may be obtained. For if we substitute in <m>C</m> for <m>s</m>, <m>t</m>, &amp;c., their original expressions as functions of the simple events <m>x</m>, <m>y</m>, <m>z</m>, &amp;c., we shall form the expression of that event whose probability constitutes the denominator of the above value of <m>c</m>; and if we multiply that expression by the original expression of <m>w</m>, we shall form the expression of that event whose probability constitutes the numerator of <m>c</m>, and <em>the ratio of the frequency of this event to that of the former one, determined by new observations</em>, will give the value of <m>c</m>. Let it be remarked here, that the constant <m>c</m> does not <em>necessarily</em> make its appearance in the solution of a problem. It is only when the data are insufficient to render determinate the probability sought, that this arbitrary element presents itself, and in this case it is seen that the final logical equation <xref ref="ch17-eq-p4-2" text="custom">(2)</xref> or <xref ref="ch17-eq-p4-5" text="custom">(5)</xref> informs us how it is to be determined.
+        </p>
+        <p>
+            If that new experience by which <m>c</m> may be determined cannot be obtained, we can still, by assigning to <m>c</m> its limiting values 0 and 1, determine the limits of the probability of <m>w</m>. These are
+            <md>
+                <mrow>\begin{aligned} \text{Minor limit of Prob. } w \amp= \frac{A}{V}.\\ \text{Superior limit}\qquad\qquad \amp= \frac{A + C}{V}. \end{aligned}</mrow>
+            </md>
+            Between these limits, it is certain that the probability sought must lie independently of all new experience which does not absolutely contradict the past.
+        </p>
+        <p>
+            If the expression of the event <m>C</m> consists of many constituents, the logical value of <m>w</m> being of the form
+            <md>
+                <mrow>w = A + \frac{0}{0}C_1 + \frac{0}{0}C_2 + \text{\&amp;c.,}</mrow>
+            </md>
+            we can, instead of employing their aggregate as above, present the final solution in the form
+            <md>
+                <mrow>\text{Prob. } w = \frac{A + c_1C_1 + c_2C_2 + \text{\&amp;c.}}{V}.</mrow>
+            </md>
+            <!-- page 269 (PDF 285) -->
+            Here <m>c_1 =</m> probability that if the event <m>C_1</m> occur, the event <m>w</m> will occur, and so on for the others. Convenience must decide which form is to be preferred.
+        </p>
+    </section>
+
+    <!-- Original: article 16. -->
+    <section xml:id="ch17-art-16">
+        <title/>
+        <p>
+            The above is the complete theoretical solution of the problem proposed. It may be added, that it is applicable equally to the case in which any of the events mentioned in its original statement are conditioned. Thus, if one of the data is the probability <m>p</m>, that if the event <m>x</m> occur the event <m>y</m> will occur; the probability of the occurrence of <m>x</m> not being given, we must assume <m>\text{Prob. } x = c</m> (an arbitrary constant), then <m>\text{Prob. } xy = cp</m>, and these two conditions must be introduced into the data, and employed according to the previous method. Again, if it is sought to determine the probability that if an event <m>x</m> occur an event <m>y</m> will occur, the solution will assume the form
+            <md>
+                <mrow>\text{Prob. sought} = \frac{\text{Prob. } xy}{\text{Prob. } x},</mrow>
+            </md>
+            the numerator and denominator of which must be separately determined by the previous general method.
+        </p>
+    </section>
+
+    <!-- Original: article 17. -->
+    <section xml:id="ch17-art-17">
+        <title/>
+        <p>
+            We are enabled by the results of these investigations to establish a general rule for the solution of questions in probabilities.
+        </p>
+        <!-- Original: unnumbered centred heading "General Rule." (small capitals), with run-in "Case I.—" and "Case II.—" (small capitals, the case titles in italics); the rule runs to the end of the article. -->
+        <paragraphs xml:id="ch17-general-rule">
+            <title>General Rule</title>
+            <p>
+                Case I.<mdash/><em>When all the events are unconditioned.</em>
+            </p>
+            <p>
+                Form the symbolical expressions of the events whose probabilities are given or sought.
+            </p>
+            <p>
+                Equate such of those expressions as relate to compound events to a new series of symbols, <m>s</m>, <m>t</m>, &amp;c., which symbols regard as representing the events, no longer as compound but simple, to whose expressions they have been equated.
+            </p>
+            <p>
+                Eliminate from the equations thus formed all the logical symbols, except those which express events, <m>s</m>, <m>t</m>, &amp;c., whose respective probabilities <m>p</m>, <m>q</m>, &amp;c. are given, or the event <m>w</m> whose probability is sought, and determine <m>w</m> as a developed function of <m>s</m>, <m>t</m>, &amp;c. in the form
+                <md>
+                    <mrow>w = A + 0B + \frac{0}{0}C + \frac{1}{0}D.</mrow>
+                </md>
+            </p>
+            <p>
+                <!-- page 270 (PDF 286) -->
+                Let <m>A + B + C = V</m>, and let <m>V_s</m> represent the aggregate of those constituents in <m>V</m> which contain <m>s</m> as a factor, <m>V_t</m> of those which contain <m>t</m> as a factor, and thus for all the symbols whose probabilities are given.
+            </p>
+            <p>
+                Then, passing from Logic to Algebra, form the equations
+                <md>
+                    <!-- Original: (1) -->
+                    <mrow xml:id="ch17-eq-rule-1">\frac{V_s}{p} = \frac{V_t}{q} = V, \tag{1}</mrow>
+                    <!-- Original: (2) -->
+                    <mrow xml:id="ch17-eq-rule-2">\text{Prob. } w = \frac{A + cC}{V}, \tag{2}</mrow>
+                </md>
+                from <xref ref="ch17-eq-rule-1" text="custom">(1)</xref> determine <m>s</m>, <m>t</m>, &amp;c. as functions of <m>p</m>, <m>q</m>, &amp;c., and substitute their values in <xref ref="ch17-eq-rule-2" text="custom">(2)</xref>. The result will express the solution required.
+            </p>
+            <p>
+                Or form the symmetrical system of equations
+                <md>
+                    <!-- Original: (3) -->
+                    <mrow xml:id="ch17-eq-rule-3">\frac{V_s}{p} = \frac{V_t}{q} \ldotp\ldotp = \frac{A + cC}{u} = \frac{V}{1}, \tag{3}</mrow>
+                </md>
+                where <m>u</m> represents the probability sought.
+            </p>
+            <p>
+                If <m>c</m> appear in the solution, its interpretation will be
+                <md>
+                    <mrow>c = \frac{\text{Prob. } Cw}{\text{Prob. } c},</mrow>
+                </md>
+                <!-- As printed (PDF 286, checked on a zoom): lower-case c in the denominator, of the same shape as the c on the left. -->
+                and this interpretation indicates the nature of the experience which is necessary for its discovery.
+            </p>
+            <p>
+                Case II.<mdash/><em>When some of the events are conditioned.</em>
+            </p>
+            <p>
+                If there be given the probability <m>p</m> that if the event <m>X</m> occur, the event <m>Y</m> will occur, and if the probability of the antecedent <m>X</m> be not given, resolve the proposition into the two following, viz.:
+                <md>
+                    <mrow>\begin{aligned} \text{Probability of } X \amp= c,\\ \text{Probability of } Xy \amp= cp. \end{aligned}</mrow>
+                </md>
+                <!-- "Xy" with a lower-case y as printed (PDF 286, checked on a zoom); the next page writes "XY". -->
+            </p>
+            <p>
+                If the quæsitum be the probability that if the event <m>W</m> occur, the event <m>Z</m> will occur, determine separately, by the previous case, the terms of the fraction
+                <md>
+                    <mrow>\frac{\text{Prob. } WZ}{\text{Prob. } W},</mrow>
+                </md>
+                and the fraction itself will express the probability sought.
+            </p>
+            <p>
+                <!-- page 271 (PDF 287) -->
+                It is understood in this case that <m>X</m>, <m>Y</m>, <m>W</m>, <m>Z</m> may be any compound events whatsoever. The expressions <m>XY</m> and <m>WZ</m> represent the products of the symbolical expressions of <m>X</m> and <m>Y</m> and of <m>W</m> and <m>Z</m>, formed according to the rules of the Calculus of Logic.
+            </p>
+            <p>
+                The determination of the single constant <m>c</m> may in certain cases be resolved into, or replaced by, the determination of a series of arbitrary constants <m>c_1, c_2 \ldotp\ldotp</m> according to convenience, as previously explained.
+            </p>
+        </paragraphs>
+    </section>
+
+    <!-- Original: article 18. -->
+    <section xml:id="ch17-art-18">
+        <title/>
+        <p>
+            It has been stated (I. 12<!-- XREF: ch1, article 12 -->) that there exist two distinct definitions, or modes of conception, upon which the theory of probabilities may be made to depend, one of them being connected more immediately with Number, the other more directly with Logic. We have now considered the consequences which flow from the numerical definition, and have shown how it conducts us to a point in which the necessity of a connexion with Logic obviously suggests itself. We have seen to some extent what is the nature of that connexion; and further, in what manner the peculiar processes of Logic, and the more familiar ones of quantitative Algebra, are involved in the same general method of solution, each of these so accomplishing its own object that the two processes may be regarded as supplementary to each other. It remains to institute the reverse order of investigation, and, setting out from a definition of probability in which the logical relation is more immediately involved, to show how the numerical definition would thence arise, and how the same general method, equally dependent upon both elements, would finally, but by a different order of procedure, be established.
+        </p>
+        <p>
+            That between the symbolical expressions of the logical calculus and those of Algebra there exists a close analogy, is a fact to which attention has frequently been directed in the course of the present treatise. It might even be said that they possess a community of forms, and, to a very considerable degree, a community of laws. With a single exception in the latter respect, their difference is only one of interpretation. Thus the same expression admits of a logical or of a quantitative interpretation, according to the particular meaning which we attach to the sym<!-- page 272 (PDF 288) -->bols it involves. The expression <m>xy</m> represents, under the former condition, a concurrence of the events denoted by <m>x</m> and <m>y</m>; under the latter, the product of the numbers or quantities denoted by <m>x</m> and <m>y</m>. And thus every expression denoting an event, simple or compound, admits, under another system of interpretation, of a meaning purely quantitative. Here then arises the question, whether there exists any principle of transition, in accordance with which the logical and the numerical interpretations of the same symbolical expression shall have an intelligible connexion. And to this question the following considerations afford an answer.
+        </p>
+    </section>
+
+    <!-- Original: article 19. -->
+    <section xml:id="ch17-art-19">
+        <title/>
+        <p>
+            Let it be granted that there exists such a feeling as expectation, a feeling of which the object is the occurrence of events, and which admits of differing degrees of intensity. Let it also be granted that this feeling of expectation accompanies our knowledge of the circumstances under which events are produced, and that it varies with the degree and kind of that knowledge. Then, without assuming, or tacitly implying, that the intensity of the feeling of expectation, viewed as a mental emotion, admits of precise numerical measurement, it is perfectly legitimate to inquire into the possibility of a mode of numerical estimation which shall, at least, satisfy these following conditions, viz., that the numerical value which it assigns shall increase when the known circumstances of an event are felt to justify a stronger expectation, shall diminish when they demand a weaker expectation, and shall remain constant when they obviously require an equal degree of expectation.
+        </p>
+        <p>
+            Now these conditions at least will be satisfied, if we assume the fundamental principle of expectation to be this, viz., that the laws for the expression of expectation, viewed as a numerical element, shall be the same as the laws for the expression of the expected event viewed as a logical element. Thus if <m>\phi(x, y, z)</m> represent any unconditional event compounded in any manner of the events <m>x</m>, <m>y</m>, <m>z</m>, let the same expression <m>\phi(x, y, z)</m>, according to the above principle, denote the expectation of that event; <m>x</m>, <m>y</m>, <m>z</m> representing no longer the simple events involved, but the expectations of those events.
+        </p>
+        <p>
+            <!-- page 273 (PDF 289) -->
+            For, in the first place, it is evident that, under this hypothesis, the probability of the occurrence of some one of a set of mutually exclusive events will be equal to the sum of the separate probabilities of those events. Thus if the alternation in question consist of <m>n</m> mutually exclusive events whose expressions are
+            <md>
+                <!-- Four dots before phi_n as printed. -->
+                <mrow>\phi_1(x, y, z), \quad \phi_2(x, y, z), \ldots\, \phi_n(x, y, z),</mrow>
+            </md>
+            the expression of that alternation will be
+            <md>
+                <mrow>\phi_1(x, y, z) + \phi_2(x, y, z) \ldotp\ldotp + \phi_n(x, y, z) = 1;</mrow>
+            </md>
+            the literal symbols <m>x</m>, <m>y</m>, <m>z</m> being logical, and relating to the simple events of which the three alternatives are compounded: and, by hypothesis, the expression of the probability that some one of those alternatives will occur is
+            <md>
+                <mrow>\phi_1(x, y, z) + \phi_2(x, y, z) \ldotp\ldotp + \phi_n(x, y, z),</mrow>
+            </md>
+            <m>x</m>, <m>y</m>, <m>z</m> here denoting the probabilities of the above simple events. Now this expression increases, <em>cæteris paribus</em>, with the increase of the number of the alternatives which are involved, and diminishes with the diminution of their number; which is agreeable to the condition stated.
+        </p>
+        <p>
+            Furthermore, if we set out from the above hypothetical definition of the measure of probability, we shall be conducted, either by necessary inference or by successive steps of suggestion, which might perhaps be termed <em>necessary</em>, to the received numerical definition. We are at once led to recognise unity (1) as the proper numerical measure of certainty. For it is certain that any event <m>x</m> or its contrary <m>1 - x</m> will occur. The expression of this proposition is
+            <md>
+                <mrow>x + (1 - x) = 1,</mrow>
+            </md>
+            whence, by hypothesis, <m>x + (1 - x)</m>, the measure of the probability of the above proposition, becomes the measure of certainty. But the value of that expression is 1, whatever the particular value of <m>x</m> may be. Unity, or 1, is therefore, on the hypothesis in question, the measure of certainty.
+        </p>
+        <p>
+            Let there, in the next place, be <m>n</m> mutually exclusive, but equally possible events, which we will represent by <m>t_1, t_2, \ldotp\ldotp t_n</m>.
+            <!-- page 274 (PDF 290) -->
+            The proposition which affirms that some one of these must occur will be expressed by the equation
+            <md>
+                <mrow>t_1 + t_2 \ldotp\ldotp + t_n = 1;</mrow>
+            </md>
+            and, as when we pass in accordance with the reasoning of the last section to numerical probabilities, the same equation remains true in form, and as the probabilities <m>t_1, t_2 \ldotp\ldotp t_n</m> are equal, we have
+            <md>
+                <mrow>nt_1 = 1,</mrow>
+            </md>
+            whence <m>t_1 = \frac{1}{n}</m>, and similarly <m>t_2 = \frac{1}{n}</m>, <m>t_n = \frac{1}{n}</m>. Suppose it then required to determine the probability that some one event of the partial series <m>t_2, t_2 \ldotp\ldotp t_m</m> will occur, we have for the expression required<!-- "t_2, t_2" as printed (PDF 290, checked on a zoom). -->
+            <md>
+                <mrow>\begin{aligned} t_1 + t_2 \ldotp\ldotp + t_m \amp= \frac{1}{n} + \frac{1}{n} \ldotp\ldotp \text{ to } m \text{ terms}\\ \amp= \frac{m}{n}. \end{aligned}</mrow>
+            </md>
+        </p>
+        <p>
+            Hence, therefore, if there are <m>m</m> cases favourable to the occurrence of a particular alternation of events out of <m>n</m> possible and equally probable cases, the probability of the occurrence of that alternation will be expressed by the fraction <m>\frac{m}{n}</m>.
+        </p>
+        <p>
+            Now the occurrence of any event which may happen in different equally possible ways is really equivalent to the occurrence of an alternation, i. e., of some one out of a set of alternatives. Hence the probability of the occurrence of any event may be expressed by a fraction whose numerator represents the number of cases favourable to its occurrence, and denominator the total number of equally possible cases. But this is the rigorous numerical definition of the measure of probability. That definition is therefore involved in the more peculiarly <em>logical</em> definition, the consequences of which we have endeavoured to trace.
+        </p>
+    </section>
+
+    <!-- Original: article 20. -->
+    <section xml:id="ch17-art-20">
+        <title/>
+        <p>
+            From the above investigations it clearly appears, 1st, that whether we set out from the ordinary numerical definition of the measure of probability, or from the definition which assigns to the numerical measure of probability such a law of value as shall establish a formal identity between the logical expressions
+            <!-- page 275 (PDF 291) -->
+            of events and the algebraic expressions of their values, we shall be led to the same system of practical results. 2ndly, that either of these definitions pursued to its consequences, and considered in connexion with the relations which it inseparably involves, conducts us, by inference or suggestion, to the other definition. To a scientific view of the theory of probabilities it is essential that both principles should be viewed together, in their mutual bearing and dependence.
+        </p>
+    </section>
 </chapter>
