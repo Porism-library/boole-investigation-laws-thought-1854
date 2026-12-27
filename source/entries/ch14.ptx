@@ -1,8 +1,238 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!-- Original: XIV. Example of the analysis of a system of equations by the method of reduction to a single equivalent equation V = 0, wherein V satisfies the condition V (1 - V) = 0 -->
 <chapter xml:id="ch14" xmlns:xi="http://www.w3.org/2001/XInclude">
-    <title>Example of the analysis of a system of equations by the method of reduction to a single equivalent equation V = 0, wherein V satisfies the condition V (1 - V) = 0</title>
-    <p>
-        Not yet transcribed (printed pages 219-225).
-    </p>
+    <title>Example of the analysis of a system of equations by the method of reduction to a single equivalent equation <m>V = 0</m>, wherein <m>V</m> satisfies the condition <m>V(1 - V) = 0</m></title>
+    <!-- The short title is the chapter's running head, "Example of Analysis." -->
+    <shorttitle>Example of analysis</shorttitle>
+    <!-- page 219 (PDF 235) -->
+
+    <!-- Original: article 1. -->
+    <section xml:id="ch14-art-1">
+        <title/>
+        <p>
+            Let us take the remarkable system of premises employed in the previous Chapter, to prove that <q>Matter is not a necessary being;</q> and suppressing the 6th premiss, viz., Motion exists,<mdash/>examine some of the consequences which flow from the remaining premises. This is in reality to accept as true Dr. Clarke's hypothetical principles; but to suppose ourselves ignonorant of the fact of the existence of motion.<!-- As printed: "igno-" at the line end and "norant" on the next line (PDF 235), so the word is set "ignonorant". --> Instances may occur in which such a selection of a portion of the premises of an argument may lead to interesting consequences, though it is with other views that the present example has been resumed. The premises actually employed will be<mdash/>
+        </p>
+        <p>
+            1. If matter is a necessary being, either the property of gravitation is necessarily present, or it is necessarily absent.
+        </p>
+        <p>
+            2. If gravitation is necessarily absent, and the world is not subject to any presiding intelligence, motion does not exist.
+        </p>
+        <p>
+            3. If gravitation is necessarily present, a vacuum is necessary.
+        </p>
+        <p>
+            4. If a vacuum is necessary, matter is not a necessary being.
+        </p>
+        <p>
+            5. If matter is a necessary being, the world is not subject to a presiding intelligence.
+        </p>
+        <p>
+            If, as before, we represent the elementary propositions by the following notation, viz.:
+            <ul marker="">
+                <li><m>x</m> = Matter is a necessary being.</li>
+                <li><m>y</m> = Gravitation is necessarily present.</li>
+                <li><m>w</m> = Motion exists.</li>
+                <li><m>t</m> = Gravitation is necessarily absent.</li>
+                <li><m>z</m> = The world is merely material, and not subject to a presiding intelligence.</li>
+                <li><m>v</m> = A vacuum is necessary.</li>
+            </ul>
+        </p>
+        <!-- page 220 (PDF 236) -->
+        <p>
+            We shall on expression of the premises and elimination of the indefinite class symbols (<m>q</m>), obtain the following system of equations:
+            <md>
+                <mrow>xyt + x\bar{y}\bar{t} \amp = 0,</mrow>
+                <mrow>tzw \amp = 0,</mrow>
+                <mrow>y\bar{v} \amp = 0,</mrow>
+                <mrow>vx \amp = 0,</mrow>
+                <mrow>x\bar{z} \amp = 0;</mrow>
+            </md>
+            in which for brevity <m>\bar{y}</m> stands for <m>1 - y</m>, <m>\bar{t}</m> for <m>1 - t</m>, and so on; whence, also, <m>1 - \bar{t} = t</m>, <m>1 - \bar{y} = y</m>, &amp;c.
+        </p>
+        <p>
+            As the first members of these equations involve only positive terms, we can form a single equation by adding them together (VIII. Prop. 2<!-- XREF: ch8, Proposition II -->), viz.:
+            <md>
+                <mrow>xyt + x\bar{y}\bar{t} + y\bar{v} + vx + x\bar{z} + tzw = 0,</mrow>
+            </md>
+            and it remains to reduce the first member so as to cause it to satisfy the condition <m>V(1 - V) = 0</m>.
+        </p>
+        <p>
+            For this purpose we will first obtain its development with reference to the symbols <m>x</m> and <m>y</m>. The result is<mdash/>
+            <md>
+                <mrow>(t + \bar{v} + v + \bar{z} + tzw)\, xy + (\bar{t} + v + \bar{z} + tzw)\, x\bar{y}</mrow>
+                <mrow>+ (\bar{v} + tzw)\, \bar{x}y + tzw\bar{x}\bar{y} = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            And our object will be accomplished by reducing the four coefficients of the development to equivalent forms, themselves satisfying the condition required.
+        </p>
+        <p>
+            Now the first coefficient is, since <m>v + \bar{v} = 1</m>,
+            <md>
+                <mrow>1 + t + \bar{z} + tzw,</mrow>
+            </md>
+            which reduces to unity (IX. Prop. 1<!-- XREF: ch9, Proposition I -->).
+        </p>
+        <p>
+            The second coefficient is
+            <md>
+                <mrow>\bar{t} + v + \bar{z} + tzw;</mrow>
+            </md>
+            and its reduced form (X. 3<!-- XREF: ch10, article 3 -->) is
+            <md>
+                <mrow>\bar{t} + tv + t\bar{v}\bar{z} + t\bar{v}zw.</mrow>
+            </md>
+        </p>
+        <p>
+            The third coefficient, <m>\bar{v} + tzw</m>, reduces by the same method to <m>\bar{v} + tzwv</m>; and the last coefficient <m>tzw</m> needs no reduction. Hence the development becomes
+            <!-- page 221 (PDF 237) -->
+            <md xml:id="ch14-eq-1" number="yes">
+                xy + (\bar{t} + tv + t\bar{v}\bar{z} + t\bar{v}zw)\, x\bar{y} + (\bar{v} + tzwv)\, \bar{x}y + tzw\bar{x}\bar{y} = 0;
+            </md>
+            and this is the form of reduction sought.
+        </p>
+    </section>
+
+    <!-- Original: article 2. -->
+    <section xml:id="ch14-art-2">
+        <title/>
+        <p>
+            Now according to the principle asserted in Prop. iii., Chap. x.<!-- XREF: ch10, Proposition III -->, the whole relation connecting any particular set of the symbols in the above equation may be deduced by developing that equation with reference to the particular symbols in question, and retaining in the result only those constituents whose coefficients are unity. Thus, if <m>x</m> and <m>y</m> are the symbols chosen, we are immediately conducted to the equation
+            <md>
+                <mrow>xy = 0,</mrow>
+            </md>
+            whence we have
+            <md>
+                <mrow>y = \frac{0}{0}(1 - x),</mrow>
+            </md>
+            with the interpretation, <em>If gravitation is necessarily present, matter is not a necessary being.</em><!-- The full stop after "being" is printed with a speck of dirt over it (PDF 237). -->
+        </p>
+        <p>
+            Let us next seek the relation between <m>x</m> and <m>w</m>. Developing <xref ref="ch14-eq-1" text="custom">(1)</xref> with respect to those symbols, we get
+            <!-- As printed: the first term of the third coefficient is "vy" with no bar over v (PDF 237); the errata (PDF 441) correct it: "Page 221, line 18, for vy read v̄y". -->
+            <md>
+                <mrow>(y + \bar{t}\bar{y} + tv\bar{y} + t\bar{v}\bar{z}\bar{y} + t\bar{v}z\bar{y})\, xw + (y + \bar{t}\bar{y} + tv\bar{y} + t\bar{v}\bar{z}\bar{y})\, x\bar{w}</mrow>
+                <mrow>+ (vy + tzvy + tz\bar{y})\, \bar{x}w + \bar{v}y\bar{x}\bar{w} = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            The coefficient of <m>xw</m>, and it alone, reduces to unity. For <m>t\bar{v}\bar{z}\bar{y} + t\bar{v}z\bar{y} = t\bar{v}\bar{y}</m>, and <m>tv\bar{y} + t\bar{v}\bar{y} = t\bar{y}</m>, and <m>\bar{t}\bar{y} + t\bar{y} = \bar{y}</m>, and lastly, <m>y + \bar{y} = 1</m>. This is always the mode in which such reductions take place. Hence we get
+            <md>
+                <mrow>xw \amp = 0,</mrow>
+                <mrow>\therefore\ w \amp = \frac{0}{0}(1 - x),</mrow>
+            </md>
+            of which the interpretation is, <em>If motion exists, matter is not a necessary being.</em>
+        </p>
+        <p>
+            If, in like manner, we develop <xref ref="ch14-eq-1" text="custom">(1)</xref> with respect to <m>x</m> and <m>z</m>, we get the equation
+            <md>
+                <mrow>x\bar{z} \amp = 0,</mrow>
+                <mrow>\therefore\ x \amp = \frac{0}{0}z,</mrow>
+            </md>
+            with the interpretation, <em>If matter is a necessary being, the world is merely material, and without a presiding intelligence.</em>
+        </p>
+        <!-- page 222 (PDF 238) -->
+        <p>
+            This, indeed, is only the fifth premiss reproduced, but it shows that there is no other relation connecting the two elements which it involves.
+        </p>
+        <p>
+            If we seek the whole relation connecting the elements <m>x</m>, <m>w</m>, and <m>y</m>, we find, on developing <xref ref="ch14-eq-1" text="custom">(1)</xref> with reference to those symbols, and proceeding as before,
+            <md>
+                <mrow>xy + xw\bar{y} = 0.</mrow>
+            </md>
+            Suppose it required to determine hence the consequences of the hypothesis, <q>Motion does not exist,</q> relatively to the questions of the necessity of matter, and the necessary presence of gravitation. We find
+            <md>
+                <mrow>\amp w = \frac{-xy}{x\bar{y}},</mrow>
+                <mrow>\amp \therefore\ 1 - w = \frac{x}{x\bar{y}} = \frac{1}{0}\, xy + x\bar{y} + \frac{0}{0}\bar{x};</mrow>
+                <mrow>\text{or,} \qquad \amp 1 - w = x\bar{y} + \frac{0}{0}\bar{x}, \quad \text{with } xy = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            The direct interpretation of the first equation is, <em>If motion does not exist, either matter is a necessary being, and gravitation is not necessarily present, or matter is not a necessary being.</em>
+        </p>
+        <p>
+            The reverse interpretation is, <em>If matter is a necessary being, and gravitation not necessary, motion does not exist.</em>
+        </p>
+        <p>
+            In exactly the same mode, if we sought the full relation between <m>x</m>, <m>z</m>, and <m>w</m>, we should find
+            <md>
+                <mrow>xzw + x\bar{z} = 0.</mrow>
+            </md>
+            From this we may deduce
+            <md>
+                <mrow>z = x\bar{w} + \frac{0}{0}\bar{x}, \quad \text{with } xw = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            Therefore, <em>If the world is merely material, and not subject to any presiding intelligence, either matter is a necessary being, and motion does not exist, or matter is not a necessary being.</em>
+        </p>
+        <p>
+            Also, <em>reversely</em>, <em>If matter is a necessary being, and there is no such thing as motion, the world is merely material.</em>
+        </p>
+    </section>
+
+    <!-- Original: article 3. -->
+    <section xml:id="ch14-art-3">
+        <title/>
+        <p>
+            We might, of course, extend the same method to the
+            <!-- page 223 (PDF 239) -->
+            determination of the consequences of any complex hypothesis <m>u</m>, such as, <q>The world is merely material, and without any presiding intelligence (<m>z</m>), but motion exists</q> (<m>w</m>), with reference to any other elements of doubt or speculation involved in the original premises, such as, <q>Matter is a necessary being</q> (<m>x</m>), <q>Gravitation is a necessary quality of matter,</q> (<m>y</m>). We should, for this purpose, connect with the general equation <xref ref="ch14-eq-1" text="custom">(1)</xref> a new equation,
+            <md>
+                <mrow>u = wz,</mrow>
+            </md>
+            reduce the system thus formed to a single equation, <m>V = 0</m>, in which <m>V</m> satisfies the condition <m>V(1 - V) = 0</m>, and proceed as above to determine the relation between <m>u</m>, <m>x</m>, and <m>y</m>, and finally <m>u</m> as a developed function of <m>x</m> and <m>y</m>. But it is very much better to adopt the methods of Chapters viii.<!-- XREF: ch8, Chapter VIII --> and ix.<!-- XREF: ch9, Chapter IX --> I shall here simply indicate a few results, with the leading steps of their deduction, and leave their verification to the reader's choice.
+        </p>
+        <p>
+            In the problem last mentioned we find, as the relation connecting <m>x</m>, <m>y</m>, <m>w</m>, and <m>z</m>,
+            <md>
+                <mrow>xw + x\bar{w}y + x\bar{w}\bar{y}\bar{z} = 0.</mrow>
+            </md>
+            And if we write <m>u = xy</m>, and then eliminate the symbols <m>x</m> and <m>y</m> by the general problem, Chap. ix.<!-- XREF: ch9, Chapter IX -->, we find
+            <!-- As printed (PDF 239): "u = xy" and "eliminate the symbols x and y", although the hypothesis was written u = wz above and the result expresses u in x and y. -->
+            <md>
+                <mrow>\amp xu + xy\bar{u} = 0,</mrow>
+                <mrow>\text{whence} \qquad \amp u = \frac{1}{0}\, xy + 0x\bar{y} + \frac{0}{0}\bar{x};</mrow>
+                <mrow>\text{wherefore} \qquad \amp wz = \frac{0}{0}\bar{x} \quad \text{with } xy = 0.</mrow>
+            </md>
+        </p>
+        <p>
+            Hence, <em>If the world is merely material, and without a presiding intelligence, and at the same time motion exists, matter is not a necessary being.</em>
+        </p>
+        <p>
+            Now it has before been shown that <em>if motion exists, matter is not a necessary being</em>, so that the above conclusion tells us even less than we had before ascertained to be (inferentially) true. Nevertheless, that conclusion is the proper and complete answer to the question which was proposed, which was, to determine simply the consequences of a certain complex hypothesis.
+        </p>
+    </section>
+
+    <!-- page 224 (PDF 240) -->
+    <!-- Original: article 4. -->
+    <section xml:id="ch14-art-4">
+        <title/>
+        <p>
+            It would thus be easy, even from the limited system of premises before us, to deduce a great variety of additional inferences, involving, in the conditions which are given, any proposed combinations of the elementary propositions. If the condition is one which is inconsistent with the premises, the fact will be indicated by the form of the solution. The value which the method will assign to the combination of symbols expressive of the proposed condition will be 0. If, on the other hand, the fulfilment of the condition in question imposes no restriction upon the propositions among which relation is sought, so that every combination of those propositions is equally possible,<mdash/>the fact will also be indicated by the form of the solution. Examples of each of these cases are subjoined.
+        </p>
+        <p>
+            If in the ordinary way we seek the consequences which would flow from the condition that <em>matter is a necessary being</em>, and at the same time that <em>motion exists</em>, as affecting the Propositions, <em>The world is merely material, and without a presiding intelligence</em>, and, <em>Gravitation is necessarily present</em>, we shall obtain the equation
+            <md>
+                <mrow>xw = 0,</mrow>
+            </md>
+            which indicates that the condition proposed is inconsistent with the premises, and therefore cannot be fulfilled.
+        </p>
+        <p>
+            If we seek the consequences which would flow from the condition that <em>Matter is not a necessary being</em>, and at the same time that <em>Motion does exist</em>, with reference to the same elements as above, viz., <em>the absence of a presiding intelligence</em>, and the <em>necessity of gravitation</em>,<mdash/>we obtain the following result,
+            <md>
+                <mrow>(1 - x)\, w = \frac{0}{0}yz + \frac{0}{0}y(1 - z) + \frac{0}{0}(1 - y)\, z + \frac{0}{0}(1 - y)(1 - z),</mrow>
+            </md>
+            which might literally be interpreted as follows:
+        </p>
+        <p>
+            <em>If matter is not a necessary being, and motion exists, then either the world is merely material and without a presiding intelligence, and gravitation is necessary, or one of these two results follows without the other, or they both fail of being true.</em> Wherefore of the four possible combinations, of which some one is true of necessity, and of which of necessity one only can be true, it is
+            <!-- page 225 (PDF 241) -->
+            affirmed that any one may be true. Such a result is a truism<mdash/>a mere <em>necessary</em> truth. Still it contains the only answer which can be given to the question proposed.
+        </p>
+        <p>
+            I do not deem it necessary to vindicate against the charge of laborious trifling these applications. It may be requisite to enter with some fulness into details useless in themselves, in order to establish confidence in general principles and methods. When this end shall have been accomplished in the subject of the present inquiry, let all that has contributed to its attainment, but has afterwards been found superfluous, be forgotten.
+        </p>
+    </section>
 </chapter>
