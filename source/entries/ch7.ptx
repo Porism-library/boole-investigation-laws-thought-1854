@@ -122,12 +122,12 @@
             Thus we might proceed as follows:
         </p>
         <p>
-            Multiply <xref ref="ch7-eq-1"/> by <m>x</m>, and we have
+            Multiply <xref ref="ch7-eq-1" text="custom">(1)</xref> by <m>x</m>, and we have
             <!-- Original: (3) -->
             <md xml:id="ch7-eq-3" number="yes">
                 f(1)\, x = 0,
             </md>
-            and let us seek by the forms of ordinary algebra to eliminate <m>x</m> from this equation and <xref ref="ch7-eq-1"/>.
+            and let us seek by the forms of ordinary algebra to eliminate <m>x</m> from this equation and <xref ref="ch7-eq-1" text="custom">(1)</xref>.
         </p>
         <p>
             Now if we have two algebraic equations of the form
@@ -140,17 +140,17 @@
             <md xml:id="ch7-eq-4" number="yes">
                 ab' - a'b = 0.
             </md>
-            But comparing the above pair of equations with <xref ref="ch7-eq-1"/> and <xref ref="ch7-eq-3"/> respectively, we find
+            But comparing the above pair of equations with <xref ref="ch7-eq-1" text="custom">(1)</xref> and <xref ref="ch7-eq-3" text="custom">(3)</xref> respectively, we find
             <md>
                 <mrow>a = f(1) - f(0), \amp\qquad b = f(0);</mrow>
                 <mrow>a' = f(1) \amp\qquad b' = 0;</mrow>
             </md>
-            which, substituted in <xref ref="ch7-eq-4"/>, give
+            which, substituted in <xref ref="ch7-eq-4" text="custom">(4)</xref>, give
             <md>
                 f(1)\, f(0) = 0,
             </md>
             as before.
-            In this form of the demonstration, the fundamental equation <m>x\, (1 - x) = 0</m>, makes its appearance in the derivation of <xref ref="ch7-eq-3"/> from <xref ref="ch7-eq-1"/>.
+            In this form of the demonstration, the fundamental equation <m>x\, (1 - x) = 0</m>, makes its appearance in the derivation of <xref ref="ch7-eq-3" text="custom">(3)</xref> from <xref ref="ch7-eq-1" text="custom">(1)</xref>.
         </p>
     </section>
 
@@ -200,7 +200,7 @@
     <section xml:id="ch7-art-8">
         <title/>
         <p>
-            The theorem <xref ref="ch7-eq-5"/> furnishes us with the following Rule:
+            The theorem <xref ref="ch7-eq-5" text="custom">(5)</xref> furnishes us with the following Rule:
         </p>
         <!-- Original: centred heading in small capitals "To eliminate any symbol from a proposed equation.", then the run-in "Rule.—" and the rule in italics -->
         <principle xml:id="ch7-rule-eliminate">
@@ -445,9 +445,9 @@
                 This is sufficiently obvious.
             </p>
             <p>
-                Let it be remarked that it is not necessary to perform the multiplication indicated in <xref ref="ch7-eq-7"/>, and reduce that equation to the form <xref ref="ch7-eq-8"/>, in order to determine the expression of <m>w</m> in terms of the other symbols.
+                Let it be remarked that it is not necessary to perform the multiplication indicated in <xref ref="ch7-eq-7" text="custom">(7)</xref>, and reduce that equation to the form <xref ref="ch7-eq-8" text="custom">(8)</xref>, in order to determine the expression of <m>w</m> in terms of the other symbols.
                 The process of development may in all cases be made to supersede that of multiplication.
-                Thus if we develop <xref ref="ch7-eq-7"/> in terms of <m>w</m>, we find
+                Thus if we develop <xref ref="ch7-eq-7" text="custom">(7)</xref> in terms of <m>w</m>, we find
                 <md>
                     <mrow>(1 - st)\, (1 - stp)\, w + stp\, (1 - w) = 0,</mrow>
                     <intertext>whence</intertext>
@@ -469,7 +469,7 @@
         </p>
         <!-- page 108 (PDF 124) -->
         <p>
-            From equation <xref ref="ch7-eq-8"/>, which is the result of the elimination of <m>r</m> from the original equation, we have
+            From equation <xref ref="ch7-eq-8" text="custom">(8)</xref>, which is the result of the elimination of <m>r</m> from the original equation, we have
             <md>
                 <mrow>w - s\, (wt + wtp - tp) = 0;</mrow>
                 <intertext>whence</intertext>
@@ -560,7 +560,7 @@
     <section xml:id="ch7-art-16">
         <title/>
         <p>
-            When it is required to eliminate two or more symbols from a proposed equation we can either employ <xref ref="ch7-eq-6"/> <xref ref="ch7-prop-1"/>, or eliminate them in succession, the order of the process being indifferent.
+            When it is required to eliminate two or more symbols from a proposed equation we can either employ <xref ref="ch7-eq-6" text="custom">(6)</xref> <xref ref="ch7-prop-1" text="custom">Prop. I.</xref>, or eliminate them in succession, the order of the process being indifferent.
             From the equation
             <md>
                 w = st\, (p + r - pr),
@@ -661,7 +661,7 @@
         </p>
         <p>
             Though the forms of interpretation adopted in this and the previous chapter show, perhaps better than any others, the direct significance of the symbols 1 and <m>\frac{0}{0}</m>, modes of expression more agreeable to those of common discourse may, with equal truth and propriety, be employed.
-            Thus the equation <xref ref="ch7-eq-9"/> may be interpreted in the following manner: <em>Wealth is either limited in supply, transferable, and productive of pleasure, or limited in
+            Thus the equation <xref ref="ch7-eq-9" text="custom">(9)</xref> may be interpreted in the following manner: <em>Wealth is either limited in supply, transferable, and productive of pleasure, or limited in
             <!-- page 113 (PDF 129) -->
             supply, transferable, and not productive of pleasure.</em>
             And reversely, <em>Whatever is limited in supply, transferable, and productive of pleasure, is wealth.</em>
