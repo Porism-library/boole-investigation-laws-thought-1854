@@ -2,7 +2,1144 @@
 <!-- Original: IX. On certain methods of abbreviation -->
 <chapter xml:id="ch9" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>On certain methods of abbreviation</title>
-    <p>
-        Not yet transcribed (printed pages 130-149).
-    </p>
+
+    <!-- page 130 (PDF 146) -->
+    <!-- Original: article 1 -->
+    <section xml:id="ch9-art-1">
+        <title/>
+        <p>
+            Though the three fundamental methods of development, elimination, and reduction,
+            established and illustrated in the previous chapters, are sufficient for all the
+            practical ends of Logic, yet there are certain cases in which they admit, and
+            especially the method of elimination, of being simplified in an important degree;
+            and to these I wish to direct attention in the present chapter.  I shall first
+            demonstrate some propositions in which the principles of the above methods of
+            abbreviation are contained, and I shall afterwards apply them to particular examples.
+        </p>
+        <p>
+            Let us designate as class terms any terms which satisfy the fundamental law
+            <m>V(1 - V) = 0</m>.  Such terms will individually be constituents; but, when
+            occurring together, will not, as do the terms of a development, necessarily involve
+            the same symbols in each.  Thus <m>ax + bxy + cyz</m> may be described as an
+            expression consisting of three class terms, <m>x</m>, <m>xy</m>, and <m>yz</m>,
+            multiplied by the coefficients <m>a</m>, <m>b</m>, <m>c</m> respectively.  The
+            principle applied in the two following Propositions, and which, in some instances,
+            greatly abbreviates the process of elimination, is that of the <em>rejection of
+            superfluous class terms;</em> those being regarded as superfluous which do not add
+            to the constituents of the final result.
+        </p>
+    </section>
+
+    <!-- Original: article 2 -->
+    <section xml:id="ch9-art-2">
+        <title/>
+        <!-- Original: Proposition I. (centred heading above article 2) -->
+        <proposition xml:id="ch9-prop-1">
+            <statement>
+                <p>
+                    From any equation, <m>V = 0</m>, in which <m>V</m> consists of a series of
+                    class terms having positive coefficients, we are permitted to reject any
+                    term which contains another term as a factor, and to change every positive
+                    coefficient to unity.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            For the significance of this series of positive terms depends only upon the number
+            and nature of the constituents of its final expansion, i. e. of its expansion with
+            reference to all the symbols
+            <!-- page 131 (PDF 147) -->
+            which it involves, and not at all upon the actual values of the coefficients
+            (VI. 5)<!-- XREF: ch6, article 5 -->.  Now let <m>x</m> be any term of the series,
+            and <m>xy</m> any other term having <m>x</m> as a factor.  The expansion of
+            <m>x</m> with reference to the symbols <m>x</m> and <m>y</m> will be
+            <md>
+                xy + x(1 - y),
+            </md>
+            and the expansion of the sum of the terms <m>x</m> and <m>xy</m> will be
+            <md>
+                2xy + x(1 - y).
+            </md>
+        </p>
+        <p>
+            But by what has been said, these expressions occurring in the first member of an
+            equation, of which the second member is 0, and of which all the coefficients of the
+            first member are positive, are equivalent; since there must exist simply the two
+            constituents <m>xy</m> and <m>x(1 - y)</m> in the final expansion, whence will
+            simply arise the resulting equations
+            <md>
+                xy = 0, \quad x(1 - y) = 0.
+            </md>
+            And, therefore, the aggregate of terms <m>x + xy</m> may be replaced by the single
+            term <m>x</m>.
+        </p>
+        <p>
+            The same reasoning applies to all the cases contemplated in the Proposition.  Thus,
+            if the term <m>x</m> is repeated, the aggregate <m>2x</m> may be replaced by
+            <m>x</m>, because under the circumstances the equation <m>x = 0</m> must appear in
+            the final reduction.
+        </p>
+    </section>
+
+    <!-- Original: article 3 -->
+    <section xml:id="ch9-art-3">
+        <title/>
+        <!-- Original: Proposition II. (centred heading above article 3) -->
+        <proposition xml:id="ch9-prop-2">
+            <statement>
+                <p>
+                    Whenever in the process of elimination we have to multiply together two
+                    factors, each consisting solely of positive terms, satisfying the
+                    fundamental law of logical symbols, it is permitted to reject from both
+                    factors any common term, or from either factor any term which is divisible
+                    by a term in the other factor; provided always, that the rejected term be
+                    added to the product of the resulting factors.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            In the enunciation of this Proposition, the word <q>divisible</q> is a term of
+            convenience, used in the algebraic sense, in which <m>xy</m> and <m>x(1 - y)</m>
+            are said to be divisible by <m>x</m>.
+        </p>
+        <p>
+            To render more clear the import of this Proposition, let it be supposed that the
+            factors to be multiplied together are <m>x + y + z</m> and <m>x + yw + t</m>.  It
+            is then asserted, that from these two factors we may reject the term <m>x</m>, and
+            that from the second factor we may reject the term <m>yw</m>, provided that these
+            terms be transferred
+            <!-- page 132 (PDF 148) -->
+            to the final product.  Thus, the resulting factors being <m>y + z</m> and
+            <m>t</m>, if to their product <m>yt + zt</m> we add the terms <m>x</m> and
+            <m>yw</m>, we have
+            <md>
+                x + yw + yt + zt,
+            </md>
+            as an expression equivalent to the product of the given factors <m>x + y + z</m>
+            and <m>x + yw + t</m>; equivalent namely in the process of elimination.
+        </p>
+        <p>
+            Let us consider, first, the case in which the two factors have a common term
+            <m>x</m>, and let us represent the factors by the expressions <m>x + P</m>,
+            <m>x + Q</m>, supposing <m>P</m> in the one case and <m>Q</m> in the other to be
+            the sum of the positive terms additional to <m>x</m>.
+        </p>
+        <p>
+            Now,
+            <md>
+                <mrow xml:id="ch9-prop2-eq-1">(x + P)(x + Q) = x + xP + xQ + PQ. \tag{1}</mrow>
+            </md>
+            But the process of elimination consists in multiplying certain factors together,
+            and equating the result to 0.  Either then the second member of the above equation
+            is to be equated to 0, or it is a factor of some expression which is to be equated
+            to 0.
+        </p>
+        <p>
+            If the former alternative be taken, then, by the last Proposition, we are permitted
+            to reject the terms <m>xP</m> and <m>xQ</m>, inasmuch as they are positive terms
+            having another term <m>x</m> as a factor.  The resulting expression is
+            <md>
+                x + PQ,
+            </md>
+            which is what we should obtain by rejecting <m>x</m> from both factors, and adding
+            it to the product of the factors which remain.
+        </p>
+        <p>
+            Taking the second alternative, the only mode in which the second member of
+            <xref ref="ch9-prop2-eq-1" text="custom">(1)</xref> can affect the final result of
+            elimination must depend upon the number and nature of its constituents, both which
+            elements are unaffected by the rejection of the terms <m>xP</m> and <m>xQ</m>.  For
+            that development of <m>x</m> includes all possible constituents of which <m>x</m>
+            is a factor.
+        </p>
+        <p>
+            Consider finally the case in which one of the factors contains a term, as
+            <m>xy</m>, divisible by a term, <m>x</m>, in the other factor.
+        </p>
+        <p>
+            Let <m>x + P</m> and <m>xy + Q</m> be the factors.  Now
+            <md>
+                (x + P)(xy + Q) = xy + xQ + xyP + PQ.
+            </md>
+            But by the reasoning of the last Proposition, the term <m>xyP</m> may be rejected
+            as containing another positive term <m>xy</m> as a factor, whence we have
+            <!-- page 133 (PDF 149) -->
+            <md>
+                <mrow>xy + xQ + PQ</mrow>
+                <mrow>= xy + (x + P)Q.</mrow>
+            </md>
+            But this expresses the rejection of the term <m>xy</m> from the second factor, and
+            its transference to the final product.  Wherefore the Proposition is manifest.
+        </p>
+    </section>
+
+    <!-- Original: article 4 -->
+    <section xml:id="ch9-art-4">
+        <title/>
+        <!-- Original: Proposition III. (centred heading above article 4) -->
+        <proposition xml:id="ch9-prop-3">
+            <statement>
+                <p>
+                    If <m>t</m> be any symbol which is retained in the final result of the
+                    elimination of any other symbols from any system of equations, the result
+                    of such elimination may be expressed in the form
+                    <md>
+                        Et + E'(1 - t) = 0,
+                    </md>
+                    <!-- As printed: "iu" and "makiny" (PDF 149). -->
+                    iu which <m>E</m> is formed by makiny in the proposed system <m>t = 1</m>,
+                    and eliminating the same other symbols; and <m>E'</m> by making in the
+                    proposed system <m>t = 0</m>, and eliminating the same other symbols.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            For let <m>\phi(t) = 0</m> represent the final result of elimination.  Expanding
+            this equation, we have
+            <md>
+                \phi(1)t + \phi(0)(1 - t) = 0.
+            </md>
+            Now by whatever process we deduce the function <m>\phi(t)</m> from the proposed
+            system of equations, by the same process should we deduce <m>\phi(1)</m>, if in
+            those equations <m>t</m> were changed into 1; and by the same process should we
+            deduce <m>\phi(0)</m>, if in the same equations <m>t</m> were changed into 0.
+            Whence the truth of the proposition is manifest.
+        </p>
+    </section>
+
+    <!-- Original: article 5 -->
+    <section xml:id="ch9-art-5">
+        <title/>
+        <p>
+            Of the three propositions last proved, it may be remarked, that though quite
+            unessential to the strict development or application of the general theory, they
+            yet accomplish important ends of a practical nature.  By
+            <xref ref="ch9-prop-1" text="custom">Prop. 1</xref> we can simplify the results of
+            addition; by <xref ref="ch9-prop-2" text="custom">Prop. 2</xref> we can simplify
+            those of multiplication; and by <xref ref="ch9-prop-3" text="custom">Prop. 3</xref>
+            we can break up any tedious process of elimination into two distinct processes,
+            which will in general be of a much less complex character.  This method will be
+            very frequently adopted, when the final object of inquiry is the determination of
+            the value of <m>t</m>, in terms of the other symbols which remain after the
+            elimination is performed.
+        </p>
+    </section>
+
+    <!-- Original: article 6 -->
+    <section xml:id="ch9-art-6">
+        <title/>
+        <!-- Original: Ex. 1 -->
+        <example xml:id="ch9-ex-1">
+            <p>
+                Aristotle, in the <pubtitle>Nicomachean Ethics</pubtitle>, Book ii. Cap. 3,
+                having determined that actions are virtuous, not as possessing in themselves a
+                certain
+                <!-- page 134 (PDF 150) -->
+                condition of mind in him who performs them, viz., that he perform them
+                knowingly, and with deliberate preference, and for their own sakes, and upon
+                fixed principles of conduct, proceeds in the two following chapters to consider
+                the question, whether virtue is to be referred to the genus of Passions, or
+                Faculties, or Habits, together with some other connected points.  He grounds his
+                investigation upon the following premises, from which, also, he deduces the
+                general doctrine and definition of moral virtue, of which the remainder of the
+                treatise forms an exposition.
+            </p>
+            <!-- Centred heading in small capitals in the original. -->
+            <p>
+                Premises.
+            </p>
+            <p>
+                <ol marker="1.">
+                    <li>
+                        <p>
+                            Virtue is either a passion (<foreign xml:lang="grc">πάθος</foreign>),
+                            or a faculty (<foreign xml:lang="grc">δύναμις</foreign>), or a habit
+                            (<foreign xml:lang="grc">ἕξις</foreign>).
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Passions are not things according to which we are praised or blamed,
+                            or in which we exercise deliberate preference.
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Faculties are not things according to which we are praised or
+                            blamed, and which are accompanied by deliberate preference.
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Virtue is something according to which we are praised or blamed,
+                            and which is accompanied by deliberate preference.
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Whatever art or science makes its work to be in a good state avoids
+                            extremes, and keeps the mean in view relative to human nature
+                            (<foreign xml:lang="grc">τὸ μέσον ... πρὸς ἡμᾶς</foreign>).
+                        </p>
+                    </li>
+                    <li>
+                        <p>
+                            Virtue is more exact and excellent than any art or science.
+                        </p>
+                    </li>
+                </ol>
+            </p>
+            <p>
+                <!-- As printed: "have to we" (PDF 150). -->
+                This is an argument <em>à fortiori</em>.  If science and true art shun defect
+                and extravagance alike, much more does virtue pursue the undeviating line of
+                moderation.  If <em>they</em> cause their work to be in a good state, much more
+                reason have to we to say that Virtue causeth her peculiar work to be <q>in a good
+                state.</q>  Let the final premiss be thus interpreted.  Let us also pretermit all
+                reference to praise or blame, since the mention of these in the premises
+                accompanies only the mention of deliberate preference, and this is an element
+                which we purpose to retain.  We may then assume as our representative
+                symbols<mdash/>
+                <md>
+                    <mrow>v \amp= \text{virtue.}</mrow>
+                    <mrow>p \amp= \text{passions.}</mrow>
+                    <mrow>f \amp= \text{faculties.}</mrow>
+                    <mrow>h \amp= \text{habits.}</mrow>
+                    <mrow>d \amp= \text{things accompanied by deliberate preference.}</mrow>
+                    <!-- page 135 (PDF 151) -->
+                    <mrow>g \amp= \text{things causing their work to be in a good state.}</mrow>
+                    <mrow>m \amp= \text{things keeping the mean in view relative to human nature.}</mrow>
+                </md>
+            </p>
+            <p>
+                Using, then, <m>q</m> as an indefinite class symbol, our premises will be
+                expressed by the following equations:
+                <md>
+                    <mrow>v = q\{p(1 - f)(1 - h) + f(1 - p)(1 - h) + h(1 - p)(1 - f)\}.</mrow>
+                    <mrow>p = q(1 - d).</mrow>
+                    <mrow>f = q(1 - d).</mrow>
+                    <mrow>v = qd.</mrow>
+                    <mrow>g = qm.</mrow>
+                    <mrow>v = qg.</mrow>
+                </md>
+            </p>
+            <p>
+                And separately eliminating from these the symbols <m>q</m>,
+                <md>
+                    <!-- As printed: the brace opened after v is not closed (PDF 151). -->
+                    <mrow xml:id="ch9-ex1-eq-1">v\{1 - p(1 - f)(1 - h) - f(1 - p)(1 - h) - h(1 - p)(1 - f) = 0. \tag{1}</mrow>
+                    <mrow xml:id="ch9-ex1-eq-2">pd = 0. \tag{2}</mrow>
+                    <mrow xml:id="ch9-ex1-eq-3">fd = 0. \tag{3}</mrow>
+                    <mrow xml:id="ch9-ex1-eq-4">v(1 - d) = 0. \tag{4}</mrow>
+                    <mrow xml:id="ch9-ex1-eq-5">g(1 - m) = 0. \tag{5}</mrow>
+                    <mrow xml:id="ch9-ex1-eq-6">v(1 - g) = 0. \tag{6}</mrow>
+                </md>
+            </p>
+            <p>
+                We shall first eliminate from <xref ref="ch9-ex1-eq-2" text="custom">(2)</xref>,
+                <xref ref="ch9-ex1-eq-3" text="custom">(3)</xref>, and
+                <xref ref="ch9-ex1-eq-4" text="custom">(4)</xref> the symbol <m>d</m>, and then
+                determine <m>v</m> in relation to <m>p</m>, <m>f</m>, and <m>h</m>.  Now the
+                addition of <xref ref="ch9-ex1-eq-2" text="custom">(2)</xref>,
+                <xref ref="ch9-ex1-eq-3" text="custom">(3)</xref>, and
+                <xref ref="ch9-ex1-eq-4" text="custom">(4)</xref> gives
+                <md>
+                    (p + f)d + v(1 - d) = 0.
+                </md>
+                From which, eliminating <m>d</m> in the ordinary way, we find
+                <md>
+                    <mrow xml:id="ch9-ex1-eq-7">(p + f)v = 0. \tag{7}</mrow>
+                </md>
+                Adding this to <xref ref="ch9-ex1-eq-1" text="custom">(1)</xref>, and
+                determining <m>v</m>, we find
+                <md>
+                    v = \frac{0}{p + f + 1 - p(1 - f)(1 - h) - f(1 - p)(1 - h) - h(1 - f)(1 - p)}.
+                </md>
+                Whence by development,
+                <md>
+                    v = \frac{0}{0}h(1 - f)(1 - p).
+                </md>
+                The interpretation of this equation is: <em>Virtue is a habit, and not a faculty
+                or a passion.</em>
+            </p>
+            <!-- page 136 (PDF 152) -->
+            <p>
+                Next, we will eliminate <m>f</m>, <m>p</m>, and <m>g</m> from the original system
+                of equations, and then determine <m>v</m> in relation to <m>h</m>, <m>d</m>, and
+                <m>m</m>.  We will in this case eliminate <m>p</m> and <m>f</m> together.  On
+                addition of <xref ref="ch9-ex1-eq-1" text="custom">(1)</xref>,
+                <xref ref="ch9-ex1-eq-2" text="custom">(2)</xref>, and
+                <xref ref="ch9-ex1-eq-3" text="custom">(3)</xref>, we get
+                <md>
+                    <mrow>v\{1 - p(1 - f)(1 - h) - f(1 - p)(1 - h) - h(1 - p)(1 - f)\}</mrow>
+                    <mrow>+ pd + fd = 0.</mrow>
+                </md>
+                Developing this with reference to <m>p</m> and <m>f</m>, we have
+                <md>
+                    <mrow>(v + 2d)pf + (vh + d)p(1 - f) + (vh + d)(1 - p)f</mrow>
+                    <mrow>+ v(1 - h)(1 - p)(1 - f) = 0.</mrow>
+                </md>
+                Whence the result of elimination will be
+                <md>
+                    (v + 2d)(vh + d)(vh + d)v(1 - h) = 0.
+                </md>
+                Now <m>v + 2d = v + d + d</m>, which by
+                <xref ref="ch9-prop-1" text="custom">Prop. I.</xref> is reducible to
+                <m>v + d</m>.  The product of this and the second factor is
+                <md>
+                    (v + d)(vh + d),
+                </md>
+                which by <xref ref="ch9-prop-2" text="custom">Prop. II.</xref> reduces to
+                <md>
+                    d + v(vh) \text{ or } vh + d.
+                </md>
+                In like manner, this result, multiplied by the third factor, gives simply
+                <m>vh + d</m>.  Lastly, this multiplied by the fourth factor, <m>v(1 - h)</m>,
+                gives, as the final equation,
+                <md>
+                    <mrow xml:id="ch9-ex1-eq-8">vd(1 - h) = 0. \tag{8}</mrow>
+                </md>
+                It remains to eliminate <m>g</m> from
+                <xref ref="ch9-ex1-eq-5" text="custom">(5)</xref> and
+                <xref ref="ch9-ex1-eq-6" text="custom">(6)</xref>.  The result is
+                <md>
+                    <mrow xml:id="ch9-ex1-eq-9">v(1 - m) = 0. \tag{9}</mrow>
+                </md>
+                Finally, the equations <xref ref="ch9-ex1-eq-4" text="custom">(4)</xref>,
+                <xref ref="ch9-ex1-eq-8" text="custom">(8)</xref>, and
+                <xref ref="ch9-ex1-eq-9" text="custom">(9)</xref> give on addition
+                <md>
+                    v(1 - d) + vd(1 - h) + v(1 - m) = 0,
+                </md>
+                from which we have
+                <md>
+                    v = \frac{0}{1 - d + d(1 - h) + 1 - m}.
+                </md>
+                And the development of this result gives
+                <md>
+                    v = \frac{0}{0}hdm,
+                </md>
+                <!-- As printed: "f which" (PDF 152, last line); the "o" of "of" is missing, with a blank space where it should stand. -->
+                f which the interpretation is,<mdash/><em>Virtue is a habit accompanied by
+                <!-- page 137 (PDF 153) -->
+                deliberate preference, and keeping in view the mean relative to human
+                nature.</em>
+            </p>
+            <p>
+                Properly speaking, this is not a definition, but a description of virtue.  It is
+                <em>all</em>, however, that can be correctly inferred from the premises.
+                Aristotle specially connects with it the necessity of prudence, to determine the
+                safe and middle line of action; and there is no doubt that the ancient theories
+                of virtue generally partook more of an intellectual character than those (the
+                theory of utility excepted) which have most prevailed in modern days.  Virtue was
+                regarded as consisting in the right state and habit of the whole mind, rather
+                than in the single supremacy of conscience or the moral faculty.  And to some
+                extent those theories were undoubtedly right.  For though unqualified obedience
+                to the dictates of conscience is an essential element of virtuous conduct, yet
+                the conformity of those dictates with those unchanging principles of rectitude
+                (<foreign xml:lang="grc">αἰώνια δίκαια</foreign>) which are founded in, or which
+                rather are themselves the foundation of the constitution of things, is another
+                element.  And generally this conformity, in any high degree at least, is
+                inconsistent with a state of ignorance and mental hebetude.  Reverting to the
+                particular theory of Aristotle, it will probably appear to most that it is of too
+                negative a character, and that the shunning of extremes does not afford a
+                sufficient scope for the expenditure of the nobler energies of our being.
+                Aristotle seems to have been imperfectly conscious of this defect of his system,
+                when in the opening of his seventh book he spoke of an <q>heroic
+                virtue</q><!-- Original: footnote * --><fn><foreign xml:lang="grc">τὴν ὑπὲρ ἡμᾶς ἀρετὴν ἡρωϊκήν τινα καὶ θείαν.</foreign><mdash/><pubtitle>Nic. Eth.</pubtitle> Book vii.</fn>
+                rising above the measure of human nature.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: article 7 -->
+    <section xml:id="ch9-art-7">
+        <title/>
+        <p>
+            I have already remarked (VIII. 1)<!-- XREF: ch8, article 1 --> that the theory of
+            single equations or propositions comprehends questions which cannot be fully
+            answered, except in connexion with the theory of systems of equations.  This remark
+            is exemplified when it is proposed to determine from a given single equation the
+            relation, not of some single elementary class, but of some compound class, involving
+            in its expression more than one element, in terms of the remaining elements.  The
+            following particular example, and the succeeding general problem, are of this
+            nature.
+        </p>
+        <!-- page 138 (PDF 154) -->
+        <!-- Original: Ex. 2 -->
+        <example xml:id="ch9-ex-2">
+            <p>
+                Let us resume the symbolical expression of the definition of wealth employed in
+                Chap. vii.<!-- XREF: ch7, Chap. vii. -->, viz.,
+                <md>
+                    w = st\{p + r(1 - p)\},
+                </md>
+                wherein, as before,
+                <md>
+                    <mrow>w \amp= \text{wealth,}</mrow>
+                    <mrow>s \amp= \text{things limited in supply,}</mrow>
+                    <mrow>t \amp= \text{things transferable,}</mrow>
+                    <mrow>p \amp= \text{things productive of pleasure,}</mrow>
+                    <mrow>r \amp= \text{things preventive of pain;}</mrow>
+                </md>
+                and suppose it required to determine hence the relation of things transferable
+                and productive of pleasure, to the other elements of the definition, viz.,
+                wealth, things limited in supply, and things preventive of pain.
+            </p>
+            <p>
+                The expression for things transferable and productive of pleasure is <m>tp</m>.
+                Let us represent this by a new symbol <m>y</m>.  We have then the equations
+                <md>
+                    <mrow>w = st\{p + r(1 - p)\},</mrow>
+                    <mrow>y = tp,</mrow>
+                </md>
+                from which, if we eliminate <m>t</m> and <m>p</m>, we may determine <m>y</m> as a
+                function of <m>w</m>, <m>s</m>, and <m>r</m>.  The result interpreted will give
+                the relation sought.
+            </p>
+            <p>
+                Bringing the terms of these equations to the first side, we have
+                <!-- The label (3) is printed once, centred against the two lines. -->
+                <md>
+                    <mrow xml:id="ch9-ex2-eq-3">\begin{gathered} w - stp - str(1 - p) = 0. \\ y - tp = 0. \end{gathered} \tag{3}</mrow>
+                </md>
+                And adding the squares of these equations together,
+                <md>
+                    <mrow xml:id="ch9-ex2-eq-4">w + stp + str(1 - p) - 2wstp - 2wstr(1 - p) + y + tp - 2ytp = 0. \tag{4}</mrow>
+                </md>
+                Developing the first member with respect to <m>t</m> and <m>p</m>, in order to
+                eliminate those symbols, we have
+                <md>
+                    <mrow>(w + s - 2ws + 1 - y)tp + (w + sr - 2wsr + y)t(1 - p)</mrow>
+                    <mrow xml:id="ch9-ex2-eq-5">+ (w + y)(1 - t)p + (w + y)(1 - t)(1 - p); \tag{5}</mrow>
+                </md>
+                and the result of the elimination of <m>t</m> and <m>p</m> will be obtained by
+                equating to 0 the product of the four coefficients of
+                <md>
+                    tp, \quad t(1 - p), \quad (1 - t)p, \quad \text{and} \quad (1 - t)(1 - p).
+                </md>
+            </p>
+            <!-- page 139 (PDF 155) -->
+            <p>
+                Or, by <xref ref="ch9-prop-3" text="custom">Prop. 3</xref>, the result of the
+                elimination of <m>t</m> and <m>p</m> from the above equation will be of the form
+                <md>
+                    Ey + E'(1 - y),
+                </md>
+                wherein <m>E</m> is the result obtained by changing in the given equation
+                <m>y</m> into 1, and then eliminating <m>t</m> and <m>p</m>; and <m>E'</m> the
+                result obtained by changing in the same equation <m>y</m> into 0, and then
+                eliminating <m>t</m> and <m>p</m>.  And the mode in each case of eliminating
+                <m>t</m> and <m>p</m> is to multiply together the coefficients of the four
+                constituents <m>tp</m>, <m>t(1 - p)</m>, &amp;c.
+            </p>
+            <p>
+                If we make <m>y = 1</m>, the coefficients become<mdash/>
+            </p>
+            <p>
+                1st. <m>w(1 - s) + s(1 - w)</m>.
+            </p>
+            <p>
+                2nd. <m>1 + w(1 - sr) + s(1 - w)r</m>, equivalent to 1 by
+                <xref ref="ch9-prop-1" text="custom">Prop. I.</xref>
+            </p>
+            <p>
+                3rd and 4th. <m>1 + w</m>, equivalent to 1 by
+                <xref ref="ch9-prop-1" text="custom">Prop. I.</xref>
+            </p>
+            <p>
+                Hence the value of <m>E</m> will be
+                <md>
+                    w(1 - s) + s(1 - w).
+                </md>
+            </p>
+            <p>
+                Again, in <xref ref="ch9-ex2-eq-5" text="custom">(5)</xref> making
+                <m>y = 0</m>, we have for the coefficients<mdash/>
+            </p>
+            <p>
+                1st. <m>1 + w(1 - s) + s(1 - w)</m>, equivalent to 1.
+            </p>
+            <p>
+                2nd. <m>w(1 - sr) + sr(1 - w)</m>.
+            </p>
+            <p>
+                3rd and 4th. <m>w</m>.
+            </p>
+            <p>
+                The product of these coefficients gives
+                <md>
+                    E' = w(1 - sr).
+                </md>
+            </p>
+            <p>
+                The equation from which <m>y</m> is to be determined, therefore, is
+                <md>
+                    <mrow>\{w(1 - s) + s(1 - w)\}y + w(1 - sr)(1 - y) = 0,</mrow>
+                    <mrow>\therefore y = \frac{w(1 - sr)}{w(1 - sr) - w(1 - s) - s(1 - w)};</mrow>
+                </md>
+                and expanding the second member,
+                <md>
+                    <mrow>y = \frac{0}{0}wsr + ws(1 - r) + \frac{1}{0}w(1 - s)r + \frac{1}{0}w(1 - s)(1 - r)</mrow>
+                    <mrow>+ 0(1 - w)sr + 0(1 - w)s(1 - r) + \frac{0}{0}(1 - w)(1 - s)r</mrow>
+                    <mrow>+ \frac{0}{0}(1 - w)(1 - s)(1 - r);</mrow>
+                </md>
+                whence reducing
+                <!-- page 140 (PDF 156) -->
+                <md>
+                    <mrow xml:id="ch9-ex2-eq-6">y = ws(1 - r) + \frac{0}{0}wsr + \frac{0}{0}(1 - w)(1 - s), \tag{6}</mrow>
+                    <mrow xml:id="ch9-ex2-eq-7">\text{with } w(1 - s) = 0. \tag{7}</mrow>
+                </md>
+                The interpretation of which is<mdash/>
+            </p>
+            <!-- A blot follows "wealth" in the third line of the first interpretation (PDF 156); no comma or other sign can be read in it. -->
+            <p>
+                1st. <em>Things transferable and productive of pleasure consist of all wealth
+                (limited in supply and) not preventive of pain, an indefinite amount of wealth
+                (limited in supply and) preventive of pain, and an indefinite amount of what is
+                not wealth and not limited in supply.</em>
+            </p>
+            <p>
+                2nd. <em>All wealth is limited in supply.</em>
+            </p>
+            <p>
+                I have in the above solution written in parentheses that part of the full
+                description which is implied by the accompanying independent relation
+                <xref ref="ch9-ex2-eq-7" text="custom">(7)</xref>.
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: article 8 -->
+    <section xml:id="ch9-art-8">
+        <title/>
+        <p>
+            The following problem is of a more general nature, and will furnish an easy
+            practical rule for problems such as the last.
+        </p>
+        <!-- Original: General Problem (centred heading in small capitals, unnumbered) -->
+        <problem xml:id="ch9-general-problem">
+            <title>General Problem</title>
+            <statement>
+                <p>
+                    <em>Given any equation connecting the symbols</em>
+                    <m>x, y \twodots w, z \twodots</m>
+                </p>
+                <p>
+                    <em>Required to determine the logical expression of any class expressed in
+                    any way by the symbols</em> <m>x, y \twodots</m> <em>in terms of the
+                    remaining symbols,</em> <m>w</m>, <m>z</m>, <em>&amp;c.</em>
+                </p>
+            </statement>
+        </problem>
+        <p>
+            Let us confine ourselves to the case in which there are but two symbols, <m>x</m>,
+            <m>y</m>, and two symbols, <m>w</m>, <m>z</m>, a case sufficient to determine the
+            general Rule.
+        </p>
+        <p>
+            Let <m>V = 0</m> be the given equation, and let <m>\phi(x, y)</m> represent the
+            class whose expression is to be determined.
+        </p>
+        <p>
+            Assume <m>t = \phi(x, y)</m>, then, from the above two equations, <m>x</m> and
+            <m>y</m> are to be eliminated.
+        </p>
+        <p>
+            Now the equation <m>V = 0</m> may be expanded in the form
+            <md>
+                <mrow xml:id="ch9-gp-eq-1">Axy + Bx(1 - y) + C(1 - x)y + D(1 - x)(1 - y) = 0, \tag{1}</mrow>
+            </md>
+            <m>A</m>, <m>B</m>, <m>C</m>, and <m>D</m> being functions of the symbols <m>w</m>
+            and <m>z</m>.
+        </p>
+        <p>
+            Again, as <m>\phi(x, y)</m> represents a class or collection of things, it must
+            consist of a constituent, or series of constituents, whose coefficients are 1.
+        </p>
+        <!-- page 141 (PDF 157) -->
+        <p>
+            Wherefore if the <em>full</em> development of <m>\phi(x, y)</m> be represented in
+            the form
+            <md>
+                axy + bx(1 - y) + c(1 - x)y + d(1 - x)(1 - y),
+            </md>
+            the coefficients <m>a</m>, <m>b</m>, <m>c</m>, <m>d</m> must each be 1 or 0.
+        </p>
+        <p>
+            Now reducing the equation <m>t = \phi(x, y)</m> by transposition and squaring, to
+            the form
+            <md>
+                t\{1 - \phi(x, y)\} + \phi(x, y)(1 - t) = 0;
+            </md>
+            and expanding with reference to <m>x</m> and <m>y</m>, we get
+            <md>
+                <mrow>\{t(1 - a) + a(1 - t)\}xy + \{t(1 - b) + b(1 - t)\}x(1 - y)</mrow>
+                <mrow>+ \{t(1 - c) + c(1 - t)\}(1 - x)y</mrow>
+                <mrow>+ \{t(1 - d) + d(1 - t)\}(1 - x)(1 - y) = 0;</mrow>
+            </md>
+            whence, adding this to <xref ref="ch9-gp-eq-1" text="custom">(1)</xref>, we have
+            <md>
+                <mrow>\{A + t(1 - a) + a(1 - t)\}xy</mrow>
+                <mrow>+ \{B + t(1 - b) + b(1 - t)\}x(1 - y) + \text{\&amp;c.} = 0.</mrow>
+            </md>
+            Let the result of the elimination of <m>x</m> and <m>y</m> be of the form
+            <md>
+                Et + E'(1 - t) = 0,
+            </md>
+            then <m>E</m> will, by what has been said, be the reduced product of what the
+            coefficients of the above expansion become when <m>t = 1</m>, and <m>E'</m> the
+            product of the same factors similarly reduced by the condition <m>t = 0</m>.
+        </p>
+        <p>
+            Hence <m>E</m> will be the reduced product
+            <md>
+                (A + 1 - a)(B + 1 - b)(C + 1 - c)(D + 1 - d).
+            </md>
+            Considering any factor of this expression, as <m>A + 1 - a</m>, we see that when
+            <m>a = 1</m> it becomes <m>A</m>, and when <m>a = 0</m> it becomes <m>1 + A</m>,
+            which reduces by <xref ref="ch9-prop-1" text="custom">Prop. I.</xref> to 1.  Hence
+            we may infer that <m>E</m> will be the product of the coefficients of those
+            constituents in the development of <m>V</m> whose coefficients in the development
+            of <m>\phi(x, y)</m> are 1.
+        </p>
+        <p>
+            Moreover <m>E'</m> will be the reduced product
+            <md>
+                (A + a)(B + b)(C + c)(D + d).
+            </md>
+            Considering any one of these factors, as <m>A + a</m>, we see that this becomes
+            <m>A</m> when <m>a = 0</m>, and reduces to 1 when <m>a = 1</m>; and so on for the
+            others.  Hence <m>E'</m> will be the product of the coefficients
+            <!-- page 142 (PDF 158) -->
+            <!-- As printed: "development of y" (the context calls for V) and "in the development φ(x, y)" without "of" (PDF 158, first two lines). -->
+            of those constituents in the development of <m>y</m>, whose coefficients in the
+            development <m>\phi(x, y)</m> are 0.  Viewing these cases together, we may establish
+            the following Rule:
+        </p>
+    </section>
+
+    <!-- Original: article 9 -->
+    <section xml:id="ch9-art-9">
+        <title/>
+        <p>
+            <em>To deduce from a logical equation the relation of any class expressed by a given
+            combination of the symbols</em> <m>x</m>, <m>y</m>, <em>&amp;c, to the classes
+            represented by any other symbols involved in the given equation.</em>
+        </p>
+        <!-- "Rule" is a run-in label in small capitals; it is kept as words of the paragraph. -->
+        <p>
+            Rule.<mdash/><em>Expand the given equation with reference to the symbols</em>
+            <m>x</m>, <m>y</m>.  <em>Then form the equation</em>
+            <md>
+                Et + E'(1 - t) = 0,
+            </md>
+            <em>in which</em> <m>E</m> <em>is the product of the coefficients of all those
+            constituents in the above development, whose coefficients in the expression of the
+            given class are</em> 1, <em>and</em> <m>E'</m> <em>the product of the coefficients
+            of those constituents of the development whose coefficients in the expression of the
+            given class are</em> 0.  <em>The value of</em> <m>t</m> <em>deduced from the above
+            equation by solution and interpretation will be the expression required.</em>
+        </p>
+        <!-- Original: Note (run-in label in small capitals, unnumbered) -->
+        <note xml:id="ch9-note-rule">
+            <p>
+                <em>Although in the demonstration of this Rule</em> <m>V</m> <em>is supposed to
+                consist solely of positive terms, it may easily be shown that this condition is
+                unnecessary, and the Rule general, and that no preparation of the given equation
+                is really required.</em>
+            </p>
+        </note>
+    </section>
+
+    <!-- Original: article 10 -->
+    <section xml:id="ch9-art-10">
+        <title/>
+        <!-- Original: Ex. 3 -->
+        <example xml:id="ch9-ex-3">
+            <p>
+                The same definition of wealth being given as in
+                <xref ref="ch9-ex-2" text="custom">Example 2</xref>, required an expression for
+                <em>things transferable, but not productive of pleasure,</em> <m>t(1 - p)</m>, in
+                terms of the other elements represented by <m>w</m>, <m>s</m>, and <m>r</m>.
+            </p>
+            <p>
+                The equation
+                <md>
+                    w - stp - str(1 - p) = 0,
+                </md>
+                gives, when squared,
+                <md>
+                    w + stp + str(1 - p) - 2wstp - 2wstr(1 - p) = 0;
+                </md>
+                and developing the first member with respect to <m>t</m> and <m>p</m>,
+                <md>
+                    <mrow>(w + s - 2ws)tp + (w + sr - 2wsr)t(1 - p) + w(1 - t)p</mrow>
+                    <mrow>+ w(1 - t)(1 - p) = 0.</mrow>
+                </md>
+                The coefficients of which it is best to exhibit as in the following equation;
+                <md>
+                    <mrow>\{w(1 - s) + s(1 - w)\}tp + \{w(1 - sr) + sr(1 - w)\}t(1 - p) + w(1 - t)p</mrow>
+                    <mrow>+ w(1 - t)(1 - p) = 0.</mrow>
+                </md>
+            </p>
+            <!-- page 143 (PDF 159) -->
+            <p>
+                Let the function <m>t(1 - p)</m> to be determined, be represented by <m>z</m>;
+                then the full development of <m>z</m> in respect of <m>t</m> and <m>p</m> is
+                <md>
+                    z = 0tp + t(1 - p) + 0(1 - t)p + 0(1 - t)(1 - p).
+                </md>
+            </p>
+            <p>
+                Hence, by the last problem, we have
+                <md>
+                    Ez + E'(1 - z) = 0;
+                </md>
+                where
+                <md>
+                    <mrow>E = w(1 - sr) + sr(1 - w);</mrow>
+                    <mrow>E' = \{w(1 - s) + s(1 - w)\} \times w \times w = w(1 - s);</mrow>
+                    <mrow>\therefore \{w(1 - sr) + sr(1 - w)\}z + w(1 - s)(1 - z) = 0.</mrow>
+                </md>
+            </p>
+            <p>
+                Hence,
+                <md>
+                    <mrow>z = \frac{w(1 - s)}{2wsr - ws - sr}</mrow>
+                    <mrow>= \frac{0}{0}wsr + 0ws(1 - r) + \frac{1}{0}w(1 - s)r + \frac{1}{0}w(1 - s)(1 - r),</mrow>
+                    <mrow>+ 0(1 - w)sr + \frac{0}{0}(1 - w)s(1 - r) + \frac{0}{0}(1 - w)(1 - s)r</mrow>
+                    <mrow>+ \frac{0}{0}(1 - w)(1 - s)(1 - r).</mrow>
+                </md>
+            </p>
+            <p>
+                Or,
+                <md>
+                    z = \frac{0}{0}wsr + \frac{0}{0}(1 - w)s(1 - r) + \frac{0}{0}(1 - w)(1 - s),
+                </md>
+                with
+                <md>
+                    w(1 - s) = 0.
+                </md>
+            </p>
+            <p>
+                Hence, <em>Things transferable and not productive of pleasure are either wealth
+                (limited in supply and preventive of pain); or things which are not wealth, but
+                limited in supply and not preventive of pain; or things which are not wealth, and
+                are unlimited in supply.</em>
+            </p>
+            <p>
+                The following results, deduced in a similar manner, will be easily verified:
+            </p>
+            <p>
+                <em>Things limited in supply and productive of pleasure which are not
+                wealth,<mdash/>are intransferable.</em>
+            </p>
+            <p>
+                <em>Wealth that is not productive of pleasure is transferable, limited in supply,
+                and preventive of pain.</em>
+            </p>
+            <p>
+                <em>Things limited in supply which are either wealth, or are productive of
+                pleasure, but not both,<mdash/>are either transferable and preventive of pain, or
+                intransferable.</em>
+            </p>
+        </example>
+    </section>
+
+    <!-- Original: article 11 -->
+    <section xml:id="ch9-art-11">
+        <title/>
+        <p>
+            From the domain of natural history a large number of curious examples might be
+            selected.  I do not, however, conceive
+            <!-- page 144 (PDF 160) -->
+            that such applications would possess any independent value.  They would, for
+            instance, throw no light upon the true principles of classification in the science
+            of zoology.  For the discovery of these, some basis of positive knowledge is
+            requisite,<mdash/>some acquaintance with organic structure, with teleological
+            adaptation; and this is a species of knowledge which can only be derived from the
+            use of external means of observation and analysis.  Taking, however, any collection
+            of propositions in natural history; a great number of logical problems present
+            themselves, without regard to the system of classification adopted.  Perhaps in
+            forming such examples, it is better to avoid, as superfluous, the mention of that
+            property of a class or species which is immediately suggested by its name, e. g. the
+            ring-structure in the annelida, a class of animals including the earth-worm and the
+            leech.
+        </p>
+        <!-- Original: Ex. 4 -->
+        <example xml:id="ch9-ex-4">
+            <p>
+                1. The annelida are soft-bodied, and either naked or enclosed in a tube.
+            </p>
+            <p>
+                2. The annelida consist of all invertebrate animals having red blood in a double
+                system of circulating vessels.
+            </p>
+            <p>
+                Assume
+                <md>
+                    <mrow>a \amp= \text{annelida;}</mrow>
+                    <mrow>s \amp= \text{soft-bodied animals;}</mrow>
+                    <mrow>n \amp= \text{naked;}</mrow>
+                    <mrow>t \amp= \text{enclosed in a tube;}</mrow>
+                    <mrow>i \amp= \text{invertebrate;}</mrow>
+                    <mrow>r \amp= \text{having red blood, \&amp;c.}</mrow>
+                </md>
+                Then the propositions given will be expressed by the equations
+                <md>
+                    <mrow xml:id="ch9-ex4-eq-1">a = vs\{n(1 - t) + t(1 - n)\}; \tag{1}</mrow>
+                    <mrow xml:id="ch9-ex4-eq-2">a = ir; \tag{2}</mrow>
+                </md>
+                to which we may add the implied condition,
+                <md>
+                    <mrow xml:id="ch9-ex4-eq-3">nt = 0. \tag{3}</mrow>
+                </md>
+                On eliminating <m>v</m>, and reducing the system to a single equation, we have
+                <md>
+                    <mrow xml:id="ch9-ex4-eq-4">a\{1 - sn(1 - t) - st(1 - n)\} + a(1 - ir) + ir(1 - a) + nt = 0. \tag{4}</mrow>
+                </md>
+            </p>
+            <p>
+                Suppose that we wish to obtain the relation in which soft-bodied animals enclosed
+                in tubes are placed (by virtue of the
+                <!-- page 145 (PDF 161) -->
+                premises) with respect to the following elements, viz., the possession of red
+                blood, of an external covering, and of a vertebral column.
+            </p>
+            <p>
+                We must first eliminate <m>a</m>.  The result is
+                <md>
+                    ir\{1 - sn(1 - t) - st(1 - n)\} + nt = 0.
+                </md>
+                Then <xref ref="ch9-art-9" text="custom">(IX. 9)</xref> developing with respect
+                to <m>s</m> and <m>t</m>, and reducing the first coefficient by
+                <xref ref="ch9-prop-1" text="custom">Prop. 1</xref>, we have
+                <md>
+                    <mrow xml:id="ch9-ex4-eq-5">nst + ir(1 - n)s(1 - t) + (ir + n)(1 - s)t + ir(1 - s)(1 - t) = 0. \tag{5}</mrow>
+                </md>
+                Hence, if <m>st = w</m>, we find
+                <md>
+                    nw + ir(1 - n) \times (ir + n) \times ir(1 - w) = 0;
+                </md>
+                or,
+                <md>
+                    <mrow>nw + ir(1 - n)(1 - w) = 0;</mrow>
+                    <mrow>\therefore w = \frac{ir(1 - n)}{ir(1 - n) - n}</mrow>
+                    <mrow>= 0irn + ir(1 - n) + 0i(1 - r)n + \frac{0}{0}i(1 - r)(1 - n)</mrow>
+                    <mrow>+ 0(1 - i)rn + \frac{0}{0}(1 - i)r(1 - n) + 0(1 - i)(1 - r)n</mrow>
+                    <mrow>+ \frac{0}{0}(1 - i)(1 - r)(1 - n);</mrow>
+                </md>
+                or,
+                <md>
+                    w = ir(1 - n) + \frac{0}{0}i(1 - r)(1 - n) + \frac{0}{0}(1 - i)(1 - n).
+                </md>
+            </p>
+            <p>
+                Hence, <em>soft-bodied animals enclosed in tubes consist of all invertebrate
+                animals having red blood and not naked, and an indefinite remainder of
+                invertebrate animals not having red blood and not naked, and of vertebrate
+                animals which are not naked.</em>
+            </p>
+            <p>
+                And in an exactly similar manner, the following reduced equations, the
+                interpretation of which is left to the reader, have been deduced from the
+                development <xref ref="ch9-ex4-eq-5" text="custom">(5)</xref>.
+                <md>
+                    <mrow>s(1 - t) = irn + \frac{0}{0}i(1 - n) + \frac{0}{0}(1 - i)</mrow>
+                    <mrow>(1 - s)t = \frac{0}{0}(1 - i)r(1 - n) + \frac{0}{0}(1 - r)(1 - n)</mrow>
+                    <mrow>(1 - s)(1 - t) = \frac{0}{0}i(1 - r) + \frac{0}{0}(1 - i).</mrow>
+                </md>
+            </p>
+        </example>
+        <!-- page 146 (PDF 162) -->
+        <p>
+            In none of the above examples has it been my object to exhibit in any special manner
+            the power of the method.  That, I conceive, can only be fully displayed in connexion
+            with the mathematical theory of probabilities.  I would, however, suggest to any who
+            may be desirous of forming a correct opinion upon this point, that they examine by
+            the rules of ordinary logic the following problem, <em>before</em> inspecting its
+            solution; remembering at the same time, that whatever complexity it possesses might
+            be multiplied indefinitely, with no other effect than to render its solution by the
+            method of this work more operose, but not less certainly attainable.
+        </p>
+        <!-- Original: Ex. 5 -->
+        <example xml:id="ch9-ex-5">
+            <p>
+                Let the observation of a class of natural productions be supposed to have led to
+                the following general results.
+            </p>
+            <p>
+                1st, That in whichsoever of these productions the properties <m>A</m> and
+                <m>C</m> are missing, the property <m>E</m> is found, together with one of the
+                properties <m>B</m> and <m>D</m>, but not with both.
+            </p>
+            <p>
+                2nd, That wherever the properties <m>A</m> and <m>D</m> are found while <m>E</m>
+                is missing, the properties <m>B</m> and <m>C</m> will either both be found, or
+                both be missing.
+            </p>
+            <p>
+                3rd, That wherever the property <m>A</m> is found in conjunction with either
+                <m>B</m> or <m>E</m>, or both of them, there either the property <m>C</m> or the
+                property <m>D</m> will be found, but not both of them.  And conversely, wherever
+                the property <m>C</m> or <m>D</m> is found singly, there the property <m>A</m>
+                will be found in conjunction with either <m>B</m> or <m>E</m>, or both of them.
+            </p>
+            <p>
+                Let it then be required to ascertain, first, what in any particular instance may
+                be concluded from the ascertained presence of the property <m>A</m>, with
+                reference to the properties <m>B</m>, <m>C</m>, and <m>D</m>; also whether any
+                relations exist independently among the properties <m>B</m>, <m>C</m>, and
+                <m>D</m>.  Secondly, what may be concluded in like manner respecting the property
+                <m>B</m>, and the properties <m>A</m>, <m>C</m>, and <m>D</m>.
+            </p>
+            <p>
+                It will be observed, that in each of the three data, the information conveyed
+                respecting the properties <m>A</m>, <m>B</m>, <m>C</m>, and <m>D</m>, is
+                complicated with another element, <m>E</m>, about which we desire to say nothing
+                in our conclusion.  It will hence be requisite to eliminate the symbol
+                representing the property <m>E</m> from the system of equations, by which the
+                given propositions will be expressed.
+            </p>
+            <!-- page 147 (PDF 163) -->
+            <p>
+                Let us represent the property <m>A</m> by <m>x</m>, <m>B</m> by <m>y</m>,
+                <m>C</m> by <m>z</m>, <m>D</m> by <m>w</m>, <m>E</m> by <m>v</m>.  The data are
+                <md>
+                    <mrow xml:id="ch9-ex5-eq-1">\bar{x}\bar{z} = qv(y\bar{w} + w\bar{y}); \tag{1}</mrow>
+                    <mrow xml:id="ch9-ex5-eq-2">\bar{v}xw = q(yz + \bar{y}\bar{z}); \tag{2}</mrow>
+                    <mrow xml:id="ch9-ex5-eq-3">xy + xv\bar{y} = w\bar{z} + z\bar{w}; \tag{3}</mrow>
+                </md>
+                <m>\bar{x}</m> standing for <m>1 - x</m>, &amp;c., and <m>q</m> being an
+                indefinite class symbol.  Eliminating <m>q</m> separately from the first and
+                second equations, and adding the results to the third equation reduced by (5),
+                Chap. viii.<!-- XREF: ch8, (5), probably article 5 of Chap. VIII; not settled whether an article or an equation -->,
+                we get
+                <md>
+                    <mrow>\bar{x}\bar{z}(1 - vy\bar{w} - vw\bar{y}) + \bar{v}xw(y\bar{z} + z\bar{y}) + (xy + xv\bar{y})(wz + \bar{w}\bar{z})</mrow>
+                    <mrow xml:id="ch9-ex5-eq-4">+ (w\bar{z} + z\bar{w})(1 - xy - xv\bar{y}) = 0. \tag{4}</mrow>
+                </md>
+            </p>
+            <p>
+                From this equation <m>v</m> must be eliminated, and the value of <m>x</m>
+                determined from the result.  For effecting this object, it will be convenient to
+                employ the method of <xref ref="ch9-prop-3" text="custom">Prop. 3</xref> of the
+                present chapter.
+            </p>
+            <p>
+                Let then the result of elimination be represented by the equation
+                <md>
+                    Ex + E'(1 - x) = 0.
+                </md>
+                To find <m>E</m> make <m>x = 1</m> in the first member of
+                <xref ref="ch9-ex5-eq-4" text="custom">(4)</xref>, we find
+                <md>
+                    \bar{v}w(y\bar{z} + z\bar{y}) + (y + v\bar{y})(wz + \bar{w}\bar{z}) + (w\bar{z} + z\bar{w})\bar{v}\bar{y}.
+                </md>
+                Eliminating <m>v</m>, we have
+                <md>
+                    (wz + \bar{w}\bar{z})\{w(y\bar{z} + z\bar{y}) + y(wz + \bar{w}\bar{z}) + \bar{y}(w\bar{z} + z\bar{w})\};
+                </md>
+                which, on actual multiplication, in accordance with the conditions
+                <m>w\bar{w} = 0</m>, <m>z\bar{z} = 0</m>, &amp;c., gives
+                <md>
+                    E = wz + y\bar{w}\bar{z}.
+                </md>
+            </p>
+            <p>
+                Next, to find <m>E'</m> make <m>x = 0</m> in
+                <xref ref="ch9-ex5-eq-4" text="custom">(4)</xref>, we have
+                <md>
+                    <!-- As printed: the first z has no bar (PDF 163); the term of (4) it comes from is \bar{x}\bar{z}. -->
+                    z(1 - vy\bar{w} - v\bar{y}w) + w\bar{z} + z\bar{w}.
+                </md>
+                whence, eliminating <m>v</m>, and reducing the result by Propositions
+                <xref ref="ch9-prop-1" text="custom">1</xref> and
+                <xref ref="ch9-prop-2" text="custom">2</xref>, we find
+                <md>
+                    E' = w\bar{z} + z\bar{w} + \bar{y}\bar{w}\bar{z};
+                </md>
+                and, therefore, finally we have
+                <md>
+                    <mrow xml:id="ch9-ex5-eq-5">(wz + y\bar{w}\bar{z})x + (w\bar{z} + z\bar{w} + \bar{y}\bar{w}\bar{z})\bar{x} = 0; \tag{5}</mrow>
+                </md>
+                from which
+                <!-- page 148 (PDF 164) -->
+                <md>
+                    x = \frac{w\bar{z} + z\bar{w} + \bar{y}\bar{w}\bar{z}}{w\bar{z} + z\bar{w} + \bar{y}\bar{w}\bar{z} - wz - y\bar{w}\bar{z}};
+                </md>
+                wherefore, by development,
+                <md>
+                    <mrow>x = 0yzw + yz\bar{w} + y\bar{z}w + 0y\bar{z}\bar{w}</mrow>
+                    <!-- The last letter is printed as a barred v: an imperfect w (see conventions, w / v); v has been eliminated. -->
+                    <mrow>+ 0\bar{y}zw + \bar{y}z\bar{w} + \bar{y}\bar{z}w + \bar{y}\bar{z}\bar{w};</mrow>
+                </md>
+                or, collecting the terms in vertical columns,
+                <md>
+                    <!-- The last letter is printed as a barred v: an imperfect w, as in the line above. -->
+                    <mrow xml:id="ch9-ex5-eq-6">x = z\bar{w} + \bar{z}w + \bar{y}\bar{z}\bar{w}; \tag{6}</mrow>
+                </md>
+                the interpretation of which is<mdash/>
+            </p>
+            <p>
+                <em>In whatever substances the property</em> <m>A</m> <em>is found, there will also
+                be found either the property</em> <m>C</m> <em>or the property</em> <m>D</m>,
+                <em>but not both, or else the properties</em> <m>B</m>, <m>C</m>, <em>and</em>
+                <m>D</m>, <em>will all be wanting.</em>  And conversely, <em>where either the
+                property</em> <m>C</m> <em>or the property</em> <m>D</m> <em>is found singly, or
+                the properties</em> <m>B</m>, <m>C</m>, <em>and</em> <m>D</m>, <em>are together
+                missing, there the property</em> <m>A</m> <em>will be found.</em>
+            </p>
+            <p>
+                It also appears that there is no independent relation among the properties
+                <m>B</m>, <m>C</m>, and <m>D</m>.
+            </p>
+            <p>
+                Secondly, we are to find <m>y</m>.  Now developing
+                <xref ref="ch9-ex5-eq-5" text="custom">(5)</xref> with respect to that symbol,
+                <md>
+                    (xwz + x\bar{w}\bar{z} + \bar{x}w\bar{z} + \bar{x}z\bar{w})y + (xwz + \bar{x}w\bar{z} + \bar{x}z\bar{w} + \bar{x}\bar{z}\bar{w})\bar{y} = 0;
+                </md>
+                whence, proceeding as before,
+                <md>
+                    <mrow xml:id="ch9-ex5-eq-7">y = \bar{x}\bar{w}\bar{z} + \frac{0}{0}(\bar{x}wz + xw\bar{z} + xz\bar{w}), \tag{7}</mrow>
+                    <mrow xml:id="ch9-ex5-eq-8">xzw = 0; \tag{8}</mrow>
+                    <mrow xml:id="ch9-ex5-eq-9">\bar{x}\bar{z}w = 0; \tag{9}</mrow>
+                    <mrow xml:id="ch9-ex5-eq-10">\bar{x}z\bar{w} = 0; \tag{10}</mrow>
+                </md>
+                From <xref ref="ch9-ex5-eq-10" text="custom">(10)</xref> reduced by solution to
+                the form
+                <md>
+                    \bar{x}z = \frac{0}{0}w;
+                </md>
+                we have the independent relation,<mdash/><em>If the property</em> <m>A</m>
+                <em>is absent and</em> <m>C</m> <em>present,</em> <m>D</m> <em>is present.</em>
+                Again, by addition and solution <xref ref="ch9-ex5-eq-8" text="custom">(8)</xref>
+                and <xref ref="ch9-ex5-eq-9" text="custom">(9)</xref> give
+                <md>
+                    xz + \bar{x}\bar{z} = \frac{0}{0}\bar{w}.
+                </md>
+                Whence we have for the general solution and the remaining independent relation:
+            </p>
+            <!-- page 149 (PDF 165) -->
+            <p>
+                1st. <em>If the property</em> <m>B</m> <em>be present in one of the productions,
+                either the properties</em> <m>A</m>, <m>C</m>, <em>and</em> <m>D</m>, <em>are all
+                absent, or some one alone of them is absent.</em>  And conversely, <em>if they are
+                all absent it may be concluded that the property</em>
+                <!-- A reader has struck through this A in pencil and written B in the margin (PDF 165); the print has A. -->
+                <m>A</m> <em>is present</em> <xref ref="ch9-ex5-eq-7" text="custom">(7)</xref>.
+            </p>
+            <p>
+                2nd. <em>If</em> <m>A</m> <em>and</em> <m>C</m> <em>are both present or both
+                absent,</em> <m>D</m> <em>will be absent, quite independently of the presence or
+                absence of</em> <m>B</m> <xref ref="ch9-ex5-eq-8" text="custom">(8)</xref> and
+                <xref ref="ch9-ex5-eq-9" text="custom">(9)</xref>.
+            </p>
+        </example>
+        <p>
+            I have not attempted to verify these conclusions.
+        </p>
+    </section>
 </chapter>
