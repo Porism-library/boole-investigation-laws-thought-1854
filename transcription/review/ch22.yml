@@ -1,0 +1,24 @@
+entry: ch22
+decisions:
+  - pdf_page: 422
+    where: "§ 5, footnote on order (second footnote of p. 406), attribution after the French quotation"
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: markup
+    note: "The page prints the name “Cournot” in italic, like the title after it. It is now marked <em>, as the entry does for other italic author names."
+  - pdf_page: 429
+    where: "§ 7, \"a lyre or a bow\""
+    reviewers: [checks]
+    severity: minor
+    verdict: rejected
+    cause: already-right
+    note: "The page prints “a lyre or a bow”, and the Greek footnote (τόξου καὶ λύρης) confirms it. This is not OCR damage."
+  - pdf_page: 431
+    where: "§ 7, footnote on Hildebert, Greek quotation, \"επὶ\""
+    reviewers: [claude]
+    severity: minor
+    verdict: fixed
+    cause: mended
+    note: "At 300 dpi ἐξ, ἀμυδρῶν and εἰκόνων all show breathings, but επὶ has none. Following the entry's practice of keeping the quotation's irregular accents as printed, the added breathing is removed and the comment updated."
+summary: "Two small fixes: Cournot's name is now italic in the p. 406 footnote, and a breathing the page does not print on επὶ in the p. 415 Greek quotation is removed. The 'bow' check was a false alarm."
