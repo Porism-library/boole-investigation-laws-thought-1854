@@ -2,7 +2,236 @@
 <!-- Original: III. Derivation of the laws of the symbols of logic from the laws of the operations of the human mind -->
 <chapter xml:id="ch3" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Derivation of the laws of the symbols of logic from the laws of the operations of the human mind</title>
-    <p>
-        Not yet transcribed (printed pages 39-51).
-    </p>
+    <!-- page 39 (PDF 55) -->
+    <!-- The heading is "CHAPTER III." with the title in small capitals and a closing full stop. -->
+
+    <!-- Original: article 1. (opens with a drop capital "T") -->
+    <section xml:id="ch3-art-1">
+        <title/>
+        <p>
+            The object of science, properly so called, is the knowledge of laws and relations. To be able to distinguish what is essential to this end, from what is only accidentally associated with it, is one of the most important conditions of scientific progress. I say, to <em>distinguish</em> between these elements, because a consistent devotion to science does not require that the attention should be altogether withdrawn from other speculations, often of a metaphysical nature, with which it is not unfrequently connected. Such questions, for instance, as the existence of a sustaining ground of phænomena, the reality of cause, the propriety of forms of speech implying that the successive states of things are connected by <em>operations</em>, and others of a like nature, may possess a deep interest and significance in relation to science, without being essentially scientific. It is indeed scarcely possible to express the conclusions of natural science without borrowing the language of these conceptions. Nor is there necessarily any practical inconvenience arising from this source. They who believe, and they who refuse to believe, that there is more in the relation of cause and effect than an invariable order of succession, agree in their interpretation of the conclusions of physical astronomy. But they only agree because they recognise a common element of scientific truth, which is independent of their particular views of the nature of causation.
+        </p>
+    </section>
+
+    <!-- Original: article 2. -->
+    <section xml:id="ch3-art-2">
+        <title/>
+        <p>
+            If this distinction is important in physical science, much more does it deserve attention in connexion with the science of the intellectual powers. For the questions which this science presents become, in expression at least, almost necessarily mixed up with modes of thought and language, which betray a metaphysical origin. The idealist would give to the laws of reasoning
+            <!-- page 40 (PDF 56) -->
+            one form of expression; the sceptic, if true to his principles, another. They who regard the phænomena with which we are concerned in this inquiry as the mere successive <em>states</em> of the thinking subject devoid of any causal connexion, and they who refer them to the <em>operations</em> of an active intelligence, would, if consistent, equally differ in their modes of statement. Like difference would also result from a difference of classification of the mental faculties. Now the principle which I would here assert, as affording us the only ground of confidence and stability amid so much of seeming and of real diversity, is the following, viz., that if the laws in question are really deduced from observation, they have a real existence as laws of the human mind, independently of any metaphysical theory which may seem to be involved in the mode of their statement. They contain an element of truth which no ulterior criticism upon the nature, or even upon the reality, of the mind's operations, can essentially affect. Let it even be granted that the mind is but a succession of states of consciousness, a series of fleeting impressions uncaused from without or from within, emerging out of nothing, and returning into nothing again,<mdash/>the last refinement of the sceptic intellect,<mdash/>still, as laws of succession, or at least of a past succession, the results to which observation had led would remain true. They would require to be interpreted into a language from whose vocabulary all such terms as cause and effect, operation and subject, substance and attribute, had been banished; but they would still be valid as scientific truths.
+        </p>
+        <p>
+            Moreover, as any statement of the laws of thought, founded upon actual observation, must thus contain scientific elements which are independent of metaphysical theories of the nature of the mind, the practical application of such elements to the construction of a system or method of reasoning must also be independent of metaphysical distinctions. For it is upon the scientific elements involved in the statement of the laws, that any practical application will rest, just as the practical conclusions of physical astronomy are independent of any theory of the cause of gravitation, but rest only on the knowledge of its phænomenal effects. And, therefore, as respects both the determi<!-- page 41 (PDF 57) -->nation of the laws of thought, and the practical use of them when discovered, we are, for all really scientific ends, unconcerned with the truth or falsehood of any metaphysical speculations whatever.
+        </p>
+    </section>
+
+    <!-- Original: article 3. -->
+    <section xml:id="ch3-art-3">
+        <title/>
+        <p>
+            The course which it appears to me to be expedient, under these circumstances, to adopt, is to avail myself as far as possible of the language of common discourse, without regard to any theory of the nature and powers of the mind which it may be thought to embody. For instance, it is agreeable to common usage to say that we converse with each other by the communication of ideas, or conceptions, such communication being the office of words; and that with reference to any particular ideas or conceptions presented to it, the mind possesses certain powers or faculties by which the mental regard may be fixed upon some ideas, to the exclusion of others, or by which the given conceptions or ideas may, in various ways, be combined together. To those faculties or powers different names, as Attention, Simple Apprehension, Conception or Imagination, Abstraction, &amp;c., have been given,<mdash/>names which have not only furnished the titles of distinct divisions of the philosophy of the human mind, but passed into the common language of men. Whenever, then, occasion shall occur to use these terms, I shall do so without implying thereby that I accept the theory that the mind possesses such and such powers and faculties as distinct elements of its activity. Nor is it indeed necessary to inquire whether such powers of the understanding have a distinct existence or not. We may merge these different titles under the one generic name of <em>Operations</em> of the human mind, define these operations so far as is necessary for the purposes of this work, and then seek to express their ultimate laws. Such will be the general order of the course which I shall pursue, though reference will occasionally be made to the names which common agreement has assigned to the particular states or operations of the mind which may fall under our notice.
+        </p>
+        <p>
+            It will be most convenient to distribute the more definite results of the following investigation into distinct Propositions.
+        </p>
+    </section>
+
+    <!-- page 42 (PDF 58) -->
+    <!-- Original: centred heading "Proposition I." (small capitals), then article 4., whose number opens the enunciation (in italics) -->
+    <section xml:id="ch3-art-4">
+        <title/>
+        <!-- Original: Proposition I. -->
+        <proposition xml:id="ch3-prop-1">
+            <statement>
+                <p>
+                    To deduce the laws of the symbols of Logic from a consideration of those operations of the mind which are implied in the strict use of language as an instrument of reasoning.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            In every discourse, whether of the mind conversing with its own thoughts, or of the individual in his intercourse with others, there is an assumed or expressed limit within which the subjects of its operation are confined. The most unfettered discourse is that in which the words we use are understood in the widest possible application, and for them the limits of discourse are co-extensive with those of the universe itself. But more usually we confine ourselves to a less spacious field. Sometimes, in discoursing of men we imply (without expressing the limitation) that it is of men only under certain circumstances and conditions that we speak, as of civilized men, or of men in the vigour of life, or of men under some other condition or relation. Now, whatever may be the extent of the field within which all the objects of our discourse are found, that field may properly be termed the universe of discourse.
+        </p>
+    </section>
+
+    <!-- Original: article 5. -->
+    <section xml:id="ch3-art-5">
+        <title/>
+        <p>
+            Furthermore, this universe of discourse is in the strictest sense the ultimate <em>subject</em> of the discourse. The office of any name or descriptive term employed under the limitations supposed is not to raise in the mind the conception of all the beings or objects to which that name or description is applicable, but only of those which exist within the supposed universe of discourse. If that universe of discourse is the actual universe of things, which it always is when our words are taken in their real and literal sense, then by men we mean <em>all men that exist</em>; but if the universe of discourse is limited by any antecedent implied understanding, then it is of men under the limitation thus introduced that we speak. It is in both cases the business of the word <em>men</em> to direct a certain operation of the mind, by which, from the proper universe of discourse, we select or fix upon the individuals signified.
+        </p>
+    </section>
+
+    <!-- Original: article 6. -->
+    <section xml:id="ch3-art-6">
+        <title/>
+        <p>
+            Exactly of the same kind is the mental operation implied by the use of an adjective. Let, for instance, the universe of discourse be the actual Universe. Then, as the word <em>men</em> directs
+            <!-- page 43 (PDF 59) -->
+            us to select mentally from that Universe all the beings to which the term <q>men</q> is applicable; so the adjective <q>good,</q> in the combination <q>good men,</q> directs us still further to select mentally from the class of <em>men</em> all those who possess the further quality <q>good;</q> and if another adjective were prefixed to the combination <q>good men,</q> it would direct a further operation of the same nature, having reference to that further quality which it might be chosen to express.
+        </p>
+        <p>
+            It is important to notice carefully the real nature of the operation here described, for it is conceivable, that it might have been different from what it is. Were the adjective simply <em>attributive</em> in its character, it would seem, that when a particular set of beings is designated by <em>men</em>, the prefixing of the adjective <em>good</em> would direct us to attach mentally to all those beings the quality of goodness. But this is not the real office of the adjective. The operation which we really perform is one of <em>selection according to a prescribed principle or idea</em>. To what faculties of the mind such an operation would be referred, according to the received classification of its powers, it is not important to inquire, but I suppose that it would be considered as dependent upon the two faculties of Conception or Imagination, and Attention. To the one of these faculties might be referred the formation of the general conception; to the other the fixing of the mental regard upon those individuals within the prescribed universe of discourse which answer to the conception. If, however, as seems not improbable, the power of Attention is nothing more than the power of continuing the exercise of any other faculty of the mind, we might properly regard the whole of the mental process above described as referrible to the mental faculty of Imagination or Conception, the first step of the process being the conception of the Universe itself, and each succeeding step limiting in a definite manner the conception thus formed. Adopting this view, I shall describe each such step, or any definite combination of such steps, as a <em>definite act of conception</em>. And the use of this term I shall extend so as to include in its meaning not only the conception of classes of objects represented by particular names or simple attributes of quality, but also the combination of such conceptions in any manner consistent with the powers and limitations
+            <!-- page 44 (PDF 60) -->
+            of the human mind; indeed, any intellectual operation short of that which is involved in the structure of a sentence or proposition. The general laws to which such operations of the mind are subject are now to be considered.
+        </p>
+    </section>
+
+    <!-- Original: article 7. -->
+    <section xml:id="ch3-art-7">
+        <title/>
+        <p>
+            Now it will be shown that the laws which in the preceding chapter have been determined <em>à posteriori</em> from the constitution of language, for the use of the literal symbols of Logic, are in reality the laws of that definite mental operation which has just been described. We commence our discourse with a certain understanding as to the limits of its subject, i. e. as to the limits of its Universe. Every name, every term of description that we employ, directs him whom we address to the performance of a certain mental operation upon that subject. And thus is thought communicated. But as each name or descriptive term is in this view but the representative of an intellectual operation, that operation being also prior in the order of nature, it is clear that the laws of the name or symbol must be of a derivative character,<mdash/>must, in fact, originate in those of the operation which they represent. That the laws of the symbol and of the mental process are identical in expression will now be shown.
+        </p>
+    </section>
+
+    <!-- Original: article 8. -->
+    <section xml:id="ch3-art-8">
+        <title/>
+        <p>
+            Let us then suppose that the universe of our discourse is the actual universe, so that words are to be used in the full extent of their meaning, and let us consider the two mental operations implied by the words <q>white</q> and <q>men.</q> The word <q>men</q> implies the operation of selecting in thought from its subject, the universe, all men; and the resulting conception, <em>men</em>, becomes the subject of the next operation. The operation implied by the word <q>white</q> is that of selecting from its subject, <q>men,</q> all of that class which are white. The final resulting conception is that of <q>white men.</q> Now it is perfectly apparent that if the operations above described had been performed in a converse order, the result would have been the same. Whether we begin by forming the conception of <q><em>men</em>,</q> and then by a second intellectual act limit that conception to <q>white men,</q> or whether we begin by forming the conception of <q>white objects,</q> and then limit it to such of that class as are <q>men,</q> is perfectly indifferent so far as the result is concerned. It is obvious that the order of the mental processes would be equally
+            <!-- page 45 (PDF 61) -->
+            indifferent if for the words <q>white</q> and <q>men</q> we substituted any other descriptive or appellative terms whatever, provided only that their meaning was fixed and absolute. And thus the indifference of the order of two successive acts of the faculty of Conception, the one of which furnishes the subject upon which the other is supposed to operate, is a general condition of the exercise of that faculty. It is a law of the mind, and it is the real origin of that law of the literal symbols of Logic which constitutes its formal expression (1) Chap. ii.<!-- XREF: ch2, (1) -->
+        </p>
+    </section>
+
+    <!-- Original: article 9. -->
+    <section xml:id="ch3-art-9">
+        <title/>
+        <p>
+            It is equally clear that the mental operation above described is of such a nature that its effect is not altered by repetition. Suppose that by a definite act of conception the attention has been fixed upon men, and that by another exercise of the same faculty we limit it to those of the race who are white. Then any further repetition of the latter mental act, by which the attention is limited to white objects, does not in any way modify the conception arrived at, viz., that of white men. This is also an example of a general law of the mind, and it has its formal expression in the law ((2) Chap. ii.<!-- XREF: ch2, (2) -->) of the literal symbols.
+        </p>
+    </section>
+
+    <!-- Original: article 10. -->
+    <section xml:id="ch3-art-10">
+        <title/>
+        <p>
+            Again, it is manifest that from the conceptions of two distinct classes of things we can form the conception of that collection of things which the two classes taken together compose; and it is obviously indifferent in what order of position or of priority those classes are presented to the mental view. This is another general law of the mind, and its expression is found in (3) Chap. ii.<!-- XREF: ch2, (3) -->
+        </p>
+    </section>
+
+    <!-- Original: article 11. -->
+    <section xml:id="ch3-art-11">
+        <title/>
+        <p>
+            It is not necessary to pursue this course of inquiry and comparison. Sufficient illustration has been given to render manifest the two following positions, viz.:
+        </p>
+        <p>
+            First, That the operations of the mind, by which, in the exercise of its power of imagination or conception, it combines and modifies the simple ideas of things or qualities, not less than those operations of the reason which are exercised upon truths and propositions, are subject to general laws.
+        </p>
+        <p>
+            Secondly, That those laws are mathematical in their form, and that they are actually developed in the essential laws of human language. Wherefore the laws of the symbols of Logic
+            <!-- page 46 (PDF 62) -->
+            are deducible from a consideration of the operations of the mind in reasoning.
+        </p>
+    </section>
+
+    <!-- Original: article 12. -->
+    <section xml:id="ch3-art-12">
+        <title/>
+        <p>
+            The remainder of this chapter will be occupied with questions relating to that law of thought whose expression is <m>x^2 = x</m> <xref ref="ch2-art-9" text="custom">(II. 9)</xref>, a law which, as has been implied <xref ref="ch2-art-15" text="custom">(II. 15)</xref>, forms the characteristic distinction of the operations of the mind in its ordinary discourse and reasoning, as compared with its operations when occupied with the general algebra of quantity. An important part of the following inquiry will consist in proving that the symbols <m>0</m> and <m>1</m> occupy a place, and are susceptible of an interpretation, among the symbols of Logic; and it may first be necessary to show how particular symbols, such as the above, may with propriety and advantage be employed in the representation of distinct systems of thought.
+        </p>
+        <p>
+            The ground of this propriety cannot consist in any community of interpretation. For in systems of thought so truly distinct as those of Logic and Arithmetic (I use the latter term in its widest sense as the science of Number), there is, properly speaking, no community of subject. The one of them is conversant with the very conceptions of things, the other takes account solely of their numerical relations. But inasmuch as the forms and methods of any system of reasoning depend immediately upon the laws to which the symbols are subject, and only mediately, through the above link of connexion, upon their interpretation, there may be both propriety and advantage in employing the same symbols in different systems of thought, provided that such interpretations can be assigned to them as shall render their formal laws identical, and their use consistent. The ground of that employment will not then be community of interpretation, but the community of the formal laws, to which in their respective systems they are subject. Nor must that community of formal laws be established upon any other ground than that of a careful observation and comparison of those results which are seen to flow independently from the interpretations of the systems under consideration.
+        </p>
+        <p>
+            These observations will explain the process of inquiry adopted in the following Proposition. The literal symbols of Logic are
+            <!-- page 47 (PDF 63) -->
+            universally subject to the law whose expression is <m>x^2 = x</m>. Of the symbols of Number there are two only, <m>0</m> and <m>1</m>, which satisfy this law. But each of these symbols is also subject to a law peculiar to itself in the system of numerical magnitude; and this suggests the inquiry, what interpretations must be given to the literal symbols of Logic, in order that the same peculiar and formal laws may be realized in the logical system also.
+        </p>
+    </section>
+
+    <!-- Original: centred heading "Proposition II." (small capitals), then article 13., whose number opens the enunciation (in italics, with "0" and "1" in roman) -->
+    <section xml:id="ch3-art-13">
+        <title/>
+        <!-- Original: Proposition II. -->
+        <proposition xml:id="ch3-prop-2">
+            <statement>
+                <p>
+                    To determine the logical value and significance of the symbols <m>0</m> and <m>1</m>.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            The symbol <m>0</m>, as used in Algebra, satisfies the following formal law,
+            <!-- Original: equation (1), the first of two so labelled in this chapter -->
+            <md xml:id="ch3-eq-1" number="yes">
+                0 \times y = 0, \quad \text{or} \quad 0y = 0,
+            </md>
+            whatever <em>number</em> <m>y</m> may represent. That this formal law may be obeyed in the system of Logic, we must assign to the symbol <m>0</m> such an interpretation that the <em>class</em> represented by <m>0y</m> may be identical with the class represented by <m>0</m>, whatever the class <m>y</m> may be. A little consideration will show that this condition is satisfied if the symbol <m>0</m> represent Nothing. In accordance with a previous definition, we may term Nothing a class. In fact, Nothing and Universe are the two limits of class extension, for they are the limits of the possible interpretations of general names, none of which can relate to fewer individuals than are comprised in Nothing, or to more than are comprised in the Universe. Now whatever the class <m>y</m> may be, the individuals which are common to it and to the class <q>Nothing</q> are identical with those comprised in the class <q>Nothing,</q> for they are none. And thus by assigning to <m>0</m> the interpretation Nothing, the law <xref ref="ch3-eq-1" text="custom">(1)</xref> is satisfied; and it is not otherwise satisfied consistently with the perfectly general character of the class <m>y</m>.
+        </p>
+        <p>
+            Secondly, The symbol <m>1</m> satisfies in the system of Number the following law, viz.,
+            <md>
+                1 \times y = y, \quad \text{or} \quad 1y = y,
+            </md>
+            whatever number <m>y</m> may represent. And this formal equation being assumed as equally valid in the system of this work, in
+            <!-- page 48 (PDF 64) -->
+            which <m>1</m> and <m>y</m> represent classes, it appears that the symbol <m>1</m> must represent such a class that all the individuals which are found in <em>any</em> proposed class <m>y</m> are also all the individuals <m>1y</m> that are common to that class <m>y</m> and the class represented by <m>1</m>. A little consideration will here show that the class represented by <m>1</m> must be <q>the Universe,</q> since this is the only class in which are found <em>all</em> the individuals that exist in <em>any</em> class. Hence the respective interpretations of the symbols <m>0</m> and <m>1</m> in the system of Logic are <em>Nothing</em> and <em>Universe</em>.
+        </p>
+    </section>
+
+    <!-- Original: article 14. -->
+    <section xml:id="ch3-art-14">
+        <title/>
+        <p>
+            As with the idea of any class of objects as <q>men,</q> there is suggested to the mind the idea of the contrary class of beings which are not men; and as the whole Universe is made up of these two classes together, since of every individual which it comprehends we may affirm either that it is a man, or that it is not a man, it becomes important to inquire how such contrary names are to be expressed. Such is the object of the following Proposition.
+        </p>
+        <!-- Original: Proposition III. (centred heading in small capitals; the enunciation is in italics, with "1 - x" and "i. e." in roman; no article number) -->
+        <proposition xml:id="ch3-prop-3">
+            <statement>
+                <p>
+                    If <m>x</m> represent any class of objects, then will <m>1 - x</m> represent the contrary or supplementary class of objects, i. e. the class including all objects which are not comprehended in the class <m>x</m>.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            For greater distinctness of conception let <m>x</m> represent the class <em>men</em>, and let us express, according to the last Proposition, the Universe by <m>1</m>; now if from the conception of the Universe, as consisting of <q>men</q> and <q>not-men,</q> we exclude the conception of <q>men,</q> the resulting conception is that of the contrary class, <q>not-men.</q> Hence the class <q>not-men</q> will be represented by <m>1 - x</m>. And, in general, whatever class of objects is represented by the symbol <m>x</m>, the contrary class will be expressed by <m>1 - x</m>.
+        </p>
+    </section>
+
+    <!-- Original: article 15. -->
+    <section xml:id="ch3-art-15">
+        <title/>
+        <p>
+            Although the following Proposition belongs in strictness to a future chapter of this work, devoted to the subject of <em>maxims</em> or <em>necessary truths</em>, yet, on account of the great importance of that law of thought to which it relates, it has been thought proper to introduce it here.
+        </p>
+        <!-- page 49 (PDF 65) -->
+        <!-- Original: Proposition IV. (centred heading in small capitals; the enunciation is in italics; no article number) -->
+        <proposition xml:id="ch3-prop-4">
+            <statement>
+                <p>
+                    That axiom of metaphysicians which is termed the principle of contradiction, and which affirms that it is impossible for any being to possess a quality, and at the same time not to possess it, is a consequence of the fundamental law of thought, whose expression is <m>x^2 = x</m>.
+                </p>
+            </statement>
+        </proposition>
+        <p>
+            Let us write this equation in the form
+            <md>
+                x - x^2 = 0,
+            </md>
+            whence we have
+            <!-- Original: equation (1), the second of two so labelled in this chapter -->
+            <md xml:id="ch3-eq-2" number="yes">
+                x(1 - x) = 0;
+            </md>
+            both these transformations being justified by the axiomatic laws of combination and transposition <xref ref="ch2-art-13" text="custom">(II. 13)</xref>. Let us, for simplicity of conception, give to the symbol <m>x</m> the particular interpretation of <em>men</em>, then <m>1 - x</m> will represent the class of <q>not-men</q> (<xref ref="ch3-prop-3" text="custom">Prop. iii.</xref>) Now the formal product of the expressions of two classes represents that class of individuals which is common to them both <xref ref="ch2-art-6" text="custom">(II. 6)</xref>. Hence <m>x(1 - x)</m> will represent the class whose members are at once <q>men,</q> and <q>not men,</q> and the equation <xref ref="ch3-eq-2" text="custom">(1)</xref> thus express the principle, <em>that a class whose members are at the same time men and not men does not exist.</em> In other words, that <em>it is impossible for the same individual to be at the same time a man and not a man.</em> Now let the meaning of the symbol <m>x</m> be extended from the representing of <q>men,</q> to that of any class of beings characterized by the possession of any quality whatever; and the equation <xref ref="ch3-eq-2" text="custom">(1)</xref> will then express that it is impossible for a being to possess a quality and not to possess that quality at the same time. But this is identically that <q>principle of contradiction</q> which Aristotle has described as the fundamental axiom of all philosophy. <q>It is impossible that the same quality should both belong and not belong to the same thing<ellipsis/> This is the most certain of all principles<ellipsis/> Wherefore they who demonstrate refer to this as an ultimate opinion. For it is by nature the source of all the other axioms.</q><fn xml:id="ch3-fn-1"><foreign xml:lang="grc">Τὸ γὰρ αὐτὸ ἅμα ὑπάρχειν τε καὶ μὴ ὑπάρχειν ἀδύνατον τῷ αὐτῷ καὶ κατὰ τὸ αὐτό<ellipsis/> Αὕτη δὴ πασῶν ἐστὶ βεβαιοτάτη τῶν ἀρχῶν<ellipsis/> Διὸ πάντες οἱ ἀποδεικνύντες εἰς ταύτην ἀνάγουσιν ἐσχάτην δόξαν· φύσει γὰρ ἀρχὴ καὶ τῶν ἄλλων ἀξιωμάτων αὕτη πάντων.</foreign><mdash/><pubtitle>Metaphysica</pubtitle>, iii. 3.</fn>
+        </p>
+        <!-- page 50 (PDF 66) -->
+        <p>
+            The above interpretation has been introduced not on account of its immediate value in the present system, but as an illustration of a significant fact in the philosophy of the intellectual powers, viz., that what has been commonly regarded as the fundamental axiom of metaphysics is but the consequence of a law of thought, mathematical in its form. I desire to direct attention also to the circumstance that the equation <xref ref="ch3-eq-2" text="custom">(1)</xref> in which that fundamental law of thought is expressed is an equation of the second degree.<fn xml:id="ch3-fn-2">Should it here be said that the existence of the equation <m>x^2 = x</m> necessitates also the existence of the equation <m>x^3 = x</m>, which is of the third degree, and then inquired whether that equation does not indicate a process of <em>trichotomy</em>; the answer is, that the equation <m>x^3 = x</m> is not interpretable in the system of logic. For writing it in either of the forms <!-- Original: a display of two lines, aligned at "=", labelled (2) and (3) at the right margin. PreTeXt allows no display inside a footnote, so the two lines are set inline here with their printed labels as text. --><m>x(1 - x)(1 + x) = 0,</m> (2) <m>x(1 - x)(-1 - x) = 0,</m> (3) we see that its interpretation, if possible at all, must involve that of the factor <m>1 + x</m>, or of the factor <m>-1 - x</m>. The former is not interpretable, because we cannot conceive of the addition of any class <m>x</m> to the universe <m>1</m>; the latter is not interpretable, because the symbol <m>-1</m> is not subject to the law <m>x(1 - x) = 0</m>, to which all class symbols are subject. Hence the equation <m>x^3 = x</m> admits of no interpretation analogous to that of the equation <m>x^2 = x</m>. Were the former equation, however, true independently of the latter, i. e. were that act of the mind which is denoted by the symbol <m>x</m>, such that its second repetition should reproduce the result of a single operation, but not its first or mere repetition, it is presumable that we should be able to interpret one of the forms (2), (3)<!-- the two forms set inline above, in this footnote; no target can carry an id inside a footnote -->, which under the actual conditions of thought we cannot do. There exist operations, known to the mathematician, the law of which may be adequately expressed by the equation <m>x^3 = x</m>. But they are of a nature altogether foreign to the province of general reasoning. <!-- The footnote has a second paragraph in the original, beginning "In saying that"; a footnote holds no paragraphs, so the two are run together here. --> In saying that it is conceivable that the law of thought might have been different from what it is, I mean only that we can frame such an hypothesis, and study its consequences. The possibility of doing this involves no such doctrine as that the actual law of human reason is the product either of chance or of arbitrary will.</fn> Without speculating at all in this chapter upon the question, whether that circumstance is necessary in its own nature, we may venture to assert that if it had not existed, the whole procedure of the understanding would have been different from what it is. Thus it is a consequence of the fact that the fundamental equation of thought is of the second degree, that we perform the operation of analysis and classification, by division into pairs of
+            <!-- page 51 (PDF 67) -->
+            opposites, or, as it is technically said, by <em>dichotomy</em>. Now if the equation in question had been of the third degree, still admitting of interpretation as such, the mental division must have been threefold in character, and we must have proceeded by a species of <em>trichotomy</em>, the real nature of which it is impossible for us, with our existing faculties, adequately to conceive, but the laws of which we might still investigate as an object of intellectual speculation.
+        </p>
+    </section>
+
+    <!-- Original: article 16. -->
+    <section xml:id="ch3-art-16">
+        <title/>
+        <p>
+            The law of thought expressed by the equation <xref ref="ch3-eq-2" text="custom">(1)</xref> will, for reasons which are made apparent by the above discussion, be occasionally referred to as the <q>law of duality.</q>
+        </p>
+    </section>
 </chapter>
