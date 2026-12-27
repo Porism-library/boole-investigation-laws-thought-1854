@@ -1,7 +1,190 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <appendix xml:id="errata" xmlns:xi="http://www.w3.org/2001/XInclude">
     <title>Errata</title>
-    <p>
-        Not yet transcribed.
-    </p>
+    <!-- page unnumbered, leaf after p. 424 (PDF 441) -->
+    <!-- The list is set in three columns as printed: page, line, correction.
+         A dash (—) in the first two columns stands for "Page" and "line";
+         the ditto mark (printed ,,) repeats the page number above it. -->
+    <tabular halign="left">
+        <row>
+            <cell>Page 57<!-- XREF: ch4, art. 8, page 57 (PDF 73), line 11 from bottom -->,</cell>
+            <cell>line</cell>
+            <cell>11 from bottom, <em>for</em> <m>y</m> <em>read</em> <m>z</m>.</cell>
+        </row>
+        <row>
+            <cell><mdash/> 93<!-- XREF: ch6, probably art. 13, page 93 (PDF 109), line 5 -->,</cell>
+            <cell><mdash/></cell>
+            <cell>5, <em>for</em> is <em>read</em> be.</cell>
+        </row>
+        <row>
+            <cell><mdash/> 119<!-- XREF: ch8, probably art. 3, page 119 (PDF 135), line 6 -->,</cell>
+            <cell><mdash/></cell>
+            <cell>6, the letter <m>w</m> imperfect, like <m>v</m>.</cell>
+        </row>
+        <row>
+            <cell><mdash/> <rq/><!-- XREF: ch8, probably art. 3, page 119 (PDF 135), line 10 --></cell>
+            <cell><mdash/></cell>
+            <cell>10, <em>for</em> <m>\bar{w}\bar{x}</m> <em>read</em> <m>\bar{w}\bar{z}</m>.</cell>
+        </row>
+        <row>
+            <cell><mdash/> 120<!-- XREF: ch8, probably art. 3, page 120 (PDF 136), line 1 -->,</cell>
+            <cell><mdash/></cell>
+            <cell>1, last term, <em>for</em> <m>z</m> <em>read</em> <m>\bar{z}</m>.</cell>
+        </row>
+        <row>
+            <cell><mdash/> 128<!-- XREF: ch8, art. 14, page 128 (PDF 144), line 4 from bottom -->,</cell>
+            <cell><mdash/></cell>
+            <cell>4 from bottom, <em>for</em> <m>\bar{w}</m> <em>read</em> <m>\bar{x}</m>.</cell>
+        </row>
+        <row>
+            <cell><mdash/> <rq/><!-- XREF: ch8, art. 14, page 128 (PDF 144), line 6 from bottom --></cell>
+            <cell><mdash/></cell>
+            <cell>6 from bottom, <em>for</em> <m>x\bar{w} + x</m> <em>read</em> <m>x\bar{w} + \bar{x}w</m>.</cell>
+        </row>
+        <row>
+            <cell><mdash/> <rq/><!-- XREF: ch8, art. 14, page 128 (PDF 144), line 8 from bottom --></cell>
+            <cell><mdash/></cell>
+            <cell>8 from bottom, the letter <m>w</m> imperfect, like <m>v</m>.<!-- The closing mark is damaged and looks like a comma; read as the full stop that ends every other line. --></cell>
+        </row>
+        <row>
+            <cell><mdash/> 129<!-- XREF: ch8, art. 14, page 129 (PDF 145), line 2 -->,</cell>
+            <cell><mdash/></cell>
+            <cell>2, <em>for</em> <m>x\bar{y}z</m> <em>read</em> <m>\bar{x}\bar{y}z</m>.</cell>
+        </row>
+        <row>
+            <cell><mdash/> 221<!-- XREF: ch14, art. 2, page 221 (PDF 237), line 18 -->,</cell>
+            <cell><mdash/></cell>
+            <cell>18, <em>for</em> <m>vy</m> <em>read</em> <m>\bar{v}y</m>.</cell>
+        </row>
+        <row>
+            <cell><mdash/> 231<!-- XREF: ch15, art. 5, page 231 (PDF 247), line 10 from bottom -->,</cell>
+            <cell><mdash/></cell>
+            <cell>10 from bottom, <em>for</em> <m>vz</m> <em>read</em> <m>v'z</m>.</cell>
+        </row>
+        <row>
+            <cell><mdash/> 261<!-- XREF: ch17, art. 10, page 261 (PDF 277), line 2 from bottom -->,</cell>
+            <cell><mdash/></cell>
+            <cell>2 from bottom, <em>for</em> <m>p</m>, <m>q</m>, <m>r</m>, <em>read</em> <m>p'</m>, <m>q'</m>, <m>r'</m>.</cell>
+        </row>
+        <row>
+            <cell><mdash/> 262<!-- XREF: ch17, art. 10, page 262 (PDF 278), line 22 -->,</cell>
+            <cell><mdash/></cell>
+            <cell>22, for <m>p'</m> and <m>q'</m> <em>read</em> <m>p</m> and <m>q</m>.</cell>
+        </row>
+        <row>
+            <cell><mdash/> 270<!-- XREF: ch17, page 270 (PDF 286), line 6 from bottom -->,</cell>
+            <cell><mdash/></cell>
+            <cell>6 from bottom, for <m>Xy</m> <em>read</em> <m>XY</m>.</cell>
+        </row>
+        <row>
+            <cell><mdash/> 274<!-- XREF: ch17, probably art. 19, page 274 (PDF 290), line 11 -->,</cell>
+            <cell><mdash/></cell>
+            <cell>11, for <m>t_2\, t_2</m> <em>read</em> <m>t_1\, t_2</m>.</cell>
+        </row>
+        <row>
+            <cell><mdash/> 282<!-- XREF: ch18, page 282 (PDF 298), line 10 -->,</cell>
+            <cell><mdash/></cell>
+            <cell>10, <em>dele</em> (1) gives.</cell>
+        </row>
+        <row>
+            <cell><mdash/> 291<!-- XREF: ch18, page 291 (PDF 307), line 1 -->,</cell>
+            <cell><mdash/></cell>
+            <cell>1, <em>for</em> <m>y + \bar{y}\bar{z}</m> <em>read</em> <m>y + \bar{y}z</m>.<!-- A speck above the first y is not a mark of the type. --></cell>
+        </row>
+        <row>
+            <cell><mdash/> 297<!-- XREF: ch19, art. 3, page 297 (PDF 313), line 10 from bottom -->,</cell>
+            <cell><mdash/></cell>
+            <cell>10 from bottom, prefix <m>=</m></cell>
+        </row>
+        <row>
+            <cell><mdash/> 308<!-- XREF: ch19, probably art. 11, page 308 (PDF 324), line 4 -->,</cell>
+            <cell><mdash/></cell>
+            <cell>4, <em>for</em> limit <em>read</em> limits.</cell>
+        </row>
+        <row>
+            <cell><mdash/> 309<!-- XREF: ch19, art. 12, page 309 (PDF 325), line 7 -->,</cell>
+            <cell><mdash/></cell>
+            <cell>7, <em>for</em> <m>sq\,(1 - t)</m> <em>read</em> <m>sy\,(1 - t)</m>.</cell>
+        </row>
+        <row>
+            <cell><mdash/> 313<!-- XREF: ch19, page 313 (PDF 329), line 13 from bottom -->,</cell>
+            <cell><mdash/></cell>
+            <cell>13 from bottom, <em>for</em> <m>s_1 = 0</m> <em>read</em> <m>\bar{s}_1 = 0</m>.</cell>
+        </row>
+        <row>
+            <cell><mdash/> 314<!-- XREF: ch19, page 314 (PDF 330), line 9 from bottom -->,</cell>
+            <cell><mdash/></cell>
+            <cell>9 from bottom, <em>omit</em> the comma.</cell>
+        </row>
+        <row>
+            <cell><mdash/> 315<!-- XREF: ch19, page 315 (PDF 331), line 4 from bottom -->,</cell>
+            <cell><mdash/></cell>
+            <cell>4 from bottom, <em>for</em> <m>\bar{s}_1\, s_2 \,..\, s_n</m> <em>read</em> <m>\bar{s}_1\, \bar{s}_2 \,..\, \bar{s}_n</m>.<!-- The full stop is faint, close against the subscript n. --></cell>
+        </row>
+        <row>
+            <cell><mdash/> 322<!-- XREF: ch20, page 322 (PDF 338), bottom line -->,</cell>
+            <cell/>
+            <cell>bottom line, <em>read</em> the second term as <m>\bar{s}\bar{t}x\bar{y}</m>.</cell>
+        </row>
+        <row>
+            <cell><mdash/> 330<!-- XREF: ch20, page 330 (PDF 346), line 6 -->,</cell>
+            <cell>line</cell>
+            <cell>6, for <m>\nu'</m> <em>read</em> <m>n'</m>.</cell>
+        </row>
+        <row>
+            <cell><mdash/> 331<!-- XREF: ch20, page 331 (PDF 347), line 5 from bottom -->,</cell>
+            <cell><mdash/></cell>
+            <cell>5 from bottom, <em>for</em> <m>p'm</m> <em>read</em> <m>h'm</m>.</cell>
+        </row>
+        <row>
+            <cell><mdash/> 334<!-- XREF: ch20, page 334 (PDF 350), line 16 -->,</cell>
+            <cell><mdash/></cell>
+            <cell>16, supply the letter <m>s</m>.</cell>
+        </row>
+        <row>
+            <cell><mdash/> 351<!-- XREF: ch20, page 351 (PDF 367), line 10 from bottom -->,</cell>
+            <cell><mdash/></cell>
+            <cell>10 from bottom, <em>for</em> <m>v_1</m> <em>read</em> <m>x_1</m>.</cell>
+        </row>
+        <row>
+            <cell><mdash/> 364<!-- XREF: ch20, page 364 (PDF 380), line 21 -->,</cell>
+            <cell><mdash/></cell>
+            <cell>21, <em>for</em> <m>91^{\circ}\, 4187</m> <em>read</em> <m>91^{\circ}{\cdot}4187</m>.</cell>
+        </row>
+        <row>
+            <cell><mdash/> 373<!-- XREF: ch20, page 373 (PDF 389), line 7 -->,</cell>
+            <cell><mdash/></cell>
+            <cell>7, <em>for</em> <m>p = r</m> <em>read</em> <m>p - r</m>.</cell>
+        </row>
+        <row>
+            <cell><mdash/> <rq/><!-- XREF: ch20, page 373 (PDF 389), lines 3, 5 and 6 from bottom --></cell>
+            <cell><mdash/></cell>
+            <cell>3, 5, and 6 from bottom, <em>for</em> <m>1</m> <em>read</em> <m>0^m</m>.</cell>
+        </row>
+        <row>
+            <cell><mdash/> 385<!-- XREF: ch21, page 385 (PDF 401), line 6 -->,</cell>
+            <cell><mdash/></cell>
+            <cell>6, <em>for</em> <m>x_m</m> <em>read</em> <m>x_n</m>.</cell>
+        </row>
+        <row>
+            <cell><mdash/> 386<!-- XREF: ch21, page 386 (PDF 402), line 13 -->,</cell>
+            <cell><mdash/></cell>
+            <cell>13, <m>w</m> imperfect, like <m>v</m>.</cell>
+        </row>
+        <row>
+            <cell><mdash/> 388<!-- XREF: ch21, page 388 (PDF 404), line 16 -->,</cell>
+            <cell><mdash/></cell>
+            <cell>16, <em>for</em> <m>t_{m-1}</m> <em>read</em> <m>\bar{t}_{m-1}</m>.</cell>
+        </row>
+        <row>
+            <cell><mdash/> 389<!-- XREF: ch21, page 389 (PDF 405), line 7 from bottom -->,</cell>
+            <cell><mdash/></cell>
+            <cell>7 from bottom, <em>for</em> <m>t_1 \,..\, t_m</m> <em>read</em> <m>\bar{t}_1 \,..\, \bar{t}_{m-1}</m>.</cell>
+        </row>
+        <row>
+            <cell><mdash/> 391<!-- XREF: ch21, page 391 (PDF 407), line 5 -->,</cell>
+            <cell><mdash/></cell>
+            <cell>5, <em>omit</em> namely.</cell>
+        </row>
+    </tabular>
 </appendix>
