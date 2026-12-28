@@ -1,3 +1,49 @@
 entry: ch17
-decisions: []
+decisions:
+  - pdf_page: 277
+    where: 'p. 261'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '<m>z</m>, &amp;c., into <m>p</m>, <m>q</m>, <m>r</m>'
+    corrected: '<m>z</m>, &amp;c., into <m>p''</m>, <m>q''</m>, <m>r''</m>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 286
+    where: 'p. 270'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\text{Probability of } Xy'
+    corrected: '\text{Probability of } XY'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 290
+    where: 'p. 274'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '<m>t_2, t_2 \ldotp\ldotp t_m</m>'
+    corrected: '<m>t_1, t_2 \ldotp\ldotp t_m</m>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 279
+    where: 'p. 263'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'of the event whose probabilities'
+    corrected: 'of the events whose probabilities'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 286
+    where: 'p. 270'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{\text{Prob. } Cw}{\text{Prob. } c}'
+    corrected: '\frac{\text{Prob. } Cw}{\text{Prob. } C}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) reported no findings for pages 269-291, so there was nothing to settle and the transcription is unchanged. No independent check against the scan was made in this pass, because shell commands (./scan) were not available."
+corrections: "2026-12-28: 5 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

@@ -330,11 +330,10 @@
             Syllogism by the method of this treatise. Its resolution is, indeed,
             a particular application of the process for the reduction of
             systems of propositions. Taking the examples above given,
-            we have,
-            <!-- As printed: y = vz without a prime, though the next display has vv'z (600 dpi zoom, PDF 247). -->
+            we have,<fn xml:id="ch15-corrected-1">The original prints <m>vz</m>. The author's own list of errata corrects it.</fn>
             <md>
                 <mrow>x = vy,</mrow>
-                <mrow>y = vz;</mrow>
+                <mrow>y = v'z;</mrow>
             </md>
             whence by substitution,
             <md>
@@ -547,8 +546,7 @@
             For since <m>w = 1</m>, <m>wz</m> is universal. But the factor <m>vv'</m> indicates
             that the term to which it is attached is particular, since by hypothesis
             <m>v</m> and <m>v'</m> are not both equal to <m>1</m>. Hence we deduce the
-            following law of inference in the case of like middle terms:
-            <!-- As printed: "like" (300 dpi zoom, PDF 251), though the case under discussion is that of unlike middle terms. -->
+            following law of inference in the case of unlike middle terms<fn xml:id="ch15-corrected-2">The original prints <q>like middle terms</q>, an apparent typo.</fn>:
         </p>
         <paragraphs>
             <title>First Condition of Inference</title>

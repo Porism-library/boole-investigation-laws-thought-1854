@@ -1,3 +1,22 @@
 entry: ch14
-decisions: []
+decisions:
+  - pdf_page: 237
+    where: 'p. 221'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '(vy + tzvy + tz\bar{y})'
+    corrected: '(\bar{v}y + tzvy + tz\bar{y})'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 235
+    where: 'p. 219'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'ignonorant'
+    corrected: 'ignorant'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) reported no findings. A spot check of PDF page 237 against the page image found no errors either, so source/entries/ch14.ptx is unchanged."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

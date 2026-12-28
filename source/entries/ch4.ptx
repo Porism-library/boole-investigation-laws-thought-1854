@@ -149,8 +149,7 @@
             <ul marker="">
                 <li><q>Non-elastic metals,</q> will be expressed by <m>z(1 - y)</m>;</li>
                 <li><q>Elastic substances with non-elastic metals,</q> by <m>y + z(1 - y)</m>;</li>
-                <!-- As printed: "x - y"; the errata (PDF 441) read "Page 57, line 11 from bottom, for y read z." -->
-                <li><q>Hard substances, except metals,</q> by <m>x - y</m>;</li>
+                <li><q>Hard substances, except metals,</q> by <m>x - z</m><fn xml:id="ch4-corrected-1">The original prints <m>x - y</m>. The author's own list of errata corrects it.</fn>;</li>
                 <li><q>Metallic substances, except those which are neither hard nor elastic,</q> by <m>z - z(1 - x)(1 - y)</m>, or by <m>z\{1 - (1 - x)(1 - y)\}</m>, <em>vide</em> <xref ref="ch2-eq-6" text="custom">(6)</xref>, Chap. II.</li>
             </ul>
         </p>

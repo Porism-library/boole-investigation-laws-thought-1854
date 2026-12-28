@@ -63,16 +63,14 @@
                 <mrow>n\{xy + (1-x)(1-y)\} \amp = nxy + n(1-x)(1-y)</mrow>
                 <mrow>nx(1-y) \amp = nx - nxy,</mrow>
             </md>
-            and so on. The number of things contained in any class resolvable into distinct groups or portions is equal to the sum of the numbers of things found in those separate portions. It is evident, further, that any expression formed of the logical symbols <m>x</m>, <m>y</m>, &amp;c. may be developed or expanded in any way consistent with the laws of the symbols, and the symbol <m>n</m> applied to each term of the result, provided that any constant multiplier, which may appear, be placed outside the symbol <m>n</m>; without affecting the value of the result. The expression <m>n(1)</m>, should it appear, will of course represent the number of individuals contained in the universe. Thus,
-            <!-- As printed: the second line has no sign of equality before it (PDF 313). -->
+            and so on. The number of things contained in any class resolvable into distinct groups or portions is equal to the sum of the numbers of things found in those separate portions. It is evident, further, that any expression formed of the logical symbols <m>x</m>, <m>y</m>, &amp;c. may be developed or expanded in any way consistent with the laws of the symbols, and the symbol <m>n</m> applied to each term of the result, provided that any constant multiplier, which may appear, be placed outside the symbol <m>n</m>; without affecting the value of the result. The expression <m>n(1)</m>, should it appear, will of course represent the number of individuals contained in the universe. Thus,<fn xml:id="ch19-corrected-1">The original prints the second line without a sign of equality. The author's own list of errata corrects it.</fn>
             <md>
                 <mrow>n(1-x)(1-y) \amp = n(1-x-y+xy)</mrow>
-                <mrow>\amp n(1) - n(x) - n(y) + n(xy).</mrow>
-            </md>
-            <!-- As printed: the closing parenthesis after "2nxy" has no opening partner (PDF 313). -->
+                <mrow>\amp = n(1) - n(x) - n(y) + n(xy).</mrow>
+            </md><fn xml:id="ch19-corrected-2">The original prints a closing parenthesis after <m>2nxy</m>, an apparent misprint. There is none that opens.</fn>
             <md>
                 <mrow>\text{Again,} \qquad n\{xy + (1-x)(1-y)\} \amp = n(1-x-y+2xy)</mrow>
-                <mrow>\amp = n(1) - nx - ny + 2nxy).</mrow>
+                <mrow>\amp = n(1) - nx - ny + 2nxy.</mrow>
             </md>
             In the last member the term <m>2nxy</m> indicates <em>twice</em> the number of individuals contained in the class <m>xy</m>.
         </p>
@@ -108,7 +106,7 @@
             Here our data are the number of individuals contained in the universe of discourse, the number contained in the class <m>x</m>, and the number in the class <m>y</m>, and it is required to determine the limits of the number contained in the class composed of the individuals that are found at once in the class <m>x</m> and in the class <m>y</m>.
         </p>
         <p>
-            By <xref ref="ch19-principle-1" text="custom">Principle i.</xref> this number cannot exceed the number contained in the class <m>x</m>, nor can it exceed the number contained in the class <m>y</m>. Its major limit will then be the least of the two values <m>n(x)</m> and <m>(y)</m>.<!-- As printed: "(y)" without the n (PDF 314). -->
+            By <xref ref="ch19-principle-1" text="custom">Principle i.</xref> this number cannot exceed the number contained in the class <m>x</m>, nor can it exceed the number contained in the class <m>y</m>. Its major limit will then be the least of the two values <m>n(x)</m> and <m>n(y)</m><fn xml:id="ch19-corrected-3">The original prints <m>(y)</m>, an apparent misprint.</fn>.
         </p>
         <p>
             By <xref ref="ch19-principle-2" text="custom">Principle ii.</xref> a minor limit of the class <m>xy</m> will be given by the expression
@@ -224,13 +222,13 @@
             <md>
                 <mrow>n\{xy + (1-x)(1-y)\}</mrow>
             </md>
-            would be found by adding the least of the two values <m>nx</m>, <m>ny</m>, furnished by the first constituent, to the least of the two values <m>n(1-x)</m>, <m>n(1-y)</m>, furnished by the second constituent. If we do not know which is in each case the least value, we must form the four possible sums, and reject any of these which are equal to or exceed <m>n(1)</m>. Thus in the above example we should have
+            would be found by adding the least of the two values <m>nx</m>, <m>ny</m>, furnished by the first constituent, to the least of the two values <m>n(1-x)</m>, <m>n(1-y)</m>, furnished by the second constituent. If we do not know which is in each case the least value, we must form the four possible sums, and reject any of these which are equal to or exceed <m>n(1)</m>. Thus in the above example we should have<fn xml:id="ch19-corrected-4">The original prints <m>n(1-y)</m>, an apparent misprint. The right-hand side requires it.</fn>
             <!-- page 301 (PDF 317) -->
             <!-- As printed: the third line begins "n(y) + n(1 - y)", where the sum it stands for would be n(y) + n(1 - x) (PDF 317, read at 600 dpi). -->
             <md>
                 <mrow>nx + n(1-x) \amp = n(1).</mrow>
                 <mrow>n(x) + n(1-y) \amp = n(1) + n(x) - n(y).</mrow>
-                <mrow>n(y) + n(1-y) \amp = n(1) + n(y) - n(x).</mrow>
+                <mrow>n(y) + n(1-x) \amp = n(1) + n(y) - n(x).</mrow>
                 <mrow>n(y) + n(1-y) \amp = n(1).</mrow>
             </md>
             Rejecting the first and last of the above values, we have
@@ -307,7 +305,7 @@
                 <mrow>\amp xyz + x(1-y)z + (1-x)yz + (1-x)(1-y)z</mrow>
                 <mrow>\amp \qquad + xy(1-z) + (1-x)(1-y)(1-z),</mrow>
             </md>
-            we should obtain by addition of the first four terms the single term <m>z</m>, by addition of the first and fifth term the single term <m>xy</m>, and by addition of the fourth and sixth terms the single term <m>(1-x)(1-y)</m>; and there is no other way in which constituents can be collected into single terms, nor are there are any constituents left which have not been thus taken account of.<!-- As printed: "nor are there are any" (PDF 319). --> The three resulting terms give, as the minor limits of the given expression, the values
+            we should obtain by addition of the first four terms the single term <m>z</m>, by addition of the first and fifth term the single term <m>xy</m>, and by addition of the fourth and sixth terms the single term <m>(1-x)(1-y)</m>; and there is no other way in which constituents can be collected into single terms, nor are there any<fn xml:id="ch19-corrected-5">The original prints <q>nor are there are any</q>, an apparent typo.</fn> constituents left which have not been thus taken account of. The three resulting terms give, as the minor limits of the given expression, the values
             <md>
                 <mrow>\amp n(z),\ n(x) + n(y) - n(1),</mrow>
                 <mrow>\text{and} \qquad \amp n(1-x) + n(1-y) - n(1), \text{ or } n(1) - n(x) - n(y).</mrow>
@@ -495,7 +493,7 @@
             <md>
                 <mrow>p, q + 1 - r, \quad r + 1 - q.</mrow>
             </md>
-            The inferior limit of <m>x</m> are given by those of
+            The inferior limits of<fn xml:id="ch19-corrected-6">The original prints <q>limit</q>. The author's own list of errata corrects it.</fn> <m>x</m> are given by those of
             <md>
                 <mrow>s\bar{t}u + st\bar{u} + s\bar{t}\bar{u} + \bar{s}tu.</mrow>
             </md>
@@ -536,10 +534,9 @@
             and it is required to determine the conditions among the constants <m>c_1</m>, <m>c_2</m>, <m>p_1</m>, <m>p_2</m>, and the major and minor limits of <m>z</m>.
         </p>
         <p>
-            First let us seek the conditions among the constants. Confining our attention to the terms whose coefficients are <m>\dfrac{1}{0}</m>, we readily form, by the aggregation of constituents, the following terms, viz.:
-            <!-- As printed: the third term is "sq (1 - t)", with an italic q (PDF 325, read at 600 dpi); the third condition below, n(s) + n(y) + n(1 - t) - 2n(1), answers to sy(1 - t). -->
+            First let us seek the conditions among the constants. Confining our attention to the terms whose coefficients are <m>\dfrac{1}{0}</m>, we readily form, by the aggregation of constituents, the following terms, viz.:<fn xml:id="ch19-corrected-7">The original prints <m>sq(1-t)</m>. The author's own list of errata corrects it.</fn>
             <md>
-                <mrow>s(1-x), \quad t(1-y), \quad sq(1-t), \quad tx(1-s);</mrow>
+                <mrow>s(1-x), \quad t(1-y), \quad sy(1-t), \quad tx(1-s);</mrow>
             </md>
             nor can we form any other terms which are not included under these. Hence the conditions among the constants are,
             <md>
@@ -699,10 +696,9 @@
             Now it is seen, that <m>E</m> is the product of all the coefficients above determined; but as the coefficients of those constituents which are not found in <m>\phi</m> reduce to unity, <m>E</m> may be regarded as the product of the coefficients of those constituents which are found in <m>\phi</m>. From the mode in which those coefficients are formed, we derive the following rule for the determination of <m>E</m>, viz., in each constituent found in <m>\phi</m>, except the constituent <m>\bar{x}_1 \bar{x}_2 \twodots \bar{x}_n</m>, for <m>x_1</m> write <m>\bar{s}_1</m>, for <m>\bar{x}_1</m> write <m>s_1</m>, and so on, and add the results; but for the constituent <m>\bar{x}_1, \bar{x}_2 \twodots \bar{x}_n</m>, if it occur in <m>\phi</m>, write <m>\bar{s}_1 + \bar{s}_2 \twodots + \bar{s}_n</m>; the product of all these sums is <m>E</m>.
         </p>
         <p>
-            To find <m>E'</m> we must in <xref ref="ch19-eq-14-3" text="custom">(3)</xref> make <m>w = 0</m>, and eliminate <m>x_1, x_2 \twodots x_n</m> from the reduced equation. That equation will be
-            <!-- As printed: "x̄₁ . . + x̄ₙ" in the first bracket, with a plus sign that (3) and (4) do not have (PDF 328, read at 600 dpi). -->
+            To find <m>E'</m> we must in <xref ref="ch19-eq-14-3" text="custom">(3)</xref> make <m>w = 0</m>, and eliminate <m>x_1, x_2 \twodots x_n</m> from the reduced equation. That equation will be<fn xml:id="ch19-corrected-8">The original prints a plus sign before <m>\bar{x}_n</m>, an apparent misprint. It is a product, as in (3) and (4).</fn>
             <md>
-                <mrow xml:id="ch19-eq-14-5">\Sigma\{(x_r + \bar{x}_1 \twodots + \bar{x}_n)\bar{s}_r + s_r(\bar{x}_r - \bar{x}_1 \twodots \bar{x}_n)\} + \phi = 0. \tag{5}</mrow>
+                <mrow xml:id="ch19-eq-14-5">\Sigma\{(x_r + \bar{x}_1 \twodots \bar{x}_n)\bar{s}_r + s_r(\bar{x}_r - \bar{x}_1 \twodots \bar{x}_n)\} + \phi = 0. \tag{5}</mrow>
             </md>
             <!-- page 313 (PDF 329) -->
             Hence <m>E'</m> will be formed from the constituents in <m>1 - \phi</m>, i.<nbsp/>e. from the constituents <em>not</em> found in <m>\phi</m> in the same way as <m>E</m> is formed from the constituents found in <m>\phi</m>.
@@ -721,7 +717,7 @@
             Now <m>E</m> and <m>E'</m> are functions of the symbols <m>s_1, s_2 \twodots s_n</m>. The expansion of the value of <m>w</m> will, therefore, consist of all the constituents which can be formed out of those symbols, with their proper coefficients annexed to them, as determined by the rule of development.
         </p>
         <p>
-            Moreover, <m>E</m> and <m>E'</m> are each formed by the multiplication of factors, and neither of them can vanish unless some one of the factors of which it is composed vanishes. Again, any factor, as <m>\bar{s}_1 \twodots + \bar{s}_n</m> can only vanish when all the terms by the addition of which it is formed vanish together, since in development we attribute to these terms the values 0 and 1, only. It is further evident, that no two factors differing from each other can vanish together. Thus the factors <m>\bar{s}_1 + \bar{s}_2 \twodots + \bar{s}_n</m>, and <m>s_1 + \bar{s}_2 \twodots + \bar{s}_n</m>, cannot simultaneously vanish, for the former cannot vanish unless <m>s_1 = 0</m>, or <m>s_1 = 1</m>; but the latter cannot vanish unless <m>s_1 = 0</m>.
+            Moreover, <m>E</m> and <m>E'</m> are each formed by the multiplication of factors, and neither of them can vanish unless some one of the factors of which it is composed vanishes. Again, any factor, as <m>\bar{s}_1 \twodots + \bar{s}_n</m> can only vanish when all the terms by the addition of which it is formed vanish together, since in development we attribute to these terms the values 0 and 1, only. It is further evident, that no two factors differing from each other can vanish together. Thus the factors <m>\bar{s}_1 + \bar{s}_2 \twodots + \bar{s}_n</m>, and <m>s_1 + \bar{s}_2 \twodots + \bar{s}_n</m>, cannot simultaneously vanish, for the former cannot vanish unless <m>\bar{s}_1 = 0</m>, or<fn xml:id="ch19-corrected-9">The original prints <m>s_1 = 0</m>. The author's own list of errata corrects it.</fn> <m>s_1 = 1</m>; but the latter cannot vanish unless <m>s_1 = 0</m>.
         </p>
         <p>
             First, let us determine the coefficient of the constituent <m>\bar{s}_1\bar{s}_2 \twodots \bar{s}_n</m> in the development of the value of <m>w</m>.
@@ -752,7 +748,7 @@
             <em>Hence the coefficient of any other constituent <m>s_1 \twodots s_i</m>, <m>\bar{s}_{i+1} \twodots \bar{s}_n</m>, is 1 or 0 according as the similar constituent <m>x_1 \twodots x_i \bar{x}_{i+1} \twodots \bar{x}_n</m> is or is not found in <m>\phi</m>.</em>
         </p>
         <p>
-            We may, therefore, practically determine the value of <m>w</m> in the following manner. Rejecting from the given expression of <m>\phi</m> the constituents <m>x_1 x_2 \twodots x_n</m> and and <m>\bar{x}_1 \bar{x}_2 \twodots \bar{x}_n</m>,<!-- As printed: "and and" (PDF 330). --> should both or either of them be contained in it, let the symbols <m>x_1, x_2, \twodots x_n</m>, in the result be changed into <m>s_1, s_2, \twodots s_n</m> respectively. Let the coefficients of the constituents <m>s_1 s_2 \twodots s_n</m> and <m>\bar{s}_1\bar{s}_2 \twodots \bar{s}_n</m> be determined
+            We may, therefore, practically determine the value of <m>w</m> in the following manner. Rejecting from the given expression of <m>\phi</m> the constituents <m>x_1 x_2 \twodots x_n</m> and<fn xml:id="ch19-corrected-10">The original prints <q>and and</q>, an apparent typo.</fn> <m>\bar{x}_1 \bar{x}_2 \twodots \bar{x}_n</m>, should both or either of them be contained in it, let the symbols <m>x_1, x_2, \twodots x_n</m>, in the result be changed into <m>s_1, s_2, \twodots s_n</m> respectively. Let the coefficients of the constituents <m>s_1 s_2 \twodots s_n</m> and <m>\bar{s}_1\bar{s}_2 \twodots \bar{s}_n</m> be determined
             <!-- page 315 (PDF 331) -->
             according to the special rules for those cases given above, and let every other constituent have for its coefficient 0. The result will be the value of <m>w</m> as a function of <m>s_1, s_2, \twodots s_n</m>.
         </p>
@@ -783,11 +779,10 @@
             <md>
                 <mrow xml:id="ch19-eq-14-8">\text{Prob.}\, x_1 = \frac{s_1 - s_1 s_2 \twodots s_n + cs_1 s_2 \twodots s_n}{1 - \bar{s}_1 \bar{s}_2 \twodots \bar{s}_n}, \tag{8}</mrow>
             </md>
-            with the relations
-            <!-- As printed: in the second line only s₁ carries the bar, "1 - s̄₁ s₂ . . sₙ" (PDF 331, read at 600 dpi). -->
+            with the relations<fn xml:id="ch19-corrected-11">The original prints <m>\bar{s}_1 s_2 \ldotp\ldotp s_n</m>. The author's own list of errata corrects it.</fn>
             <md>
                 <mrow xml:id="ch19-eq-14-9">\amp \frac{s_1}{p_1} = \frac{s_2}{p_2} \twodots = \frac{s_n}{p_n} \tag{9}</mrow>
-                <mrow>\amp = 1 - \bar{s}_1 s_2 \twodots s_n = \lambda.</mrow>
+                <mrow>\amp = 1 - \bar{s}_1 \bar{s}_2 \twodots \bar{s}_n = \lambda.</mrow>
             </md>
         </p>
         <p>

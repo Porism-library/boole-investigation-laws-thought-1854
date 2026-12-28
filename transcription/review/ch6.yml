@@ -1,3 +1,22 @@
 entry: ch6
-decisions: []
+decisions:
+  - pdf_page: 109
+    where: 'p. 93'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: errata
+    printed: 'Now if <m>V</m> is independently'
+    corrected: 'Now if <m>V</m> be independently'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 110
+    where: 'p. 94'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'the term whose coefficients'
+    corrected: 'the term whose coefficient'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) checked PDF pages 96-114 and reported no findings. I had nothing to add, so the transcription is left unchanged."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

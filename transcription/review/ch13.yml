@@ -8,4 +8,14 @@ decisions:
     cause: glyph
     glyphs: ["V", "v"]
     note: "The page prints a small-capital v at x-height, like every other citation of this kind; the capital V and the comment claiming a full-size capital were wrong. Changed to \"Prop. v.\" and cut the comment down to its true remark about the speck."
+  - pdf_page: 223
+    where: 'p. 207'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'x(1-y)(1-q) + y(1-x)(1-z)'
+    corrected: 'x(1-y)(1-z) + y(1-x)(1-z)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The one finding was right: on PDF 231 a Spinoza citation had a capital \"V\" where the page prints a small-capital \"v.\". It is now corrected, along with the comment that went with it. Nothing else was reported and nothing was left open."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

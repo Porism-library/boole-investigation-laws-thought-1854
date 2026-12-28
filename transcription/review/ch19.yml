@@ -1,3 +1,103 @@
 entry: ch19
-decisions: []
+decisions:
+  - pdf_page: 313
+    where: 'p. 297'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '<mrow>\amp n(1) - n(x) - n(y) + n(xy).'
+    corrected: '<mrow>\amp = n(1) - n(x) - n(y) + n(xy).'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 324
+    where: 'p. 308'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: errata
+    printed: 'The inferior limit of'
+    corrected: 'The inferior limits of'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 325
+    where: 'p. 309'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\quad sq(1-t),'
+    corrected: '\quad sy(1-t),'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 329
+    where: 'p. 313'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'cannot vanish unless <m>s_1 = 0</m>, or'
+    corrected: 'cannot vanish unless <m>\bar{s}_1 = 0</m>, or'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 331
+    where: 'p. 315, (9)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '1 - \bar{s}_1 s_2 \twodots s_n = \lambda'
+    corrected: '1 - \bar{s}_1 \bar{s}_2 \twodots \bar{s}_n = \lambda'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 313
+    where: 'p. 297'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'n(1) - nx - ny + 2nxy).'
+    corrected: 'n(1) - nx - ny + 2nxy.'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 314
+    where: 'p. 298'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>n(x)</m> and <m>(y)</m>'
+    corrected: '<m>n(x)</m> and <m>n(y)</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 317
+    where: 'p. 301'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'n(y) + n(1-y) \amp = n(1) + n(y) - n(x)'
+    corrected: 'n(y) + n(1-x) \amp = n(1) + n(y) - n(x)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 319
+    where: 'p. 303'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'nor are there are any'
+    corrected: 'nor are there any'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 328
+    where: 'p. 312, (5)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(x_r + \bar{x}_1 \twodots + \bar{x}_n)'
+    corrected: '(x_r + \bar{x}_1 \twodots \bar{x}_n)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 330
+    where: 'p. 314'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'and and'
+    corrected: 'and'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) checked all 25 pages (PDF 311-335) and reported no findings, and I have nothing to add; source/entries/ch19.ptx is unchanged."
+corrections: "2026-12-28: 11 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

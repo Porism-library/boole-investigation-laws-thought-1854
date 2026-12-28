@@ -21,4 +21,23 @@ decisions:
     verdict: fixed
     cause: mended
     note: "At 300 dpi ἐξ, ἀμυδρῶν and εἰκόνων all show breathings, but επὶ has none. Following the entry's practice of keeping the quotation's irregular accents as printed, the added breathing is removed and the comment updated."
+  - pdf_page: 421
+    where: 'p. 405'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'bnt'
+    corrected: 'but'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 422
+    where: 'p. 406'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 's''enchaînent on ne'
+    corrected: 's''enchaînent ou ne'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "Two small fixes: Cournot's name is now italic in the p. 406 footnote, and a breathing the page does not print on επὶ in the p. 415 Greek quotation is removed. The 'bow' check was a false alarm."
+corrections: "2026-12-28: 2 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

@@ -21,4 +21,248 @@ decisions:
     verdict: rejected
     cause: misread
     note: "zoomed at 300 dpi: both phrases are set in italics like the rest of the theorem, not upright, so leaving them as plain text inside the statement is right"
+  - pdf_page: 338
+    where: 'p. 322, (6)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '+ 0\bar{s}tx\bar{y}'
+    corrected: '+ 0\bar{s}\bar{t}x\bar{y}'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 346
+    where: 'p. 330'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '(n + 1)(\nu'' + 1)'
+    corrected: '(n + 1)(n'' + 1)'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 347
+    where: 'p. 331, (10)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'h(p''m - l)'
+    corrected: 'h(h''m - l)'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 350
+    where: 'p. 334, (1)'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: errata
+    printed: 'y\bar{\phantom{s}}tz'
+    corrected: 'y\bar{s}tz'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 367
+    where: 'p. 351'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '<m>\bar{v}_1</m>'
+    corrected: '<m>\bar{x}_1</m>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 380
+    where: 'p. 364'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '91<degree/> 4187'
+    corrected: '91<degree/>·4187'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 389
+    where: 'p. 373, (2)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\right)^{p=r}'
+    corrected: '\right)^{p-r}'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 389
+    where: 'p. 373'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 't^m = 1 + \Delta 0^m t'
+    corrected: 't^m = 0^m + \Delta 0^m t'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 389
+    where: 'p. 373'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '= \{1 + \Delta 0^m D'
+    corrected: '= \{0^m + \Delta 0^m D'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 389
+    where: 'p. 373'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '(1 + \Delta 0^m x\frac{d}{dx}'
+    corrected: '(0^m + \Delta 0^m x\frac{d}{dx}'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 338
+    where: 'p. 322'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<m>1 = y</m>'
+    corrected: '<m>1 - y</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 344
+    where: 'p. 328'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<mrow>xy = s, \quad yz = t'
+    corrected: '<mrow>xz = s, \quad yz = t'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 347
+    where: 'p. 331'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<mrow>h = \frac{lh'''
+    corrected: '<mrow>u = \frac{lh'''
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 348
+    where: 'p. 332'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(a - 1)\, b - 1)'
+    corrected: '(a - 1)(b - 1)'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 358
+    where: 'p. 342'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'must must'
+    corrected: 'must'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 359
+    where: 'p. 343'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '(\mu - a_1)\frac{\mu - a_1}{\mu}'
+    corrected: '(\mu - a_1)\frac{\mu - a_2}{\mu}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 362
+    where: 'p. 346'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'The cases <m>A_1'
+    corrected: 'The causes <m>A_1'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 365
+    where: 'p. 349, (10)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '+ t_1 \ldots \bar{t}_n'
+    corrected: '+ \bar{t}_1 \ldots \bar{t}_n'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 365
+    where: 'p. 349, (10)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '+ \bar{t}_1 \ldots t_n. \tag{10}'
+    corrected: '+ \bar{t}_1 \ldots \bar{t}_n. \tag{10}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 365
+    where: 'p. 349'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'the constituent <m>x_1 \ldots \bar{x}_n</m>'
+    corrected: 'the constituent <m>\bar{x}_1 \ldots \bar{x}_n</m>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 365
+    where: 'p. 349'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{c_r(1 - p_r)}{\mu - c_r(1 - p_r)}'
+    corrected: '\frac{c_r(1 - p_r)}{\nu - c_r(1 - p_r)}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 378
+    where: 'p. 362'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\frac{(1 - a)x^n}{a + (1 - a)x^n} \times a'
+    corrected: '\frac{(1 - a)x^n}{a + (1 - a)x^n} \times x'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 379
+    where: 'p. 363'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'on replacing <m>n</m> by'
+    corrected: 'on replacing <m>x</m> by'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 381
+    where: 'p. 365'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'and, and'
+    corrected: 'and,'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 387
+    where: 'p. 371'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'fonnd'
+    corrected: 'found'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 389
+    where: 'p. 373'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\phi(D)\varepsilon_{n\theta}'
+    corrected: '\phi(D)\varepsilon^{n\theta}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 390
+    where: 'p. 374'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '\ldots (p - r + 1}{'
+    corrected: '\ldots (p - r + 1)}{'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "One real error fixed: a comma added after \"(Chap. XVI.)\" on PDF 351. The other two findings were rejected: \"ease\" on PDF 337 is correct, and the Latin phrases in the theorem on PDF 382 are printed in italics, not upright."
+corrections: "2026-12-28: 27 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."
