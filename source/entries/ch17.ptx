@@ -311,7 +311,7 @@
                 <!-- Original: (1) -->
                 <mrow xml:id="ch17-eq-p2-1">\frac{[V_x]}{[V]} = p, \quad \frac{[V_y]}{[V]} = q, \text{ \&amp;c.;} \tag{1}</mrow>
             </md>
-            where <m>[V_x]</m> denotes the results obtained by changing in <m>V_x</m> the symbols <m>x</m>, <m>y</m>, <m>z</m>, &amp;c., into <m>p</m>, <m>q</m>, <m>r</m>, &amp;c.<!-- As printed (PDF 277, checked on a zoom): p, q, r without primes. -->
+            where <m>[V_x]</m> denotes the results obtained by changing in <m>V_x</m> the symbols <m>x</m>, <m>y</m>, <m>z</m>, &amp;c., into <m>p'</m>, <m>q'</m>, <m>r'</m><fn xml:id="ch17-corrected-1">The original prints <m>p</m>, <m>q</m>, <m>r</m>. The author's own list of errata corrects it.</fn>, &amp;c.
         </p>
         <p>
             To render the meaning of the general problem and the prin<!-- page 262 (PDF 278) -->ciple of its solution more evident, let us take the following example. Suppose that in the drawing of balls from an urn attention had only been paid to those cases in which the balls drawn were either of a particular colour, <q>white,</q> or of a particular composition, <q>marble,</q> or were marked by both these characters, no record having been kept of those cases in which a ball that was neither white nor of marble had been drawn. Let it then have been found, that whenever the supposed condition was satisfied, there was a probability <m>p</m> that a white ball would be drawn, and a probability <m>q</m> that a marble ball would be drawn: and from these data alone let it be required to find the probability that in the next drawing, without reference at all to the condition above mentioned, a white ball will be drawn; also the probability that a marble ball will be drawn.
@@ -355,7 +355,7 @@
         <proposition xml:id="ch17-prop-3">
             <statement>
                 <p>
-                    To determine in any question of probabilities the logical connexion of the quæsitum with the data; that is, to assign the event whose probability is sought, as a logical function of the event whose probabilities are given.<!-- "event" (singular) as printed, PDF 279, checked on a zoom. -->
+                    To determine in any question of probabilities the logical connexion of the quæsitum with the data; that is, to assign the event whose probability is sought, as a logical function of the events whose probabilities<fn xml:id="ch17-corrected-2">The original prints <q>the event</q>, an apparent typo.</fn> are given.
                 </p>
             </statement>
         </proposition>
@@ -625,22 +625,20 @@
                 where <m>u</m> represents the probability sought.
             </p>
             <p>
-                If <m>c</m> appear in the solution, its interpretation will be
+                If <m>c</m> appear in the solution, its interpretation will be<fn xml:id="ch17-corrected-3">The original prints <m>c</m> in the denominator, an apparent misprint. It is the probability of the event <m>C</m>.</fn>
                 <md>
-                    <mrow>c = \frac{\text{Prob. } Cw}{\text{Prob. } c},</mrow>
+                    <mrow>c = \frac{\text{Prob. } Cw}{\text{Prob. } C},</mrow>
                 </md>
-                <!-- As printed (PDF 286, checked on a zoom): lower-case c in the denominator, of the same shape as the c on the left. -->
                 and this interpretation indicates the nature of the experience which is necessary for its discovery.
             </p>
             <p>
                 Case II.<mdash/><em>When some of the events are conditioned.</em>
             </p>
             <p>
-                If there be given the probability <m>p</m> that if the event <m>X</m> occur, the event <m>Y</m> will occur, and if the probability of the antecedent <m>X</m> be not given, resolve the proposition into the two following, viz.:
+                If there be given the probability <m>p</m> that if the event <m>X</m> occur, the event <m>Y</m> will occur, and if the probability of the antecedent <m>X</m> be not given, resolve the proposition into the two following, viz.:<fn xml:id="ch17-corrected-4">The original prints <m>Xy</m>. The author's own list of errata corrects it.</fn>
                 <md>
-                    <mrow>\begin{aligned} \text{Probability of } X \amp= c,\\ \text{Probability of } Xy \amp= cp. \end{aligned}</mrow>
+                    <mrow>\begin{aligned} \text{Probability of } X \amp= c,\\ \text{Probability of } XY \amp= cp. \end{aligned}</mrow>
                 </md>
-                <!-- "Xy" with a lower-case y as printed (PDF 286, checked on a zoom); the next page writes "XY". -->
             </p>
             <p>
                 If the quæsitum be the probability that if the event <m>W</m> occur, the event <m>Z</m> will occur, determine separately, by the previous case, the terms of the fraction
@@ -714,7 +712,7 @@
             <md>
                 <mrow>nt_1 = 1,</mrow>
             </md>
-            whence <m>t_1 = \frac{1}{n}</m>, and similarly <m>t_2 = \frac{1}{n}</m>, <m>t_n = \frac{1}{n}</m>. Suppose it then required to determine the probability that some one event of the partial series <m>t_2, t_2 \ldotp\ldotp t_m</m> will occur, we have for the expression required<!-- "t_2, t_2" as printed (PDF 290, checked on a zoom). -->
+            whence <m>t_1 = \frac{1}{n}</m>, and similarly <m>t_2 = \frac{1}{n}</m>, <m>t_n = \frac{1}{n}</m>. Suppose it then required to determine the probability that some one event of the partial series <m>t_1, t_2 \ldotp\ldotp t_m</m><fn xml:id="ch17-corrected-5">The original prints <m>t_2, t_2</m>. The author's own list of errata corrects it.</fn> will occur, we have for the expression required
             <md>
                 <mrow>\begin{aligned} t_1 + t_2 \ldotp\ldotp + t_m \amp= \frac{1}{n} + \frac{1}{n} \ldotp\ldotp \text{ to } m \text{ terms}\\ \amp= \frac{m}{n}. \end{aligned}</mrow>
             </md>

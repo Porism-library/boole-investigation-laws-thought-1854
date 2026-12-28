@@ -1,3 +1,13 @@
 entry: ch12
-decisions: []
+decisions:
+  - pdf_page: 194
+    where: 'p. 178'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'coffiecients'
+    corrected: 'coefficients'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) reported no findings for PDF pages 193-200. Spot checks of PDF 193 (the chapter opening) and PDF 199 (displays (1)-(11) and the conditional results) against the page images turned up no further errors, so the transcription is unchanged."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

@@ -472,7 +472,7 @@
             The latter function presupposes, as a condition of its interpretation, that the class represented by <m>y</m> is wholly contained in the class represented by <m>x</m>; the former function does not imply any such requirement.
         </p>
         <p>
-            Now if <m>V</m> is independently interpretable, and if <m>w</m> represent the collection of individuals which it contains, the equation <m>w = V</m> will hold true without entailing as a consequence the vanishing of any of the constituents in the development of <m>V</m>; since such vanishing of constituents would imply relations among the classes of things denoted by the symbols in <m>V</m>. Hence the development of <m>V</m> will be of the form
+            Now if <m>V</m> be independently<fn xml:id="ch6-corrected-1">The original prints <q>is</q>. The author's own list of errata corrects it.</fn> interpretable, and if <m>w</m> represent the collection of individuals which it contains, the equation <m>w = V</m> will hold true without entailing as a consequence the vanishing of any of the constituents in the development of <m>V</m>; since such vanishing of constituents would imply relations among the classes of things denoted by the symbols in <m>V</m>. Hence the development of <m>V</m> will be of the form
             <md>
                 <mrow>a_1 t_1 + a_2 t_2 + \text{\&amp;c.}</mrow>
             </md>
@@ -539,7 +539,7 @@
                 <md>
                     <mrow>1 - y = 0xz + \frac{-1}{0}x(1-z) + (1-x)z + \frac{0}{0}(1-x)(1-z).</mrow>
                 </md>
-                Here, according to the Rule, the term whose coefficients<!-- As printed: "coefficients" (PDF 110). --> is <m>\frac{-1}{0}</m>, must be separately equated to 0, whence we have
+                Here, according to the Rule, the term whose coefficient<fn xml:id="ch6-corrected-2">The original prints <q>coefficients is</q>, an apparent typo.</fn> is <m>\frac{-1}{0}</m>, must be separately equated to 0, whence we have
                 <md>
                     <mrow>1 - y = (1-x)z + v(1-x)(1-z),</mrow>
                     <mrow>x(1-z) = 0;</mrow>

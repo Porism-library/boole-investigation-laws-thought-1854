@@ -10,7 +10,7 @@
     <section xml:id="ch14-art-1">
         <title/>
         <p>
-            Let us take the remarkable system of premises employed in the previous Chapter, to prove that <q>Matter is not a necessary being;</q> and suppressing the 6th premiss, viz., Motion exists,<mdash/>examine some of the consequences which flow from the remaining premises. This is in reality to accept as true Dr. Clarke's hypothetical principles; but to suppose ourselves ignonorant of the fact of the existence of motion.<!-- As printed: "igno-" at the line end and "norant" on the next line (PDF 235), so the word is set "ignonorant". --> Instances may occur in which such a selection of a portion of the premises of an argument may lead to interesting consequences, though it is with other views that the present example has been resumed. The premises actually employed will be<mdash/>
+            Let us take the remarkable system of premises employed in the previous Chapter, to prove that <q>Matter is not a necessary being;</q> and suppressing the 6th premiss, viz., Motion exists,<mdash/>examine some of the consequences which flow from the remaining premises. This is in reality to accept as true Dr. Clarke's hypothetical principles; but to suppose ourselves ignorant<fn xml:id="ch14-corrected-1">The original prints <q>ignonorant</q>, an apparent typo.</fn> of the fact of the existence of motion. Instances may occur in which such a selection of a portion of the premises of an argument may lead to interesting consequences, though it is with other views that the present example has been resumed. The premises actually employed will be<mdash/>
         </p>
         <p>
             1. If matter is a necessary being, either the property of gravitation is necessarily present, or it is necessarily absent.
@@ -109,11 +109,10 @@
             with the interpretation, <em>If gravitation is necessarily present, matter is not a necessary being.</em><!-- The full stop after "being" is printed with a speck of dirt over it (PDF 237). -->
         </p>
         <p>
-            Let us next seek the relation between <m>x</m> and <m>w</m>. Developing <xref ref="ch14-eq-1" text="custom">(1)</xref> with respect to those symbols, we get
-            <!-- As printed: the first term of the third coefficient is "vy" with no bar over v (PDF 237); the errata (PDF 441) correct it: "Page 221, line 18, for vy read v̄y". -->
+            Let us next seek the relation between <m>x</m> and <m>w</m>. Developing <xref ref="ch14-eq-1" text="custom">(1)</xref> with respect to those symbols, we get<fn xml:id="ch14-corrected-2">The original prints <m>vy</m>. The author's own list of errata corrects it.</fn>
             <md>
                 <mrow>(y + \bar{t}\bar{y} + tv\bar{y} + t\bar{v}\bar{z}\bar{y} + t\bar{v}z\bar{y})\, xw + (y + \bar{t}\bar{y} + tv\bar{y} + t\bar{v}\bar{z}\bar{y})\, x\bar{w}</mrow>
-                <mrow>+ (vy + tzvy + tz\bar{y})\, \bar{x}w + \bar{v}y\bar{x}\bar{w} = 0.</mrow>
+                <mrow>+ (\bar{v}y + tzvy + tz\bar{y})\, \bar{x}w + \bar{v}y\bar{x}\bar{w} = 0.</mrow>
             </md>
         </p>
         <p>

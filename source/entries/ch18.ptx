@@ -393,10 +393,9 @@
             <md>
                 <mrow>\text{Prob.}\, w = c'pq + ac'\, (1 - q),</mrow>
             </md>
-            whence
-            <!-- As printed: "Prob. xy" over c' (PDF 301), where the problem seeks Prob. xz / c'. -->
+            whence<fn xml:id="ch18-corrected-1">The original prints <m>xy</m>, an apparent misprint. The problem seeks <m>\frac{\text{Prob.}\, xz}{c'}</m>.</fn>
             <md>
-                <mrow>\frac{\text{Prob.}\, xy}{c'} = pq + a\, (1 - q),</mrow>
+                <mrow>\frac{\text{Prob.}\, xz}{c'} = pq + a\, (1 - q),</mrow>
             </md>
             the value required. In this expression the arbitrary constant <m>a</m> is the probability that if the proposition <m>Z</m> is true and <m>Y</m> false, <m>X</m> is true. In other words, it is the probability, that if the minor premiss is false, the conclusion is true.
         </p>
@@ -673,11 +672,10 @@
                 <md>
                     <mrow>Ex + E'\, (1 - x) = 0,</mrow>
                 </md>
-                then <m>E</m> will be found by making in the given equation <m>x = 1</m>, and eliminating <m>y</m> and <m>z</m> from the resulting equation, and <m>E'</m> will be found by making in the given equation <m>x = 0</m>, and eliminating <m>y</m> and <m>z</m> from the result. First, then, making <m>x = 1</m>, we have
+                then <m>E</m> will be found by making in the given equation <m>x = 1</m>, and eliminating <m>y</m> and <m>z</m> from the resulting equation, and <m>E'</m> will be found by making in the given equation <m>x = 0</m>, and eliminating <m>y</m> and <m>z</m> from the result. First, then, making <m>x = 1</m>, we have<fn xml:id="ch18-corrected-2">The original prints <m>y + \bar{y}\bar{z}</m>. The author's own list of errata corrects it.</fn>
                 <!-- page 291 (PDF 307) -->
-                <!-- As printed (PDF 307): "(y + ȳz̄)", with a bar over the z as well as the y. -->
                 <md>
-                    <mrow>\bar{s} + (y + \bar{y}\bar{z})\, \bar{t} + t\bar{y}\bar{z} + (z + y\bar{z})\, \bar{u} + u\bar{y}\bar{z} = 0,</mrow>
+                    <mrow>\bar{s} + (y + \bar{y}z)\, \bar{t} + t\bar{y}\bar{z} + (z + y\bar{z})\, \bar{u} + u\bar{y}\bar{z} = 0,</mrow>
                 </md>
                 and making in the first member of this equation successively <m>y = 1</m>, <m>z = 1</m>, <m>y = 1</m>, <m>z = 0</m>, &amp;c., and multiplying together the results, we have the expression
                 <md>
@@ -724,8 +722,7 @@
                 </md>
             </p>
             <p>
-                <!-- As printed (PDF 308): "λ stand for stu + s + t + 1", without the u that (10) has. -->
-                To simplify this system of equations, change <m>\frac{s}{\bar{s}}</m> into <m>s</m>, <m>\frac{t}{\bar{t}}</m> into <m>t</m>, &amp;c., and after the change let <m>\lambda</m> stand for <m>stu + s + t + 1</m>. We then have
+                To simplify this system of equations, change <m>\frac{s}{\bar{s}}</m> into <m>s</m>, <m>\frac{t}{\bar{t}}</m> into <m>t</m>, &amp;c., and after the change let <m>\lambda</m> stand for <m>stu + s + t + u + 1</m><fn xml:id="ch18-corrected-3">The original prints <m>stu + s + t + 1</m>, an apparent misprint. Equation (10) has the term <m>u</m>.</fn>. We then have
                 <md>
                     <mrow xml:id="ch18-ex7-eq-9">\text{Prob.}\, x = \frac{s + cstu}{\lambda}, \tag{9}</mrow>
                 </md>
@@ -772,8 +769,7 @@
     <section xml:id="ch18-art-10">
         <title/>
         <p>
-            <!-- As printed (PDF 309): "ought to taken", without "be". -->
-            Now a difficulty, the bringing of which prominently before the reader has been one object of this investigation, here arises. How shall it be determined, which root of the above equation ought to taken for the value of <m>\lambda</m>. To this difficulty some reference was made in the opening of the present chapter, and it was intimated that its fuller consideration was reserved for the next one; from which the following results are taken.
+            Now a difficulty, the bringing of which prominently before the reader has been one object of this investigation, here arises. How shall it be determined, which root of the above equation ought to be taken<fn xml:id="ch18-corrected-4">The original prints <q>ought to taken</q>, an apparent typo.</fn> for the value of <m>\lambda</m>. To this difficulty some reference was made in the opening of the present chapter, and it was intimated that its fuller consideration was reserved for the next one; from which the following results are taken.
         </p>
         <p>
             In order that the data of the problem may be derived from a possible experience, the quantities <m>p</m>, <m>q</m>, and <m>r</m> must be subject to the following conditions:

@@ -1,3 +1,49 @@
 entry: ch8
-decisions: []
+decisions:
+  - pdf_page: 135
+    where: 'p. 119'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\bar{x}\bar{y} - \bar{w}\bar{x})'
+    corrected: '\bar{x}\bar{y} - \bar{w}\bar{z})'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 136
+    where: 'p. 120'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: '\frac{0}{0}\bar{y}z;'
+    corrected: '\frac{0}{0}\bar{y}\bar{z};'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 144
+    where: 'p. 128'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'yz(x\bar{w} + x)'
+    corrected: 'yz(x\bar{w} + \bar{x}w)'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 144
+    where: 'p. 128'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'yz\bar{x} + \bar{w}\bar{y})'
+    corrected: 'yz\bar{x} + \bar{x}\bar{y})'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 145
+    where: 'p. 129, (5)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'xyz + x\bar{y}z = 0'
+    corrected: 'xyz + \bar{x}\bar{y}z = 0'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
 summary: "The single reviewer (claude) reported no findings, and there was no checks file. I compared PDF pages 135, 136 and 144, the pages with the errata misprints and the broken w's, against the transcription and found it matches them; I found no unreported error, so the entry is unchanged."
+corrections: "2026-12-28: 5 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

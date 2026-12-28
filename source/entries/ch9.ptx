@@ -186,8 +186,7 @@
                     <md>
                         Et + E'(1 - t) = 0,
                     </md>
-                    <!-- As printed: "iu" and "makiny" (PDF 149). -->
-                    iu which <m>E</m> is formed by makiny in the proposed system <m>t = 1</m>,
+                    in which<fn xml:id="ch9-corrected-1">The original prints <q>iu which</q>, an apparent typo.</fn> <m>E</m> is formed by making<fn xml:id="ch9-corrected-2">The original prints <q>makiny</q>, an apparent typo.</fn> in the proposed system <m>t = 1</m>,
                     and eliminating the same other symbols; and <m>E'</m> by making in the
                     proposed system <m>t = 0</m>, and eliminating the same other symbols.
                 </p>
@@ -294,7 +293,7 @@
                 This is an argument <em>à fortiori</em>.  If science and true art shun defect
                 and extravagance alike, much more does virtue pursue the undeviating line of
                 moderation.  If <em>they</em> cause their work to be in a good state, much more
-                reason have to we to say that Virtue causeth her peculiar work to be <q>in a good
+                reason have we to say<fn xml:id="ch9-corrected-3">The original prints <q>have to we to say</q>, an apparent typo.</fn> that Virtue causeth her peculiar work to be <q>in a good
                 state.</q>  Let the final premiss be thus interpreted.  Let us also pretermit all
                 reference to praise or blame, since the mention of these in the premises
                 accompanies only the mention of deliberate preference, and this is an element
@@ -324,10 +323,9 @@
                 </md>
             </p>
             <p>
-                And separately eliminating from these the symbols <m>q</m>,
+                And separately eliminating from these the symbols <m>q</m>,<fn xml:id="ch9-corrected-4">The original prints no closing brace, an apparent typo. It opens after <m>v</m>.</fn>
                 <md>
-                    <!-- As printed: the brace opened after v is not closed (PDF 151). -->
-                    <mrow xml:id="ch9-ex1-eq-1">v\{1 - p(1 - f)(1 - h) - f(1 - p)(1 - h) - h(1 - p)(1 - f) = 0. \tag{1}</mrow>
+                    <mrow xml:id="ch9-ex1-eq-1">v\{1 - p(1 - f)(1 - h) - f(1 - p)(1 - h) - h(1 - p)(1 - f)\} = 0. \tag{1}</mrow>
                     <mrow xml:id="ch9-ex1-eq-2">pd = 0. \tag{2}</mrow>
                     <mrow xml:id="ch9-ex1-eq-3">fd = 0. \tag{3}</mrow>
                     <mrow xml:id="ch9-ex1-eq-4">v(1 - d) = 0. \tag{4}</mrow>
@@ -419,8 +417,7 @@
                 <md>
                     v = \frac{0}{0}hdm,
                 </md>
-                <!-- As printed: "f which" (PDF 152, last line); the "o" of "of" is missing, with a blank space where it should stand. -->
-                f which the interpretation is,<mdash/><em>Virtue is a habit accompanied by
+                of which the interpretation<fn xml:id="ch9-corrected-5">The original prints <q>f which</q>, an apparent typo.</fn> is,<mdash/><em>Virtue is a habit accompanied by
                 <!-- page 137 (PDF 153) -->
                 deliberate preference, and keeping in view the mean relative to human
                 nature.</em>
@@ -712,9 +709,8 @@
             <m>A</m> when <m>a = 0</m>, and reduces to 1 when <m>a = 1</m>; and so on for the
             others.  Hence <m>E'</m> will be the product of the coefficients
             <!-- page 142 (PDF 158) -->
-            <!-- As printed: "development of y" (the context calls for V) and "in the development φ(x, y)" without "of" (PDF 158, first two lines). -->
-            of those constituents in the development of <m>y</m>, whose coefficients in the
-            development <m>\phi(x, y)</m> are 0.  Viewing these cases together, we may establish
+            of those constituents in the development of <m>V</m>, whose<fn xml:id="ch9-corrected-6">The original prints <m>y</m>, an apparent misprint.</fn> coefficients in the
+            development of <m>\phi(x, y)</m> are 0<fn xml:id="ch9-corrected-7">The original prints <q>development <m>\phi(x, y)</m></q> without <q>of</q>, an apparent misprint.</fn>.  Viewing these cases together, we may establish
             the following Rule:
         </p>
     </section>
@@ -1049,10 +1045,9 @@
             </p>
             <p>
                 Next, to find <m>E'</m> make <m>x = 0</m> in
-                <xref ref="ch9-ex5-eq-4" text="custom">(4)</xref>, we have
+                <xref ref="ch9-ex5-eq-4" text="custom">(4)</xref>, we have<fn xml:id="ch9-corrected-8">The original prints <m>z</m> without a bar in the first term, an apparent misprint. The term of (4) from which it comes has <m>\bar{x}\bar{z}</m>.</fn>
                 <md>
-                    <!-- As printed: the first z has no bar (PDF 163); the term of (4) it comes from is \bar{x}\bar{z}. -->
-                    z(1 - vy\bar{w} - v\bar{y}w) + w\bar{z} + z\bar{w}.
+                    \bar{z}(1 - vy\bar{w} - v\bar{y}w) + w\bar{z} + z\bar{w}.
                 </md>
                 whence, eliminating <m>v</m>, and reducing the result by Propositions
                 <xref ref="ch9-prop-1" text="custom">1</xref> and

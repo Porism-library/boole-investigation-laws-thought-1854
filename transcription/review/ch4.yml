@@ -1,3 +1,13 @@
 entry: ch4
-decisions: []
+decisions:
+  - pdf_page: 73
+    where: 'p. 57'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'by <m>x - y</m>'
+    corrected: 'by <m>x - z</m>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
 summary: "The single reviewer (claude) reported no findings, and there is no checks file. A spot check of p. 57 (PDF 73), the rule of expression and the list with the erratum 'x - y', found nothing either, so the transcription is unchanged."
+corrections: "2026-12-28: 1 apparent misprint, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

@@ -1,3 +1,58 @@
 entry: ch21
-decisions: []
+decisions:
+  - pdf_page: 401
+    where: 'p. 385'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'Prob. <m>x_m</m>'
+    corrected: 'Prob. <m>x_n</m>'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 404
+    where: 'p. 388'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 'X_1 t_1\bar{t}_2 \ldotp\ldotp t_{m-1};'
+    corrected: 'X_1 t_1\bar{t}_2 \ldotp\ldotp \bar{t}_{m-1};'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 405
+    where: 'p. 389, (14)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: errata
+    printed: 't_1 \ldotp\ldotp t_{m-1} = \frac{a_m V}{X_m}'
+    corrected: '\bar{t}_1 \ldotp\ldotp \bar{t}_{m-1} = \frac{a_m V}{X_m}'
+    note: 'From the list of errata printed in the book itself; checked on the page.'
+  - pdf_page: 400
+    where: 'p. 384'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: '<mrow>x = \frac{E}{0},</mrow>'
+    corrected: '<mrow>x_1 = \frac{E}{0},</mrow>'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 400
+    where: 'p. 384'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'being function of'
+    corrected: 'being functions of'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 402
+    where: 'p. 386'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'constitutents'
+    corrected: 'constituents'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single reviewer (claude) checked PDF pages 392-414 and reported no findings. No decisions were needed and source/entries/ch21.ptx is unchanged; I made no independent check against the scan."
+corrections: "2026-12-28: 6 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."

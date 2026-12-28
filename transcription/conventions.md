@@ -16,3 +16,13 @@ The places in the scan these rules were read from are pictured in the catalog: `
 ## Cross-references
 
 - **References to articles and chapters**: Boole cites an article of the same chapter by its number, e.g. "(5)" or "(I. 4)". Make that an `<xref ref="chN-art-M" text="custom">` that keeps the printed label. A reference into another chapter ("Chap. ii.", "Vide Chap. xv.") stays as the printed words followed by `<!-- XREF: chN, Chap. ii. -->` and is never a live `xref`. (see PDF 22, 26, 32)
+
+## Corrected misprints
+
+- An apparent misprint is corrected in the text, with a footnote at the spot (`xml:id="…-corrected-k"`,
+  shown as "corrected") that gives what the original prints (the library's transcription policy). This is
+  done only where the page is clear, only one correction works, the surrounding text or mathematics forces
+  it and nothing else has to change, and only when a second reviewer who is not shown the correction
+  arrives at it too.
+- Everything else stays as printed, with a comment: unusual or inconsistent notation, old spelling, slips
+  of punctuation, and anything that may be an error of the author's mathematics rather than of the printing.

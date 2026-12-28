@@ -7,4 +7,77 @@ decisions:
     verdict: fixed
     cause: dropped
     note: "The page prints 'a certain character, but as implying a cer-' / 'tain condition of mind'; the words 'character, but as implying a certain' were missing at the page break and are now restored."
+  - pdf_page: 149
+    where: 'p. 133'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'iu which'
+    corrected: 'in which'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 149
+    where: 'p. 133'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'makiny'
+    corrected: 'making'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 150
+    where: 'p. 134'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'have to we to say'
+    corrected: 'have we to say'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 151
+    where: 'p. 135, (1)'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'h(1 - p)(1 - f) = 0. \tag{1}'
+    corrected: 'h(1 - p)(1 - f)\} = 0. \tag{1}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 152
+    where: 'p. 136'
+    reviewers: [claude]
+    severity: minor
+    verdict: misprint
+    source: page
+    printed: 'f which the interpretation'
+    corrected: 'of which the interpretation'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 158
+    where: 'p. 142'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'in the development of <m>y</m>, whose'
+    corrected: 'in the development of <m>V</m>, whose'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 158
+    where: 'p. 142'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'development <m>\phi(x, y)</m> are 0'
+    corrected: 'development of <m>\phi(x, y)</m> are 0'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
+  - pdf_page: 163
+    where: 'p. 147'
+    reviewers: [claude]
+    severity: meaning
+    verdict: misprint
+    source: page
+    printed: 'z(1 - vy\bar{w} - v\bar{y}w) + w\bar{z}'
+    corrected: '\bar{z}(1 - vy\bar{w} - v\bar{y}w) + w\bar{z}'
+    note: 'A second reviewer, not shown this correction, arrived at it too.'
 summary: "The single finding was confirmed on the scan: a phrase dropped at the page break in Ex. 1 (PDF 149–150). It is now restored. No other changes."
+corrections: "2026-12-28: 8 apparent misprints, until then kept as printed, now corrected with a note at each (the library's transcription policy)."
