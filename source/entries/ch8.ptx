@@ -191,7 +191,7 @@
             and from this system we must eliminate <m>w</m>.
         </p>
         <p>
-            Multiplying the second of the above equations by <m>c</m>, and the third by <m>c'</m>, and adding the results to the first, we have<fn xml:id="ch8-corrected-1">The original prints <m>\bar{w}\bar{x}</m>. The author's own list of errata corrects it.</fn>
+            Multiplying the second of the above equations by <m>c</m>, and the third by <m>c'</m>, and adding the results to the first, we have<fn xml:id="ch8-corrected-1">The original prints <m>\bar{w}\bar{x}</m>. The author's own list of errata corrects it to <m>\bar{w}\bar{z}</m>.</fn>
             <md>
                 <mrow>xy(wz + \bar{w}\bar{z}) + cyz(x\bar{w} + \bar{x}w) + c'(\bar{x}\bar{y} - \bar{w}\bar{z}) = 0.</mrow>
             </md>
@@ -222,7 +222,7 @@
             <md>
                 <mrow>x = \frac{(cyz + c'\bar{y})(c'\bar{y} - c'\bar{z})}{(cyz + c'\bar{y})(c'\bar{y} - c'\bar{z}) - cyz};</mrow>
             </md>
-            and developing the second member with respect to <m>y</m> and <m>z</m>,<fn xml:id="ch8-corrected-2">The original prints <m>z</m> in the last term. The author's own list of errata corrects it.</fn>
+            and developing the second member with respect to <m>y</m> and <m>z</m>,<fn xml:id="ch8-corrected-2">The original prints <m>z</m> in the last term. The author's own list of errata corrects it to <m>\bar{z}</m>.</fn>
             <!-- page 120 (PDF 136) -->
             <md>
                 <mrow>x = 0yz + \frac{0}{0}y\bar{z} + \frac{c'^2}{c'^2}\bar{y}z + \frac{0}{0}\bar{y}\bar{z};</mrow>
@@ -629,11 +629,11 @@
             <md>
                 <mrow xml:id="ch8-eq-14-4">\bar{x}\bar{y}(1 - \bar{w}\bar{z}) + \bar{w}\bar{z}(1 - \bar{x}\bar{y}) = 0. \tag{4}</mrow>
             </md>
-            Adding <xref ref="ch8-eq-14-1" text="custom">(1)</xref> <xref ref="ch8-eq-14-2" text="custom">(2)</xref> and <xref ref="ch8-eq-14-4" text="custom">(4)</xref> together, we have<fn xml:id="ch8-corrected-3">The original prints <m>x\bar{w} + x</m>. The author's own list of errata corrects it.</fn>
+            Adding <xref ref="ch8-eq-14-1" text="custom">(1)</xref> <xref ref="ch8-eq-14-2" text="custom">(2)</xref> and <xref ref="ch8-eq-14-4" text="custom">(4)</xref> together, we have<fn xml:id="ch8-corrected-3">The original prints <m>x\bar{w} + x</m>. The author's own list of errata corrects it to <m>x\bar{w} + \bar{x}w</m>.</fn>
             <md>
                 <mrow>xy(wz + \bar{w}\bar{z}) + yz(x\bar{w} + \bar{x}w) + \bar{x}\bar{y}(1 - \bar{w}\bar{z}) + \bar{w}\bar{z}(1 - \bar{x}\bar{y}) = 0.</mrow>
             </md>
-            Eliminating <m>w</m>, we get<fn xml:id="ch8-corrected-4">The original prints <m>\bar{w}</m>. The author's own list of errata corrects it.</fn>
+            Eliminating <m>w</m>, we get<fn xml:id="ch8-corrected-4">The original prints <m>\bar{w}</m>. The author's own list of errata corrects it to <m>\bar{x}</m>.</fn>
             <md>
                 <mrow>(xyz + yz\bar{x} + \bar{x}\bar{y})\{xy\bar{z} + yzx + \bar{x}\bar{y}z + \bar{z}(1 - \bar{x}\bar{y})\} = 0.</mrow>
             </md>
@@ -642,7 +642,7 @@
                 <mrow>x\bar{x} = 0, \quad y\bar{y} = 0, \quad z\bar{z} = 0,</mrow>
             </md>
             <!-- page 129 (PDF 145) -->
-            nearly all disappear, and we have only left<fn xml:id="ch8-corrected-5">The original prints <m>x\bar{y}z</m>. The author's own list of errata corrects it.</fn>
+            nearly all disappear, and we have only left<fn xml:id="ch8-corrected-5">The original prints <m>x\bar{y}z</m>. The author's own list of errata corrects it to <m>\bar{x}\bar{y}z</m>.</fn>
             <md>
                 <mrow xml:id="ch8-eq-14-5">xyz + \bar{x}\bar{y}z = 0; \tag{5}</mrow>
             </md>
