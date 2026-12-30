@@ -75,10 +75,10 @@
             </md>
         </p>
         <p>
-            Now developing (<xref ref="ch20-p1-eq-4" text="custom">4</xref>) with respect to <m>z</m>, and putting <m>\bar{x}</m> for <m>1 - x</m>, <m>\bar{y}</m> for <m>1 - y</m><fn xml:id="ch20-corrected-1">The original prints <m>1 = y</m>, an apparent misprint.</fn>, and so on, we have
+            Now developing (<xref ref="ch20-p1-eq-4" text="custom">4</xref>) with respect to <m>z</m>, and putting <m>\bar{x}</m> for <m>1 - x</m>, <m>\bar{y}</m> for <m>1 - y</m><fn xml:id="ch20-corrected-1">The original prints <m>1 = y</m>, an apparent misprint for <m>1 - y</m>.</fn>, and so on, we have
             <md>
                 <mrow>(x\bar{s} + s\bar{x} + y\bar{t} + t\bar{y} + \bar{x}\bar{y})z + (s + t)\bar{z} = 0,</mrow>
-            </md><fn xml:id="ch20-corrected-2">The original prints the second term with <m>t</m> without a bar. The author's own list of errata corrects it.</fn>
+            </md><fn xml:id="ch20-corrected-2">The original prints the second term with <m>t</m> without a bar. The author's own list of errata corrects it to <m>\bar{t}</m>.</fn>
             <!-- A reader's pencil stroke runs through the "=" after "z" in the next display (PDF 338); not transcribed. -->
             <md>
                 <mrow>\therefore\ z \amp = \frac{s + t}{s + t - x\bar{s} - s\bar{x} - y\bar{t} - t\bar{y} - \bar{x}\bar{y}}</mrow>
@@ -313,7 +313,7 @@
             <md>
                 <mrow>\frac{\text{Prob. } xy}{\text{Prob. } x} \text{ or } \frac{\text{Prob. } xy}{\text{Prob. } y}.</mrow>
             </md>
-            Let<fn xml:id="ch20-corrected-3">The original prints <m>xy = s</m>, an apparent misprint. The same line has <m>xy = w</m>.</fn>
+            Let<fn xml:id="ch20-corrected-3">The original prints <m>xy = s</m>, an apparent misprint for <m>xz = s</m>. The same line has <m>xy = w</m>.</fn>
             <md>
                 <mrow>xz = s, \quad yz = t, \quad xy = w.</mrow>
             </md>
@@ -393,7 +393,7 @@
             <md>
                 <mrow>m + 1 = \frac{\mu}{\mu - ap}, \quad n + 1 = \frac{\nu}{\nu - a(1 - p)}, \text{ \&amp;c.}</mrow>
             </md>
-            Substitute these values in (<xref ref="ch20-p3-eq-2" text="custom">2</xref>) reduced to the form<fn xml:id="ch20-corrected-4">The original prints <m>\nu'</m>. The author's own list of errata corrects it.</fn>
+            Substitute these values in (<xref ref="ch20-p3-eq-2" text="custom">2</xref>) reduced to the form<fn xml:id="ch20-corrected-4">The original prints <m>\nu'</m>. The author's own list of errata corrects it to <m>n'</m>.</fn>
             <md>
                 <mrow>\nu + \mu - 1 = \frac{\mu}{(m + 1)(m' + 1)} = \frac{\nu}{(n + 1)(n' + 1)},</mrow>
             </md>
@@ -463,7 +463,7 @@
             a quadratic equation, the solution of which determines <m>u</m>, the value of Prob. <m>xy</m> sought.
         </p>
         <p>
-            The solution may readily be put in the form<fn xml:id="ch20-corrected-5">The original prints <m>h</m> on the left, an apparent misprint. It is the root of the equation in <m>u</m>.</fn>
+            The solution may readily be put in the form<fn xml:id="ch20-corrected-5">The original prints <m>h</m> on the left, an apparent misprint for <m>u</m>. It is the root of the equation in <m>u</m>.</fn>
             <md>
                 <mrow>u = \frac{lh' + h(h'm - l) \pm \sqrt{[\{lh' - h(h'm - l)\}^2 + 4hh'abpqm^2]}}{2hh'}.</mrow>
             </md>
@@ -479,7 +479,7 @@
             <md>
                 <mrow>h + h' = a + b - 2 = m,</mrow>
             </md>
-            we find<fn xml:id="ch20-corrected-6">The original prints <m>p'm</m>. The author's own list of errata corrects it.</fn>
+            we find<fn xml:id="ch20-corrected-6">The original prints <m>p'm</m>. The author's own list of errata corrects it to <m>h'm</m>.</fn>
             <md>
                 <mrow xml:id="ch20-p3-eq-10">\text{Prob. } xy = \frac{lh' + h(h'm - l) \pm m\sqrt{\{(l - hh')^2 + 4hh'abpq\}}}{2hh'}. \tag{10}</mrow>
             </md>
@@ -554,7 +554,7 @@
             </p>
         </problem>
         <p>
-            Assuming, as before, <m>xz = s</m>, <m>yz = t</m>, <m>xy = w</m>, the final logical equation is<fn xml:id="ch20-corrected-8">The original prints a bar with no letter under it. The author's own list of errata corrects it.</fn>
+            Assuming, as before, <m>xz = s</m>, <m>yz = t</m>, <m>xy = w</m>, the final logical equation is<fn xml:id="ch20-corrected-8">The original prints a bar with no letter under it. The author's own list of errata corrects it to <m>\bar{s}</m>.</fn>
             <md>
                 <mrow>w = xystz + xy\bar{s}\bar{t}\bar{z} + 0(\amp x\bar{y}s\bar{t}z + \bar{x}y\bar{s}tz + x\bar{y}\bar{z}\bar{s}\bar{t} + \bar{x}y\bar{z}\bar{s}\bar{t}</mrow>
                 <mrow>\amp \quad + \bar{x}\bar{y}z\bar{s}\bar{t} + \bar{x}\bar{y}\bar{z}\bar{s}\bar{t}).</mrow>
@@ -877,7 +877,7 @@
     <section xml:id="ch20-art-11">
         <title/>
         <p>
-            Now the very same analysis by which the limits were determined in the particular case in which <m>n = 2</m>, (XIX. <xref ref="ch19-art-12" text="custom">12</xref>) conducts us in the present case to the following result. The quantity <m>u</m>, in order that it may represent the value of Prob. <m>z</m>, must<fn xml:id="ch20-corrected-9">The original prints <q>must must</q>, an apparent typo.</fn> have for its inferior limits the quantities <m>a_1, a_2, \ldots a_n</m>, and for its superior limits the quantities <m>b_1, b_2, \ldots b_n, a_1 + a_2 \ldots + a_n</m>. We may hence infer, <em>à priori</em>, that there will always exist one root, and only one root, of the equation (<xref ref="ch20-p6-eq-14" text="custom">14</xref>) satisfying these conditions. I deem it sufficient, for practical verification, to show that there will exist one, and only one, root of the equation (<xref ref="ch20-p6-eq-14" text="custom">14</xref>), between the limits <m>a_1, a_2, \ldots a_n</m>, and <m>b_1, b_2, \ldots b_n</m>.
+            Now the very same analysis by which the limits were determined in the particular case in which <m>n = 2</m>, (XIX. <xref ref="ch19-art-12" text="custom">12</xref>) conducts us in the present case to the following result. The quantity <m>u</m>, in order that it may represent the value of Prob. <m>z</m>, must<fn xml:id="ch20-corrected-9">The original prints <q>must must</q>, an apparent typo for <q>must</q>.</fn> have for its inferior limits the quantities <m>a_1, a_2, \ldots a_n</m>, and for its superior limits the quantities <m>b_1, b_2, \ldots b_n, a_1 + a_2 \ldots + a_n</m>. We may hence infer, <em>à priori</em>, that there will always exist one root, and only one root, of the equation (<xref ref="ch20-p6-eq-14" text="custom">14</xref>) satisfying these conditions. I deem it sufficient, for practical verification, to show that there will exist one, and only one, root of the equation (<xref ref="ch20-p6-eq-14" text="custom">14</xref>), between the limits <m>a_1, a_2, \ldots a_n</m>, and <m>b_1, b_2, \ldots b_n</m>.
         </p>
         <p>
             First, let us consider the nature of the changes to which <m>\mu</m> is subject in (<xref ref="ch20-p6-eq-15" text="custom">15</xref>), as <m>u</m> varies from <m>a_1</m>, which we will suppose the greatest of its minor limits, to <m>b_1</m>, which we will suppose the least of its major limits. When <m>u = a_1</m>, it is evident that <m>\mu</m> is positive and greater than <m>a_1</m>. When <m>u = b_1</m>, we have <m>\mu = b_1</m>, which is also positive. Between the limits <m>u = a_1</m>, <m>u = b_1</m>, it may be shown that <m>\mu</m> increases with <m>u</m>. Thus we have
@@ -925,7 +925,7 @@
             Secondly, let <m>u = b_1</m>, then by (<xref ref="ch20-p6-eq-15" text="custom">15</xref>) <m>\mu = u = b_1</m>, and <em>the first member of</em> (<xref ref="ch20-p6-eq-17" text="custom">17</xref>) <em>becomes positive.</em>
         </p>
         <p>
-            Lastly, between the limits <m>u = a_1</m> and <m>u = b_1</m>, the first member of (<xref ref="ch20-p6-eq-17" text="custom">17</xref>) continuously increases. For the first term of that expression written under the form<fn xml:id="ch20-corrected-10">The original prints <m>\frac{\mu - a_1}{\mu}</m>, an apparent misprint. The factors run from <m>a_1</m> to <m>a_n</m>.</fn>
+            Lastly, between the limits <m>u = a_1</m> and <m>u = b_1</m>, the first member of (<xref ref="ch20-p6-eq-17" text="custom">17</xref>) continuously increases. For the first term of that expression written under the form<fn xml:id="ch20-corrected-10">The original prints <m>\frac{\mu - a_1}{\mu}</m>, an apparent misprint for <m>\frac{\mu - a_2}{\mu}</m>. The factors run from <m>a_1</m> to <m>a_n</m>.</fn>
             <md>
                 <mrow>(\mu - a_1)\frac{\mu - a_2}{\mu} \ldots \frac{\mu - a_n}{\mu}</mrow>
             </md>
@@ -1038,7 +1038,7 @@
             </p>
         </problem>
         <p>
-            The causes <m>A_1, A_2, \ldots A_n</m><fn xml:id="ch20-corrected-11">The original prints <q>The cases</q>, an apparent typo.</fn>, being represented as before by <m>x_1, x_2, \ldots x_n</m> respectively, let the definite combination of them, referred to in the statement of the problem, be represented by the <m>\phi(x_1, x_2 \ldots x_n)</m> so that the actual occurrence of that combination will be expressed by the logical equation,
+            The causes <m>A_1, A_2, \ldots A_n</m><fn xml:id="ch20-corrected-11">The original prints <q>The cases</q>, an apparent typo for <q>The causes</q>.</fn>, being represented as before by <m>x_1, x_2, \ldots x_n</m> respectively, let the definite combination of them, referred to in the statement of the problem, be represented by the <m>\phi(x_1, x_2 \ldots x_n)</m> so that the actual occurrence of that combination will be expressed by the logical equation,
             <md>
                 <mrow>\phi(x_1, x_2, \ldots x_n) = 1.</mrow>
             </md>
@@ -1154,7 +1154,7 @@
             <md>
                 <mrow>\text{Prob. } w = \frac{\Sigma_1(XT)}{V},</mrow>
             </md>
-            wherein<fn xml:id="ch20-corrected-12">The original prints <m>t_n</m> without a bar, an apparent misprint.</fn><fn xml:id="ch20-corrected-13">The original prints <m>t_1</m> without a bar, an apparent misprint.</fn>
+            wherein<fn xml:id="ch20-corrected-12">The original prints <m>t_n</m> without a bar, an apparent misprint for <m>\bar{t}_n</m>.</fn><fn xml:id="ch20-corrected-13">The original prints <m>t_1</m> without a bar, an apparent misprint for <m>\bar{t}_1</m>.</fn>
             <md>
                 <mrow>V \amp = \Sigma_1(XT) + \Sigma_2(XT) + \bar{t}_1 \ldots \bar{t}_n</mrow>
                 <mrow xml:id="ch20-p7-eq-10">\amp = \Sigma(XT) + \bar{t}_1 \ldots \bar{t}_n. \tag{10}</mrow>
@@ -1170,11 +1170,11 @@
             <md>
                 <mrow xml:id="ch20-p7-eq-11">\text{Prob. } w = \frac{M_1}{M + N - 1}, \tag{11}</mrow>
             </md>
-            <m>M_1</m> being formed by rejecting from the function <m>\phi</m> the constituent <m>\bar{x}_1 \ldots \bar{x}_n</m><fn xml:id="ch20-corrected-14">The original prints <m>x_1</m> without a bar, an apparent misprint. The same sentence goes on with <q>the same constituent</q>.</fn>, if it is there found, dividing the result by the same constituent <m>\bar{x}_1 \ldots \bar{x}_n</m>, and then changing <m>\frac{x_1}{\bar{x}_1}</m> into <m>m_1</m>, <m>\frac{x_2}{\bar{x}_2}</m> into <m>m_2</m>, and so on. The values of <m>M</m> and <m>N</m> are the same as in the preceding problem. Reverting to these and to the corresponding values of <m>m_1</m>, <m>m_2</m>, &amp;c., we find
+            <m>M_1</m> being formed by rejecting from the function <m>\phi</m> the constituent <m>\bar{x}_1 \ldots \bar{x}_n</m><fn xml:id="ch20-corrected-14">The original prints <m>x_1</m> without a bar, an apparent misprint for <m>\bar{x}_1</m>. The same sentence goes on with <q>the same constituent</q>.</fn>, if it is there found, dividing the result by the same constituent <m>\bar{x}_1 \ldots \bar{x}_n</m>, and then changing <m>\frac{x_1}{\bar{x}_1}</m> into <m>m_1</m>, <m>\frac{x_2}{\bar{x}_2}</m> into <m>m_2</m>, and so on. The values of <m>M</m> and <m>N</m> are the same as in the preceding problem. Reverting to these and to the corresponding values of <m>m_1</m>, <m>m_2</m>, &amp;c., we find
             <md>
                 <mrow>\text{Prob. } w = M_1(\mu + \nu - 1),</mrow>
             </md>
-            the general values of <m>m_r</m>, <m>n_r</m> being<fn xml:id="ch20-corrected-15">The original prints <m>\mu</m> in the second denominator, an apparent misprint. The rule for the general case below has it.</fn>
+            the general values of <m>m_r</m>, <m>n_r</m> being<fn xml:id="ch20-corrected-15">The original prints <m>\mu</m> in the second denominator, an apparent misprint for <m>\nu</m>. The rule for the general case below has it.</fn>
             <md>
                 <mrow>m_r = \frac{c_r p_r}{\mu - c_r p_r}, \qquad n_r = \frac{c_r(1 - p_r)}{\nu - c_r(1 - p_r)},</mrow>
             </md>
@@ -1249,7 +1249,7 @@
             <em>Reject from the function <m>\phi(x_1, x_2 \ldots x_n)</m> the constituent <m>\bar{x}_1 \ldots \bar{x}_n</m> if it is therein contained, suppress in all the remaining constituents the factors <m>\bar{x}_1</m>, <m>\bar{x}_2</m>, &amp;c., and change generally in the result <m>x_r</m> into <m>\frac{c_r p_r}{\mu - c_r p_r}</m>. Call this result <m>M_1</m>.</em>
         </p>
         <p>
-            <em>Again, replace in the function <m>\phi(x_1, x_2 \ldots x_n)</m> the constituent <m>\bar{x}_1 \ldots \bar{x}_n</m> if it is therein found, by unity; suppress in all the remaining constituents the factors <m>\bar{x}_1</m>, <m>\bar{x}_2</m>, &amp;c., and change generally in the result <m>x_r</m> into <m>\frac{c_r(1 - p_r)}{\nu - c_r(1 - p_r)}</m>.</em><fn xml:id="ch20-corrected-16">The original prints <m>\bar{v}_1</m>. The author's own list of errata corrects it.</fn>
+            <em>Again, replace in the function <m>\phi(x_1, x_2 \ldots x_n)</m> the constituent <m>\bar{x}_1 \ldots \bar{x}_n</m> if it is therein found, by unity; suppress in all the remaining constituents the factors <m>\bar{x}_1</m>, <m>\bar{x}_2</m>, &amp;c., and change generally in the result <m>x_r</m> into <m>\frac{c_r(1 - p_r)}{\nu - c_r(1 - p_r)}</m>.</em><fn xml:id="ch20-corrected-16">The original prints <m>\bar{v}_1</m>. The author's own list of errata corrects it to <m>\bar{x}_1</m>.</fn>
         </p>
         <p>
             <em>Then the solution required will be expressed by the formula</em>
@@ -1673,7 +1673,7 @@
                     <md>
                         <mrow>\frac{(1 - a)x^n}{a + (1 - a)x^n}.</mrow>
                     </md>
-                    Consequently the probability of another occurrence is<fn xml:id="ch20-corrected-17">The original prints <m>\times a</m>, an apparent misprint. The result that follows requires it.</fn>
+                    Consequently the probability of another occurrence is<fn xml:id="ch20-corrected-17">The original prints <m>\times a</m>, an apparent misprint for <m>\times x</m>. The result that follows requires it.</fn>
                     <md>
                         <mrow>\frac{a}{a + (1 - a)x^n} \times 1 + \frac{(1 - a)x^n}{a + (1 - a)x^n} \times x,</mrow>
                     </md>
@@ -1682,7 +1682,7 @@
                         <mrow>\frac{a + (1 - a)x^{n+1}}{a + (1 - a)x^n},</mrow>
                     </md>
                     <!-- page 363 (PDF 379) -->
-                    which, on replacing <m>x</m> by<fn xml:id="ch20-corrected-18">The original prints <m>n</m>, an apparent misprint.</fn> its value <m>\frac{p - a}{1 - a}</m>, will be found to agree with (<xref ref="ch20-p10-eq-3" text="custom">3</xref>).
+                    which, on replacing <m>x</m> by<fn xml:id="ch20-corrected-18">The original prints <m>n</m>, an apparent misprint for <m>x</m>.</fn> its value <m>\frac{p - a}{1 - a}</m>, will be found to agree with (<xref ref="ch20-p10-eq-3" text="custom">3</xref>).
                 </p>
             </blockquote>
             <p>
@@ -1726,12 +1726,12 @@
             It has been observed that there exists in the heavens a large number of double stars of extreme closeness. Either these apparent instances of connexion have some physical ground or they have not. If they have not, we may regard the phænomenon of a double star as the accidental result of a <q>random distribution</q> of stars over the celestial vault, i. e. of a distribution which would render it just as probable that either member of the binary system should appear in one spot as in another. If this hypothesis be assumed, and if the number of stars of a requisite brightness be known, we can determine what is the probability that two of them should be found within such limits of mutual distance as to constitute the observed phænomenon. Thus Mitchell,<fn xml:id="ch20-fn-5"><pubtitle>Phil. Transactions</pubtitle>, An. 1767.</fn> estimating that there are 230 stars in the heavens equal in brightness to <m>\beta</m> Capricorni, determines that it is 80 to 1 against such a combination being presented were those stars distributed at random. The probability, when such a combination has been observed, that there exists between its members a physical ground of connexion, is then required.
         </p>
         <p>
-            Again, the sum of the inclinations of the orbits of the ten known planets to the plane of the ecliptic in the year 1801 was 91<degree/>·4187<fn xml:id="ch20-corrected-19">The original prints <q>91<degree/> 4187</q>. The author's own list of errata corrects it.</fn>, according to the French measures.<!-- An ink blot covers the a of "measures" (PDF 380). --> Were all inclinations equally probable, Laplace<fn xml:id="ch20-fn-6"><pubtitle>Théorie Analytique des Probabilités</pubtitle>, p. 276.</fn> determines, that there would be only the excessively small probability .00000011235 that the mean of the inclinations should fall within the limit thus assigned. And he hence concludes, that there is a very high probability in favour of a disposing cause, by which the inclinations of the planetary orbits have been confined within such narrow bounds. Professor De Morgan,<fn xml:id="ch20-fn-7"><pubtitle>Encyclopædia Metropolitana</pubtitle>. Art. Probabilities.</fn> taking the sum of the inclinations at 92<degree/>, gives to the above probability the value .00000012, and infers that <q>it is 1 : .00000012, that there was a necessary cause in the formation of the solar system for the inclinations being what they are.</q> An equally determinate conclusion has been drawn from observed coincidences between the direction of
+            Again, the sum of the inclinations of the orbits of the ten known planets to the plane of the ecliptic in the year 1801 was 91<degree/>·4187<fn xml:id="ch20-corrected-19">The original prints <q>91<degree/> 4187</q>. The author's own list of errata corrects it to <q>91<degree/>·4187</q>.</fn>, according to the French measures.<!-- An ink blot covers the a of "measures" (PDF 380). --> Were all inclinations equally probable, Laplace<fn xml:id="ch20-fn-6"><pubtitle>Théorie Analytique des Probabilités</pubtitle>, p. 276.</fn> determines, that there would be only the excessively small probability .00000011235 that the mean of the inclinations should fall within the limit thus assigned. And he hence concludes, that there is a very high probability in favour of a disposing cause, by which the inclinations of the planetary orbits have been confined within such narrow bounds. Professor De Morgan,<fn xml:id="ch20-fn-7"><pubtitle>Encyclopædia Metropolitana</pubtitle>. Art. Probabilities.</fn> taking the sum of the inclinations at 92<degree/>, gives to the above probability the value .00000012, and infers that <q>it is 1 : .00000012, that there was a necessary cause in the formation of the solar system for the inclinations being what they are.</q> An equally determinate conclusion has been drawn from observed coincidences between the direction of
             <!-- page 365 (PDF 381) -->
             circular polarization in rock-crystal, and that of certain oblique faces in its crystalline structure.<fn xml:id="ch20-fn-8"><pubtitle>Edinburgh Review</pubtitle>, No. 185, p. 32. This article, though not entirely free from error, is well worthy of attention.</fn>
         </p>
         <p>
-            These problems are all of a similar character. A certain hypothesis is framed, of the various possible consequences of which we are able to assign the probabilities with perfect rigour. Now some actual result of observation being found among those consequences, and its <em>hypothetical</em> probability being therefore known, it is required thence to determine the probability of the hypothesis assumed, or its contrary. In Mitchell's problem, the hypothesis is that of a <q>random distribution of the stars,</q><mdash/>the possible and observed consequence, the appearance of a close double star. The very small probability of such a result is held to imply that the probability of the hypothesis is equally small, or, at least, of the same order of smallness. And hence the high and,<fn xml:id="ch20-corrected-20">The original prints <q>and, and</q>, an apparent typo.</fn> as some think, <em>determinate</em> probability of a disposing cause in the stellar arrangements is inferred. Similar remarks apply to the other examples adduced.
+            These problems are all of a similar character. A certain hypothesis is framed, of the various possible consequences of which we are able to assign the probabilities with perfect rigour. Now some actual result of observation being found among those consequences, and its <em>hypothetical</em> probability being therefore known, it is required thence to determine the probability of the hypothesis assumed, or its contrary. In Mitchell's problem, the hypothesis is that of a <q>random distribution of the stars,</q><mdash/>the possible and observed consequence, the appearance of a close double star. The very small probability of such a result is held to imply that the probability of the hypothesis is equally small, or, at least, of the same order of smallness. And hence the high and,<fn xml:id="ch20-corrected-20">The original prints <q>and, and</q>, an apparent typo for <q>and,</q>.</fn> as some think, <em>determinate</em> probability of a disposing cause in the stellar arrangements is inferred. Similar remarks apply to the other examples adduced.
         </p>
     </section>
 
@@ -1870,7 +1870,7 @@
             symbol <m>1 - x_i</m> will represent the circumstance of the <m>i^{\text{th}}</m> ball being black. It is evident that the several constituents formed of the entire set of symbols <m>x_1, x_2, \ldots x_\mu</m> will represent in like manner the several possible constitutions of the system of balls with respect to blackness and whiteness, and the number of such constitutions being <m>2^\mu</m>, the probability of each will, in accordance with the hypothesis, be <m>\frac{1}{2^\mu}</m>. This is the value which we should find if we substituted in the expression of any constituent for each of the symbols <m>x_1, x_2, \ldots x_\mu</m>, the value <m>\frac{1}{2}</m>. Hence, then, the probability of any event which can be expressed as a series of constituents of the above description, will be found by substituting in such expression the value <m>\frac{1}{2}</m> for each of the above symbols.
         </p>
         <p>
-            Now the larger <m>\mu</m> is, the less probable it is that any ball which has been drawn and replaced will be drawn again. As <m>\mu</m> approaches to infinity, this probability approaches to 0. And this being the case, the state of the balls actually drawn can be expressed as a logical function of <m>m</m> of the symbols <m>x_1, \ldots x_2 \ldots x_\mu</m>, and therefore, by development, as a series of constituents of the said <m>m</m> symbols. Hence, therefore, its probability will be found<fn xml:id="ch20-corrected-21">The original prints <q>fonnd</q>, an apparent typo.</fn> by substituting for each of the symbols, whether in the undeveloped or the developed form, the value <m>\frac{1}{2}</m>. But this is the very substitution which it would be necessary, and which it would suffice, to make, if the probability of a white ball at each drawing were known, <em>à priori</em>, to be <m>\frac{1}{2}</m>.
+            Now the larger <m>\mu</m> is, the less probable it is that any ball which has been drawn and replaced will be drawn again. As <m>\mu</m> approaches to infinity, this probability approaches to 0. And this being the case, the state of the balls actually drawn can be expressed as a logical function of <m>m</m> of the symbols <m>x_1, \ldots x_2 \ldots x_\mu</m>, and therefore, by development, as a series of constituents of the said <m>m</m> symbols. Hence, therefore, its probability will be found<fn xml:id="ch20-corrected-21">The original prints <q>fonnd</q>, an apparent typo for <q>found</q>.</fn> by substituting for each of the symbols, whether in the undeveloped or the developed form, the value <m>\frac{1}{2}</m>. But this is the very substitution which it would be necessary, and which it would suffice, to make, if the probability of a white ball at each drawing were known, <em>à priori</em>, to be <m>\frac{1}{2}</m>.
         </p>
         <p>
             It follows, therefore, that if the number of balls be infinite, and all constitutions of the system equally probable, the probability of drawing <m>m</m> white balls in succession will be <m>\frac{1}{2^m}</m>, and the probability of drawing <m>m + 1</m> white balls in succession <m>\frac{1}{2^{m+1}}</m>; whence the probability that after <m>m</m> white balls have been drawn, the next drawing will furnish a white one, will be <m>\frac{1}{2}</m>. In other
@@ -1918,7 +1918,7 @@
             <md>
                 <mrow>\frac{\mu(\mu - 1) \ldots (\mu - n + 1)}{1 \,.\, 2 \ldots n 2^\mu}.</mrow>
             </md>
-            Multiplying (<xref ref="ch20-art25-eq-1" text="custom">1</xref>) by this expression, and taking the sum of the products from <m>n = 0</m> to <m>n = \mu</m>, we have<fn xml:id="ch20-corrected-22">The original prints the exponent <m>p=r</m>. The author's own list of errata corrects it.</fn>
+            Multiplying (<xref ref="ch20-art25-eq-1" text="custom">1</xref>) by this expression, and taking the sum of the products from <m>n = 0</m> to <m>n = \mu</m>, we have<fn xml:id="ch20-corrected-22">The original prints the exponent <m>p=r</m>. The author's own list of errata corrects it to <m>p-r</m>.</fn>
             <md>
                 <mrow xml:id="ch20-art25-eq-2">\frac{p(p - 1) \ldots p - r + 1}{1 \,.\, 2 \ldots r}\Sigma_{n=0}^{n=\mu}\frac{\mu(\mu - 1) \ldots \mu - n + 1}{1 \,.\, 2 \ldots n 2^\mu}\left(\frac{n}{\mu}\right)^r\left(1 - \frac{n}{\mu}\right)^{p-r}, \tag{2}</mrow>
             </md>
@@ -1929,12 +1929,12 @@
                 <mrow>\amp = \frac{1}{2^\mu}\left(\frac{D}{\mu}\right)^r\left(1 - \frac{D}{\mu}\right)^{p-r}\Sigma_{n=0}^{n=\mu}\frac{\mu(\mu - 1) \ldots (\mu - n + 1)}{1 \,.\, 2 \ldots n}\varepsilon^{n\theta}</mrow>
                 <mrow xml:id="ch20-art25-eq-3">\amp = \frac{1}{2^\mu}\left(\frac{D}{\mu}\right)^r\left(1 - \frac{D}{\mu}\right)^{p-r}(1 + \varepsilon^\theta)^\mu, \tag{3}</mrow>
             </md>
-            <m>D</m> standing for the symbol <m>\frac{d}{d\theta}</m>, so that <m>\phi(D)\varepsilon^{n\theta} = \phi(n)\varepsilon^{n\theta}</m><fn xml:id="ch20-corrected-23">The original prints <m>\varepsilon_{n\theta}</m>, an apparent misprint.</fn>. But by a known theorem,<fn xml:id="ch20-corrected-24">The original prints the first term as <m>1</m>. The author's own list of errata corrects it.</fn><fn xml:id="ch20-corrected-25">The original prints the first term as <m>1</m>. The author's own list of errata corrects it.</fn>
+            <m>D</m> standing for the symbol <m>\frac{d}{d\theta}</m>, so that <m>\phi(D)\varepsilon^{n\theta} = \phi(n)\varepsilon^{n\theta}</m><fn xml:id="ch20-corrected-23">The original prints <m>\varepsilon_{n\theta}</m>, an apparent misprint for <m>\varepsilon^{n\theta}</m>.</fn>. But by a known theorem,<fn xml:id="ch20-corrected-24">The original prints the first term as <m>1</m>. The author's own list of errata corrects it to <m>0^m</m>.</fn><fn xml:id="ch20-corrected-25">The original prints the first term as <m>1</m>. The author's own list of errata corrects it to <m>0^m</m>.</fn>
             <md>
                 <mrow>t^m = 0^m + \Delta 0^m t + \frac{\Delta^2 0^m}{1 \,.\, 2}t(t - 1) + \frac{\Delta^3 0^m}{1 \,.\, 2 \,.\, 3}t(t - 1)(t - 2).</mrow>
                 <mrow>\therefore\ D^m(1 + \varepsilon^\theta)^\mu = \{0^m + \Delta 0^m D + \frac{\Delta^2 0^m}{1 \,.\, 2}D(D - 1) + \text{\&amp;c.}\}(1 + \varepsilon^\theta)^\mu.</mrow>
             </md>
-            In the second member let <m>\varepsilon^\theta = x</m>, then<fn xml:id="ch20-corrected-26">The original prints the first term as <m>1</m>. The author's own list of errata corrects it.</fn>
+            In the second member let <m>\varepsilon^\theta = x</m>, then<fn xml:id="ch20-corrected-26">The original prints the first term as <m>1</m>. The author's own list of errata corrects it to <m>0^m</m>.</fn>
             <md>
                 <mrow>D^m(1 + \varepsilon^\theta)^\mu = (0^m + \Delta 0^m x\frac{d}{dx} + \frac{\Delta^2 0^m}{1 \,.\, 2}x^2\frac{d^2}{dx^2} + \text{\&amp;c.})(1 + x)^\mu,</mrow>
             </md>

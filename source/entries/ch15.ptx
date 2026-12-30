@@ -330,7 +330,7 @@
             Syllogism by the method of this treatise. Its resolution is, indeed,
             a particular application of the process for the reduction of
             systems of propositions. Taking the examples above given,
-            we have,<fn xml:id="ch15-corrected-1">The original prints <m>vz</m>. The author's own list of errata corrects it.</fn>
+            we have,<fn xml:id="ch15-corrected-1">The original prints <m>vz</m>. The author's own list of errata corrects it to <m>v'z</m>.</fn>
             <md>
                 <mrow>x = vy,</mrow>
                 <mrow>y = v'z;</mrow>
@@ -546,7 +546,7 @@
             For since <m>w = 1</m>, <m>wz</m> is universal. But the factor <m>vv'</m> indicates
             that the term to which it is attached is particular, since by hypothesis
             <m>v</m> and <m>v'</m> are not both equal to <m>1</m>. Hence we deduce the
-            following law of inference in the case of unlike middle terms<fn xml:id="ch15-corrected-2">The original prints <q>like middle terms</q>, an apparent typo.</fn>:
+            following law of inference in the case of unlike middle terms<fn xml:id="ch15-corrected-2">The original prints <q>like middle terms</q>, an apparent typo for <q>unlike middle terms</q>.</fn>:
         </p>
         <paragraphs>
             <title>First Condition of Inference</title>

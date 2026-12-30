@@ -842,7 +842,7 @@
         <p>
             Then, regarding the premises as Primary Propositions, of which
             <!-- page 207 (PDF 223) -->
-            all the predicates are particular, and the conjunctions <em>either</em>, <em>or</em>, as absolutely disjunctive, we have the following equations:<fn xml:id="ch13-corrected-1">The original prints <m>(1-q)</m>, an apparent misprint. Equation (1) below has this factor.</fn>
+            all the predicates are particular, and the conjunctions <em>either</em>, <em>or</em>, as absolutely disjunctive, we have the following equations:<fn xml:id="ch13-corrected-1">The original prints <m>(1-q)</m>, an apparent misprint for <m>(1-z)</m>. Equation (1) below has this factor.</fn>
             <!-- The page sets each of the first and third equations on a line of its own, with the second and fourth equations set flush right on the line below; here one equation to a row. -->
             <md>
                 <mrow>w \amp = v\{x(1-y)(1-z) + y(1-x)(1-z) + z(1-x)(1-y)\}</mrow>

@@ -236,13 +236,13 @@
             <md>
                 <mrow xml:id="ch21-eq-7-1">Ex_1 + E'(1 - x_1) = 0; \tag{1}</mrow>
             </md>
-            <m>E</m> and <m>E'</m> being functions of<fn xml:id="ch21-corrected-1">The original prints <q>being function of</q>, an apparent typo.</fn> <m>t_1</m>, <m>t_2</m>, <m>\ldotp\ldotp t_m</m>. Then
+            <m>E</m> and <m>E'</m> being functions of<fn xml:id="ch21-corrected-1">The original prints <q>being function of</q>, an apparent typo for <q>being functions of</q>.</fn> <m>t_1</m>, <m>t_2</m>, <m>\ldotp\ldotp t_m</m>. Then
             <md>
                 <mrow xml:id="ch21-eq-7-2">x_1 = \frac{E'}{E' - E}. \tag{2}</mrow>
             </md>
         </p>
         <p>
-            Now the functions <m>X_1</m>, <m>X_2</m>, <m>\ldotp\ldotp X_m</m> are symmetrical with reference to the symbols <m>x_1</m>, <m>\ldotp\ldotp x_n</m> and <m>1 - x_1</m>, <m>\ldotp\ldotp 1 - x_n</m>. It is evident, therefore, that in the equation <m>E'</m> must be identical with <m>E</m>. Hence <xref ref="ch21-eq-7-2" text="custom">(2)</xref> gives<fn xml:id="ch21-corrected-2">The original prints <m>x</m> without the subscript, an apparent misprint. The equations before have it.</fn>
+            Now the functions <m>X_1</m>, <m>X_2</m>, <m>\ldotp\ldotp X_m</m> are symmetrical with reference to the symbols <m>x_1</m>, <m>\ldotp\ldotp x_n</m> and <m>1 - x_1</m>, <m>\ldotp\ldotp 1 - x_n</m>. It is evident, therefore, that in the equation <m>E'</m> must be identical with <m>E</m>. Hence <xref ref="ch21-eq-7-2" text="custom">(2)</xref> gives<fn xml:id="ch21-corrected-2">The original prints <m>x</m> without the subscript, an apparent misprint for <m>x_1</m>. The equations before have it.</fn>
             <md>
                 <mrow>x_1 = \frac{E}{0},</mrow>
             </md>
@@ -258,7 +258,7 @@
             <md>
                 <mrow>\text{Prob. } x_1 = \frac{cC}{C} = c,</mrow>
             </md>
-            the function <m>V</m> of the general Rule (XVII. <xref ref="ch17-art-17" text="custom">17</xref>) reducing in the present case to <m>C</m>. The value of Prob. <m>x_1</m> is therefore wholly arbitrary, if we except the condition that it must not transcend the limits 0 and 1. The individual values of Prob. <m>x_2</m>, <m>\ldotp\ldotp</m> Prob. <m>x_n</m><fn xml:id="ch21-corrected-3">The original prints <m>x_m</m>. The author's own list of errata corrects it.</fn>, are in like manner arbitrary. It does not hence follow, that these arbitrary values are not connected with each other by necessary conditions dependent upon the data. The investigation of such conditions would, however, properly fall under the methods of <xref ref="ch19" text="custom">Chap. xix</xref>.
+            the function <m>V</m> of the general Rule (XVII. <xref ref="ch17-art-17" text="custom">17</xref>) reducing in the present case to <m>C</m>. The value of Prob. <m>x_1</m> is therefore wholly arbitrary, if we except the condition that it must not transcend the limits 0 and 1. The individual values of Prob. <m>x_2</m>, <m>\ldotp\ldotp</m> Prob. <m>x_n</m><fn xml:id="ch21-corrected-3">The original prints <m>x_m</m>. The author's own list of errata corrects it to <m>x_n</m>.</fn>, are in like manner arbitrary. It does not hence follow, that these arbitrary values are not connected with each other by necessary conditions dependent upon the data. The investigation of such conditions would, however, properly fall under the methods of <xref ref="ch19" text="custom">Chap. xix</xref>.
         </p>
         <p>
             If, reverting to the final logical equation, we seek the interpretation of <m>c</m>, we obtain but a restatement of the original problem. For since <m>C</m> and <m>D</m> together include all possible constituents of <m>t_1</m>, <m>t_2</m>, <m>\ldotp\ldotp t_m</m>, we have
@@ -277,7 +277,7 @@
                 <mrow>t_1 t_2 = 0, \quad t_1 t_m = 0, \text{ \&amp;c.}</mrow>
             </md>
             <!-- page 386 (PDF 402) -->
-            Under these circumstances it may easily be shown, that the developed logical value of <m>x_1</m> will be<fn xml:id="ch21-corrected-4">The original prints <q>constitutents</q>, an apparent typo.</fn>
+            Under these circumstances it may easily be shown, that the developed logical value of <m>x_1</m> will be<fn xml:id="ch21-corrected-4">The original prints <q>constitutents</q>, an apparent typo for <q>constituents</q>.</fn>
             <!-- The bar over the last t_{m-1} is printed short and faint (PDF 402); read as \bar{t}_{m-1}. -->
             <md>
                 <mrow>x_1 = \frac{0}{0}\,(\bar{t}_1\bar{t}_2 \ldotp\ldotp \bar{t}_m + t_1\bar{t}_2 \ldotp\ldotp \bar{t}_m \ldotp\ldotp + t_m\bar{t}_1 \ldotp\ldotp \bar{t}_{m-1})</mrow>
@@ -360,7 +360,7 @@
             </md>
         </p>
         <p>
-            Again, since <m>X_1 = t_1</m>, while <m>X_2 t_1 = t_2 t_1 = 0</m>, &amp;c., it is evident that the only constituents involving <m>t_1\bar{t}_2 \ldotp\ldotp \bar{t}_{m-1}</m> as a factor which have coefficients of the form 1, 0, or <m>\frac{0}{0}</m>, will be included in the expression<fn xml:id="ch21-corrected-5">The original prints <m>t_{m-1}</m>. The author's own list of errata corrects it.</fn>
+            Again, since <m>X_1 = t_1</m>, while <m>X_2 t_1 = t_2 t_1 = 0</m>, &amp;c., it is evident that the only constituents involving <m>t_1\bar{t}_2 \ldotp\ldotp \bar{t}_{m-1}</m> as a factor which have coefficients of the form 1, 0, or <m>\frac{0}{0}</m>, will be included in the expression<fn xml:id="ch21-corrected-5">The original prints <m>t_{m-1}</m>. The author's own list of errata corrects it to <m>\bar{t}_{m-1}</m>.</fn>
             <md>
                 <mrow>X_1 t_1\bar{t}_2 \ldotp\ldotp \bar{t}_{m-1};</mrow>
             </md>
@@ -417,7 +417,7 @@
             <md>
                 <mrow xml:id="ch21-eq-p2-13">a_m = 1 - a_1 \ldotp\ldotp - a_{m-1}, \tag{13}</mrow>
             </md>
-            then we have<fn xml:id="ch21-corrected-6">The original prints <m>t_1 \ldotp\ldotp t_{m-1}</m>. The author's own list of errata corrects it.</fn>
+            then we have<fn xml:id="ch21-corrected-6">The original prints <m>t_1 \ldotp\ldotp t_{m-1}</m>. The author's own list of errata corrects it to <m>\bar{t}_1 \ldotp\ldotp \bar{t}_{m-1}</m>.</fn>
             <md>
                 <mrow xml:id="ch21-eq-p2-14">\bar{t}_1 \ldotp\ldotp \bar{t}_{m-1} = \frac{a_m V}{X_m}. \tag{14}</mrow>
             </md>
